@@ -1,29 +1,8 @@
 "use client";
 
-import { useEffect, useMemo, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 
-interface DoaEntry {
-  id: string;
-  judul: string;
-  judul_en: string;
-  situasi: string;
-  situasi_en: string;
-  tags: string[];
-  arab: string;
-  transliterasi: string;
-  transliterasi_en: string;
-  arti: string;
-  arti_en: string;
-  sumber: { kitab: string; kitab_en?: string; nomor?: string; nomor_en?: string; derajat: string; derajat_en?: string; catatan?: string; catatan_en?: string };
-  konteks: string;
-  konteks_en: string;
-  status: "draf" | "disetujui";
-  catatan_telaah?: string;
-  ditelaah_oleh?: string;
-  sumber_asal?: string;
-  diambil_pada?: string;
-  butuh_terjemahan_id?: boolean;
-}
+import type { DoaEntry } from '@/lib/corpus';
 
 const inputCls =
   "w-full rounded-xl border border-sand bg-ivory px-4 py-3 focus:outline-none focus:ring-2 focus:ring-emerald-deep text-sm";
@@ -60,6 +39,12 @@ const FORM_KOSONG: Record<string, string> = {
   catatan_telaah: "",
   ditelaah_oleh: "",
   sumber_asal: "",
+  url: "",
+  jenis_materi: "doa",
+  status_verifikasi: "belum",
+  bukti_telaah: "",
+  ditelaah_pada: "",
+  duplicate_of: "",
   diambil_pada: "",
 };
 
@@ -87,6 +72,12 @@ function entryKeForm(e: DoaEntry): Record<string, string> {
     derajat_en: e.sumber?.derajat_en ?? "",
     catatan_sumber: e.sumber?.catatan ?? "",
     catatan_en_sumber: e.sumber?.catatan_en ?? "",
+    url: e.sumber.url ?? '',
+    jenis_materi: e.jenis_materi ?? 'doa',
+    status_verifikasi: e.status_verifikasi ?? 'belum',
+    bukti_telaah: (e.bukti_telaah ?? []).map(b => `${b.url} | ${b.catatan}`).join('\n'),
+    ditelaah_pada: e.ditelaah_pada ?? '',
+    duplicate_of: e.duplicate_of ?? '',
     status: e.status,
     catatan_telaah: e.catatan_telaah ?? "",
     ditelaah_oleh: e.ditelaah_oleh ?? "",
@@ -97,6 +88,14 @@ function entryKeForm(e: DoaEntry): Record<string, string> {
 
 function formKePerubahan(f: Record<string, string>) {
   return {
+    jenis_materi: f.jenis_materi,
+    status_verifikasi: f.status_verifikasi,
+    bukti_telaah: f.bukti_telaah.split('\n').filter(line => line.trim()).map(line => {
+      const divider = line.indexOf('|');
+      return { url: (divider < 0 ? line : line.slice(0, divider)).trim(), catatan: divider < 0 ? '' : line.slice(divider + 1).trim() };
+    }),
+    ditelaah_pada: f.ditelaah_pada.trim() || undefined,
+    duplicate_of: f.duplicate_of.trim() || undefined,
     id: f.id.trim(),
     judul: f.judul.trim(),
     judul_en: f.judul_en.trim(),
@@ -111,6 +110,7 @@ function formKePerubahan(f: Record<string, string>) {
     konteks: f.konteks.trim(),
     konteks_en: f.konteks_en.trim(),
     sumber: {
+      url: f.url.trim() || undefined,
       kitab: f.kitab.trim(),
       kitab_en: f.kitab_en.trim() || undefined,
       nomor: f.nomor.trim() || undefined,
@@ -147,6 +147,10 @@ export default function CorpusManager() {
   const [halaman, setHalaman] = useState(1);
 
   const [modalBuka, setModalBuka] = useState(false);
+  const dialog = useRef<HTMLDialogElement>(null);
+  useEffect(() => {
+    if (modalBuka && dialog.current && !dialog.current.open) dialog.current.showModal();
+  }, [modalBuka]);
   const [modeEdit, setModeEdit] = useState(false);
   const [form, setForm] = useState<Record<string, string>>(FORM_KOSONG);
 
@@ -154,22 +158,14 @@ export default function CorpusManager() {
   const [ok, setOk] = useState("");
   const [peringatan, setPeringatan] = useState("");
   const [menyimpan, setMenyimpan] = useState(false);
-  async function muat() {
-    setMemuat(true);
-    try {
-      const r = await fetch("/api/admin/corpus");
-      if (r.ok) {
-        const d = await r.json();
-        setDaftar(d.entries ?? []);
-        setOrigin(d.origin ?? null);
-      }
-    } finally {
-      setMemuat(false);
-    }
-  }
-
   useEffect(() => {
-    muat();
+    const controller = new AbortController();
+    fetch('/api/admin/corpus', { signal: controller.signal })
+      .then(async r => { if (!r.ok) throw new Error('Gagal memuat korpus'); return r.json(); })
+      .then(d => { setDaftar(d.entries ?? []); setOrigin(d.origin ?? null); })
+      .catch(e => { if (!controller.signal.aborted) setError(e.message); })
+      .finally(() => { if (!controller.signal.aborted) setMemuat(false); });
+    return () => controller.abort();
   }, []);
 
   const tayang = useMemo(() => daftar.filter((e) => e.status === "disetujui"), [daftar]);
@@ -218,7 +214,9 @@ export default function CorpusManager() {
     e.preventDefault();
     setError("");
     setOk("");
-    const perubahan = formKePerubahan(form);
+    let perubahan: ReturnType<typeof formKePerubahan>;
+    try { perubahan = formKePerubahan(form); }
+    catch { setError('Periksa kembali bukti telaah.'); return; }
     if (!perubahan.id) {
       setError("ID wajib diisi (huruf kecil, angka, strip, mis. doa-tawaf-1).");
       return;
@@ -300,7 +298,7 @@ export default function CorpusManager() {
     const json = JSON.stringify({ doa: daftar }, null, 1);
     navigator.clipboard
       .writeText(json)
-      .then(() => setOk("JSON korpus disalin ke clipboard — tempel ke data/corpus.json lalu push manual."))
+      .then(() => setOk("JSON korpus disalin ke clipboard â€” tempel ke data/corpus.json lalu push manual."))
       .catch(() => setError("Gagal menyalin ke clipboard."));
   }
 
@@ -317,7 +315,7 @@ export default function CorpusManager() {
       <h2 className="text-xl font-bold text-emerald-ink">Korpus doa</h2>
       <p className="mt-1.5 text-sm text-muted-ink leading-relaxed">
         Kelola entri korpus doa. Hanya entri berstatus <strong>disetujui</strong> yang disajikan
-        ke publik; <strong>draf</strong> tidak pernah tayang sebelum disetujui manusia di sini.
+        ke publik; <strong>draf</strong> tidak pernah tayang sebelum disetujui dengan bukti telaah di sini.
         {origin && (
           <>
             {" "}Sumber data saat ini:{" "}
@@ -336,7 +334,7 @@ export default function CorpusManager() {
           <p className="font-bold">Mode baca-saja sementara</p>
           <p className="mt-1">
             Supabase belum dikonfigurasi, jadi korpus dibaca dari seed repo. Penambahan,
-            pengubahan, dan persetujuan butuh Supabase — isi{" "}
+            pengubahan, dan persetujuan butuh Supabase â€” isi{" "}
             <code className="bg-amber-100 px-1.5 py-0.5 rounded">SUPABASE_URL</code>,{" "}
             <code className="bg-amber-100 px-1.5 py-0.5 rounded">SUPABASE_ANON_KEY</code>, dan{" "}
             <code className="bg-amber-100 px-1.5 py-0.5 rounded">SUPABASE_SERVICE_ROLE_KEY</code>{" "}
@@ -432,7 +430,7 @@ export default function CorpusManager() {
                           rel="noopener noreferrer"
                           className="text-emerald-deep underline break-all"
                         >
-                          Sumber asal ↗
+                          Sumber asal â†—
                         </a>
                         {e.diambil_pada && <span className="text-muted-ink"> · diambil {e.diambil_pada}</span>}
                       </p>
@@ -440,7 +438,7 @@ export default function CorpusManager() {
                     {e.catatan_telaah && (
                       <p className="mt-1.5 text-xs text-muted-ink italic leading-relaxed">
                         Telaah: {e.catatan_telaah}
-                        {e.ditelaah_oleh && <> — {e.ditelaah_oleh}</>}
+                        {e.ditelaah_oleh && <> â€” {e.ditelaah_oleh}</>}
                       </p>
                     )}
                   </div>
@@ -478,7 +476,7 @@ export default function CorpusManager() {
           {totalHalaman > 1 && (
             <div className="mt-4 flex flex-wrap items-center justify-between gap-3">
               <p className="text-xs text-muted-ink">
-                Menampilkan {(halamanAktif - 1) * PER_HALAMAN + 1}–
+                Menampilkan {(halamanAktif - 1) * PER_HALAMAN + 1}â€“
                 {Math.min(halamanAktif * PER_HALAMAN, tampil.length)} dari {tampil.length} entri
               </p>
               <div className="flex items-center gap-1.5">
@@ -492,7 +490,7 @@ export default function CorpusManager() {
                 </button>
                 {Array.from({ length: totalHalaman }, (_, i) => i + 1)
                   .filter((p) => p === 1 || p === totalHalaman || Math.abs(p - halamanAktif) <= 2)
-                  .reduce<(number | "…")[]>((acc, p, _, arr) => {
+                  .reduce<(number | "…")[]>((acc, p) => {
                     const prev = acc[acc.length - 1];
                     if (typeof prev === "number" && p - prev > 1) acc.push("…");
                     acc.push(p);
@@ -535,18 +533,18 @@ export default function CorpusManager() {
       )}
 
       {modalBuka && (
-        <div className="fixed inset-0 z-50 flex items-start justify-center overflow-y-auto bg-black/40 p-4">
+        <dialog ref={dialog} onCancel={() => setModalBuka(false)} aria-labelledby="corpus-dialog-title" className="my-6 max-h-[calc(100dvh-3rem)] w-[calc(100%-2rem)] max-w-2xl overflow-y-auto rounded-2xl border border-sand p-0 backdrop:bg-black/40">
           <form
             onSubmit={simpanForm}
-            className="my-8 w-full max-w-2xl bg-white rounded-2xl border border-sand p-6 space-y-4"
+            className="w-full bg-white p-6 space-y-4"
           >
-            <p className="text-lg font-bold text-emerald-ink">
+            <h2 id="corpus-dialog-title" className="text-lg font-bold text-emerald-ink">
               {modeEdit ? "Ubah entri korpus" : "Tambah draf baru"}
-            </p>
+            </h2>
             {!modeEdit && (
               <p className="text-sm text-muted-ink leading-relaxed">
                 Entri baru selalu tersimpan sebagai <strong>draf</strong> dan tidak tayang
-                sebelum disetujui manusia.
+                sebelum bukti telaah dicatat.
               </p>
             )}
 
@@ -661,15 +659,23 @@ export default function CorpusManager() {
             <div className="grid sm:grid-cols-2 gap-4">
               <Field id="cm-status" title="Status" wajib>
                 <select id="cm-status" value={form.status} onChange={(e) => setForm({ ...form, status: e.target.value })} className={inputCls}>
-                  <option value="draf">draf — belum tayang</option>
-                  <option value="disetujui">disetujui — tayang ke publik</option>
+                  <option value="draf">draf â€” belum tayang</option>
+                  <option value="disetujui">disetujui â€” tayang ke publik</option>
                 </select>
               </Field>
-              <Field id="cm-ditelaah" title="Ditelaah oleh">
+              <Field id="cm-ditelaah-oleh" title="Ditelaah oleh">
                 <input id="cm-ditelaah-oleh" value={form.ditelaah_oleh} onChange={(e) => setForm({ ...form, ditelaah_oleh: e.target.value })} autoComplete="off" className={inputCls} />
               </Field>
             </div>
 
+            <div className="grid sm:grid-cols-2 gap-4">
+              <Field id="cm-jenis" title="Jenis materi" wajib><select id="cm-jenis" className={inputCls} value={form.jenis_materi} onChange={e => setForm({ ...form, jenis_materi: e.target.value })}><option value="doa">Doa</option><option value="dzikir">Dzikir</option><option value="ayat_renungan">Ayat renungan</option></select></Field>
+              <Field id="cm-verifikasi" title="Hasil telaah" wajib><select id="cm-verifikasi" className={inputCls} value={form.status_verifikasi} onChange={e => setForm({ ...form, status_verifikasi: e.target.value })}><option value="belum">Belum ditelaah</option><option value="terverifikasi">Terverifikasi</option><option value="ditahan">Ditahan</option></select></Field>
+              <Field id="cm-url" title="Tautan rujukan" wajib><input id="cm-url" type="url" className={inputCls} value={form.url} onChange={e => setForm({ ...form, url: e.target.value })}/></Field>
+              <Field id="cm-tanggal-telaah" title="Tanggal telaah (ISO)" wajib><input id="cm-tanggal-telaah" className={inputCls} value={form.ditelaah_pada} onChange={e => setForm({ ...form, ditelaah_pada: e.target.value })} placeholder="2026-10-13T00:00:00Z"/></Field>
+            </div>
+            <Field id="cm-bukti" title="Bukti telaah: tautan | catatan (satu per baris)" wajib><textarea id="cm-bukti" className={areaCls} value={form.bukti_telaah} onChange={e => setForm({ ...form, bukti_telaah: e.target.value })} placeholder="https://sunnah.com/bukhari:6306 | Lafaz dan konteks sudah diperiksa"/></Field>
+            <Field id="cm-alias" title="ID entri kanonik jika duplikat"><input id="cm-alias" className={inputCls} value={form.duplicate_of} onChange={e => setForm({ ...form, duplicate_of: e.target.value })}/></Field>
             <Field id="cm-catatan-telaah" title="Catatan telaah">
               <textarea
                 id="cm-catatan-telaah"
@@ -684,7 +690,7 @@ export default function CorpusManager() {
               <Field id="cm-sumber-asal" title="URL sumber asal (provenance)">
                 <input id="cm-sumber-asal" value={form.sumber_asal} onChange={(e) => setForm({ ...form, sumber_asal: e.target.value })} inputMode="url" autoComplete="off" className={inputCls} />
               </Field>
-              <Field id="cm-diambil" title="Diambil pada">
+              <Field id="cm-diambil-pada" title="Diambil pada">
                 <input id="cm-diambil-pada" type="date" value={form.diambil_pada} onChange={(e) => setForm({ ...form, diambil_pada: e.target.value })} className={inputCls} />
               </Field>
             </div>
@@ -708,8 +714,9 @@ export default function CorpusManager() {
               </button>
             </div>
           </form>
-        </div>
+        </dialog>
       )}
     </section>
   );
 }
+

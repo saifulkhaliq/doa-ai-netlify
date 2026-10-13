@@ -56,21 +56,15 @@ export async function POST(req: NextRequest) {
     return NextResponse.json({ error: STRINGS.id.api_invalid }, { status: 400 });
   }
 
+  if (!body || typeof body !== 'object' || Array.isArray(body)) return NextResponse.json({ error: STRINGS.id.api_invalid }, { status: 400 });
   const b = body as { situasi?: unknown; locale?: unknown };
   const locale = parseLocale(b.locale);
   const t = STRINGS[locale];
-  const situasi = String(b.situasi ?? '').trim();
+  if (typeof b.situasi !== 'string') return NextResponse.json({ error: t.api_invalid }, { status: 400 });
+  const situasi = b.situasi.trim();
 
   if (situasi.length < 3 || situasi.length > 500) {
     return NextResponse.json({ error: t.api_short }, { status: 400 });
-  }
-
-  const { settings } = await loadSettings();
-  if (!settings || settings.providers.length === 0) {
-    return NextResponse.json(
-      { error: t.api_not_configured, code: 'NOT_CONFIGURED' },
-      { status: 503 }
-    );
   }
 
   const nomatch = () =>
@@ -82,26 +76,29 @@ export async function POST(req: NextRequest) {
   // Ambil 5 kandidat dari entri yang DISETUJUI saja (draf tidak pernah
   // lolos dari retrieve) agar LLM bisa menilai aspek ganda secara holistik
   // (mis. bepergian + kebingungan), lalu LLM menyaring yang benar-benar cocok.
-  const scored = await retrieve(situasi, 5);
+  let scored;
+  try { scored = await retrieve(situasi, 12); }
+  catch { return NextResponse.json({ error: locale === 'en' ? 'Could not load the collection. Please try again.' : 'Koleksi belum berhasil dimuat. Silakan coba lagi.' }, { status: 503 }); }
   if (scored.length === 0) return nomatch();
 
   const candidates = scored.map((s) => s.entry);
+  const fallback = () => NextResponse.json({ hasil: candidates.slice(0, 3).map(e => toPublic(e, '')), mode: 'tanpa_ai', peringatan: t.warn_fallback });
+  let settings;
+  try { settings = (await loadSettings()).settings; } catch { return fallback(); }
+  if (!settings || settings.providers.length === 0) return fallback();
   const ranked = await rankCandidates(settings, situasi, candidates, locale);
 
   if (!ranked.ok) {
     // Fallback jujur: tampilkan hasil pencocokan langsung tanpa AI.
-    return NextResponse.json({
-      hasil: candidates.map((e) => toPublic(e, '')),
-      mode: 'tanpa_ai',
-      peringatan: t.warn_fallback,
-    });
+    return fallback();
   }
 
   if (ranked.tidakCocok || ranked.ranked.length === 0) return nomatch();
 
   return NextResponse.json({
-    hasil: ranked.ranked.map((r) => toPublic(r.entry, r.alasan)),
+    hasil: ranked.ranked.map((r) => toPublic(r.entry, '')),
     mode: 'ai',
     provider: ranked.providerName,
   });
 }
+

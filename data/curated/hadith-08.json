@@ -1,0 +1,252 @@
+{
+  "_copyright": "# PLEASE DO NOT REMOVE OR CHANGE THIS COPYRIGHT BLOCK\n#====================================================================\n#\n#  Tanzil Quran Text (Uthmani, Version 1.1)\n#  Copyright (C) 2007-2026 Tanzil Project\n#  License: Creative Commons Attribution 3.0\n#\n#  This copy of the Quran text is carefully produced, highly \n#  verified and continuously monitored by a group of specialists \n#  at Tanzil Project.\n#\n#  TERMS OF USE:\n#\n#  - Permission is granted to copy and distribute verbatim copies \n#    of this text, but CHANGING IT IS NOT ALLOWED.\n#\n#  - This Quran text can be used in any website or application, \n#    provided that its source (Tanzil Project) is clearly indicated, \n#    and a link is made to tanzil.net to enable users to keep\n#    track of changes.\n#\n#  - This copyright notice shall be included in all verbatim copies \n#    of the text, and shall be reproduced appropriately in all files \n#    derived from or containing substantial portion of this text.\n#\n#  Please check updates at: http://tanzil.net/updates/\n#\n#====================================================================",
+  "doa": [
+    {
+      "id": "dzikir-petang-6",
+      "arab": "أَمْسَيْنَا وَأَمْسَى الْمُلْكُ لِلَّهِ، وَالْحَمْدُ لِلَّهِ، لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ. رَبِّ أَسْأَلُكَ خَيْرَ مَا فِي هَذِهِ اللَّيْلَةِ وَخَيْرَ مَا بَعْدَهَا، وَأَعُوذُ بِكَ مِنْ شَرِّ مَا فِي هَذِهِ اللَّيْلَةِ وَشَرِّ مَا بَعْدَهَا، رَبِّ أَعُوذُ بِكَ مِنَ الْكَسَلِ، وَسُوءِ الْكِبَرِ، رَبِّ أَعُوذُ بِكَ مِنْ عَذَابٍ فِي النَّارِ وَعَذَابٍ فِي الْقَبْرِ",
+      "arti": "Kami telah memasuki waktu sore dan kerajaan hanya milik Allah, segala puji bagi Allah. Tidak ada Ilah yang berhak diibadahi dengan benar selain Allah semata, tidak ada sekutu bagi-Nya. Bagi-Nya kerajaan dan bagi-Nya pujian. Dia-lah Yang Mahakuasa atas segala sesuatu. Ya Rabb-ku, aku mohon kepada-Mu kebaikan di malam ini dan kebaikan sesudahnya. Dan aku berlindung kepada-Mu dari kejahatan malam ini dan kejahatan sesudahnya. Ya Rabb-ku, aku berlindung kepada-Mu dari kemalasan dan kejelekan di hari tua. Ya Rabb-ku, aku berlindung kepada-Mu dari siksaan di Neraka dan siksaan di kubur.",
+      "tags": [
+        "ikhlas",
+        "keagungan-allah",
+        "malam-menjelang",
+        "dzikir",
+        "ketenangan",
+        "kerajaan-allah",
+        "tauhid",
+        "perlindungan",
+        "syukur",
+        "puji-allah",
+        "hisn-al-muslim",
+        "petang"
+      ],
+      "judul": "Memohon kebaikan malam",
+      "status": "disetujui",
+      "sumber": {
+        "kitab": "Hisn al-Muslim",
+        "kitab_en": "Hisn al-Muslim",
+        "nomor": "77",
+        "nomor_en": "77",
+        "derajat": "Sahih (rujukan Hisn)",
+        "derajat_en": "Sahih (as cited in Hisn)",
+        "url": "https://sunnah.com/hisn/78",
+        "catatan": "Lafaz dan konteks dicocokkan dengan rujukan. Transliterasi merupakan bantuan baca, bukan pengganti tajwid.",
+        "catatan_en": "Wording and context checked against the reference. Transliteration is a reading aid, not a substitute for tajwid."
+      },
+      "arti_en": "We have entered the evening, and all sovereignty belongs to Allah; all praise is for Allah. None has the right to be worshipped but Allah alone, with no partner. To Him belongs sovereignty and to Him belongs praise, and He has power over all things. My Lord, I ask You for the good of this night and the good that follows it. I seek refuge in You from the evil of this night and the evil that follows it. My Lord, I seek refuge in You from laziness and the troubles of old age. My Lord, I seek refuge in You from the torment of the Fire and the torment of the grave.",
+      "konteks": "Lafaz khusus petang; perubahan pagi menjadi petang dan hari menjadi malam mengikuti varian dalam Hisn al-Muslim.",
+      "situasi": "Memohon kebaikan malam",
+      "judul_en": "Asking for the good of the night",
+      "created_at": "2026-10-13T10:57:35.746312+00:00",
+      "konteks_en": "The evening wording; changes of morning to evening and day to night follow the variant in Hisn al-Muslim.",
+      "situasi_en": "Asking for the good of the night",
+      "updated_at": "2026-10-13T14:51:23.044828+00:00",
+      "sumber_asal": "https://github.com/kanglerian/api-dzikir-pagi-petang (dzikr.json, MIT)",
+      "diambil_pada": "2026-10-13",
+      "ditelaah_oleh": "Codex — telaah berbantuan AI",
+      "transliterasi": "amsainā wa’amsā al-mulku lillāhi, wa-al-ḥamdu lillāhi, lā ilāha illā Allāhu waḥdahu lā syarīka lahu, lahu al-mulku walahu al-ḥamdu wahuwa ‘alā kulli syai’in qadīrun. rabbi as’aluka khaira mā fī hāżihi al-lailati wakhaira mā ba‘dahā, wa’a‘ūżu bika min syarri mā fī hāżihi al-lailati wasyarri mā ba‘dahā, rabbi a‘ūżu bika mina al-kasali, wasū’i al-kibari, rabbi a‘ūżu bika min ‘ażābin fī al-nāri wa‘ażābin fī al-qabri",
+      "catatan_telaah": "Telaah berbantuan AI: sumber, penilaian riwayat, kesesuaian lafaz dan dua bahasa diperiksa; konteks dibatasi sesuai riwayat. ",
+      "transliterasi_en": "amsaynā waʾamsā al-mulku lillāhi, wa-al-ḥamdu lillāhi, lā ilāha illā Allāhu waḥdahu lā sharīka lahu, lahu al-mulku walahu al-ḥamdu wahuwa ʿalā kulli shayʾin qadīrun. rabbi asʾaluka khayra mā fī hādhihi al-laylati wakhayra mā baʿdahā, waʾaʿūdhu bika min sharri mā fī hādhihi al-laylati washarri mā baʿdahā, rabbi aʿūdhu bika mina al-kasali, wasūʾi al-kibari, rabbi aʿūdhu bika min ʿadhābin fī al-nāri waʿadhābin fī al-qabri",
+      "butuh_terjemahan_id": false,
+      "status_verifikasi": "terverifikasi",
+      "jenis_materi": "dzikir",
+      "duplicate_of": null,
+      "ditelaah_pada": "2026-10-13T16:55:20.303354+00:00",
+      "bukti_telaah": [
+        {
+          "url": "https://sunnah.com/hisn/78",
+          "catatan": "Sahih (rujukan Hisn); Lafaz khusus petang; perubahan pagi menjadi petang dan hari menjadi malam mengikuti varian dalam Hisn al-Muslim. "
+        }
+      ]
+    },
+    {
+      "id": "dzikir-petang-7",
+      "arab": "اللَّهُمَّ بِكَ أَمْسَيْنَا، وَبِكَ أَصْبَحْنَا، وَبِكَ نَحْيَا، وَبِكَ نَمُوتُ وَإِلَيْكَ الْمَصِيرُ",
+      "arti": "Ya Allah, dengan pertolongan dan rahmat-Mu kami masuk waktu sore, dan dengan pertolongan dan rahmat-Mu kami masuk waktu pagi. Dengan rahmat dan pertolongan-Mu kami hidup dan dengan kehendak-Mu kami mati. Dan kepada-Mu tempat kembali (bagi semua makhluk).",
+      "tags": [
+        "rahmat-allah",
+        "dzikir",
+        "ketenangan",
+        "hidup-mati",
+        "zikir-harian",
+        "perlindungan",
+        "syukur",
+        "tawakal",
+        "takdir",
+        "hisn-al-muslim",
+        "petang"
+      ],
+      "judul": "Memasuki petang dengan pertolongan Allah",
+      "status": "disetujui",
+      "sumber": {
+        "kitab": "Hisn al-Muslim",
+        "kitab_en": "Hisn al-Muslim",
+        "nomor": "78",
+        "nomor_en": "78",
+        "derajat": "Sahih (rujukan Hisn)",
+        "derajat_en": "Sahih (as cited in Hisn)",
+        "url": "https://sunnah.com/hisn/79",
+        "catatan": "Lafaz dan konteks dicocokkan dengan rujukan. Transliterasi merupakan bantuan baca, bukan pengganti tajwid.",
+        "catatan_en": "Wording and context checked against the reference. Transliteration is a reading aid, not a substitute for tajwid."
+      },
+      "arti_en": "O Allah, by Your aid and Your mercy we enter the evening, and by Your aid and Your mercy we enter the morning. By Your mercy and Your aid we live, and by Your will we die, and to You is the return.",
+      "konteks": "Lafaz khusus petang; perubahan pagi menjadi petang dan hari menjadi malam mengikuti varian dalam Hisn al-Muslim.",
+      "situasi": "Memasuki petang dengan pertolongan Allah",
+      "judul_en": "Entering evening with Allah’s help",
+      "created_at": "2026-10-13T10:57:35.746312+00:00",
+      "konteks_en": "The evening wording; changes of morning to evening and day to night follow the variant in Hisn al-Muslim.",
+      "situasi_en": "Entering evening with Allah’s help",
+      "updated_at": "2026-10-13T14:51:23.044828+00:00",
+      "sumber_asal": "https://github.com/kanglerian/api-dzikir-pagi-petang (dzikr.json, MIT)",
+      "diambil_pada": "2026-10-13",
+      "ditelaah_oleh": "Codex — telaah berbantuan AI",
+      "transliterasi": "Allāhumma bika amsainā, wabika aṣbaḥnā, wabika naḥyā, wabika namūtu wa’ilaika al-maṣīru",
+      "catatan_telaah": "Telaah berbantuan AI: sumber, penilaian riwayat, kesesuaian lafaz dan dua bahasa diperiksa; konteks dibatasi sesuai riwayat. ",
+      "transliterasi_en": "Allāhumma bika amsaynā, wabika aṣbaḥnā, wabika naḥyā, wabika namūtu waʾilayka al-maṣīru",
+      "butuh_terjemahan_id": false,
+      "status_verifikasi": "terverifikasi",
+      "jenis_materi": "dzikir",
+      "duplicate_of": null,
+      "ditelaah_pada": "2026-10-13T16:55:20.303354+00:00",
+      "bukti_telaah": [
+        {
+          "url": "https://sunnah.com/hisn/79",
+          "catatan": "Sahih (rujukan Hisn); Lafaz khusus petang; perubahan pagi menjadi petang dan hari menjadi malam mengikuti varian dalam Hisn al-Muslim. "
+        }
+      ]
+    },
+    {
+      "id": "dzikir-pagi-2",
+      "arab": "ٱللَّهُ لَآ إِلَٰهَ إِلَّا هُوَ ٱلْحَىُّ ٱلْقَيُّومُ ۚ لَا تَأْخُذُهُۥ سِنَةٌ وَلَا نَوْمٌ ۚ لَّهُۥ مَا فِى ٱلسَّمَٰوَٰتِ وَمَا فِى ٱلْأَرْضِ ۗ مَن ذَا ٱلَّذِى يَشْفَعُ عِندَهُۥٓ إِلَّا بِإِذْنِهِۦ ۚ يَعْلَمُ مَا بَيْنَ أَيْدِيهِمْ وَمَا خَلْفَهُمْ ۖ وَلَا يُحِيطُونَ بِشَىْءٍ مِّنْ عِلْمِهِۦٓ إِلَّا بِمَا شَآءَ ۚ وَسِعَ كُرْسِيُّهُ ٱلسَّمَٰوَٰتِ وَٱلْأَرْضَ ۖ وَلَا ئَُودُهُۥ حِفْظُهُمَا ۚ وَهُوَ ٱلْعَلِىُّ ٱلْعَظِيمُ",
+      "arti": "Allah, tidak ada tuhan selain Dia. Yang Mahahidup, Yang terus menerus mengurus (makhluk-Nya), tidak mengantuk dan tidak tidur. Milik-Nya apa yang ada di langit dan apa yang ada di bumi. Tidak ada yang dapat memberi syafaat di sisi-Nya tanpa izin-Nya. Dia mengetahui apa yang di hadapan mereka dan apa yang di belakang mereka, dan mereka tidak mengetahui sesuatu pun tentang ilmu-Nya melainkan apa yang Dia kehendaki. Kursi-Nya meliputi langit dan bumi. Dan Dia tidak merasa berat memelihara keduanya, dan Dia Mahatinggi, Mahabesar.",
+      "tags": [
+        "tauhid",
+        "memulai-hari",
+        "perlindungan",
+        "hisn-al-muslim",
+        "al-quran",
+        "keagungan-allah",
+        "ayat-kursi",
+        "dzikir-pagi",
+        "bangun-tidur",
+        "dzikir",
+        "pagi",
+        "petang"
+      ],
+      "judul": "Ayat Kursi",
+      "status": "disetujui",
+      "sumber": {
+        "kitab": "Hisn al-Muslim",
+        "kitab_en": "Hisn al-Muslim",
+        "nomor": "Al-Baqarah: 255; Hisn 75",
+        "nomor_en": "Al-Baqarah: 255; Hisn 75",
+        "derajat": "Al-Qur’an; rujukan amalan dalam Hisn",
+        "derajat_en": "Quran; practice referenced in Hisn",
+        "url": "https://sunnah.com/hisn/76",
+        "catatan": "Teks Arab kanonik: Tanzil Project (tanzil.net), dipertahankan apa adanya. Hisn menukil al-Hakim dan Sahih at-Targhib al-Albani untuk bacaan pagi–petang.",
+        "catatan_en": "Canonical Arabic: Tanzil Project (tanzil.net), retained unchanged. Hisn cites al-Hakim and al-Albani’s Sahih al-Targhib for morning-evening recitation."
+      },
+      "arti_en": "Allah — none has the right to be worshipped but Him, the Ever-Living, the Sustainer of all existence. Neither drowsiness nor sleep overtakes Him. To Him belongs all that is in the heavens and all that is on the earth. Who can intercede with Him except by His permission? He knows what lies before them and what lies behind them, and they grasp nothing of His knowledge except what He wills. His Throne extends over the heavens and the earth, and guarding them does not weary Him. He is the Most High, the Most Great.",
+      "konteks": "Bacaan dzikir pagi dan petang berupa ayat/surah lengkap. Tidak dipotong hanya menjadi permohonan karena dalil pengamalannya berkaitan dengan bacaan lengkap.",
+      "situasi": "Ayat Kursi",
+      "judul_en": "Ayat al-Kursi",
+      "created_at": "2026-10-13T10:57:35.746312+00:00",
+      "konteks_en": "Morning and evening dhikr consisting of the complete verse/surah. It is not reduced to a prayer excerpt because its practice evidence concerns the full recitation.",
+      "situasi_en": "Ayat al-Kursi",
+      "updated_at": "2026-10-13T14:51:23.044828+00:00",
+      "sumber_asal": "https://github.com/kanglerian/api-dzikir-pagi-petang (dzikr.json, MIT)",
+      "diambil_pada": "2026-10-13",
+      "ditelaah_oleh": "Codex — telaah berbantuan AI",
+      "transliterasi": "Allāhu lā ilāha illā huwa al-ḥayyu al-qayyūmu lā ta’khużuhu sinatun walā naumun lahu mā fī al-samāwāti wamā fī al-’arḍi man żā al-lażī yasyfa‘u ‘indahu illā bi’iżnihi ya‘lamu mā baina aidīhim wamā khalfahum walā yuḥīṭūna bisyai’in min ‘ilmihi illā bimā syā’a wasi‘a kursiyyuhu al-samāwāti wa-al-’arḍa walā ya’ūduhu ḥifẓuhumā wahuwa al-‘aliyyu al-‘aẓīmu",
+      "catatan_telaah": "Telaah berbantuan AI: sumber, penilaian riwayat, kesesuaian lafaz dan dua bahasa diperiksa; konteks dibatasi sesuai riwayat. ",
+      "transliterasi_en": "Allāhu lā ilāha illā huwa al-ḥayyu al-qayyūmu lā taʾkhudhuhu sinatun walā nawmun lahu mā fī al-samāwāti wamā fī al-ʾarḍi man dhā al-ladhī yashfaʿu ʿindahu illā biʾidhnihi yaʿlamu mā bayna aydīhim wamā khalfahum walā yuḥīṭūna bishayʾin min ʿilmihi illā bimā shāʾa wasiʿa kursiyyuhu al-samāwāti wa-al-ʾarḍa walā yaʾūduhu ḥifẓuhumā wahuwa al-ʿaliyyu al-ʿaẓīmu",
+      "butuh_terjemahan_id": false,
+      "status_verifikasi": "terverifikasi",
+      "jenis_materi": "dzikir",
+      "duplicate_of": null,
+      "ditelaah_pada": "2026-10-13T16:55:20.303354+00:00",
+      "bukti_telaah": [
+        {
+          "url": "https://sunnah.com/hisn/76",
+          "catatan": "Al-Qur’an; rujukan amalan dalam Hisn; Bacaan dzikir pagi dan petang berupa ayat/surah lengkap. Tidak dipotong hanya menjadi permohonan karena dalil pengamalannya berkaitan dengan bacaan lengkap. "
+        },
+        {
+          "url": "https://quran.com/2/255",
+          "catatan": "Teks ayat/surah lengkap dicocokkan dengan Tanzil 1.1."
+        },
+        {
+          "url": "https://tanzil.net/download/",
+          "catatan": "Sumber teks Arab kanonik; kutipan dipertahankan apa adanya."
+        }
+      ]
+    },
+    {
+      "id": "dzikir-pagi-3",
+      "arab": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ\nقُلْ هُوَ ٱللَّهُ أَحَدٌ\nٱللَّهُ ٱلصَّمَدُ\nلَمْ يَلِدْ وَلَمْ يُولَدْ\nوَلَمْ يَكُن لَّهُۥ كُفُوًا أَحَدٌۢ",
+      "arti": "Dengan nama Allah Yang Maha Pengasih, Maha Penyayang. Katakanlah (Muhammad): 'Dialah Allah, Yang Maha Esa. Allah tempat meminta segala sesuatu. (Allah) tidak beranak dan tidak pula diperanakkan. Dan tidak ada sesuatu yang setara dengan Dia.'",
+      "tags": [
+        "keesaan-allah",
+        "tauhid",
+        "memulai-hari",
+        "doa-tauhid",
+        "hisn-al-muslim",
+        "al-quran",
+        "surat-al-ikhlas",
+        "dzikir-pagi",
+        "bangun-tidur",
+        "dzikir",
+        "pagi",
+        "petang"
+      ],
+      "judul": "Surah Al-Ikhlas",
+      "status": "disetujui",
+      "sumber": {
+        "kitab": "Hisn al-Muslim",
+        "kitab_en": "Hisn al-Muslim",
+        "nomor": "Surah Al-Ikhlas: 1-4; Abu Dawud 5082",
+        "nomor_en": "Surah al-Ikhlas: 1-4; Abu Dawud 5082",
+        "derajat": "Al-Qur’an; hasan (al-Albani, Abu Dawud 5082)",
+        "derajat_en": "Quran; hasan (al-Albani, Abu Dawud 5082)",
+        "url": "https://sunnah.com/hisn/77",
+        "catatan": "Teks Arab kanonik: Tanzil Project (tanzil.net), dipertahankan apa adanya. Abu Dawud 5082: ketiga surah dibaca masing-masing tiga kali pagi dan petang.",
+        "catatan_en": "Canonical Arabic: Tanzil Project (tanzil.net), retained unchanged. Abu Dawud 5082: each of the three surahs is recited three times each morning and evening."
+      },
+      "arti_en": "In the name of Allah, the Most Compassionate, the Most Merciful. Say: 'He is Allah, the One. Allah, the Eternal Refuge. He neither begets nor was He begotten, and none is equal to Him.'",
+      "konteks": "Bacaan dzikir pagi dan petang berupa ayat/surah lengkap. Tidak dipotong hanya menjadi permohonan karena dalil pengamalannya berkaitan dengan bacaan lengkap.",
+      "situasi": "Surah Al-Ikhlas",
+      "judul_en": "Surah al-Ikhlas",
+      "created_at": "2026-10-13T10:57:35.746312+00:00",
+      "konteks_en": "Morning and evening dhikr consisting of the complete verse/surah. It is not reduced to a prayer excerpt because its practice evidence concerns the full recitation.",
+      "situasi_en": "Surah al-Ikhlas",
+      "updated_at": "2026-10-13T14:51:23.044828+00:00",
+      "sumber_asal": "https://github.com/kanglerian/api-dzikir-pagi-petang (dzikr.json, MIT)",
+      "diambil_pada": "2026-10-13",
+      "ditelaah_oleh": "Codex — telaah berbantuan AI",
+      "transliterasi": "bismi Allāhi al-raḥmāni al-raḥīmi qul huwa Allāhu aḥadun Allāhu al-ṣamadu lam yalid walam yūlad walam yakun lahu kufuwan aḥadun",
+      "catatan_telaah": "Telaah berbantuan AI: sumber, penilaian riwayat, kesesuaian lafaz dan dua bahasa diperiksa; konteks dibatasi sesuai riwayat. ",
+      "transliterasi_en": "bismi Allāhi al-raḥmāni al-raḥīmi qul huwa Allāhu aḥadun Allāhu al-ṣamadu lam yalid walam yūlad walam yakun lahu kufuwan aḥadun",
+      "butuh_terjemahan_id": false,
+      "status_verifikasi": "terverifikasi",
+      "jenis_materi": "dzikir",
+      "duplicate_of": null,
+      "ditelaah_pada": "2026-10-13T16:55:20.303354+00:00",
+      "bukti_telaah": [
+        {
+          "url": "https://sunnah.com/hisn/77",
+          "catatan": "Al-Qur’an; hasan (al-Albani, Abu Dawud 5082); Bacaan dzikir pagi dan petang berupa ayat/surah lengkap. Tidak dipotong hanya menjadi permohonan karena dalil pengamalannya berkaitan dengan bacaan lengkap. "
+        },
+        {
+          "url": "https://quran.com/112/1",
+          "catatan": "Teks ayat/surah lengkap dicocokkan dengan Tanzil 1.1."
+        },
+        {
+          "url": "https://tanzil.net/download/",
+          "catatan": "Sumber teks Arab kanonik; kutipan dipertahankan apa adanya."
+        },
+        {
+          "url": "https://sunnah.com/abudawud:5082",
+          "catatan": "Hasan (al-Albani); tiga kali pagi dan petang."
+        }
+      ]
+    }
+  ]
+}

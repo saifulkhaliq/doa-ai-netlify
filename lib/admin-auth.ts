@@ -20,9 +20,13 @@ export function makeAdminSession(): string {
 /** Verifikasi cookie sesi admin. */
 export function verifyAdminSession(value: string | undefined): boolean {
   if (!value || !adminTokenConfigured()) return false;
-  const [ts, sig] = value.split('.');
+  const parts = value.split('.');
+  if (parts.length !== 2) return false;
+  const [ts, sig] = parts;
   if (!ts || !sig || !/^\d+$/.test(ts)) return false;
-  if (Date.now() - Number(ts) > SESSION_TTL_MS) return false;
+  const timestamp = Number(ts);
+  const age = Date.now() - timestamp;
+  if (!Number.isSafeInteger(timestamp) || age < 0 || age > SESSION_TTL_MS) return false;
   const expected = hmacHex(sessionSecret(), 'doa-admin:' + ts);
   return safeEqualHex(sig, expected);
 }
@@ -36,3 +40,4 @@ export function verifyAdminToken(token: string): boolean {
     hmacHex('doa-admin-token-check', expected)
   );
 }
+

@@ -1,0 +1,292 @@
+{
+  "_copyright": "# PLEASE DO NOT REMOVE OR CHANGE THIS COPYRIGHT BLOCK\n#====================================================================\n#\n#  Tanzil Quran Text (Uthmani, Version 1.1)\n#  Copyright (C) 2007-2026 Tanzil Project\n#  License: Creative Commons Attribution 3.0\n#\n#  This copy of the Quran text is carefully produced, highly \n#  verified and continuously monitored by a group of specialists \n#  at Tanzil Project.\n#\n#  TERMS OF USE:\n#\n#  - Permission is granted to copy and distribute verbatim copies \n#    of this text, but CHANGING IT IS NOT ALLOWED.\n#\n#  - This Quran text can be used in any website or application, \n#    provided that its source (Tanzil Project) is clearly indicated, \n#    and a link is made to tanzil.net to enable users to keep\n#    track of changes.\n#\n#  - This copyright notice shall be included in all verbatim copies \n#    of the text, and shall be reproduced appropriately in all files \n#    derived from or containing substantial portion of this text.\n#\n#  Please check updates at: http://tanzil.net/updates/\n#\n#====================================================================",
+  "doa": [
+    {
+      "id": "quran-dua-1-1-7",
+      "arab": "إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِينُ ٱهْدِنَا ٱلصِّرَٰطَ ٱلْمُسْتَقِيمَ صِرَٰطَ ٱلَّذِينَ أَنْعَمْتَ عَلَيْهِمْ غَيْرِ ٱلْمَغْضُوبِ عَلَيْهِمْ وَلَا ٱلضَّآلِّينَ",
+      "arti": "Hanya kepada-Mu kami beribadah dan hanya kepada-Mu kami memohon pertolongan. Bimbinglah kami ke jalan yang lurus: jalan orang-orang yang Engkau beri nikmat, bukan jalan mereka yang dimurkai dan bukan pula mereka yang tersesat.",
+      "tags": [
+        "hidayah",
+        "petunjuk",
+        "jalan-lurus",
+        "guidance",
+        "al-quran"
+      ],
+      "judul": "Memohon jalan yang lurus",
+      "status": "disetujui",
+      "sumber": {
+        "kitab": "Al-Qur'an",
+        "nomor": "QS. Al-Fatihah: 5-7",
+        "catatan": "Petikan bersumber dari teks Tanzil Project (tanzil.net). Tanda ... menunjukkan bagian ayat yang tidak ditampilkan; bukan lafaz bacaan. Transliterasi membantu pembacaan, bukan pengganti belajar tajwid.",
+        "derajat": "Al-Qur’an (bukan penilaian hadis)",
+        "kitab_en": "The Qur'an",
+        "nomor_en": "Qur'an, Al-Fatihah: 5-7",
+        "catatan_en": "Excerpt from Tanzil Project text (tanzil.net). The ... marks omitted wording and is not recited. Transliteration is a reading aid, not a substitute for learning tajwid.",
+        "derajat_en": "Quranic text (not a hadith grading)",
+        "url": "https://quran.com/1/5"
+      },
+      "arti_en": "You alone we worship, and You alone we ask for help. Guide us to the straight path: the path of those You have blessed, not of those who incur anger or go astray.",
+      "konteks": "Petikan doa dalam Al-Fatihah ayat 5–7. Untuk bacaan Al-Fatihah dalam salat, tetap baca surah lengkap sesuai tuntunan salat.",
+      "situasi": "Memohon jalan yang lurus",
+      "judul_en": "Asking for the straight path",
+      "created_at": "2026-10-13T10:47:24.982756+00:00",
+      "konteks_en": "A supplication excerpt from Al-Fatihah 5–7. When reciting Al-Fatihah in prayer, recite the complete surah as prescribed.",
+      "situasi_en": "Asking for the straight path",
+      "updated_at": "2026-10-13T14:51:23.044828+00:00",
+      "sumber_asal": "https://quran.com/duas/everyday-duas#1:1-7",
+      "diambil_pada": "2026-10-13",
+      "ditelaah_oleh": "Codex — telaah berbantuan AI",
+      "transliterasi": "iyyāka na‘budu wa’iyyāka nasta‘īnu ihdinā al-ṣirāṭa al-mustaqīma ṣirāṭa al-lażīna an‘amta ‘alaihim ghairi al-maghḍūbi ‘alaihim walā al-ḍāllīna",
+      "catatan_telaah": "Telaah AI: petikan doa/zikir dipisahkan dari narasi, teks Arab dicocokkan kata per kata dengan sumber kanonik, terjemahan kedua bahasa diselaraskan dengan petikan, konteks dan batas pengamalan dicatat. Transliterasi ditelaah sebelum publikasi.",
+      "transliterasi_en": "iyyāka naʿbudu waʾiyyāka nastaʿīnu ihdinā al-ṣirāṭa al-mustaqīma ṣirāṭa al-ladhīna anʿamta ʿalayhim ghayri al-maghḍūbi ʿalayhim walā al-ḍāllīna",
+      "butuh_terjemahan_id": false,
+      "ditelaah_pada": "2026-10-13T16:48:12.053881+00:00",
+      "jenis_materi": "doa",
+      "status_verifikasi": "terverifikasi",
+      "duplicate_of": null,
+      "bukti_telaah": [
+        {
+          "url": "https://quran.com/1/5",
+          "catatan": "Petikan dibandingkan dengan teks Al-Qur’an Tanzil 1.1; batas kata 1–4. Terjemahan maknawi dan konteks ditelaah berbantuan AI."
+        },
+        {
+          "url": "https://quran.com/1/6",
+          "catatan": "Petikan dibandingkan dengan teks Al-Qur’an Tanzil 1.1; batas kata 1–3. Terjemahan maknawi dan konteks ditelaah berbantuan AI."
+        },
+        {
+          "url": "https://quran.com/1/7",
+          "catatan": "Petikan dibandingkan dengan teks Al-Qur’an Tanzil 1.1; batas kata 1–9. Terjemahan maknawi dan konteks ditelaah berbantuan AI."
+        },
+        {
+          "url": "https://tanzil.net/download/",
+          "catatan": "Sumber teks Arab kanonik: Tanzil Quran Text 1.1, Uthmani. Kata yang dikutip dipertahankan apa adanya."
+        }
+      ]
+    },
+    {
+      "id": "quran-dua-10-85-86",
+      "arab": "... رَبَّنَا لَا تَجْعَلْنَا فِتْنَةً لِّلْقَوْمِ ٱلظَّٰلِمِينَ وَنَجِّنَا بِرَحْمَتِكَ مِنَ ٱلْقَوْمِ ٱلْكَٰفِرِينَ",
+      "arti": "Ya Tuhan kami, jangan jadikan kami sasaran ujian bagi kaum yang zalim. Selamatkanlah kami, dengan rahmat-Mu, dari kaum yang ingkar.",
+      "tags": [
+        "penindasan",
+        "zalim",
+        "perlindungan",
+        "oppression",
+        "protection",
+        "al-quran"
+      ],
+      "judul": "Perlindungan dari penindasan",
+      "status": "disetujui",
+      "sumber": {
+        "kitab": "Al-Qur'an",
+        "nomor": "QS. Yunus: 85-86",
+        "catatan": "Petikan bersumber dari teks Tanzil Project (tanzil.net). Tanda ... menunjukkan bagian ayat yang tidak ditampilkan; bukan lafaz bacaan. Transliterasi membantu pembacaan, bukan pengganti belajar tajwid.",
+        "derajat": "Al-Qur’an (bukan penilaian hadis)",
+        "kitab_en": "The Qur'an",
+        "nomor_en": "Qur'an, Yunus: 85-86",
+        "catatan_en": "Excerpt from Tanzil Project text (tanzil.net). The ... marks omitted wording and is not recited. Transliteration is a reading aid, not a substitute for learning tajwid.",
+        "derajat_en": "Quranic text (not a hadith grading)",
+        "url": "https://quran.com/10/85"
+      },
+      "arti_en": "Our Lord, do not make us a trial for the unjust people. Deliver us, by Your mercy, from those who reject faith.",
+      "konteks": "Doa orang-orang beriman bersama Nabi Musa ketika menghadapi penindasan. Memohon perlindungan tanpa membenarkan tindakan zalim.",
+      "situasi": "Perlindungan dari penindasan",
+      "judul_en": "Protection from oppression",
+      "created_at": "2026-10-13T10:47:24.982756+00:00",
+      "konteks_en": "The prayer of believers with Musa under oppression, seeking protection without justifying injustice.",
+      "situasi_en": "Protection from oppression",
+      "updated_at": "2026-10-13T14:51:23.044828+00:00",
+      "sumber_asal": "https://quran.com/duas/rabbana#10:85-86",
+      "diambil_pada": "2026-10-13",
+      "ditelaah_oleh": "Codex — telaah berbantuan AI",
+      "transliterasi": "... rabbanā lā taj‘alnā fitnatan lilqaumi al-ẓālimīna wanajjinā biraḥmatika mina al-qaumi al-kāfirīna",
+      "catatan_telaah": "Telaah AI: petikan doa/zikir dipisahkan dari narasi, teks Arab dicocokkan kata per kata dengan sumber kanonik, terjemahan kedua bahasa diselaraskan dengan petikan, konteks dan batas pengamalan dicatat. Transliterasi ditelaah sebelum publikasi.",
+      "transliterasi_en": "... rabbanā lā tajʿalnā fitnatan lilqawmi al-ẓālimīna wanajjinā biraḥmatika mina al-qawmi al-kāfirīna",
+      "butuh_terjemahan_id": false,
+      "ditelaah_pada": "2026-10-13T16:48:12.053881+00:00",
+      "jenis_materi": "doa",
+      "status_verifikasi": "terverifikasi",
+      "duplicate_of": null,
+      "bukti_telaah": [
+        {
+          "url": "https://quran.com/10/85",
+          "catatan": "Petikan dibandingkan dengan teks Al-Qur’an Tanzil 1.1; batas kata 5–10. Terjemahan maknawi dan konteks ditelaah berbantuan AI."
+        },
+        {
+          "url": "https://quran.com/10/86",
+          "catatan": "Petikan dibandingkan dengan teks Al-Qur’an Tanzil 1.1; batas kata 1–5. Terjemahan maknawi dan konteks ditelaah berbantuan AI."
+        },
+        {
+          "url": "https://tanzil.net/download/",
+          "catatan": "Sumber teks Arab kanonik: Tanzil Quran Text 1.1, Uthmani. Kata yang dikutip dipertahankan apa adanya."
+        }
+      ]
+    },
+    {
+      "id": "quran-dua-11-41",
+      "arab": "... بِسْمِ ٱللَّهِ مَجْر۪ىٰهَا وَمُرْسَىٰهَآ ۚ إِنَّ رَبِّى لَغَفُورٌ رَّحِيمٌ",
+      "arti": "Dengan nama Allah kapal ini berlayar dan berlabuh. Sesungguhnya Tuhanku Maha Pengampun, Maha Penyayang.",
+      "tags": [
+        "kapal",
+        "perjalanan",
+        "laut",
+        "ship",
+        "travel",
+        "sea",
+        "al-quran"
+      ],
+      "judul": "Dengan nama Allah saat berlayar",
+      "status": "disetujui",
+      "sumber": {
+        "kitab": "Al-Qur'an",
+        "nomor": "QS. Hud: 41",
+        "catatan": "Petikan bersumber dari teks Tanzil Project (tanzil.net). Tanda ... menunjukkan bagian ayat yang tidak ditampilkan; bukan lafaz bacaan. Transliterasi membantu pembacaan, bukan pengganti belajar tajwid.",
+        "derajat": "Al-Qur’an (bukan penilaian hadis)",
+        "kitab_en": "The Qur'an",
+        "nomor_en": "Qur'an, Hud: 41",
+        "catatan_en": "Excerpt from Tanzil Project text (tanzil.net). The ... marks omitted wording and is not recited. Transliteration is a reading aid, not a substitute for learning tajwid.",
+        "derajat_en": "Quranic text (not a hadith grading)",
+        "url": "https://quran.com/11/41"
+      },
+      "arti_en": "In Allah's name it sails and comes to rest. My Lord is Forgiving, Merciful.",
+      "konteks": "Petikan ucapan Nabi Nuh ketika menaiki kapal. Ini zikir dan pengakuan kepada Allah dalam perjalanan laut.",
+      "situasi": "Dengan nama Allah saat berlayar",
+      "judul_en": "In Allah's name when sailing",
+      "created_at": "2026-10-13T10:47:43.940962+00:00",
+      "konteks_en": "Nuh's words when boarding the ark: remembrance of Allah during a sea voyage.",
+      "situasi_en": "In Allah's name when sailing",
+      "updated_at": "2026-10-13T14:51:23.044828+00:00",
+      "sumber_asal": "https://quran.com/duas/prophet-nuh#11:41",
+      "diambil_pada": "2026-10-13",
+      "ditelaah_oleh": "Codex — telaah berbantuan AI",
+      "transliterasi": "... bismi Allāhi majrēhā wamursāhā inna rabbī laghafūrun raḥīmun",
+      "catatan_telaah": "Telaah AI: petikan doa/zikir dipisahkan dari narasi, teks Arab dicocokkan kata per kata dengan sumber kanonik, terjemahan kedua bahasa diselaraskan dengan petikan, konteks dan batas pengamalan dicatat. Transliterasi ditelaah sebelum publikasi.",
+      "transliterasi_en": "... bismi Allāhi majrēhā wamursāhā inna rabbī laghafūrun raḥīmun",
+      "butuh_terjemahan_id": false,
+      "ditelaah_pada": "2026-10-13T16:48:12.053881+00:00",
+      "jenis_materi": "dzikir",
+      "status_verifikasi": "terverifikasi",
+      "duplicate_of": null,
+      "bukti_telaah": [
+        {
+          "url": "https://quran.com/11/41",
+          "catatan": "Petikan dibandingkan dengan teks Al-Qur’an Tanzil 1.1; batas kata 4–12. Terjemahan maknawi dan konteks ditelaah berbantuan AI."
+        },
+        {
+          "url": "https://tanzil.net/download/",
+          "catatan": "Sumber teks Arab kanonik: Tanzil Quran Text 1.1, Uthmani. Kata yang dikutip dipertahankan apa adanya."
+        }
+      ]
+    },
+    {
+      "id": "quran-dua-11-47",
+      "arab": "... رَبِّ إِنِّىٓ أَعُوذُ بِكَ أَنْ أَسْـَٔلَكَ مَا لَيْسَ لِى بِهِۦ عِلْمٌ ۖ وَإِلَّا تَغْفِرْ لِى وَتَرْحَمْنِىٓ أَكُن مِّنَ ٱلْخَٰسِرِينَ",
+      "arti": "Ya Tuhanku, aku berlindung kepada-Mu dari meminta sesuatu yang tidak kuketahui hakikatnya. Jika Engkau tidak mengampuniku dan merahmatiku, aku akan termasuk orang yang merugi.",
+      "tags": [
+        "ampunan",
+        "ilmu",
+        "kerendahan-hati",
+        "forgiveness",
+        "knowledge",
+        "al-quran"
+      ],
+      "judul": "Memohon ampun atas permintaan tanpa ilmu",
+      "status": "disetujui",
+      "sumber": {
+        "kitab": "Al-Qur'an",
+        "nomor": "QS. Hud: 47",
+        "catatan": "Petikan bersumber dari teks Tanzil Project (tanzil.net). Tanda ... menunjukkan bagian ayat yang tidak ditampilkan; bukan lafaz bacaan. Transliterasi membantu pembacaan, bukan pengganti belajar tajwid.",
+        "derajat": "Al-Qur’an (bukan penilaian hadis)",
+        "kitab_en": "The Qur'an",
+        "nomor_en": "Qur'an, Hud: 47",
+        "catatan_en": "Excerpt from Tanzil Project text (tanzil.net). The ... marks omitted wording and is not recited. Transliteration is a reading aid, not a substitute for learning tajwid.",
+        "derajat_en": "Quranic text (not a hadith grading)",
+        "url": "https://quran.com/11/47"
+      },
+      "arti_en": "My Lord, I seek refuge in You from asking for what I do not understand. Unless You forgive me and show me mercy, I will be among the losers.",
+      "konteks": "Doa Nabi Nuh setelah ditegur mengenai permintaannya untuk putranya. Menekankan kerendahan hati, ilmu, dan penerimaan terhadap ketetapan Allah.",
+      "situasi": "Memohon ampun atas permintaan tanpa ilmu",
+      "judul_en": "Forgiveness for asking without knowledge",
+      "created_at": "2026-10-13T10:47:43.940962+00:00",
+      "konteks_en": "Nuh's prayer after correction concerning his son: humility, knowledge, and acceptance of Allah's decree.",
+      "situasi_en": "Forgiveness for asking without knowledge",
+      "updated_at": "2026-10-13T14:51:23.044828+00:00",
+      "sumber_asal": "https://quran.com/duas/prophet-nuh#11:47",
+      "diambil_pada": "2026-10-13",
+      "ditelaah_oleh": "Codex — telaah berbantuan AI",
+      "transliterasi": "... rabbi innī a‘ūżu bika an as’alaka mā laisa lī bihi ‘ilmun wa’illā taghfir lī watarḥamnī akun mina al-khāsirīna",
+      "catatan_telaah": "Telaah AI: petikan doa/zikir dipisahkan dari narasi, teks Arab dicocokkan kata per kata dengan sumber kanonik, terjemahan kedua bahasa diselaraskan dengan petikan, konteks dan batas pengamalan dicatat. Transliterasi ditelaah sebelum publikasi.",
+      "transliterasi_en": "... rabbi innī aʿūdhu bika an asʾalaka mā laysa lī bihi ʿilmun waʾillā taghfir lī watarḥamnī akun mina al-khāsirīna",
+      "butuh_terjemahan_id": false,
+      "ditelaah_pada": "2026-10-13T16:48:12.053881+00:00",
+      "jenis_materi": "doa",
+      "status_verifikasi": "terverifikasi",
+      "duplicate_of": null,
+      "bukti_telaah": [
+        {
+          "url": "https://quran.com/11/47",
+          "catatan": "Petikan dibandingkan dengan teks Al-Qur’an Tanzil 1.1; batas kata 2–20. Terjemahan maknawi dan konteks ditelaah berbantuan AI."
+        },
+        {
+          "url": "https://tanzil.net/download/",
+          "catatan": "Sumber teks Arab kanonik: Tanzil Quran Text 1.1, Uthmani. Kata yang dikutip dipertahankan apa adanya."
+        }
+      ]
+    },
+    {
+      "id": "quran-dua-12-101",
+      "arab": "رَبِّ قَدْ ءَاتَيْتَنِى مِنَ ٱلْمُلْكِ وَعَلَّمْتَنِى مِن تَأْوِيلِ ٱلْأَحَادِيثِ ۚ فَاطِرَ ٱلسَّمَٰوَٰتِ وَٱلْأَرْضِ أَنتَ وَلِىِّۦ فِى ٱلدُّنْيَا وَٱلْـَٔاخِرَةِ ۖ تَوَفَّنِى مُسْلِمًا وَأَلْحِقْنِى بِٱلصَّٰلِحِينَ",
+      "arti": "Ya Tuhanku, Engkau telah memberiku kekuasaan dan mengajariku menakwil mimpi. Pencipta langit dan bumi, Engkaulah pelindungku di dunia dan akhirat. Wafatkanlah aku dalam keadaan berserah diri kepada-Mu dan himpunkanlah aku bersama orang-orang saleh.",
+      "tags": [
+        "husnul-khatimah",
+        "akhir-hidup",
+        "syukur",
+        "faithful-end",
+        "gratitude",
+        "al-quran"
+      ],
+      "judul": "Memohon akhir hidup dalam keislaman",
+      "status": "disetujui",
+      "sumber": {
+        "kitab": "Al-Qur'an",
+        "nomor": "QS. Yusuf: 101",
+        "catatan": "Petikan bersumber dari teks Tanzil Project (tanzil.net). Tanda ... menunjukkan bagian ayat yang tidak ditampilkan; bukan lafaz bacaan. Transliterasi membantu pembacaan, bukan pengganti belajar tajwid.",
+        "derajat": "Al-Qur’an (bukan penilaian hadis)",
+        "kitab_en": "The Qur'an",
+        "nomor_en": "Qur'an, Yusuf: 101",
+        "catatan_en": "Excerpt from Tanzil Project text (tanzil.net). The ... marks omitted wording and is not recited. Transliteration is a reading aid, not a substitute for learning tajwid.",
+        "derajat_en": "Quranic text (not a hadith grading)",
+        "url": "https://quran.com/12/101"
+      },
+      "arti_en": "My Lord, You have granted me authority and taught me to interpret dreams. Creator of the heavens and earth, You are my protector in this life and the next. Let my life end in submission to You, and join me with the righteous.",
+      "konteks": "Doa Nabi Yusuf ketika mengenang nikmat Allah. Memohon akhir hidup yang baik, bukan meminta kematian karena putus asa.",
+      "situasi": "Memohon akhir hidup dalam keislaman",
+      "judul_en": "A faithful end to life",
+      "created_at": "2026-10-13T10:47:43.940962+00:00",
+      "konteks_en": "Yusuf's prayer of gratitude for Allah's gifts, asking for a faithful end rather than death out of despair.",
+      "situasi_en": "A faithful end to life",
+      "updated_at": "2026-10-13T14:51:23.044828+00:00",
+      "sumber_asal": "https://quran.com/duas/prophet-yusuf#12:101",
+      "diambil_pada": "2026-10-13",
+      "ditelaah_oleh": "Codex — telaah berbantuan AI",
+      "transliterasi": "rabbi qad ātaitanī mina al-mulki wa‘allamtanī min ta’wīli al-’aḥādīṡi fāṭira al-samāwāti wa-al-’arḍi anta waliyyī fī al-dunyā wa-al-’ākhirati tawaffanī musliman wa’alḥiqnī bi-al-ṣāliḥīna",
+      "catatan_telaah": "Telaah AI: petikan doa/zikir dipisahkan dari narasi, teks Arab dicocokkan kata per kata dengan sumber kanonik, terjemahan kedua bahasa diselaraskan dengan petikan, konteks dan batas pengamalan dicatat. Transliterasi ditelaah sebelum publikasi.",
+      "transliterasi_en": "rabbi qad ātaytanī mina al-mulki waʿallamtanī min taʾwīli al-ʾaḥādīthi fāṭira al-samāwāti wa-al-ʾarḍi anta waliyyī fī al-dunyā wa-al-ʾākhirati tawaffanī musliman waʾalḥiqnī bi-al-ṣāliḥīna",
+      "butuh_terjemahan_id": false,
+      "ditelaah_pada": "2026-10-13T16:48:12.053881+00:00",
+      "jenis_materi": "doa",
+      "status_verifikasi": "terverifikasi",
+      "duplicate_of": null,
+      "bukti_telaah": [
+        {
+          "url": "https://quran.com/12/101",
+          "catatan": "Petikan dibandingkan dengan teks Al-Qur’an Tanzil 1.1; batas kata 1–23. Terjemahan maknawi dan konteks ditelaah berbantuan AI."
+        },
+        {
+          "url": "https://tanzil.net/download/",
+          "catatan": "Sumber teks Arab kanonik: Tanzil Quran Text 1.1, Uthmani. Kata yang dikutip dipertahankan apa adanya."
+        }
+      ]
+    }
+  ]
+}

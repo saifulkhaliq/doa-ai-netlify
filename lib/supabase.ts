@@ -43,7 +43,7 @@ function headers(role: SbRole, returning: boolean): Record<string, string> {
     : (process.env.SUPABASE_ANON_KEY || '');
   const h: Record<string, string> = {
     apikey: key,
-    Authorization: `Bearer ${key}`,
+    ...(key.startsWith("sb_") ? {} : { Authorization: `Bearer ${key}` }),
     'Content-Type': 'application/json',
   };
   if (returning) h.Prefer = 'return=representation';
@@ -76,6 +76,8 @@ export async function sbFetch<T = unknown>(
   try {
     res = await fetch(url, {
       method,
+      signal: AbortSignal.timeout(10000),
+      cache: "no-store",
       headers: headers(role, opts.returning ?? (method === 'POST' || method === 'PATCH')),
       body: opts.body === undefined ? undefined : JSON.stringify(opts.body),
     });
@@ -99,3 +101,4 @@ export async function sbFetch<T = unknown>(
     return [] as unknown as T;
   }
 }
+

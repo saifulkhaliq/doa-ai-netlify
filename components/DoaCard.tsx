@@ -3,6 +3,7 @@ import { STRINGS } from '@/lib/i18n';
 
 export interface Sumber {
   kitab: string;
+  url?: string;
   kitab_en?: string;
   nomor?: string;
   nomor_en?: string;
@@ -39,14 +40,14 @@ interface Props {
 export default function DoaCard({ doa, locale, onSave, saved }: Props) {
   const t = STRINGS[locale];
   const en = locale === 'en';
+  const title = en ? doa.judul_en : doa.judul;
+  const situation = en ? doa.situasi_en : doa.situasi;
   return (
-    <article className="bg-white rounded-2xl border border-sand shadow-sm p-6 sm:p-8">
-      <p className="text-xs font-semibold uppercase tracking-widest text-gold">
-        {en ? doa.situasi_en : doa.situasi}
-      </p>
-      <h3 className="mt-1 text-xl font-bold text-emerald-ink">{en ? doa.judul_en : doa.judul}</h3>
+    <article className="reading-card">
+      {situation && situation !== title && <p className="text-xs font-semibold uppercase tracking-widest text-gold">{situation}</p>}
+      <h2 className="mt-1 text-xl font-bold text-emerald-ink">{en ? doa.judul_en : doa.judul}</h2>
 
-      <p dir="rtl" className="arab text-[1.7rem] sm:text-4xl text-emerald-ink text-right mt-6">
+      <p lang="ar" dir="rtl" className="arab text-[1.7rem] sm:text-4xl text-emerald-ink text-right mt-6">
         {doa.arab}
       </p>
 
@@ -75,9 +76,10 @@ export default function DoaCard({ doa, locale, onSave, saved }: Props) {
             )}
             <span className="text-sm font-medium">
               {en ? doa.sumber.kitab_en || doa.sumber.kitab : doa.sumber.kitab}
-              {(en ? doa.sumber.nomor_en || doa.sumber.nomor : doa.sumber.nomor) ? ` no. ${(en ? doa.sumber.nomor_en || doa.sumber.nomor : doa.sumber.nomor)}` : ''}
+              {(en ? doa.sumber.nomor_en || doa.sumber.nomor : doa.sumber.nomor) ? ` · ${(en ? doa.sumber.nomor_en || doa.sumber.nomor : doa.sumber.nomor)}` : ''}
             </span>
           </div>
+          {doa.sumber.url && <a href={doa.sumber.url} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-11 items-center underline text-sm text-emerald-deep">{en ? 'Read the reference' : 'Buka rujukan'}</a>}
           {doa.sumber.catatan && (
             <p className="mt-2 text-sm text-muted-ink">
               {en ? doa.sumber.catatan_en || doa.sumber.catatan : doa.sumber.catatan}
@@ -112,3 +114,4 @@ export default function DoaCard({ doa, locale, onSave, saved }: Props) {
     </article>
   );
 }
+

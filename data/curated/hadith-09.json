@@ -1,0 +1,143 @@
+{
+  "_copyright": "# PLEASE DO NOT REMOVE OR CHANGE THIS COPYRIGHT BLOCK\n#====================================================================\n#\n#  Tanzil Quran Text (Uthmani, Version 1.1)\n#  Copyright (C) 2007-2026 Tanzil Project\n#  License: Creative Commons Attribution 3.0\n#\n#  This copy of the Quran text is carefully produced, highly \n#  verified and continuously monitored by a group of specialists \n#  at Tanzil Project.\n#\n#  TERMS OF USE:\n#\n#  - Permission is granted to copy and distribute verbatim copies \n#    of this text, but CHANGING IT IS NOT ALLOWED.\n#\n#  - This Quran text can be used in any website or application, \n#    provided that its source (Tanzil Project) is clearly indicated, \n#    and a link is made to tanzil.net to enable users to keep\n#    track of changes.\n#\n#  - This copyright notice shall be included in all verbatim copies \n#    of the text, and shall be reproduced appropriately in all files \n#    derived from or containing substantial portion of this text.\n#\n#  Please check updates at: http://tanzil.net/updates/\n#\n#====================================================================",
+  "doa": [
+    {
+      "id": "dzikir-pagi-4",
+      "arab": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ\nقُلْ أَعُوذُ بِرَبِّ ٱلْفَلَقِ\nمِن شَرِّ مَا خَلَقَ\nوَمِن شَرِّ غَاسِقٍ إِذَا وَقَبَ\nوَمِن شَرِّ ٱلنَّفَّٰثَٰتِ فِى ٱلْعُقَدِ\nوَمِن شَرِّ حَاسِدٍ إِذَا حَسَدَ",
+      "arti": "Dengan nama Allah Yang Maha Pengasih, Maha Penyayang. Katakanlah: 'Aku berlindung kepada Rabb Yang Menguasai subuh, dari kejahatan makhluk-Nya, dan dari kejahatan malam apabila telah gelap gulita, dan dari kejahatan (wanita-wanita) tukang sihir yang meniup pada buhul-buhul (talinya), dan dari kejahatan orang dengki bila ia dengki.'",
+      "tags": [
+        "berlindung",
+        "perlindungan",
+        "subuh",
+        "hisn-al-muslim",
+        "kejahatan-makhluk",
+        "al-quran",
+        "dzikir-pagi",
+        "bangun-tidur",
+        "dzikir",
+        "surat-al-falaq",
+        "pagi",
+        "petang"
+      ],
+      "judul": "Surah Al-Falaq",
+      "status": "disetujui",
+      "sumber": {
+        "kitab": "Hisn al-Muslim",
+        "kitab_en": "Hisn al-Muslim",
+        "nomor": "Surah Al-Falaq: 1-5; Abu Dawud 5082",
+        "nomor_en": "Surah al-Falaq: 1-5; Abu Dawud 5082",
+        "derajat": "Al-Qur’an; hasan (al-Albani, Abu Dawud 5082)",
+        "derajat_en": "Quran; hasan (al-Albani, Abu Dawud 5082)",
+        "url": "https://sunnah.com/hisn/77",
+        "catatan": "Teks Arab kanonik: Tanzil Project (tanzil.net), dipertahankan apa adanya. Abu Dawud 5082: ketiga surah dibaca masing-masing tiga kali pagi dan petang.",
+        "catatan_en": "Canonical Arabic: Tanzil Project (tanzil.net), retained unchanged. Abu Dawud 5082: each of the three surahs is recited three times each morning and evening."
+      },
+      "arti_en": "In the name of Allah, the Most Compassionate, the Most Merciful. Say: 'I seek refuge with the Lord of the dawn, from the evil of what He has created, and from the evil of the night when it grows dark, and from the evil of those who blow on knots, and from the evil of the envious when he envies.'",
+      "konteks": "Bacaan dzikir pagi dan petang berupa ayat/surah lengkap. Tidak dipotong hanya menjadi permohonan karena dalil pengamalannya berkaitan dengan bacaan lengkap.",
+      "situasi": "Surah Al-Falaq",
+      "judul_en": "Surah al-Falaq",
+      "created_at": "2026-10-13T10:57:35.746312+00:00",
+      "konteks_en": "Morning and evening dhikr consisting of the complete verse/surah. It is not reduced to a prayer excerpt because its practice evidence concerns the full recitation.",
+      "situasi_en": "Surah al-Falaq",
+      "updated_at": "2026-10-13T14:51:23.044828+00:00",
+      "sumber_asal": "https://github.com/kanglerian/api-dzikir-pagi-petang (dzikr.json, MIT)",
+      "diambil_pada": "2026-10-13",
+      "ditelaah_oleh": "Codex — telaah berbantuan AI",
+      "transliterasi": "bismi Allāhi al-raḥmāni al-raḥīmi qul a‘ūżu birabbi al-falaqi min syarri mā khalaqa wamin syarri ghāsiqin iżā waqaba wamin syarri al-naffāṡāti fī al-‘uqadi wamin syarri ḥāsidin iżā ḥasada",
+      "catatan_telaah": "Telaah berbantuan AI: sumber, penilaian riwayat, kesesuaian lafaz dan dua bahasa diperiksa; konteks dibatasi sesuai riwayat. ",
+      "transliterasi_en": "bismi Allāhi al-raḥmāni al-raḥīmi qul aʿūdhu birabbi al-falaqi min sharri mā khalaqa wamin sharri ghāsiqin idhā waqaba wamin sharri al-naffāthāti fī al-ʿuqadi wamin sharri ḥāsidin idhā ḥasada",
+      "butuh_terjemahan_id": false,
+      "status_verifikasi": "terverifikasi",
+      "jenis_materi": "dzikir",
+      "duplicate_of": null,
+      "ditelaah_pada": "2026-10-13T16:55:20.303354+00:00",
+      "bukti_telaah": [
+        {
+          "url": "https://sunnah.com/hisn/77",
+          "catatan": "Al-Qur’an; hasan (al-Albani, Abu Dawud 5082); Bacaan dzikir pagi dan petang berupa ayat/surah lengkap. Tidak dipotong hanya menjadi permohonan karena dalil pengamalannya berkaitan dengan bacaan lengkap. "
+        },
+        {
+          "url": "https://quran.com/113/1",
+          "catatan": "Teks ayat/surah lengkap dicocokkan dengan Tanzil 1.1."
+        },
+        {
+          "url": "https://tanzil.net/download/",
+          "catatan": "Sumber teks Arab kanonik; kutipan dipertahankan apa adanya."
+        },
+        {
+          "url": "https://sunnah.com/abudawud:5082",
+          "catatan": "Hasan (al-Albani); tiga kali pagi dan petang."
+        }
+      ]
+    },
+    {
+      "id": "dzikir-pagi-5",
+      "arab": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ\nقُلْ أَعُوذُ بِرَبِّ ٱلنَّاسِ\nمَلِكِ ٱلنَّاسِ\nإِلَٰهِ ٱلنَّاسِ\nمِن شَرِّ ٱلْوَسْوَاسِ ٱلْخَنَّاسِ\nٱلَّذِى يُوَسْوِسُ فِى صُدُورِ ٱلنَّاسِ\nمِنَ ٱلْجِنَّةِ وَٱلنَّاسِ",
+      "arti": "Dengan nama Allah Yang Maha Pengasih, Maha Penyayang. Katakanlah: 'Aku berlindung kepada Rabb manusia. Raja manusia. Sembahan manusia. Dari kejahatan (bisikan) syaitan yang bersembunyi, yang membisikkan (kejahatan) ke dalam dada manusia, dari (golongan) jin dan manusia.'",
+      "tags": [
+        "berlindung",
+        "perlindungan",
+        "bisikan-setan",
+        "hisn-al-muslim",
+        "surat-an-naas",
+        "waswas",
+        "al-quran",
+        "dzikir-pagi",
+        "bangun-tidur",
+        "dzikir",
+        "pagi",
+        "petang"
+      ],
+      "judul": "Surah An-Nas",
+      "status": "disetujui",
+      "sumber": {
+        "kitab": "Hisn al-Muslim",
+        "kitab_en": "Hisn al-Muslim",
+        "nomor": "Surah An-Nas: 1-6; Abu Dawud 5082",
+        "nomor_en": "Surah an-Nas: 1-6; Abu Dawud 5082",
+        "derajat": "Al-Qur’an; hasan (al-Albani, Abu Dawud 5082)",
+        "derajat_en": "Quran; hasan (al-Albani, Abu Dawud 5082)",
+        "url": "https://sunnah.com/hisn/77",
+        "catatan": "Teks Arab kanonik: Tanzil Project (tanzil.net), dipertahankan apa adanya. Abu Dawud 5082: ketiga surah dibaca masing-masing tiga kali pagi dan petang.",
+        "catatan_en": "Canonical Arabic: Tanzil Project (tanzil.net), retained unchanged. Abu Dawud 5082: each of the three surahs is recited three times each morning and evening."
+      },
+      "arti_en": "In the name of Allah, the Most Compassionate, the Most Merciful. Say: 'I seek refuge with the Lord of mankind, the King of mankind, the God of mankind, from the evil of the lurking whisperer, who whispers into the breasts of mankind — from among the jinn and mankind.'",
+      "konteks": "Bacaan dzikir pagi dan petang berupa ayat/surah lengkap. Tidak dipotong hanya menjadi permohonan karena dalil pengamalannya berkaitan dengan bacaan lengkap.",
+      "situasi": "Surah An-Nas",
+      "judul_en": "Surah an-Nas",
+      "created_at": "2026-10-13T10:57:35.746312+00:00",
+      "konteks_en": "Morning and evening dhikr consisting of the complete verse/surah. It is not reduced to a prayer excerpt because its practice evidence concerns the full recitation.",
+      "situasi_en": "Surah an-Nas",
+      "updated_at": "2026-10-13T14:51:23.044828+00:00",
+      "sumber_asal": "https://github.com/kanglerian/api-dzikir-pagi-petang (dzikr.json, MIT)",
+      "diambil_pada": "2026-10-13",
+      "ditelaah_oleh": "Codex — telaah berbantuan AI",
+      "transliterasi": "bismi Allāhi al-raḥmāni al-raḥīmi qul a‘ūżu birabbi al-nāsi maliki al-nāsi ilāha al-nāsi min syarri al-waswāsi al-khannāsi al-lażī yuwaswisu fī ṣudūri al-nāsi mina al-jinnati wa-al-nāsi",
+      "catatan_telaah": "Telaah berbantuan AI: sumber, penilaian riwayat, kesesuaian lafaz dan dua bahasa diperiksa; konteks dibatasi sesuai riwayat. ",
+      "transliterasi_en": "bismi Allāhi al-raḥmāni al-raḥīmi qul aʿūdhu birabbi al-nāsi maliki al-nāsi ilāha al-nāsi min sharri al-waswāsi al-khannāsi al-ladhī yuwaswisu fī ṣudūri al-nāsi mina al-jinnati wa-al-nāsi",
+      "butuh_terjemahan_id": false,
+      "status_verifikasi": "terverifikasi",
+      "jenis_materi": "dzikir",
+      "duplicate_of": null,
+      "ditelaah_pada": "2026-10-13T16:55:20.303354+00:00",
+      "bukti_telaah": [
+        {
+          "url": "https://sunnah.com/hisn/77",
+          "catatan": "Al-Qur’an; hasan (al-Albani, Abu Dawud 5082); Bacaan dzikir pagi dan petang berupa ayat/surah lengkap. Tidak dipotong hanya menjadi permohonan karena dalil pengamalannya berkaitan dengan bacaan lengkap. "
+        },
+        {
+          "url": "https://quran.com/114/1",
+          "catatan": "Teks ayat/surah lengkap dicocokkan dengan Tanzil 1.1."
+        },
+        {
+          "url": "https://tanzil.net/download/",
+          "catatan": "Sumber teks Arab kanonik; kutipan dipertahankan apa adanya."
+        },
+        {
+          "url": "https://sunnah.com/abudawud:5082",
+          "catatan": "Hasan (al-Albani); tiga kali pagi dan petang."
+        }
+      ]
+    }
+  ]
+}

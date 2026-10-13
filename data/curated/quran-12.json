@@ -1,0 +1,241 @@
+{
+  "_copyright": "# PLEASE DO NOT REMOVE OR CHANGE THIS COPYRIGHT BLOCK\n#====================================================================\n#\n#  Tanzil Quran Text (Uthmani, Version 1.1)\n#  Copyright (C) 2007-2026 Tanzil Project\n#  License: Creative Commons Attribution 3.0\n#\n#  This copy of the Quran text is carefully produced, highly \n#  verified and continuously monitored by a group of specialists \n#  at Tanzil Project.\n#\n#  TERMS OF USE:\n#\n#  - Permission is granted to copy and distribute verbatim copies \n#    of this text, but CHANGING IT IS NOT ALLOWED.\n#\n#  - This Quran text can be used in any website or application, \n#    provided that its source (Tanzil Project) is clearly indicated, \n#    and a link is made to tanzil.net to enable users to keep\n#    track of changes.\n#\n#  - This copyright notice shall be included in all verbatim copies \n#    of the text, and shall be reproduced appropriately in all files \n#    derived from or containing substantial portion of this text.\n#\n#  Please check updates at: http://tanzil.net/updates/\n#\n#====================================================================",
+  "doa": [
+    {
+      "id": "quran-dua-40-7-9",
+      "arab": "... رَبَّنَا وَسِعْتَ كُلَّ شَىْءٍ رَّحْمَةً وَعِلْمًا فَٱغْفِرْ لِلَّذِينَ تَابُوا۟ وَٱتَّبَعُوا۟ سَبِيلَكَ وَقِهِمْ عَذَابَ ٱلْجَحِيمِ رَبَّنَا وَأَدْخِلْهُمْ جَنَّٰتِ عَدْنٍ ٱلَّتِى وَعَدتَّهُمْ وَمَن صَلَحَ مِنْ ءَابَآئِهِمْ وَأَزْوَٰجِهِمْ وَذُرِّيَّٰتِهِمْ ۚ إِنَّكَ أَنتَ ٱلْعَزِيزُ ٱلْحَكِيمُ وَقِهِمُ ٱلسَّيِّـَٔاتِ ۚ وَمَن تَقِ ٱلسَّيِّـَٔاتِ يَوْمَئِذٍ فَقَدْ رَحِمْتَهُۥ ۚ وَذَٰلِكَ هُوَ ٱلْفَوْزُ ٱلْعَظِيمُ",
+      "arti": "Ya Tuhan kami, rahmat dan ilmu-Mu meliputi segala sesuatu. Ampunilah orang-orang yang bertobat dan mengikuti jalan-Mu, serta lindungi mereka dari azab neraka. Masukkan mereka ke surga-surga yang telah Engkau janjikan, bersama orang-orang saleh dari orang tua, pasangan, dan keturunan mereka. Engkaulah Yang Mahaperkasa, Mahabijaksana. Lindungi mereka dari keburukan; siapa yang Engkau lindungi pada hari itu telah Engkau rahmati. Itulah kemenangan yang besar.",
+      "tags": [
+        "kaum-beriman",
+        "tobat",
+        "keluarga",
+        "surga",
+        "believers",
+        "repentance",
+        "family",
+        "al-quran"
+      ],
+      "judul": "Ampunan dan surga bagi kaum beriman",
+      "status": "disetujui",
+      "sumber": {
+        "kitab": "Al-Qur'an",
+        "nomor": "QS. Ghafir: 7-9",
+        "catatan": "Petikan bersumber dari teks Tanzil Project (tanzil.net). Tanda ... menunjukkan bagian ayat yang tidak ditampilkan; bukan lafaz bacaan. Transliterasi membantu pembacaan, bukan pengganti belajar tajwid.",
+        "derajat": "Al-Qur’an (bukan penilaian hadis)",
+        "kitab_en": "The Qur'an",
+        "nomor_en": "Qur'an, Ghafir: 7-9",
+        "catatan_en": "Excerpt from Tanzil Project text (tanzil.net). The ... marks omitted wording and is not recited. Transliteration is a reading aid, not a substitute for learning tajwid.",
+        "derajat_en": "Quranic text (not a hadith grading)",
+        "url": "https://quran.com/40/7"
+      },
+      "arti_en": "Our Lord, Your mercy and knowledge encompass everything. Forgive those who repent and follow Your path, and protect them from the Fire. Admit them to the Gardens You promised, together with the righteous among their parents, spouses, and descendants. You are the Almighty, All-Wise. Protect them from evil; those You protect on that day receive Your mercy. That is the great triumph.",
+      "konteks": "Doa para malaikat pemikul Arsy bagi kaum beriman. Bagian yang menceritakan para malaikat sebelum lafaz doa dipisahkan.",
+      "situasi": "Ampunan dan surga bagi kaum beriman",
+      "judul_en": "Forgiveness and Paradise for believers",
+      "created_at": "2026-10-13T10:47:24.982756+00:00",
+      "konteks_en": "The prayer of the angels bearing the Throne for believers; the narrative introducing the angels is omitted from the prayer.",
+      "situasi_en": "Forgiveness and Paradise for believers",
+      "updated_at": "2026-10-13T14:51:23.044828+00:00",
+      "sumber_asal": "https://quran.com/duas/rabbana#40:7-9",
+      "diambil_pada": "2026-10-13",
+      "ditelaah_oleh": "Codex — telaah berbantuan AI",
+      "transliterasi": "... rabbanā wasi‘ta kulla syai’in raḥmatan wa‘ilman faghfir lil-lażīna tābū wattaba‘ū sabīlaka waqihim ‘ażāba al-jaḥīmi rabbanā wa’adkhilhum jannāti ‘adnin al-latī wa‘adtahum waman ṣalaḥa min ābā’ihim wa’azwājihim ważurriyyātihim innaka anta al-‘azīzu al-ḥakīmu waqihimu al-sayyi’āti waman taqi al-sayyi’āti yauma’iżin faqad raḥimtahu ważālika huwa al-fauzu al-‘aẓīmu",
+      "catatan_telaah": "Telaah AI: petikan doa/zikir dipisahkan dari narasi, teks Arab dicocokkan kata per kata dengan sumber kanonik, terjemahan kedua bahasa diselaraskan dengan petikan, konteks dan batas pengamalan dicatat. Transliterasi ditelaah sebelum publikasi.",
+      "transliterasi_en": "... rabbanā wasiʿta kulla shayʾin raḥmatan waʿilman faghfir lil-ladhīna tābū wattabaʿū sabīlaka waqihim ʿadhāba al-jaḥīmi rabbanā waʾadkhilhum jannāti ʿadnin al-latī waʿadtahum waman ṣalaḥa min ābāʾihim waʾazwājihim wadhurriyyātihim innaka anta al-ʿazīzu al-ḥakīmu waqihimu al-sayyiʾāti waman taqi al-sayyiʾāti yawmaʾidhin faqad raḥimtahu wadhālika huwa al-fawzu al-ʿaẓīmu",
+      "butuh_terjemahan_id": false,
+      "ditelaah_pada": "2026-10-13T16:48:12.053881+00:00",
+      "jenis_materi": "doa",
+      "status_verifikasi": "terverifikasi",
+      "duplicate_of": null,
+      "bukti_telaah": [
+        {
+          "url": "https://quran.com/40/7",
+          "catatan": "Petikan dibandingkan dengan teks Al-Qur’an Tanzil 1.1; batas kata 14–27. Terjemahan maknawi dan konteks ditelaah berbantuan AI."
+        },
+        {
+          "url": "https://quran.com/40/8",
+          "catatan": "Petikan dibandingkan dengan teks Al-Qur’an Tanzil 1.1; batas kata 1–17. Terjemahan maknawi dan konteks ditelaah berbantuan AI."
+        },
+        {
+          "url": "https://quran.com/40/9",
+          "catatan": "Petikan dibandingkan dengan teks Al-Qur’an Tanzil 1.1; batas kata 1–14. Terjemahan maknawi dan konteks ditelaah berbantuan AI."
+        },
+        {
+          "url": "https://tanzil.net/download/",
+          "catatan": "Sumber teks Arab kanonik: Tanzil Quran Text 1.1, Uthmani. Kata yang dikutip dipertahankan apa adanya."
+        }
+      ]
+    },
+    {
+      "id": "quran-dua-43-13-14",
+      "arab": "... سُبْحَٰنَ ٱلَّذِى سَخَّرَ لَنَا هَٰذَا وَمَا كُنَّا لَهُۥ مُقْرِنِينَ وَإِنَّآ إِلَىٰ رَبِّنَا لَمُنقَلِبُونَ",
+      "arti": "Mahasuci Dia yang menundukkan kendaraan ini untuk kami, padahal kami tidak mampu menguasainya sendiri. Sungguh kepada Tuhan kamilah kami akan kembali.",
+      "tags": [
+        "kendaraan",
+        "perjalanan",
+        "syukur",
+        "vehicle",
+        "travel",
+        "gratitude",
+        "al-quran"
+      ],
+      "judul": "Syukur ketika menaiki kendaraan",
+      "status": "disetujui",
+      "sumber": {
+        "kitab": "Al-Qur'an",
+        "nomor": "QS. Az-Zukhruf: 13-14",
+        "catatan": "Petikan bersumber dari teks Tanzil Project (tanzil.net). Tanda ... menunjukkan bagian ayat yang tidak ditampilkan; bukan lafaz bacaan. Transliterasi membantu pembacaan, bukan pengganti belajar tajwid.",
+        "derajat": "Al-Qur’an (bukan penilaian hadis)",
+        "kitab_en": "The Qur'an",
+        "nomor_en": "Qur'an, Az-Zukhruf: 13-14",
+        "catatan_en": "Excerpt from Tanzil Project text (tanzil.net). The ... marks omitted wording and is not recited. Transliteration is a reading aid, not a substitute for learning tajwid.",
+        "derajat_en": "Quranic text (not a hadith grading)",
+        "url": "https://quran.com/43/13"
+      },
+      "arti_en": "Glory be to Him who made this vehicle subject to us, though we could not have controlled it ourselves. To our Lord we will surely return.",
+      "konteks": "Pujian yang dibaca ketika menaiki kendaraan. Tidak mengubah ikhtiar keselamatan atau aturan perjalanan.",
+      "situasi": "Syukur ketika menaiki kendaraan",
+      "judul_en": "Gratitude when boarding a vehicle",
+      "created_at": "2026-10-13T10:47:53.854645+00:00",
+      "konteks_en": "Praise recited when boarding a vehicle, alongside practical safety measures and travel rules.",
+      "situasi_en": "Gratitude when boarding a vehicle",
+      "updated_at": "2026-10-13T15:19:46.179497+00:00",
+      "sumber_asal": "https://quran.com/duas/travel#43:13-14",
+      "diambil_pada": "2026-10-13",
+      "ditelaah_oleh": "Codex — telaah berbantuan AI",
+      "transliterasi": "... subḥāna al-lażī sakhkhara lanā hāżā wamā kunnā lahu muqrinīna wa’innā ilā rabbinā lamunqalibūna",
+      "catatan_telaah": "Telaah AI: petikan doa/zikir dipisahkan dari narasi, teks Arab dicocokkan kata per kata dengan sumber kanonik, terjemahan kedua bahasa diselaraskan dengan petikan, konteks dan batas pengamalan dicatat. Transliterasi ditelaah sebelum publikasi.",
+      "transliterasi_en": "... subḥāna al-ladhī sakhkhara lanā hādhā wamā kunnā lahu muqrinīna waʾinnā ilā rabbinā lamunqalibūna",
+      "butuh_terjemahan_id": false,
+      "ditelaah_pada": "2026-10-13T16:48:12.053881+00:00",
+      "jenis_materi": "doa",
+      "status_verifikasi": "terverifikasi",
+      "duplicate_of": null,
+      "bukti_telaah": [
+        {
+          "url": "https://quran.com/43/13",
+          "catatan": "Petikan dibandingkan dengan teks Al-Qur’an Tanzil 1.1; batas kata 12–20. Terjemahan maknawi dan konteks ditelaah berbantuan AI."
+        },
+        {
+          "url": "https://quran.com/43/14",
+          "catatan": "Petikan dibandingkan dengan teks Al-Qur’an Tanzil 1.1; batas kata 1–4. Terjemahan maknawi dan konteks ditelaah berbantuan AI."
+        },
+        {
+          "url": "https://tanzil.net/download/",
+          "catatan": "Sumber teks Arab kanonik: Tanzil Quran Text 1.1, Uthmani. Kata yang dikutip dipertahankan apa adanya."
+        }
+      ]
+    },
+    {
+      "id": "quran-dua-46-15",
+      "arab": "... رَبِّ أَوْزِعْنِىٓ أَنْ أَشْكُرَ نِعْمَتَكَ ٱلَّتِىٓ أَنْعَمْتَ عَلَىَّ وَعَلَىٰ وَٰلِدَىَّ وَأَنْ أَعْمَلَ صَٰلِحًا تَرْضَىٰهُ وَأَصْلِحْ لِى فِى ذُرِّيَّتِىٓ ۖ إِنِّى تُبْتُ إِلَيْكَ وَإِنِّى مِنَ ٱلْمُسْلِمِينَ",
+      "arti": "Ya Tuhanku, ilhamkan kepadaku untuk mensyukuri nikmat-Mu kepada diriku dan kedua orang tuaku, serta beramal saleh yang Engkau ridhai. Perbaikilah keturunanku. Aku bertobat kepada-Mu dan termasuk orang-orang yang berserah diri.",
+      "tags": [
+        "syukur",
+        "keluarga",
+        "orangtua",
+        "keturunan",
+        "gratitude",
+        "family",
+        "parents",
+        "al-quran"
+      ],
+      "judul": "Syukur, amal saleh, dan kebaikan keturunan",
+      "status": "disetujui",
+      "sumber": {
+        "kitab": "Al-Qur'an",
+        "nomor": "QS. Al-Ahqaf: 15",
+        "catatan": "Petikan bersumber dari teks Tanzil Project (tanzil.net). Tanda ... menunjukkan bagian ayat yang tidak ditampilkan; bukan lafaz bacaan. Transliterasi membantu pembacaan, bukan pengganti belajar tajwid.",
+        "derajat": "Al-Qur’an (bukan penilaian hadis)",
+        "kitab_en": "The Qur'an",
+        "nomor_en": "Qur'an, Al-Ahqaf: 15",
+        "catatan_en": "Excerpt from Tanzil Project text (tanzil.net). The ... marks omitted wording and is not recited. Transliteration is a reading aid, not a substitute for learning tajwid.",
+        "derajat_en": "Quranic text (not a hadith grading)",
+        "url": "https://quran.com/46/15"
+      },
+      "arti_en": "My Lord, inspire me to be grateful for Your blessings upon me and my parents, and to do righteous deeds that please You. Make my descendants righteous. I turn to You in repentance and belong to those who submit.",
+      "konteks": "Doa dalam gambaran kedewasaan manusia, khususnya ketika mencapai usia empat puluh tahun. Memohon syukur, amal, dan kebaikan keluarga.",
+      "situasi": "Syukur, amal saleh, dan kebaikan keturunan",
+      "judul_en": "Gratitude, good deeds, and righteous descendants",
+      "created_at": "2026-10-13T10:47:24.982756+00:00",
+      "konteks_en": "A prayer in the account of human maturity, particularly at forty, seeking gratitude, righteous action, and good for the family.",
+      "situasi_en": "Gratitude, good deeds, and righteous descendants",
+      "updated_at": "2026-10-13T14:51:23.044828+00:00",
+      "sumber_asal": "https://quran.com/duas/acceptance#46:15",
+      "diambil_pada": "2026-10-13",
+      "ditelaah_oleh": "Codex — telaah berbantuan AI",
+      "transliterasi": "... rabbi auzi‘nī an asykura ni‘mataka al-latī an‘amta ‘alayya wa‘alā wālidayya wa’an a‘mala ṣāliḥan tarḍāhu wa’aṣliḥ lī fī żurriyyatī innī tubtu ilaika wa’innī mina al-muslimīna",
+      "catatan_telaah": "Telaah AI: petikan doa/zikir dipisahkan dari narasi, teks Arab dicocokkan kata per kata dengan sumber kanonik, terjemahan kedua bahasa diselaraskan dengan petikan, konteks dan batas pengamalan dicatat. Transliterasi ditelaah sebelum publikasi.",
+      "transliterasi_en": "... rabbi awziʿnī an ashkura niʿmataka al-latī anʿamta ʿalayya waʿalā wālidayya waʾan aʿmala ṣāliḥan tarḍāhu waʾaṣliḥ lī fī dhurriyyatī innī tubtu ilayka waʾinnī mina al-muslimīna",
+      "butuh_terjemahan_id": false,
+      "ditelaah_pada": "2026-10-13T16:48:12.053881+00:00",
+      "jenis_materi": "doa",
+      "status_verifikasi": "terverifikasi",
+      "duplicate_of": null,
+      "bukti_telaah": [
+        {
+          "url": "https://quran.com/46/15",
+          "catatan": "Petikan dibandingkan dengan teks Al-Qur’an Tanzil 1.1; batas kata 25–49. Terjemahan maknawi dan konteks ditelaah berbantuan AI."
+        },
+        {
+          "url": "https://tanzil.net/download/",
+          "catatan": "Sumber teks Arab kanonik: Tanzil Quran Text 1.1, Uthmani. Kata yang dikutip dipertahankan apa adanya."
+        }
+      ]
+    },
+    {
+      "id": "quran-dua-5-114",
+      "arab": "... ٱللَّهُمَّ رَبَّنَآ أَنزِلْ عَلَيْنَا مَآئِدَةً مِّنَ ٱلسَّمَآءِ تَكُونُ لَنَا عِيدًا لِّأَوَّلِنَا وَءَاخِرِنَا وَءَايَةً مِّنكَ ۖ وَٱرْزُقْنَا وَأَنتَ خَيْرُ ٱلرَّٰزِقِينَ",
+      "arti": "Ya Allah, Tuhan kami, turunkan kepada kami hidangan dari langit yang menjadi hari perayaan bagi kami, bagi yang terdahulu maupun yang kemudian, dan menjadi tanda dari-Mu. Berilah kami rezeki; Engkaulah sebaik-baik pemberi rezeki.",
+      "tags": [
+        "rezeki",
+        "kisah-isa",
+        "provision",
+        "isa",
+        "al-quran"
+      ],
+      "judul": "Doa Isa memohon rezeki dari Allah",
+      "status": "disetujui",
+      "sumber": {
+        "kitab": "Al-Qur'an",
+        "nomor": "QS. Al-Ma'idah: 114",
+        "catatan": "Petikan bersumber dari teks Tanzil Project (tanzil.net). Tanda ... menunjukkan bagian ayat yang tidak ditampilkan; bukan lafaz bacaan. Transliterasi membantu pembacaan, bukan pengganti belajar tajwid.",
+        "derajat": "Al-Qur’an (bukan penilaian hadis)",
+        "kitab_en": "The Qur'an",
+        "nomor_en": "Qur'an, Al-Ma'idah: 114",
+        "catatan_en": "Excerpt from Tanzil Project text (tanzil.net). The ... marks omitted wording and is not recited. Transliteration is a reading aid, not a substitute for learning tajwid.",
+        "derajat_en": "Quranic text (not a hadith grading)",
+        "url": "https://quran.com/5/114"
+      },
+      "arti_en": "O Allah, our Lord, send down to us a table from heaven, a celebration for the first and last of us and a sign from You. Provide for us; You are the best of providers.",
+      "konteks": "Doa Nabi Isa dalam permintaan khusus kaumnya akan hidangan dari langit. Tidak dipromosikan sebagai doa rutin untuk meminta mukjizat.",
+      "situasi": "Doa Isa memohon rezeki dari Allah",
+      "judul_en": "Isa's prayer for provision",
+      "created_at": "2026-10-13T10:47:43.940962+00:00",
+      "konteks_en": "Isa's prayer concerning his people's specific request for a heavenly table, not promoted as a routine prayer for miracles.",
+      "situasi_en": "Isa's prayer for provision",
+      "updated_at": "2026-10-13T14:51:23.044828+00:00",
+      "sumber_asal": "https://quran.com/duas/prophet-isa#5:114",
+      "diambil_pada": "2026-10-13",
+      "ditelaah_oleh": "Codex — telaah berbantuan AI",
+      "transliterasi": "... Allāhumma rabbanā anzil ‘alainā mā’idatan mina al-samā’i takūnu lanā ‘īdan li’awwalinā wa’ākhirinā wa’āyatan minka warzuqnā wa’anta khairu al-rāziqīna",
+      "catatan_telaah": "Telaah AI: petikan doa/zikir dipisahkan dari narasi, teks Arab dicocokkan kata per kata dengan sumber kanonik, terjemahan kedua bahasa diselaraskan dengan petikan, konteks dan batas pengamalan dicatat. Transliterasi ditelaah sebelum publikasi.",
+      "transliterasi_en": "... Allāhumma rabbanā anzil ʿalaynā māʾidatan mina al-samāʾi takūnu lanā ʿīdan liʾawwalinā waʾākhirinā waʾāyatan minka warzuqnā waʾanta khayru al-rāziqīna",
+      "butuh_terjemahan_id": false,
+      "ditelaah_pada": "2026-10-13T16:48:12.053881+00:00",
+      "jenis_materi": "doa",
+      "status_verifikasi": "terverifikasi",
+      "duplicate_of": null,
+      "bukti_telaah": [
+        {
+          "url": "https://quran.com/5/114",
+          "catatan": "Petikan dibandingkan dengan teks Al-Qur’an Tanzil 1.1; batas kata 5–23. Terjemahan maknawi dan konteks ditelaah berbantuan AI."
+        },
+        {
+          "url": "https://tanzil.net/download/",
+          "catatan": "Sumber teks Arab kanonik: Tanzil Quran Text 1.1, Uthmani. Kata yang dikutip dipertahankan apa adanya."
+        }
+      ]
+    }
+  ]
+}

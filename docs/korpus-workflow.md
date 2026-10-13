@@ -1,8 +1,10 @@
+> Pembaruan gerbang publikasi dan hasil telaah 2026: lihat [catatan telaah](content-review-2026-10-14.md). Telaah AI harus dicatat sebagai telaah AI; draf tidak pernah otomatis disetujui oleh ingestion.
+
 # Alur Kerja Korpus DOA-AI: Ingest → Draf → Telaah → Tayang
 
 Dokumen ini menjelaskan cara menambah entri korpus doa dengan aman.
 Prinsip yang tidak bisa ditawar: **tidak ada entri yang tayang ke publik
-tanpa persetujuan manusia**. Tidak ada mekanisme auto-approve di mana pun
+tanpa persetujuan eksplisit dengan bukti telaah**. Tidak ada mekanisme auto-approve di mana pun
 di sistem ini — skrip ingestion, API admin, maupun validasi store semuanya
 dirancang fail-safe ke arah draf, bukan ke arah tayang.
 
@@ -14,7 +16,7 @@ Situs rujukan (mis. duas.com)
         ▼
 Supabase tabel doa_entries, status='draf'
         │  panel /admin → "Korpus doa" → tab "Draf perlu telaah"
-        ▼  (manusia: verifikasi matan, nomor hadits, derajat;
+        ▼  (penelaah: verifikasi matan, nomor hadits, derajat;
             lengkapi judul/arti/transliterasi/konteks Indonesia)
 Tombol "Setujui & tayangkan"  →  status='disetujui'
         │
@@ -142,3 +144,4 @@ Belum ada cron yang dibangun — ini hanya skema siap pakai.
 ---
 
 *Ditulis 2026-10-13 (revisi: migrasi Supabase).*
+

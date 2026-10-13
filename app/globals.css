@@ -1,45 +1,33 @@
 @import "tailwindcss";
-
-/* Font Arab utama: Adobe Naskh lokal (public/fonts/). Amiri sebagai cadangan
-   bila file font belum disalin ke repo (mis. push awal tanpa file biner). */
-@font-face {
-  font-family: "Adobe Naskh";
-  src: url("/fonts/AdobeNaskh-Medium.ttf") format("truetype");
-  font-weight: 500;
-  font-style: normal;
-  font-display: swap;
-}
-
 @theme {
-  --color-ivory: #faf6ee;
-  --color-sand: #f0e8d5;
-  --color-emerald-deep: #0b5b45;
-  --color-emerald-ink: #073b2d;
-  --color-gold: #b98f2f;
-  --color-gold-soft: #f4ead0;
-  --color-ink: #232a31;
-  --color-muted-ink: #5c6670;
+  --color-ivory: #f7f8f3;
+  --color-sand: #dce4da;
+  --color-emerald-deep: #24594c;
+  --color-emerald-ink: #193e35;
+  --color-gold: #795b24;
+  --color-gold-soft: #f1eadb;
+  --color-ink: #25322e;
+  --color-muted-ink: #53635b;
 }
+html { scroll-behavior: smooth; scroll-padding-top: 5rem; }
+body { background: var(--color-ivory); color: var(--color-ink); font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif; -webkit-font-smoothing: antialiased; line-height: 1.65; }
+button, a, input, textarea, select { -webkit-tap-highlight-color: transparent; }
+button, select, summary { cursor: pointer; }
+button { touch-action: manipulation; }
+button:disabled { cursor: not-allowed; }
+:focus-visible { outline: 3px solid var(--color-emerald-deep); outline-offset: 4px; }
+button, a { transition: background-color 180ms ease, color 180ms ease; }
+.arab { font-family: var(--font-amiri), "Amiri", "Traditional Arabic", serif; direction: rtl; unicode-bidi: isolate; line-height: 2.25; overflow-wrap: anywhere; }
+::selection { background: var(--color-gold-soft); }
+.skip-link { position: fixed; top: -100px; left: 1rem; z-index: 100; padding: .75rem 1rem; background: white; border-radius: .75rem; }
+.skip-link:focus { top: 1rem; }
+.reading-toggle { display: flex; align-items: center; gap: .65rem; min-height: 44px; padding: .5rem .75rem; border: 1px solid var(--color-sand); border-radius: .75rem; background: white; font-size: .875rem; }
+.reading-toggle input { width: 1.15rem; height: 1.15rem; accent-color: var(--color-emerald-deep); }
+.reading-card { background: white; border: 1px solid var(--color-sand); border-radius: 1.5rem; padding: clamp(1.25rem, 4vw, 2.5rem); box-shadow: 0 6px 24px #193e3505; }
+.reading-card p { overflow-wrap: anywhere; }
+.reader-controls { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .5rem; }
+.reader-button { min-height: 44px; padding: .65rem 1rem; border-radius: .75rem; background: white; border: 1px solid var(--color-sand); color: var(--color-emerald-ink); font-weight: 600; }
+.reader-button:hover { background: var(--color-sand); }
+.reader-button:disabled { opacity: .45; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, *::before, *::after { animation: none !important; transition: none !important; } }
 
-html {
-  scroll-behavior: smooth;
-}
-
-body {
-  background-color: var(--color-ivory);
-  color: var(--color-ink);
-  font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
-  -webkit-font-smoothing: antialiased;
-}
-
-/* Teks Arab: selalu dibaca kanan-ke-kiri, font Naskh bersyakal. */
-.arab {
-  font-family: "Adobe Naskh", var(--font-amiri), "Amiri", "Traditional Arabic", serif;
-  direction: rtl;
-  unicode-bidi: isolate;
-  line-height: 2.4;
-}
-
-::selection {
-  background: var(--color-gold-soft);
-}
