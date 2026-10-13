@@ -52,3 +52,5 @@ Fitrah Islam petang dipulihkan: Hisn 90 menyatakan varian amsayna secara eksplis
 Tilawah As-Sajdah, Al-Mulk, dan sepuluh ayat awal Al-Kahf memakai teks kanonik Tanzil. Pengantar hadis dan komentar dipisahkan dari arti ayat; terjemahan dua bahasa dirapikan dan batas field admin diperiksa. Materi ini tetap draf karena pembaca doa bukan pembaca tilawah lengkap. Cadangan 84 draf sebelum revisi, hasil lengkap, dan tabel keputusan diserahkan kepada pemilik.
 
 Pembaruan database dibatasi pada 84 ID yang ditelaah, dengan pemeriksaan updated_at untuk menghindari menimpa perubahan bersamaan. Tidak ada entri dihapus; riwayat impor tetap dipertahankan.
+
+Pemeriksaan silang juga memperbaiki makna dzikir fitrah pagi yang sudah tayang: klausa terakhir merujuk kepada Ibrahim, dan ungkapan salawat yang tertulis dalam Arab dijelaskan pada kedua arti. Koreksi ini tidak mengubah status, lafaz Arab atau jadwal.

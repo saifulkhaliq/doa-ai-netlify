@@ -232,7 +232,7 @@
     {
       "id": "dzikir-pagi-15",
       "arab": "أَصْبَحْنَا عَلَى فِطْرَةِ الإِسْلَامِ، وَعَلَى كَلِمَةِ الإِخْلَاصِ، وَعَلَى دِينِ نَبِيِّنَا مُحَمَّدٍ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، وَعَلَى مِلَّةِ أَبِينَا إِبْرَاهِيمَ، حَنِيفًا مُسْلِمًا وَمَا كَانَ مِنَ الْمُشْرِكِينَ",
-      "arti": "Di waktu pagi kami berada di atas fitrah Islam, kalimat ikhlas, agama Nabi kami Muhammad ﷺ, dan di atas agama bapak kami Ibrahim, yang lurus dan berserah diri kepada Allah, serta bukan termasuk golongan orang-orang musyrik.",
+      "arti": "Kami memasuki pagi di atas fitrah Islam, kalimat keikhlasan, agama Nabi kami Muhammad (semoga Allah melimpahkan salawat dan salam kepadanya), dan jalan agama bapak kami Ibrahim, yang lurus, berserah diri kepada Allah, dan bukan termasuk orang-orang musyrik.",
       "tags": [
         "tauhid",
         "kalimat-ikhlas",
@@ -249,39 +249,43 @@
       "judul": "Pagi di atas fitrah Islam",
       "status": "disetujui",
       "sumber": {
-        "kitab": "Hisn al-Muslim",
-        "kitab_en": "Hisn al-Muslim",
-        "nomor": "90",
-        "nomor_en": "90",
-        "derajat": "Sanad sahih (an-Nawawi, Al-Adzkar 113)",
-        "derajat_en": "Sahih chain (al-Nawawi, al-Adhkar 113)",
         "url": "https://sunnah.com/hisn/91",
+        "kitab": "Hisn al-Muslim",
+        "nomor": "90",
         "catatan": "Lafaz dan konteks dicocokkan dengan rujukan. Transliterasi merupakan bantuan baca, bukan pengganti tajwid.",
-        "catatan_en": "Wording and context checked against the reference. Transliteration is a reading aid, not a substitute for tajwid."
+        "derajat": "Sanad sahih (an-Nawawi, Al-Adzkar 113)",
+        "kitab_en": "Hisn al-Muslim",
+        "nomor_en": "90",
+        "catatan_en": "Wording and context checked against the reference. Transliteration is a reading aid, not a substitute for tajwid.",
+        "derajat_en": "Sahih chain (al-Nawawi, al-Adhkar 113)"
       },
-      "arti_en": "This morning we awaken upon the primordial nature of Islam, upon the word of sincerity, upon the religion of our Prophet Muhammad ﷺ, and upon the religion of our father Ibrahim — upright and submitted to Allah — and we are not among the polytheists.",
+      "arti_en": "We enter the morning upon the natural faith of Islam, the word of sincere devotion, the religion of our Prophet Muhammad (may Allah bless him and grant him peace), and the faith of our father Ibrahim, who was upright, submitted to Allah, and not among those who associate partners with Him.",
       "konteks": "Dibaca pada pagi. Jumlah pada jadwal mengikuti rujukan yang disebutkan, tanpa menjanjikan hasil duniawi di luar riwayat.",
       "situasi": "Pagi di atas fitrah Islam",
       "judul_en": "Morning upon the natural faith of Islam",
-      "created_at": "2026-10-13T10:57:35.746312+00:00",
+      "created_at": "2026-10-13 10:57:35.746312+00",
       "konteks_en": "Recited in the morning. The scheduled repetition follows the cited reference; no worldly outcomes beyond the report are promised.",
       "situasi_en": "Morning upon the natural faith of Islam",
-      "updated_at": "2026-10-13T14:51:23.044828+00:00",
+      "updated_at": "2026-10-13 23:32:21.16476+00",
       "sumber_asal": "https://github.com/kanglerian/api-dzikir-pagi-petang (dzikr.json, MIT)",
       "diambil_pada": "2026-10-13",
       "ditelaah_oleh": "Codex — telaah berbantuan AI",
       "transliterasi": "aṣbaḥnā ‘alā fiṭrati al-islāmi, wa‘alā kalimati al-’ikhlāṣi, wa‘alā dīni nabiyyinā muḥammadin ṣallā Allāhu ‘alaihi wasallama, wa‘alā millati abīnā ibrāhīma, ḥanīfan musliman wamā kāna mina al-musyrikīna",
-      "catatan_telaah": "Telaah berbantuan AI: sumber, penilaian riwayat, kesesuaian lafaz dan dua bahasa diperiksa; konteks dibatasi sesuai riwayat. ",
+      "catatan_telaah": "Telaah berbantuan AI: sumber, penilaian riwayat, kesesuaian lafaz dan dua bahasa diperiksa; konteks dibatasi sesuai riwayat.  Pemeriksaan silang lanjutan: klausa hanifan musliman wa ma kana min al-mushrikin merujuk kepada Ibrahim, bukan mengganti subjek menjadi kami. Ungkapan salawat yang tertulis dalam Arab dijelaskan pada kedua arti.",
       "transliterasi_en": "aṣbaḥnā ʿalā fiṭrati al-islāmi, waʿalā kalimati al-ʾikhlāṣi, waʿalā dīni nabiyyinā muḥammadin ṣallā Allāhu ʿalayhi wasallama, waʿalā millati abīnā ibrāhīma, ḥanīfan musliman wamā kāna mina al-mushrikīna",
       "butuh_terjemahan_id": false,
       "status_verifikasi": "terverifikasi",
       "jenis_materi": "dzikir",
       "duplicate_of": null,
-      "ditelaah_pada": "2026-10-13T16:55:20.303354+00:00",
+      "ditelaah_pada": "2026-10-13 23:32:21.16476+00",
       "bukti_telaah": [
         {
           "url": "https://sunnah.com/hisn/91",
           "catatan": "Sanad sahih (an-Nawawi, Al-Adzkar 113); Dibaca pada pagi. Jumlah pada jadwal mengikuti rujukan yang disebutkan, tanpa menjanjikan hasil duniawi di luar riwayat. "
+        },
+        {
+          "url": "https://sunnah.com/hisn/91",
+          "catatan": "Pemeriksaan silang lanjutan: klausa hanifan musliman wa ma kana min al-mushrikin merujuk kepada Ibrahim, bukan mengganti subjek menjadi kami. Ungkapan salawat yang tertulis dalam Arab dijelaskan pada kedua arti."
         }
       ]
     }
