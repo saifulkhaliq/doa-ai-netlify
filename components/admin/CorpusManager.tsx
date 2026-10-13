@@ -382,6 +382,11 @@ export default function CorpusManager() {
                     <p className="font-semibold text-emerald-ink text-sm">
                       {e.judul || e.judul_en || <span className="text-muted-ink italic">(belum ada judul)</span>}
                     </p>
+                    {e.arab && (
+                      <p dir="rtl" className="arab mt-2 text-right text-emerald-ink text-[17px] leading-[2.2] bg-ivory rounded-xl border border-sand px-3 py-2">
+                        {e.arab}
+                      </p>
+                    )}
                     <p className="text-xs text-muted-ink mt-0.5">
                       <code className="bg-ivory px-1 py-0.5 rounded">{e.id}</code>
                       {e.sumber?.kitab && <> · {e.sumber.kitab}{e.sumber.nomor ? ` no. ${e.sumber.nomor}` : ""}</>}
