@@ -5,18 +5,7 @@ import { usePathname } from 'next/navigation';
 import { useEffect, useState } from 'react';
 import { useLocale } from './LocaleContext';
 import type { Locale } from '@/lib/i18n';
-
-function StarMark() {
-  return (
-    <svg width="30" height="30" viewBox="0 0 32 32" fill="none" aria-hidden="true">
-      <path
-        d="M16 2l3.2 8.1L28 11l-6.6 5.6L23.5 26 16 21l-7.5 5 2.1-9.4L4 11l8.8-.9L16 2z"
-        fill="#b98f2f"
-      />
-      <circle cx="16" cy="15" r="3.4" fill="#0b5b45" />
-    </svg>
-  );
-}
+import BrandMark from './BrandMark';
 
 function LocaleToggle() {
   const { locale, setLocale } = useLocale();
@@ -26,7 +15,7 @@ function LocaleToggle() {
       type="button"
       onClick={() => setLocale(l)}
       aria-pressed={locale === l}
-      className={`px-2.5 py-1.5 text-xs font-semibold rounded-md transition-colors min-h-[32px] cursor-pointer ${
+      className={`px-2.5 py-1.5 text-xs font-semibold rounded-md transition-colors min-h-[44px] min-w-[44px] cursor-pointer ${
         locale === l ? 'bg-emerald-deep text-white' : 'text-muted-ink hover:text-emerald-ink'
       }`}
     >
@@ -68,7 +57,7 @@ function HamburgerIcon({ buka }: { buka: boolean }) {
 }
 
 export default function Header() {
-  const { t } = useLocale();
+  const { t, locale } = useLocale();
   const pathname = usePathname();
   const [menuBuka, setMenuBuka] = useState(false);
 
@@ -97,10 +86,10 @@ export default function Header() {
         <Link
           href="/"
           className="flex items-center gap-2.5 shrink-0"
-          aria-label="DOA-AI home"
+          aria-label={locale === 'en' ? 'DOA-AI home' : 'Beranda DOA-AI'}
           onClick={tutup}
         >
-          <StarMark />
+          <BrandMark className="text-emerald-deep" />
           <span className="flex flex-col items-start gap-1 sm:flex-row sm:items-center sm:gap-2">
             <span className="font-bold text-lg tracking-tight text-emerald-ink leading-none">DOA-AI</span>
             <span className="text-[8px] sm:text-[10px] font-bold uppercase tracking-wider text-amber-800 bg-amber-100 border border-amber-200 rounded-full px-1.5 sm:px-2 py-px sm:py-0.5 leading-tight">
@@ -118,7 +107,7 @@ export default function Header() {
                 key={l.href}
                 href={l.href}
                 aria-current={sedangAktif ? 'page' : undefined}
-                className={`px-2.5 sm:px-3 py-2 rounded-lg transition-colors ${
+                className={`inline-flex items-center min-h-11 px-2.5 sm:px-3 py-2 rounded-lg transition-colors ${
                   sedangAktif
                     ? 'text-emerald-ink bg-sand'
                     : 'text-muted-ink hover:text-emerald-ink hover:bg-sand'
@@ -172,3 +161,4 @@ export default function Header() {
     </header>
   );
 }
+

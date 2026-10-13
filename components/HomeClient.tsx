@@ -1,20 +1,11 @@
 'use client';
 
-import { useState } from 'react';
+import { useState, useRef, useEffect } from 'react';
+import { useCollectionIds } from './useCollectionIds';
 import DoaCard, { type PublicDoa } from '@/components/DoaCard';
 import { useLocale } from '@/components/LocaleContext';
 
 type Status = 'idle' | 'loading' | 'hasil' | 'tidak_cocok' | 'error';
-
-const KOLEKSI_KEY = 'doa-ai-koleksi';
-
-function loadKoleksi(): PublicDoa[] {
-  try {
-    return JSON.parse(localStorage.getItem(KOLEKSI_KEY) ?? '[]');
-  } catch {
-    return [];
-  }
-}
 
 export default function HomeClient() {
   const { locale, t } = useLocale();
@@ -23,21 +14,29 @@ export default function HomeClient() {
   const [hasil, setHasil] = useState<PublicDoa[]>([]);
   const [pesan, setPesan] = useState('');
   const [peringatan, setPeringatan] = useState('');
-  const [tersimpan, setTersimpan] = useState<Set<string>>(new Set());
+  const [collection, saveIds] = useCollectionIds();
+  const tersimpan = new Set(collection);
+  const request = useRef<AbortController | null>(null);
+  useEffect(() => () => request.current?.abort(), []);
 
   async function carikan(teks?: string) {
     const query = (teks ?? situasi).trim();
-    if (query.length < 3) return;
+    if (query.length < 3 || query.length > 500) return;
+    request.current?.abort();
+    const controller = new AbortController();
+    request.current = controller;
     setSituasi(query);
     setStatus('loading');
     setPeringatan('');
     try {
       const res = await fetch('/api/doa', {
         method: 'POST',
+        signal: controller.signal,
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ situasi: query, locale }),
       });
       const data = await res.json();
+      if (controller.signal.aborted) return;
       if (!res.ok) {
         setStatus('error');
         setPesan(data?.error ?? t.error_title);
@@ -51,22 +50,17 @@ export default function HomeClient() {
       const daftar: PublicDoa[] = data.hasil ?? [];
       setHasil(daftar);
       if (data.peringatan) setPeringatan(data.peringatan);
-      const koleksi = loadKoleksi();
-      setTersimpan(new Set(koleksi.map((d) => d.id)));
+
       setStatus('hasil');
     } catch {
+      if (controller.signal.aborted) return;
       setStatus('error');
       setPesan(t.error_offline);
     }
   }
 
   function simpan(doa: PublicDoa) {
-    const koleksi = loadKoleksi();
-    if (!koleksi.some((d) => d.id === doa.id)) {
-      koleksi.push(doa);
-      localStorage.setItem(KOLEKSI_KEY, JSON.stringify(koleksi));
-      setTersimpan(new Set([...tersimpan, doa.id]));
-    }
+    saveIds([...new Set([...collection, doa.id])]);
   }
 
   return (
@@ -91,18 +85,22 @@ export default function HomeClient() {
         <textarea
           id="situasi"
           rows={3}
+          maxLength={500}
+          aria-describedby="situasi-limit"
           value={situasi}
           onChange={(e) => setSituasi(e.target.value)}
           placeholder={t.form_placeholder}
-          className="w-full rounded-xl border border-sand bg-ivory px-4 py-3 text-[15px] leading-relaxed placeholder:text-muted-ink/60 focus:outline-none focus:ring-2 focus:ring-emerald-deep focus:border-emerald-deep resize-y"
+          className="w-full rounded-xl border border-sand bg-ivory px-4 py-3 text-base leading-relaxed placeholder:text-muted-ink focus:outline-none focus:ring-2 focus:ring-emerald-deep focus:border-emerald-deep resize-y"
         />
+        <p id="situasi-limit" className="mt-2 text-xs text-muted-ink text-right">{situasi.length}/500</p>
         <div className="mt-3 flex flex-wrap gap-2">
           {t.samples.map((c: string) => (
             <button
               key={c}
               type="button"
               onClick={() => carikan(c)}
-              className="text-sm px-3.5 py-2 rounded-full bg-ivory border border-sand text-emerald-ink font-medium hover:bg-sand transition-colors min-h-[40px] cursor-pointer"
+              disabled={status === "loading"}
+              className="text-sm px-3.5 py-2 rounded-full bg-ivory border border-sand text-emerald-ink font-medium hover:bg-sand transition-colors min-h-[44px] cursor-pointer"
             >
               {c}
             </button>
@@ -178,3 +176,4 @@ export default function HomeClient() {
     </div>
   );
 }
+

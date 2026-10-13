@@ -1,0 +1,245 @@
+{
+  "_copyright": "# PLEASE DO NOT REMOVE OR CHANGE THIS COPYRIGHT BLOCK\n#====================================================================\n#\n#  Tanzil Quran Text (Uthmani, Version 1.1)\n#  Copyright (C) 2007-2026 Tanzil Project\n#  License: Creative Commons Attribution 3.0\n#\n#  This copy of the Quran text is carefully produced, highly \n#  verified and continuously monitored by a group of specialists \n#  at Tanzil Project.\n#\n#  TERMS OF USE:\n#\n#  - Permission is granted to copy and distribute verbatim copies \n#    of this text, but CHANGING IT IS NOT ALLOWED.\n#\n#  - This Quran text can be used in any website or application, \n#    provided that its source (Tanzil Project) is clearly indicated, \n#    and a link is made to tanzil.net to enable users to keep\n#    track of changes.\n#\n#  - This copyright notice shall be included in all verbatim copies \n#    of the text, and shall be reproduced appropriately in all files \n#    derived from or containing substantial portion of this text.\n#\n#  Please check updates at: http://tanzil.net/updates/\n#\n#====================================================================",
+  "doa": [
+    {
+      "id": "quran-dua-29-30",
+      "arab": "... رَبِّ ٱنصُرْنِى عَلَى ٱلْقَوْمِ ٱلْمُفْسِدِينَ",
+      "arti": "Ya Tuhanku, tolonglah aku menghadapi kaum yang berbuat kerusakan.",
+      "tags": [
+        "kerusakan",
+        "pertolongan",
+        "corruption",
+        "support",
+        "al-quran"
+      ],
+      "judul": "Pertolongan menghadapi kerusakan",
+      "status": "disetujui",
+      "sumber": {
+        "kitab": "Al-Qur'an",
+        "nomor": "QS. Al-'Ankabut: 30",
+        "catatan": "Petikan bersumber dari teks Tanzil Project (tanzil.net). Tanda ... menunjukkan bagian ayat yang tidak ditampilkan; bukan lafaz bacaan. Transliterasi membantu pembacaan, bukan pengganti belajar tajwid.",
+        "derajat": "Al-Qur’an (bukan penilaian hadis)",
+        "kitab_en": "The Qur'an",
+        "nomor_en": "Qur'an, Al-'Ankabut: 30",
+        "catatan_en": "Excerpt from Tanzil Project text (tanzil.net). The ... marks omitted wording and is not recited. Transliteration is a reading aid, not a substitute for learning tajwid.",
+        "derajat_en": "Quranic text (not a hadith grading)",
+        "url": "https://quran.com/29/30"
+      },
+      "arti_en": "My Lord, help me against the people who spread corruption.",
+      "konteks": "Doa Nabi Lut setelah penentangan kaumnya. Bukan izin melakukan tindakan permusuhan atau kekerasan pribadi.",
+      "situasi": "Pertolongan menghadapi kerusakan",
+      "judul_en": "Help against corruption",
+      "created_at": "2026-10-13T10:47:43.940962+00:00",
+      "konteks_en": "Lut's prayer after his people's opposition, not permission for personal hostility or violence.",
+      "situasi_en": "Help against corruption",
+      "updated_at": "2026-10-13T14:51:23.044828+00:00",
+      "sumber_asal": "https://quran.com/duas/prophet-lut#29:30",
+      "diambil_pada": "2026-10-13",
+      "ditelaah_oleh": "Codex — telaah berbantuan AI",
+      "transliterasi": "... rabbi unṣurnī ‘alā al-qaumi al-mufsidīna",
+      "catatan_telaah": "Telaah AI: petikan doa/zikir dipisahkan dari narasi, teks Arab dicocokkan kata per kata dengan sumber kanonik, terjemahan kedua bahasa diselaraskan dengan petikan, konteks dan batas pengamalan dicatat. Transliterasi ditelaah sebelum publikasi.",
+      "transliterasi_en": "... rabbi unṣurnī ʿalā al-qawmi al-mufsidīna",
+      "butuh_terjemahan_id": false,
+      "ditelaah_pada": "2026-10-13T16:48:12.053881+00:00",
+      "jenis_materi": "doa",
+      "status_verifikasi": "terverifikasi",
+      "duplicate_of": null,
+      "bukti_telaah": [
+        {
+          "url": "https://quran.com/29/30",
+          "catatan": "Petikan dibandingkan dengan teks Al-Qur’an Tanzil 1.1; batas kata 2–6. Terjemahan maknawi dan konteks ditelaah berbantuan AI."
+        },
+        {
+          "url": "https://tanzil.net/download/",
+          "catatan": "Sumber teks Arab kanonik: Tanzil Quran Text 1.1, Uthmani. Kata yang dikutip dipertahankan apa adanya."
+        }
+      ]
+    },
+    {
+      "id": "quran-dua-3-16",
+      "arab": "... رَبَّنَآ إِنَّنَآ ءَامَنَّا فَٱغْفِرْ لَنَا ذُنُوبَنَا وَقِنَا عَذَابَ ٱلنَّارِ",
+      "arti": "Ya Tuhan kami, kami telah beriman. Ampunilah dosa-dosa kami dan lindungilah kami dari azab neraka.",
+      "tags": [
+        "iman",
+        "dosa",
+        "ampunan",
+        "akhirat",
+        "faith",
+        "forgiveness",
+        "hereafter",
+        "al-quran"
+      ],
+      "judul": "Ampunan dan perlindungan dari neraka",
+      "status": "disetujui",
+      "sumber": {
+        "kitab": "Al-Qur'an",
+        "nomor": "QS. Ali 'Imran: 16",
+        "catatan": "Petikan bersumber dari teks Tanzil Project (tanzil.net). Tanda ... menunjukkan bagian ayat yang tidak ditampilkan; bukan lafaz bacaan. Transliterasi membantu pembacaan, bukan pengganti belajar tajwid.",
+        "derajat": "Al-Qur’an (bukan penilaian hadis)",
+        "kitab_en": "The Qur'an",
+        "nomor_en": "Qur'an, Ali 'Imran: 16",
+        "catatan_en": "Excerpt from Tanzil Project text (tanzil.net). The ... marks omitted wording and is not recited. Transliteration is a reading aid, not a substitute for learning tajwid.",
+        "derajat_en": "Quranic text (not a hadith grading)",
+        "url": "https://quran.com/3/16"
+      },
+      "arti_en": "Our Lord, we have believed. Forgive our sins and protect us from the punishment of the Fire.",
+      "konteks": "Permohonan kaum beriman yang menghubungkan keimanan dengan kebutuhan akan ampunan.",
+      "situasi": "Ampunan dan perlindungan dari neraka",
+      "judul_en": "Forgiveness and protection from the Fire",
+      "created_at": "2026-10-13T10:47:24.982756+00:00",
+      "konteks_en": "A prayer of believers linking faith with their need for forgiveness.",
+      "situasi_en": "Forgiveness and protection from the Fire",
+      "updated_at": "2026-10-13T14:51:23.044828+00:00",
+      "sumber_asal": "https://quran.com/duas/rabbana#3:16",
+      "diambil_pada": "2026-10-13",
+      "ditelaah_oleh": "Codex — telaah berbantuan AI",
+      "transliterasi": "... rabbanā innanā āmannā faghfir lanā żunūbanā waqinā ‘ażāba al-nāri",
+      "catatan_telaah": "Telaah AI: petikan doa/zikir dipisahkan dari narasi, teks Arab dicocokkan kata per kata dengan sumber kanonik, terjemahan kedua bahasa diselaraskan dengan petikan, konteks dan batas pengamalan dicatat. Transliterasi ditelaah sebelum publikasi.",
+      "transliterasi_en": "... rabbanā innanā āmannā faghfir lanā dhunūbanā waqinā ʿadhāba al-nāri",
+      "butuh_terjemahan_id": false,
+      "ditelaah_pada": "2026-10-13T16:48:12.053881+00:00",
+      "jenis_materi": "doa",
+      "status_verifikasi": "terverifikasi",
+      "duplicate_of": null,
+      "bukti_telaah": [
+        {
+          "url": "https://quran.com/3/16",
+          "catatan": "Petikan dibandingkan dengan teks Al-Qur’an Tanzil 1.1; batas kata 3–11. Terjemahan maknawi dan konteks ditelaah berbantuan AI."
+        },
+        {
+          "url": "https://tanzil.net/download/",
+          "catatan": "Sumber teks Arab kanonik: Tanzil Quran Text 1.1, Uthmani. Kata yang dikutip dipertahankan apa adanya."
+        }
+      ]
+    },
+    {
+      "id": "quran-dua-3-191-194",
+      "arab": "... رَبَّنَا مَا خَلَقْتَ هَٰذَا بَٰطِلًا سُبْحَٰنَكَ فَقِنَا عَذَابَ ٱلنَّارِ رَبَّنَآ إِنَّكَ مَن تُدْخِلِ ٱلنَّارَ فَقَدْ أَخْزَيْتَهُۥ ۖ وَمَا لِلظَّٰلِمِينَ مِنْ أَنصَارٍ رَّبَّنَآ إِنَّنَا سَمِعْنَا مُنَادِيًا يُنَادِى لِلْإِيمَٰنِ أَنْ ءَامِنُوا۟ بِرَبِّكُمْ فَـَٔامَنَّا ۚ رَبَّنَا فَٱغْفِرْ لَنَا ذُنُوبَنَا وَكَفِّرْ عَنَّا سَيِّـَٔاتِنَا وَتَوَفَّنَا مَعَ ٱلْأَبْرَارِ رَبَّنَا وَءَاتِنَا مَا وَعَدتَّنَا عَلَىٰ رُسُلِكَ وَلَا تُخْزِنَا يَوْمَ ٱلْقِيَٰمَةِ ۗ إِنَّكَ لَا تُخْلِفُ ٱلْمِيعَادَ",
+      "arti": "Ya Tuhan kami, tidaklah Engkau menciptakan semua ini sia-sia. Mahasuci Engkau; lindungilah kami dari azab neraka. Siapa yang Engkau masukkan ke neraka telah Engkau hinakan, dan orang-orang zalim tidak memiliki penolong. Kami telah mendengar penyeru kepada iman, lalu kami beriman. Ampunilah dosa kami, hapuskan kesalahan kami, dan wafatkan kami bersama orang-orang yang berbakti. Berilah kami apa yang Engkau janjikan melalui rasul-rasul-Mu dan jangan hinakan kami pada hari kiamat. Engkau tidak pernah mengingkari janji.",
+      "tags": [
+        "tadabbur",
+        "ampunan",
+        "akhirat",
+        "iman",
+        "reflection",
+        "forgiveness",
+        "faith",
+        "al-quran"
+      ],
+      "judul": "Tadabbur, ampunan, dan keselamatan akhirat",
+      "status": "disetujui",
+      "sumber": {
+        "kitab": "Al-Qur'an",
+        "nomor": "QS. Ali 'Imran: 191-194",
+        "catatan": "Petikan bersumber dari teks Tanzil Project (tanzil.net). Tanda ... menunjukkan bagian ayat yang tidak ditampilkan; bukan lafaz bacaan. Transliterasi membantu pembacaan, bukan pengganti belajar tajwid.",
+        "derajat": "Al-Qur’an (bukan penilaian hadis)",
+        "kitab_en": "The Qur'an",
+        "nomor_en": "Qur'an, Ali 'Imran: 191-194",
+        "catatan_en": "Excerpt from Tanzil Project text (tanzil.net). The ... marks omitted wording and is not recited. Transliteration is a reading aid, not a substitute for learning tajwid.",
+        "derajat_en": "Quranic text (not a hadith grading)",
+        "url": "https://quran.com/3/191"
+      },
+      "arti_en": "Our Lord, You have not created this in vain. Glory be to You; protect us from the Fire. Whoever You send into the Fire is disgraced, and the unjust have no helpers. We heard a caller to faith and believed. Forgive our sins, remove our misdeeds, and let us die among the righteous. Grant us what You promised through Your messengers and do not disgrace us on the Day of Resurrection. You never break Your promise.",
+      "konteks": "Doa orang-orang berakal setelah merenungkan penciptaan langit dan bumi. Bagian narasi sebelum doa dipisahkan; tidak ditetapkan sebagai wirid dengan hitungan baru.",
+      "situasi": "Tadabbur, ampunan, dan keselamatan akhirat",
+      "judul_en": "Reflection, forgiveness, and safety in the next life",
+      "created_at": "2026-10-13T10:47:24.982756+00:00",
+      "konteks_en": "The prayer of people of understanding after reflecting on creation. The opening narrative is omitted, and no new repetition count is prescribed.",
+      "situasi_en": "Reflection, forgiveness, and safety in the next life",
+      "updated_at": "2026-10-13T14:51:23.044828+00:00",
+      "sumber_asal": "https://quran.com/duas/rabbana#3:191-194",
+      "diambil_pada": "2026-10-13",
+      "ditelaah_oleh": "Codex — telaah berbantuan AI",
+      "transliterasi": "... rabbanā mā khalaqta hāżā bāṭilan subḥānaka faqinā ‘ażāba al-nāri rabbanā innaka man tudkhili al-nāra faqad akhzaitahu wamā lil-ẓālimīna min anṣārin rabbanā innanā sami‘nā munādiyan yunādī lil’īmāni an āminū birabbikum fa’āmannā rabbanā faghfir lanā żunūbanā wakaffir ‘annā sayyi’ātinā watawaffanā ma‘a al-’abrāri rabbanā wa’ātinā mā wa‘adtanā ‘alā rusulika walā tukhzinā yauma al-qiyāmati innaka lā tukhlifu al-mī‘āda",
+      "catatan_telaah": "Telaah AI: petikan doa/zikir dipisahkan dari narasi, teks Arab dicocokkan kata per kata dengan sumber kanonik, terjemahan kedua bahasa diselaraskan dengan petikan, konteks dan batas pengamalan dicatat. Transliterasi ditelaah sebelum publikasi.",
+      "transliterasi_en": "... rabbanā mā khalaqta hādhā bāṭilan subḥānaka faqinā ʿadhāba al-nāri rabbanā innaka man tudkhili al-nāra faqad akhzaytahu wamā lil-ẓālimīna min anṣārin rabbanā innanā samiʿnā munādiyan yunādī lilʾīmāni an āminū birabbikum faʾāmannā rabbanā faghfir lanā dhunūbanā wakaffir ʿannā sayyiʾātinā watawaffanā maʿa al-ʾabrāri rabbanā waʾātinā mā waʿadtanā ʿalā rusulika walā tukhzinā yawma al-qiyāmati innaka lā tukhlifu al-mīʿāda",
+      "butuh_terjemahan_id": false,
+      "ditelaah_pada": "2026-10-13T16:48:12.053881+00:00",
+      "jenis_materi": "doa",
+      "status_verifikasi": "terverifikasi",
+      "duplicate_of": null,
+      "bukti_telaah": [
+        {
+          "url": "https://quran.com/3/191",
+          "catatan": "Petikan dibandingkan dengan teks Al-Qur’an Tanzil 1.1; batas kata 13–21. Terjemahan maknawi dan konteks ditelaah berbantuan AI."
+        },
+        {
+          "url": "https://quran.com/3/192",
+          "catatan": "Petikan dibandingkan dengan teks Al-Qur’an Tanzil 1.1; batas kata 1–12. Terjemahan maknawi dan konteks ditelaah berbantuan AI."
+        },
+        {
+          "url": "https://quran.com/3/193",
+          "catatan": "Petikan dibandingkan dengan teks Al-Qur’an Tanzil 1.1; batas kata 1–21. Terjemahan maknawi dan konteks ditelaah berbantuan AI."
+        },
+        {
+          "url": "https://quran.com/3/194",
+          "catatan": "Petikan dibandingkan dengan teks Al-Qur’an Tanzil 1.1; batas kata 1–15. Terjemahan maknawi dan konteks ditelaah berbantuan AI."
+        },
+        {
+          "url": "https://tanzil.net/download/",
+          "catatan": "Sumber teks Arab kanonik: Tanzil Quran Text 1.1, Uthmani. Kata yang dikutip dipertahankan apa adanya."
+        }
+      ]
+    },
+    {
+      "id": "quran-dua-3-26-27",
+      "arab": "... ٱللَّهُمَّ مَٰلِكَ ٱلْمُلْكِ تُؤْتِى ٱلْمُلْكَ مَن تَشَآءُ وَتَنزِعُ ٱلْمُلْكَ مِمَّن تَشَآءُ وَتُعِزُّ مَن تَشَآءُ وَتُذِلُّ مَن تَشَآءُ ۖ بِيَدِكَ ٱلْخَيْرُ ۖ إِنَّكَ عَلَىٰ كُلِّ شَىْءٍ قَدِيرٌ تُولِجُ ٱلَّيْلَ فِى ٱلنَّهَارِ وَتُولِجُ ٱلنَّهَارَ فِى ٱلَّيْلِ ۖ وَتُخْرِجُ ٱلْحَىَّ مِنَ ٱلْمَيِّتِ وَتُخْرِجُ ٱلْمَيِّتَ مِنَ ٱلْحَىِّ ۖ وَتَرْزُقُ مَن تَشَآءُ بِغَيْرِ حِسَابٍ",
+      "arti": "Ya Allah, Pemilik segala kekuasaan, Engkau memberikan kekuasaan kepada siapa yang Engkau kehendaki dan mencabutnya dari siapa yang Engkau kehendaki. Engkau memuliakan dan merendahkan siapa yang Engkau kehendaki. Di tangan-Mu segala kebaikan; Engkau Mahakuasa atas segala sesuatu. Engkau memasukkan malam ke dalam siang dan siang ke dalam malam, mengeluarkan yang hidup dari yang mati dan yang mati dari yang hidup, serta memberi rezeki tanpa batas kepada siapa yang Engkau kehendaki.",
+      "tags": [
+        "rezeki",
+        "tawakal",
+        "kekuasaan",
+        "provision",
+        "trust",
+        "authority",
+        "al-quran"
+      ],
+      "judul": "Mengakui kekuasaan dan rezeki Allah",
+      "status": "disetujui",
+      "sumber": {
+        "kitab": "Al-Qur'an",
+        "nomor": "QS. Ali 'Imran: 26-27",
+        "catatan": "Petikan bersumber dari teks Tanzil Project (tanzil.net). Tanda ... menunjukkan bagian ayat yang tidak ditampilkan; bukan lafaz bacaan. Transliterasi membantu pembacaan, bukan pengganti belajar tajwid.",
+        "derajat": "Al-Qur’an (bukan penilaian hadis)",
+        "kitab_en": "The Qur'an",
+        "nomor_en": "Qur'an, Ali 'Imran: 26-27",
+        "catatan_en": "Excerpt from Tanzil Project text (tanzil.net). The ... marks omitted wording and is not recited. Transliteration is a reading aid, not a substitute for learning tajwid.",
+        "derajat_en": "Quranic text (not a hadith grading)",
+        "url": "https://quran.com/3/26"
+      },
+      "arti_en": "O Allah, Owner of all authority, You grant authority to whom You will and take it from whom You will. You honor and humble whom You will. All good is in Your hand; You have power over everything. You bring night into day and day into night, bring the living from the dead and the dead from the living, and provide without measure to whom You will.",
+      "konteks": "Pujian yang diajarkan kepada Nabi Muhammad tentang kekuasaan Allah. Tidak menetapkan formula atau jumlah bacaan yang menjamin kekayaan.",
+      "situasi": "Mengakui kekuasaan dan rezeki Allah",
+      "judul_en": "Acknowledging Allah's power and provision",
+      "created_at": "2026-10-13T10:47:53.854645+00:00",
+      "konteks_en": "Praise taught to Muhammad concerning Allah's authority, without prescribing a formula or count guaranteeing wealth.",
+      "situasi_en": "Acknowledging Allah's power and provision",
+      "updated_at": "2026-10-13T14:51:23.044828+00:00",
+      "sumber_asal": "https://quran.com/duas/provision-wealth#3:26-27",
+      "diambil_pada": "2026-10-13",
+      "ditelaah_oleh": "Codex — telaah berbantuan AI",
+      "transliterasi": "... Allāhumma mālika al-mulki tu’tī al-mulka man tasyā’u watanzi‘u al-mulka mimman tasyā’u watu‘izzu man tasyā’u watużillu man tasyā’u biyadika al-khairu innaka ‘alā kulli syai’in qadīrun tūliju al-laila fī al-nahāri watūliju al-nahāra fī al-laili watukhriju al-ḥayya mina al-mayyiti watukhriju al-mayyita mina al-ḥayyi watarzuqu man tasyā’u bighairi ḥisābin",
+      "catatan_telaah": "Telaah AI: petikan doa/zikir dipisahkan dari narasi, teks Arab dicocokkan kata per kata dengan sumber kanonik, terjemahan kedua bahasa diselaraskan dengan petikan, konteks dan batas pengamalan dicatat. Transliterasi ditelaah sebelum publikasi.",
+      "transliterasi_en": "... Allāhumma mālika al-mulki tuʾtī al-mulka man tashāʾu watanziʿu al-mulka mimman tashāʾu watuʿizzu man tashāʾu watudhillu man tashāʾu biyadika al-khayru innaka ʿalā kulli shayʾin qadīrun tūliju al-layla fī al-nahāri watūliju al-nahāra fī al-layli watukhriju al-ḥayya mina al-mayyiti watukhriju al-mayyita mina al-ḥayyi watarzuqu man tashāʾu bighayri ḥisābin",
+      "butuh_terjemahan_id": false,
+      "ditelaah_pada": "2026-10-13T16:48:12.053881+00:00",
+      "jenis_materi": "dzikir",
+      "status_verifikasi": "terverifikasi",
+      "duplicate_of": null,
+      "bukti_telaah": [
+        {
+          "url": "https://quran.com/3/26",
+          "catatan": "Petikan dibandingkan dengan teks Al-Qur’an Tanzil 1.1; batas kata 2–27. Terjemahan maknawi dan konteks ditelaah berbantuan AI."
+        },
+        {
+          "url": "https://quran.com/3/27",
+          "catatan": "Petikan dibandingkan dengan teks Al-Qur’an Tanzil 1.1; batas kata 1–23. Terjemahan maknawi dan konteks ditelaah berbantuan AI."
+        },
+        {
+          "url": "https://tanzil.net/download/",
+          "catatan": "Sumber teks Arab kanonik: Tanzil Quran Text 1.1, Uthmani. Kata yang dikutip dipertahankan apa adanya."
+        }
+      ]
+    }
+  ]
+}

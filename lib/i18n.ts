@@ -110,7 +110,7 @@ export const STRINGS: Record<Locale, StringsShape> = {
     nav_about: 'Tentang',
     beta_badge: 'Beta',
     beta_note:
-      'Versi beta: koleksi doa masih dalam tahap verifikasi oleh tim penelaah.',
+      'Versi beta: bacaan dikurasi dengan rujukan; telaah berbantuan AI dicatat secara terbuka.',
     hero_badge: 'AI tidak mengarang doa',
     hero_title_a: 'Ceritakan situasimu,',
     hero_title_b: 'temukan doa yang bersumber.',
@@ -122,9 +122,9 @@ export const STRINGS: Record<Locale, StringsShape> = {
     form_searching: 'Mencarikan doa…',
     form_searching_note: 'Mencarikan doa yang sesuai dari korpus terverifikasi…',
     samples: ['Lagi cemas soal pekerjaan', 'Mau keluar rumah', 'Mau belajar untuk ujian', 'Sedang sakit'],
-    warn_fallback: 'Penyusunan AI sedang tidak tersedia, menampilkan hasil pencocokan langsung.',
+    warn_fallback: 'Pemilihan dengan AI sedang tidak tersedia, menampilkan hasil pencocokan langsung.',
     notfound_title: 'Belum ada doa yang cocok',
-    notfound_note: 'DOA-AI tidak mengarang doa baru. Korpus kami terus ditambah oleh tim penelaah.',
+    notfound_note: 'DOA-AI tidak mengarang doa baru. Korpus kami terus dilengkapi dengan rujukan.',
     error_title: 'Terjadi kendala',
     error_offline: 'Tidak dapat terhubung ke layanan. Periksa koneksimu lalu coba lagi.',
     error_short: 'Ceritakan situasimu dalam 3 sampai 500 karakter.',
@@ -137,11 +137,11 @@ export const STRINGS: Record<Locale, StringsShape> = {
     how_title: 'Cara kerja DOA-AI',
     how_steps: [
       { judul: 'Kamu bercerita', isi: 'Tulis situasimu dengan bahasa sehari-hari, seperti bercerita ke teman.' },
-      { judul: 'Kami mencarikan', isi: 'DOA-AI memilih doa yang paling sesuai dari korpus yang sudah diverifikasi manusia.' },
+      { judul: 'Kami mencarikan', isi: 'DOA-AI memilih doa yang paling sesuai dari korpus yang sudah ditelaah dengan rujukan sumber.' },
       { judul: 'Kamu meninjau', isi: 'Periksa teks, arti, dan sumbernya sebelum disimpan atau diamalkan.' },
     ],
     how_note:
-      'Teks Arab dan rujukan hadits selalu diambil apa adanya dari korpus terverifikasi. AI hanya membantu memilih dan menjelaskan, bukan menyusun redaksi doa.',
+      'Teks Arab dan rujukan hadits selalu diambil apa adanya dari korpus terverifikasi. AI hanya membantu memilih sesuai situasi, bukan menyusun redaksi doa.',
     koleksi_title: 'Koleksi doamu',
     koleksi_sub:
       'Doa yang kamu simpan tersimpan di perangkat ini saja, tanpa akun dan tanpa dikirim ke mana pun.',
@@ -151,14 +151,14 @@ export const STRINGS: Record<Locale, StringsShape> = {
     koleksi_delete: 'Hapus dari koleksi',
     tentang_title: 'Tentang DOA-AI',
     tentang_intro:
-      'DOA-AI adalah pendamping doa dan dzikir harian. Kamu bercerita tentang situasimu dengan bahasa sehari-hari, lalu DOA-AI mencarikan doa yang sesuai dari korpus yang sudah diverifikasi manusia, lengkap dengan teks Arab, transliterasi, arti, dan sumbernya.',
+      'DOA-AI adalah pendamping doa dan dzikir harian. Kamu bercerita tentang situasimu dengan bahasa sehari-hari, lalu DOA-AI mencarikan doa yang sesuai dari korpus yang sudah ditelaah dengan rujukan sumber, lengkap dengan teks Arab, transliterasi, arti, dan sumbernya.',
     tentang_principle_title: 'Prinsip utama kami',
     tentang_principle_head: 'AI tidak mengarang doa.',
     tentang_principle_body:
-      'AI di DOA-AI hanya membantu mencarikan, menyaring, dan menyesuaikan pilihan dari korpus terverifikasi. Teks Arab dan rujukan hadits selalu ditampilkan apa adanya dari korpus, tidak pernah disusun oleh mesin. Kalau tidak ada yang cocok, kami mengatakannya dengan jujur, bukan mengarang jawaban.',
+      'AI di DOA-AI hanya membantu mencarikan dan memilih bacaan dari korpus terverifikasi. Teks Arab dan rujukan hadits selalu ditampilkan apa adanya dari korpus, tidak pernah disusun oleh mesin. Kalau tidak ada yang cocok, kami mengatakannya dengan jujur, bukan mengarang jawaban.',
     tentang_source_title: 'Standar sumber kami',
     tentang_source_p1:
-      'Korpus DOA-AI disusun mengikuti standar Ahlussunnah wal Jamaah. Setiap entri diverifikasi oleh penelaah manusia: matan dicek pada sumber primer, nomor hadits dicocokkan, dan derajat keshahihan dicantumkan apa adanya.',
+      'Korpus DOA-AI disusun mengikuti standar Ahlussunnah wal Jamaah. Entri yang diterbitkan diperiksa teks, makna, konteks, dan rujukannya. Telaah berbantuan AI dicatat sebagai telaah AI; perbedaan penilaian riwayat disebutkan, dan entri yang belum memenuhi pemeriksaan tetap disimpan sebagai draft.',
     tentang_source_p3:
       'Popularitas suatu amalan di masyarakat bukan pengganti pemeriksaan sumber, sanad, dan derajat. Yang kami tampilkan hanyalah yang lolos verifikasi.',
     tentang_limits_title: 'Batasan yang perlu kamu tahu',
@@ -169,7 +169,7 @@ export const STRINGS: Record<Locale, StringsShape> = {
     ],
     footer_head: 'DOA-AI tidak mengarang doa.',
     footer_body:
-      'DOA-AI membantu mencarikan, menyaring, dan menyesuaikan doa dari korpus yang terverifikasi manusia. Setiap doa ditampilkan bersama sumbernya agar dapat dipertanggungjawabkan.',
+      'DOA-AI membantu mencarikan dan memilih doa dari korpus yang ditelaah dengan rujukan sumber. Setiap doa ditampilkan bersama sumbernya agar dapat dipertanggungjawabkan.',
     footer_note:
       'Bukan fatwa dan bukan pengganti bertanya kepada ustadz atau ulama. Jika ragu tentang suatu amalan, tanyakan kepada yang berilmu.',
     dzikir_title: 'Dzikir Pagi & Petang',
@@ -185,7 +185,7 @@ export const STRINGS: Record<Locale, StringsShape> = {
     api_not_configured: 'Layanan AI belum dikonfigurasi oleh pengelola.',
     api_nomatch: 'Belum ada doa yang cocok di korpus kami untuk situasi ini.',
     api_nomatch_hint:
-      'Korpus kami masih tahap awal dan terus dilengkapi oleh tim penelaah; saat ini baru mencakup doa-doa umum harian.',
+      'Korpus kami mencakup doa harian dan petikan doa Al-Qur’an, serta terus disempurnakan dengan rujukan.',
     api_invalid: 'Permintaan tidak valid.',
     api_short: 'Ceritakan situasimu dalam 3 sampai 500 karakter.',
   },
@@ -198,12 +198,12 @@ export const STRINGS: Record<Locale, StringsShape> = {
     nav_about: 'About',
     beta_badge: 'Beta',
     beta_note:
-      'Beta version: our du‘a collection is still being verified by our review team.',
+      'Beta version: readings are reviewed against sources; AI-assisted review is recorded openly.',
     hero_badge: 'AI does not invent du‘a',
     hero_title_a: 'Describe your situation,',
     hero_title_b: 'find a sourced du‘a.',
     hero_sub:
-      'Write in your own words. DOA-AI finds matching du‘a and dhikr from a human-verified corpus, complete with Arabic text, meaning, and sources.',
+      'Write in your own words. DOA-AI finds matching du‘a and dhikr from a source-reviewed corpus, complete with Arabic text, meaning, and sources.',
     form_label: 'What situation are you in?',
     form_placeholder: 'Example: feeling anxious about work tomorrow…',
     form_button: 'Find a du‘a',
@@ -212,7 +212,7 @@ export const STRINGS: Record<Locale, StringsShape> = {
     samples: ['Feeling anxious about work', 'Leaving the house', 'Studying for an exam', 'Feeling sick'],
     warn_fallback: 'AI ranking is currently unavailable; showing direct matches.',
     notfound_title: 'No matching du‘a found',
-    notfound_note: 'DOA-AI does not invent new du‘a. Our corpus keeps growing through human review.',
+    notfound_note: 'DOA-AI does not invent new du‘a. Our corpus keeps growing through source review.',
     error_title: 'Something went wrong',
     error_offline: 'Could not reach the service. Check your connection and try again.',
     error_short: 'Describe your situation in 3 to 500 characters.',
@@ -225,11 +225,11 @@ export const STRINGS: Record<Locale, StringsShape> = {
     how_title: 'How DOA-AI works',
     how_steps: [
       { judul: 'You describe', isi: 'Write your situation in everyday language, like telling a friend.' },
-      { judul: 'We find', isi: 'DOA-AI picks the most fitting du‘a from a human-verified corpus.' },
+      { judul: 'We find', isi: 'DOA-AI picks the most fitting du‘a from a source-reviewed corpus.' },
       { judul: 'You review', isi: 'Check the text, meaning, and source before saving or practicing it.' },
     ],
     how_note:
-      'Arabic text and hadith references are always taken verbatim from the verified corpus. AI only helps select and explain, never composes du‘a wording.',
+      'Arabic text and hadith references are always taken verbatim from the verified corpus. AI only helps select according to the situation, never composes du‘a wording.',
     koleksi_title: 'Your du‘a collection',
     koleksi_sub:
       'Saved du‘a are stored only on this device — no account, nothing sent anywhere.',
@@ -239,14 +239,14 @@ export const STRINGS: Record<Locale, StringsShape> = {
     koleksi_delete: 'Remove from collection',
     tentang_title: 'About DOA-AI',
     tentang_intro:
-      'DOA-AI is a daily du‘a and dhikr companion. Describe your situation in everyday language, and DOA-AI finds a fitting du‘a from a human-verified corpus — complete with Arabic text, transliteration, meaning, and sources.',
+      'DOA-AI is a daily du‘a and dhikr companion. Describe your situation in everyday language, and DOA-AI finds a fitting du‘a from a source-reviewed corpus — complete with Arabic text, transliteration, meaning, and sources.',
     tentang_principle_title: 'Our core principle',
     tentang_principle_head: 'AI does not invent du‘a.',
     tentang_principle_body:
       'AI in DOA-AI only helps find, filter, and match selections from a verified corpus. Arabic text and hadith references are always shown verbatim from the corpus, never composed by a machine. When nothing fits, we say so honestly instead of inventing an answer.',
     tentang_source_title: 'Our sourcing standard',
     tentang_source_p1:
-      'The DOA-AI corpus follows the Ahlussunnah wal Jamaah standard. Every entry is verified by human reviewers: the text is checked against primary sources, hadith numbers are matched, and authenticity gradings are stated as they are.',
+      'The DOA-AI corpus follows the Ahlussunnah wal Jamaah standard. Published entries are checked for wording, meaning, context, and references. AI-assisted reviews are identified as such; differences in hadith grading are recorded, and entries that do not pass review remain drafts.',
     tentang_source_p3:
       'The popularity of a practice is no substitute for checking sources, chains, and gradings. We only show what passes verification.',
     tentang_limits_title: 'Limitations you should know',
@@ -257,7 +257,7 @@ export const STRINGS: Record<Locale, StringsShape> = {
     ],
     footer_head: 'DOA-AI does not invent du‘a.',
     footer_body:
-      'DOA-AI helps find, filter, and match du‘a from a human-verified corpus. Every du‘a is shown with its source so it stays accountable.',
+      'DOA-AI helps find, filter, and match du‘a from a source-reviewed corpus. Every du‘a is shown with its source so it stays accountable.',
     footer_note:
       'Not a fatwa and not a substitute for asking scholars. When in doubt about a practice, ask people of knowledge.',
     dzikir_title: 'Morning & Evening Dhikr',
@@ -268,15 +268,16 @@ export const STRINGS: Record<Locale, StringsShape> = {
     dzikir_loading: 'Loading adhkar…',
     dzikir_empty_title: 'No adhkar published yet',
     dzikir_empty_hint:
-      'Our review team is still verifying the adhkar for this time. Please check back later.',
+      'No reviewed readings are available for this time yet. Please check back later.',
     dzikir_repeat: 'Read',
     api_not_configured: 'The AI service has not been configured by the administrator.',
     api_nomatch: 'No matching du‘a found in our corpus for this situation.',
     api_nomatch_hint:
-      'Our corpus is still in its early stages and being expanded by our review team; it currently covers common daily du‘a.',
+      'Our corpus covers daily prayers and Quranic supplications, and is continually improved against sources.',
     api_invalid: 'Invalid request.',
     api_short: 'Describe your situation in 3 to 500 characters.',
   },
 };
 
 export type Strings = StringsShape;
+

@@ -1,12 +1,6 @@
 import { NextResponse } from 'next/server';
 import { getDzikirTayang } from '@/lib/korpus-store';
 
-/** Jumlah ulangan dari konteks, mis. "Dibaca pada pagi hari. Diulang 3 kali." */
-function ulangDariKonteks(konteks: string): number {
-  const m = /Diulang (\d+) kali/i.exec(konteks || '');
-  return m ? parseInt(m[1], 10) : 1;
-}
-
 /**
  * GET /api/dzikir?jenis=pagi|petang
  * Daftar dzikir yang sudah disetujui tim penelaah, urut sesuai nomor sumber.
@@ -14,7 +8,9 @@ function ulangDariKonteks(konteks: string): number {
  */
 export async function GET(req: Request) {
   const { searchParams } = new URL(req.url);
-  const jenis = searchParams.get('jenis') === 'petang' ? 'petang' : 'pagi';
+  const raw = searchParams.get('jenis') ?? 'pagi';
+  if (raw !== 'pagi' && raw !== 'petang') return NextResponse.json({ error: 'Waktu tidak valid.' }, { status: 400 });
+  const jenis = raw;
   try {
     const daftar = await getDzikirTayang(jenis);
     const dzikir = daftar.map((e, i) => ({
@@ -30,10 +26,12 @@ export async function GET(req: Request) {
       konteks: e.konteks,
       konteks_en: e.konteks_en,
       nomor: i + 1,
-      ulang: ulangDariKonteks(e.konteks),
+      bersama: e.bersama,
+      ulang: e.pengulangan,
     }));
     return NextResponse.json({ jenis, jumlah: dzikir.length, dzikir });
   } catch {
     return NextResponse.json({ error: 'Gagal memuat dzikir.' }, { status: 500 });
   }
 }
+

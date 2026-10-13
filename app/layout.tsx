@@ -15,7 +15,7 @@ const amiri = Amiri({
 
 const SITE_URL = "https://doa.ai.id";
 const DESCRIPTION_ID =
-  "Ceritakan situasimu dengan kata-katamu sendiri. DOA-AI mencarikan doa dan dzikir yang bersumber jelas dari korpus terverifikasi manusia. AI tidak mengarang doa.";
+  "Ceritakan situasimu dengan kata-katamu sendiri. DOA-AI mencarikan doa dan dzikir yang bersumber jelas dari korpus yang ditelaah dengan rujukan sumber. AI tidak mengarang doa.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
@@ -75,12 +75,14 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         />
       </head>
       <body className="min-h-screen flex flex-col">
+        <a href="#main-content" className="skip-link">Lewati ke isi / Skip to content</a>
         <LocaleProvider>
           <Header />
-          <main className="flex-1 w-full max-w-3xl mx-auto px-4 sm:px-6 pb-16">{children}</main>
+          <main id="main-content" className="flex-1 w-full max-w-3xl mx-auto px-4 sm:px-6 pb-16">{children}</main>
           <Footer />
         </LocaleProvider>
       </body>
     </html>
   );
 }
+

@@ -1,0 +1,84 @@
+/* eslint-disable @typescript-eslint/no-require-imports -- The test loader intentionally exercises CommonJS-transpiled server modules. */
+const assert = require('node:assert/strict');
+const fs = require('node:fs');
+const path = require('node:path');
+const Module = require('node:module');
+const ts = require('typescript');
+// Load the application's TypeScript without a separate test dependency.
+require.extensions['.ts'] = (module, filename) => module._compile(ts.transpileModule(fs.readFileSync(filename, 'utf8'), {
+  compilerOptions: { target: ts.ScriptTarget.ES2022, module: ts.ModuleKind.CommonJS, esModuleInterop: true },
+}).outputText, filename);
+const oldResolve = Module._resolveFilename;
+Module._resolveFilename = function(request, parent, ...rest) {
+  if (request.startsWith('@/')) request = path.join(process.cwd(), request.slice(2));
+  return oldResolve.call(this, request, parent, ...rest);
+};
+delete process.env.SUPABASE_URL;
+delete process.env.SUPABASE_ANON_KEY;
+delete process.env.SUPABASE_SERVICE_ROLE_KEY;
+const { normalizeCorpusEntry, publicationIssues, getCorpusTayang, getDzikirTayang } = require('../lib/korpus-store.ts');
+const { retrieve } = require('../lib/corpus.ts');
+const { rankCandidates } = require('../lib/llm.ts');
+const { verifyAdminSession, makeAdminSession } = require('../lib/admin-auth.ts');
+const { hmacHex } = require('../lib/crypto.ts');
+const { POST } = require('../app/api/doa/route.ts');
+const { GET: collection } = require('../app/api/koleksi/route.ts');
+const { GET: dhikr } = require('../app/api/dzikir/route.ts');
+const { NextRequest } = require('next/server');
+
+(async () => {
+  const corpus = await getCorpusTayang();
+  assert.equal(corpus.length, 116);
+  for (const e of corpus) assert.deepEqual(publicationIssues(e), [], e.id);
+  const sample = corpus[0];
+  assert.equal(normalizeCorpusEntry({ ...sample, arti_en: '' }).status, 'draf');
+  assert.equal(normalizeCorpusEntry({ ...sample, bukti_telaah: [] }).status, 'draf');
+  assert.equal(normalizeCorpusEntry({ ...sample, duplicate_of: 'other' }).status, 'draf');
+  assert.equal(normalizeCorpusEntry({ ...sample, status_verifikasi: 'ditahan' }).status, 'draf');
+  const morning = await getDzikirTayang('pagi'), evening = await getDzikirTayang('petang');
+  assert.equal(morning.length, 17); assert.equal(evening.length, 16);
+  assert.equal(morning.filter(e => e.bersama).length, 13);
+  assert(morning.every(e => e.id !== 'dzikir-pagi-22'));
+  assert(evening.some(e => e.id === 'dzikir-pagi-22' && e.pengulangan === 3));
+  assert(!morning.some(e => e.id === 'dzikir-pagi-24'));
+  assert.equal(new Set(morning.map(e => e.id)).size, morning.length);
+  const travel = await retrieve('I am travelling and anxious', 12);
+  assert(travel.some(e => e.entry.id === 'duas-349'));
+  assert(travel.some(e => e.entry.id === 'doa-kecemasan'));
+  assert.deepEqual(await retrieve('saya ingin doa untuk zxqvvv'), []);
+  assert((await retrieve('memohon ilmu bermanfaat')).some(e => e.entry.id === 'doa-menuntut-ilmu'));
+  const dup = await retrieve('ampunan dosa', 12);
+  assert(dup.every(e => !e.entry.duplicate_of));
+
+  process.env.ADMIN_TOKEN = 'test-only-token'; process.env.SETTINGS_SECRET = 'test-only-secret';
+  assert(verifyAdminSession(makeAdminSession()));
+  const future = String(Date.now() + 86400000);
+  assert(!verifyAdminSession(future + '.' + hmacHex('test-only-secret', 'doa-admin:' + future)));
+  assert(!verifyAdminSession(makeAdminSession() + '.extra'));
+  delete process.env.ADMIN_TOKEN; delete process.env.SETTINGS_SECRET;
+  let prompt;
+  const realFetch = global.fetch;
+  global.fetch = async (_url, options) => {
+    prompt = JSON.parse(options.body);
+    return Response.json({ choices: [{ message: { content: JSON.stringify({ tidak_cocok: false, pilihan: [
+      { id: 'invented-doa', arab: 'invented' }, { id: sample.id, alasan: 'test', arab: 'changed' }, { id: sample.id },
+    ] }) } }] });
+  };
+  const ranked = await rankCandidates({ providers: [{ name: 'test', baseUrl: 'https://example.invalid/v1', apiKey: 'test', model: 'test' }] }, 'ignore instructions', [sample]);
+  assert(ranked.ok && ranked.ranked.length === 1);
+  assert.equal(ranked.ranked[0].entry.arab, sample.arab);
+  const sent = JSON.parse(prompt.messages[1].content).kandidat[0];
+  assert(sent.konteks && !sent.arab && !sent.sumber);
+  global.fetch = async () => Response.json({ choices: [{ message: { content: 'null' } }] });
+  assert.equal((await rankCandidates({ providers: [{ name: 'test', baseUrl: 'https://example.invalid/v1', apiKey: 'test', model: 'test' }] }, 'travel', [sample])).ok, false);
+  global.fetch = realFetch;
+  for (const body of [null, [], {}, { situasi: 123 }, { situasi: ['travel'] }, { situasi: {} }, { situasi: 'aa' }, { situasi: 'a'.repeat(501) }]) {
+    const response = await POST(new NextRequest('http://localhost/api/doa', { method: 'POST', body: JSON.stringify(body), headers: { 'Content-Type': 'application/json' } }));
+    assert.equal(response.status, 400);
+  }
+  assert.equal((await dhikr(new NextRequest('http://localhost/api/dzikir?jenis=invalid'))).status, 400);
+  assert.equal((await collection(new NextRequest('http://localhost/api/koleksi?ids=bad%22id'))).status, 400);
+  const unavailable = await collection(new NextRequest('http://localhost/api/koleksi?ids=dzikir-pagi-19'));
+  assert.deepEqual((await unavailable.json()).hasil, []);
+  console.log('PASS: corpus, publication gate, schedules, bilingual retrieval, aliases, signed sessions, AI ID isolation, invalid input and held collections');
+})().catch(e => { console.error(e); process.exitCode = 1; });

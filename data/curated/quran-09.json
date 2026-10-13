@@ -1,0 +1,342 @@
+{
+  "_copyright": "# PLEASE DO NOT REMOVE OR CHANGE THIS COPYRIGHT BLOCK\n#====================================================================\n#\n#  Tanzil Quran Text (Uthmani, Version 1.1)\n#  Copyright (C) 2007-2026 Tanzil Project\n#  License: Creative Commons Attribution 3.0\n#\n#  This copy of the Quran text is carefully produced, highly \n#  verified and continuously monitored by a group of specialists \n#  at Tanzil Project.\n#\n#  TERMS OF USE:\n#\n#  - Permission is granted to copy and distribute verbatim copies \n#    of this text, but CHANGING IT IS NOT ALLOWED.\n#\n#  - This Quran text can be used in any website or application, \n#    provided that its source (Tanzil Project) is clearly indicated, \n#    and a link is made to tanzil.net to enable users to keep\n#    track of changes.\n#\n#  - This copyright notice shall be included in all verbatim copies \n#    of the text, and shall be reproduced appropriately in all files \n#    derived from or containing substantial portion of this text.\n#\n#  Please check updates at: http://tanzil.net/updates/\n#\n#====================================================================",
+  "doa": [
+    {
+      "id": "quran-dua-27-19",
+      "arab": "... رَبِّ أَوْزِعْنِىٓ أَنْ أَشْكُرَ نِعْمَتَكَ ٱلَّتِىٓ أَنْعَمْتَ عَلَىَّ وَعَلَىٰ وَٰلِدَىَّ وَأَنْ أَعْمَلَ صَٰلِحًا تَرْضَىٰهُ وَأَدْخِلْنِى بِرَحْمَتِكَ فِى عِبَادِكَ ٱلصَّٰلِحِينَ",
+      "arti": "Ya Tuhanku, ilhamkan kepadaku untuk mensyukuri nikmat-Mu yang Engkau berikan kepadaku dan kedua orang tuaku, serta beramal saleh yang Engkau ridhai. Masukkan aku, dengan rahmat-Mu, ke dalam golongan hamba-hamba-Mu yang saleh.",
+      "tags": [
+        "syukur",
+        "amal",
+        "orangtua",
+        "gratitude",
+        "deeds",
+        "parents",
+        "al-quran"
+      ],
+      "judul": "Syukur dan amal yang diridhai",
+      "status": "disetujui",
+      "sumber": {
+        "kitab": "Al-Qur'an",
+        "nomor": "QS. An-Naml: 19",
+        "catatan": "Petikan bersumber dari teks Tanzil Project (tanzil.net). Tanda ... menunjukkan bagian ayat yang tidak ditampilkan; bukan lafaz bacaan. Transliterasi membantu pembacaan, bukan pengganti belajar tajwid.",
+        "derajat": "Al-Qur’an (bukan penilaian hadis)",
+        "kitab_en": "The Qur'an",
+        "nomor_en": "Qur'an, An-Naml: 19",
+        "catatan_en": "Excerpt from Tanzil Project text (tanzil.net). The ... marks omitted wording and is not recited. Transliteration is a reading aid, not a substitute for learning tajwid.",
+        "derajat_en": "Quranic text (not a hadith grading)",
+        "url": "https://quran.com/27/19"
+      },
+      "arti_en": "My Lord, inspire me to be grateful for Your blessings upon me and my parents, and to do righteous deeds that please You. Include me, by Your mercy, among Your righteous servants.",
+      "konteks": "Doa Nabi Sulaiman setelah mendengar perkataan semut. Memadukan syukur, amal, dan kerendahan hati terhadap rahmat Allah.",
+      "situasi": "Syukur dan amal yang diridhai",
+      "judul_en": "Gratitude and pleasing deeds",
+      "created_at": "2026-10-13T10:47:24.982756+00:00",
+      "konteks_en": "Sulaiman's prayer after hearing an ant, joining gratitude, righteous action, and humility before Allah's mercy.",
+      "situasi_en": "Gratitude and pleasing deeds",
+      "updated_at": "2026-10-13T14:51:23.044828+00:00",
+      "sumber_asal": "https://quran.com/duas/acceptance#27:19",
+      "diambil_pada": "2026-10-13",
+      "ditelaah_oleh": "Codex — telaah berbantuan AI",
+      "transliterasi": "... rabbi auzi‘nī an asykura ni‘mataka al-latī an‘amta ‘alayya wa‘alā wālidayya wa’an a‘mala ṣāliḥan tarḍāhu wa’adkhilnī biraḥmatika fī ‘ibādika al-ṣāliḥīna",
+      "catatan_telaah": "Telaah AI: petikan doa/zikir dipisahkan dari narasi, teks Arab dicocokkan kata per kata dengan sumber kanonik, terjemahan kedua bahasa diselaraskan dengan petikan, konteks dan batas pengamalan dicatat. Transliterasi ditelaah sebelum publikasi.",
+      "transliterasi_en": "... rabbi awziʿnī an ashkura niʿmataka al-latī anʿamta ʿalayya waʿalā wālidayya waʾan aʿmala ṣāliḥan tarḍāhu waʾadkhilnī biraḥmatika fī ʿibādika al-ṣāliḥīna",
+      "butuh_terjemahan_id": false,
+      "ditelaah_pada": "2026-10-13T16:48:12.053881+00:00",
+      "jenis_materi": "doa",
+      "status_verifikasi": "terverifikasi",
+      "duplicate_of": null,
+      "bukti_telaah": [
+        {
+          "url": "https://quran.com/27/19",
+          "catatan": "Petikan dibandingkan dengan teks Al-Qur’an Tanzil 1.1; batas kata 6–24. Terjemahan maknawi dan konteks ditelaah berbantuan AI."
+        },
+        {
+          "url": "https://tanzil.net/download/",
+          "catatan": "Sumber teks Arab kanonik: Tanzil Quran Text 1.1, Uthmani. Kata yang dikutip dipertahankan apa adanya."
+        }
+      ]
+    },
+    {
+      "id": "quran-dua-28-16",
+      "arab": "... رَبِّ إِنِّى ظَلَمْتُ نَفْسِى فَٱغْفِرْ لِى ...",
+      "arti": "Ya Tuhanku, sesungguhnya aku telah menzalimi diriku sendiri; ampunilah aku.",
+      "tags": [
+        "salah",
+        "dosa",
+        "tobat",
+        "ampunan",
+        "wrongdoing",
+        "repentance",
+        "al-quran"
+      ],
+      "judul": "Mengakui kesalahan dan memohon ampun",
+      "status": "disetujui",
+      "sumber": {
+        "kitab": "Al-Qur'an",
+        "nomor": "QS. Al-Qasas: 16",
+        "catatan": "Petikan bersumber dari teks Tanzil Project (tanzil.net). Tanda ... menunjukkan bagian ayat yang tidak ditampilkan; bukan lafaz bacaan. Transliterasi membantu pembacaan, bukan pengganti belajar tajwid.",
+        "derajat": "Al-Qur’an (bukan penilaian hadis)",
+        "kitab_en": "The Qur'an",
+        "nomor_en": "Qur'an, Al-Qasas: 16",
+        "catatan_en": "Excerpt from Tanzil Project text (tanzil.net). The ... marks omitted wording and is not recited. Transliteration is a reading aid, not a substitute for learning tajwid.",
+        "derajat_en": "Quranic text (not a hadith grading)",
+        "url": "https://quran.com/28/16"
+      },
+      "arti_en": "My Lord, I have wronged myself; forgive me.",
+      "konteks": "Petikan doa Nabi Musa setelah peristiwa yang menyebabkan seseorang terbunuh. Jawaban Allah sesudah doa dipisahkan dari lafaz permohonan.",
+      "situasi": "Mengakui kesalahan dan memohon ampun",
+      "judul_en": "Acknowledging wrongdoing and seeking forgiveness",
+      "created_at": "2026-10-13T10:47:43.940962+00:00",
+      "konteks_en": "Musa's prayer after an incident in which a person died. Allah's response is separated from the prayer's wording.",
+      "situasi_en": "Acknowledging wrongdoing and seeking forgiveness",
+      "updated_at": "2026-10-13T14:51:23.044828+00:00",
+      "sumber_asal": "https://quran.com/duas/prophet-musa#28:16",
+      "diambil_pada": "2026-10-13",
+      "ditelaah_oleh": "Codex — telaah berbantuan AI",
+      "transliterasi": "... rabbi innī ẓalamtu nafsī faghfir lī...",
+      "catatan_telaah": "Telaah AI: petikan doa/zikir dipisahkan dari narasi, teks Arab dicocokkan kata per kata dengan sumber kanonik, terjemahan kedua bahasa diselaraskan dengan petikan, konteks dan batas pengamalan dicatat. Transliterasi ditelaah sebelum publikasi.",
+      "transliterasi_en": "... rabbi innī ẓalamtu nafsī faghfir lī...",
+      "butuh_terjemahan_id": false,
+      "ditelaah_pada": "2026-10-13T16:48:12.053881+00:00",
+      "jenis_materi": "doa",
+      "status_verifikasi": "terverifikasi",
+      "duplicate_of": null,
+      "bukti_telaah": [
+        {
+          "url": "https://quran.com/28/16",
+          "catatan": "Petikan dibandingkan dengan teks Al-Qur’an Tanzil 1.1; batas kata 2–7. Terjemahan maknawi dan konteks ditelaah berbantuan AI."
+        },
+        {
+          "url": "https://tanzil.net/download/",
+          "catatan": "Sumber teks Arab kanonik: Tanzil Quran Text 1.1, Uthmani. Kata yang dikutip dipertahankan apa adanya."
+        }
+      ]
+    },
+    {
+      "id": "quran-dua-28-17",
+      "arab": "... رَبِّ بِمَآ أَنْعَمْتَ عَلَىَّ فَلَنْ أَكُونَ ظَهِيرًا لِّلْمُجْرِمِينَ",
+      "arti": "Ya Tuhanku, karena nikmat yang Engkau anugerahkan kepadaku, aku tidak akan menjadi penolong bagi orang-orang yang berbuat dosa.",
+      "tags": [
+        "komitmen",
+        "taubat",
+        "kejahatan",
+        "resolve",
+        "repentance",
+        "wrongdoing",
+        "al-quran"
+      ],
+      "judul": "Tekad menjauhi bantuan kepada kejahatan",
+      "status": "disetujui",
+      "sumber": {
+        "kitab": "Al-Qur'an",
+        "nomor": "QS. Al-Qasas: 17",
+        "catatan": "Petikan bersumber dari teks Tanzil Project (tanzil.net). Tanda ... menunjukkan bagian ayat yang tidak ditampilkan; bukan lafaz bacaan. Transliterasi membantu pembacaan, bukan pengganti belajar tajwid.",
+        "derajat": "Al-Qur’an (bukan penilaian hadis)",
+        "kitab_en": "The Qur'an",
+        "nomor_en": "Qur'an, Al-Qasas: 17",
+        "catatan_en": "Excerpt from Tanzil Project text (tanzil.net). The ... marks omitted wording and is not recited. Transliteration is a reading aid, not a substitute for learning tajwid.",
+        "derajat_en": "Quranic text (not a hadith grading)",
+        "url": "https://quran.com/28/17"
+      },
+      "arti_en": "My Lord, because of the favor You have granted me, I will not support those who do wrong.",
+      "konteks": "Ikrar Nabi Musa setelah memperoleh ampunan. Ini ungkapan komitmen kepada Allah, bukan janji mendapat keuntungan tertentu.",
+      "situasi": "Tekad menjauhi bantuan kepada kejahatan",
+      "judul_en": "Resolving not to support wrongdoing",
+      "created_at": "2026-10-13T10:47:43.940962+00:00",
+      "konteks_en": "Musa's resolve after forgiveness: a commitment to Allah, not a promise of a particular benefit.",
+      "situasi_en": "Resolving not to support wrongdoing",
+      "updated_at": "2026-10-13T14:51:23.044828+00:00",
+      "sumber_asal": "https://quran.com/duas/prophet-musa#28:17",
+      "diambil_pada": "2026-10-13",
+      "ditelaah_oleh": "Codex — telaah berbantuan AI",
+      "transliterasi": "... rabbi bimā an‘amta ‘alayya falan akūna ẓahīran lilmujrimīna",
+      "catatan_telaah": "Telaah AI: petikan doa/zikir dipisahkan dari narasi, teks Arab dicocokkan kata per kata dengan sumber kanonik, terjemahan kedua bahasa diselaraskan dengan petikan, konteks dan batas pengamalan dicatat. Transliterasi ditelaah sebelum publikasi.",
+      "transliterasi_en": "... rabbi bimā anʿamta ʿalayya falan akūna ẓahīran lilmujrimīna",
+      "butuh_terjemahan_id": false,
+      "ditelaah_pada": "2026-10-13T16:48:12.053881+00:00",
+      "jenis_materi": "dzikir",
+      "status_verifikasi": "terverifikasi",
+      "duplicate_of": null,
+      "bukti_telaah": [
+        {
+          "url": "https://quran.com/28/17",
+          "catatan": "Petikan dibandingkan dengan teks Al-Qur’an Tanzil 1.1; batas kata 2–9. Terjemahan maknawi dan konteks ditelaah berbantuan AI."
+        },
+        {
+          "url": "https://tanzil.net/download/",
+          "catatan": "Sumber teks Arab kanonik: Tanzil Quran Text 1.1, Uthmani. Kata yang dikutip dipertahankan apa adanya."
+        }
+      ]
+    },
+    {
+      "id": "quran-dua-28-21",
+      "arab": "... رَبِّ نَجِّنِى مِنَ ٱلْقَوْمِ ٱلظَّٰلِمِينَ",
+      "arti": "Ya Tuhanku, selamatkanlah aku dari kaum yang zalim.",
+      "tags": [
+        "takut",
+        "zalim",
+        "keselamatan",
+        "fear",
+        "oppression",
+        "safety",
+        "al-quran"
+      ],
+      "judul": "Perlindungan dari orang zalim",
+      "status": "disetujui",
+      "sumber": {
+        "kitab": "Al-Qur'an",
+        "nomor": "QS. Al-Qasas: 21",
+        "catatan": "Petikan bersumber dari teks Tanzil Project (tanzil.net). Tanda ... menunjukkan bagian ayat yang tidak ditampilkan; bukan lafaz bacaan. Transliterasi membantu pembacaan, bukan pengganti belajar tajwid.",
+        "derajat": "Al-Qur’an (bukan penilaian hadis)",
+        "kitab_en": "The Qur'an",
+        "nomor_en": "Qur'an, Al-Qasas: 21",
+        "catatan_en": "Excerpt from Tanzil Project text (tanzil.net). The ... marks omitted wording and is not recited. Transliteration is a reading aid, not a substitute for learning tajwid.",
+        "derajat_en": "Quranic text (not a hadith grading)",
+        "url": "https://quran.com/28/21"
+      },
+      "arti_en": "My Lord, save me from the unjust people.",
+      "konteks": "Doa Nabi Musa ketika meninggalkan kota dalam keadaan takut. Sesuai untuk memohon keselamatan dari penindasan.",
+      "situasi": "Perlindungan dari orang zalim",
+      "judul_en": "Protection from unjust people",
+      "created_at": "2026-10-13T10:47:24.982756+00:00",
+      "konteks_en": "Musa's prayer when leaving the city in fear, seeking safety from oppression.",
+      "situasi_en": "Protection from unjust people",
+      "updated_at": "2026-10-13T14:51:23.044828+00:00",
+      "sumber_asal": "https://quran.com/duas/confidence#28:21",
+      "diambil_pada": "2026-10-13",
+      "ditelaah_oleh": "Codex — telaah berbantuan AI",
+      "transliterasi": "... rabbi najjinī mina al-qaumi al-ẓālimīna",
+      "catatan_telaah": "Telaah AI: petikan doa/zikir dipisahkan dari narasi, teks Arab dicocokkan kata per kata dengan sumber kanonik, terjemahan kedua bahasa diselaraskan dengan petikan, konteks dan batas pengamalan dicatat. Transliterasi ditelaah sebelum publikasi.",
+      "transliterasi_en": "... rabbi najjinī mina al-qawmi al-ẓālimīna",
+      "butuh_terjemahan_id": false,
+      "ditelaah_pada": "2026-10-13T16:48:12.053881+00:00",
+      "jenis_materi": "doa",
+      "status_verifikasi": "terverifikasi",
+      "duplicate_of": null,
+      "bukti_telaah": [
+        {
+          "url": "https://quran.com/28/21",
+          "catatan": "Petikan dibandingkan dengan teks Al-Qur’an Tanzil 1.1; batas kata 7–11. Terjemahan maknawi dan konteks ditelaah berbantuan AI."
+        },
+        {
+          "url": "https://tanzil.net/download/",
+          "catatan": "Sumber teks Arab kanonik: Tanzil Quran Text 1.1, Uthmani. Kata yang dikutip dipertahankan apa adanya."
+        }
+      ]
+    },
+    {
+      "id": "quran-dua-28-22",
+      "arab": "... عَسَىٰ رَبِّىٓ أَن يَهْدِيَنِى سَوَآءَ ٱلسَّبِيلِ",
+      "arti": "Semoga Tuhanku membimbingku ke jalan yang benar.",
+      "tags": [
+        "perjalanan",
+        "bingung",
+        "petunjuk",
+        "journey",
+        "uncertainty",
+        "guidance",
+        "al-quran"
+      ],
+      "judul": "Petunjuk menuju jalan yang benar",
+      "status": "disetujui",
+      "sumber": {
+        "kitab": "Al-Qur'an",
+        "nomor": "QS. Al-Qasas: 22",
+        "catatan": "Petikan bersumber dari teks Tanzil Project (tanzil.net). Tanda ... menunjukkan bagian ayat yang tidak ditampilkan; bukan lafaz bacaan. Transliterasi membantu pembacaan, bukan pengganti belajar tajwid.",
+        "derajat": "Al-Qur’an (bukan penilaian hadis)",
+        "kitab_en": "The Qur'an",
+        "nomor_en": "Qur'an, Al-Qasas: 22",
+        "catatan_en": "Excerpt from Tanzil Project text (tanzil.net). The ... marks omitted wording and is not recited. Transliteration is a reading aid, not a substitute for learning tajwid.",
+        "derajat_en": "Quranic text (not a hadith grading)",
+        "url": "https://quran.com/28/22"
+      },
+      "arti_en": "May my Lord guide me to the right way.",
+      "konteks": "Harapan Nabi Musa dalam perjalanan menuju Madyan. Memohon arah yang baik saat bepergian atau menghadapi ketidakpastian.",
+      "situasi": "Petunjuk menuju jalan yang benar",
+      "judul_en": "Guidance to the right way",
+      "created_at": "2026-10-13T10:47:24.982756+00:00",
+      "konteks_en": "Musa's hope while traveling toward Madyan, seeking direction on a journey or amid uncertainty.",
+      "situasi_en": "Guidance to the right way",
+      "updated_at": "2026-10-13T14:51:23.044828+00:00",
+      "sumber_asal": "https://quran.com/duas/confidence#28:22",
+      "diambil_pada": "2026-10-13",
+      "ditelaah_oleh": "Codex — telaah berbantuan AI",
+      "transliterasi": "... ‘asā rabbī an yahdiyanī sawā’a al-sabīli",
+      "catatan_telaah": "Telaah AI: petikan doa/zikir dipisahkan dari narasi, teks Arab dicocokkan kata per kata dengan sumber kanonik, terjemahan kedua bahasa diselaraskan dengan petikan, konteks dan batas pengamalan dicatat. Transliterasi ditelaah sebelum publikasi.",
+      "transliterasi_en": "... ʿasā rabbī an yahdiyanī sawāʾa al-sabīli",
+      "butuh_terjemahan_id": false,
+      "ditelaah_pada": "2026-10-13T16:48:12.053881+00:00",
+      "jenis_materi": "doa",
+      "status_verifikasi": "terverifikasi",
+      "duplicate_of": null,
+      "bukti_telaah": [
+        {
+          "url": "https://quran.com/28/22",
+          "catatan": "Petikan dibandingkan dengan teks Al-Qur’an Tanzil 1.1; batas kata 6–11. Terjemahan maknawi dan konteks ditelaah berbantuan AI."
+        },
+        {
+          "url": "https://tanzil.net/download/",
+          "catatan": "Sumber teks Arab kanonik: Tanzil Quran Text 1.1, Uthmani. Kata yang dikutip dipertahankan apa adanya."
+        }
+      ]
+    },
+    {
+      "id": "quran-dua-28-24",
+      "arab": "... رَبِّ إِنِّى لِمَآ أَنزَلْتَ إِلَىَّ مِنْ خَيْرٍ فَقِيرٌ",
+      "arti": "Ya Tuhanku, sungguh aku sangat membutuhkan setiap kebaikan yang Engkau turunkan kepadaku.",
+      "tags": [
+        "butuh",
+        "rezeki",
+        "pekerjaan",
+        "kebaikan",
+        "need",
+        "provision",
+        "work",
+        "al-quran"
+      ],
+      "judul": "Memohon kebaikan dalam kebutuhan",
+      "status": "disetujui",
+      "sumber": {
+        "kitab": "Al-Qur'an",
+        "nomor": "QS. Al-Qasas: 24",
+        "catatan": "Petikan bersumber dari teks Tanzil Project (tanzil.net). Tanda ... menunjukkan bagian ayat yang tidak ditampilkan; bukan lafaz bacaan. Transliterasi membantu pembacaan, bukan pengganti belajar tajwid.",
+        "derajat": "Al-Qur’an (bukan penilaian hadis)",
+        "kitab_en": "The Qur'an",
+        "nomor_en": "Qur'an, Al-Qasas: 24",
+        "catatan_en": "Excerpt from Tanzil Project text (tanzil.net). The ... marks omitted wording and is not recited. Transliteration is a reading aid, not a substitute for learning tajwid.",
+        "derajat_en": "Quranic text (not a hadith grading)",
+        "url": "https://quran.com/28/24"
+      },
+      "arti_en": "My Lord, I am truly in need of whatever good You send to me.",
+      "konteks": "Doa Nabi Musa setelah membantu dua perempuan di Madyan. Menyatakan kebutuhan kepada Allah; tidak ditetapkan sebagai jaminan jodoh atau pekerjaan.",
+      "situasi": "Memohon kebaikan dalam kebutuhan",
+      "judul_en": "Seeking good in need",
+      "created_at": "2026-10-13T10:47:24.982756+00:00",
+      "konteks_en": "Musa's prayer after helping two women in Madyan. It expresses need before Allah without guaranteeing marriage or employment.",
+      "situasi_en": "Seeking good in need",
+      "updated_at": "2026-10-13T14:51:23.044828+00:00",
+      "sumber_asal": "https://quran.com/duas/confidence#28:24",
+      "diambil_pada": "2026-10-13",
+      "ditelaah_oleh": "Codex — telaah berbantuan AI",
+      "transliterasi": "... rabbi innī limā anzalta ilayya min khairin faqīrun",
+      "catatan_telaah": "Telaah AI: petikan doa/zikir dipisahkan dari narasi, teks Arab dicocokkan kata per kata dengan sumber kanonik, terjemahan kedua bahasa diselaraskan dengan petikan, konteks dan batas pengamalan dicatat. Transliterasi ditelaah sebelum publikasi.",
+      "transliterasi_en": "... rabbi innī limā anzalta ilayya min khayrin faqīrun",
+      "butuh_terjemahan_id": false,
+      "ditelaah_pada": "2026-10-13T16:48:12.053881+00:00",
+      "jenis_materi": "doa",
+      "status_verifikasi": "terverifikasi",
+      "duplicate_of": null,
+      "bukti_telaah": [
+        {
+          "url": "https://quran.com/28/24",
+          "catatan": "Petikan dibandingkan dengan teks Al-Qur’an Tanzil 1.1; batas kata 8–15. Terjemahan maknawi dan konteks ditelaah berbantuan AI."
+        },
+        {
+          "url": "https://tanzil.net/download/",
+          "catatan": "Sumber teks Arab kanonik: Tanzil Quran Text 1.1, Uthmani. Kata yang dikutip dipertahankan apa adanya."
+        }
+      ]
+    }
+  ]
+}

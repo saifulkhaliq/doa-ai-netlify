@@ -1,0 +1,306 @@
+{
+  "_copyright": "# PLEASE DO NOT REMOVE OR CHANGE THIS COPYRIGHT BLOCK\n#====================================================================\n#\n#  Tanzil Quran Text (Uthmani, Version 1.1)\n#  Copyright (C) 2007-2026 Tanzil Project\n#  License: Creative Commons Attribution 3.0\n#\n#  This copy of the Quran text is carefully produced, highly \n#  verified and continuously monitored by a group of specialists \n#  at Tanzil Project.\n#\n#  TERMS OF USE:\n#\n#  - Permission is granted to copy and distribute verbatim copies \n#    of this text, but CHANGING IT IS NOT ALLOWED.\n#\n#  - This Quran text can be used in any website or application, \n#    provided that its source (Tanzil Project) is clearly indicated, \n#    and a link is made to tanzil.net to enable users to keep\n#    track of changes.\n#\n#  - This copyright notice shall be included in all verbatim copies \n#    of the text, and shall be reproduced appropriately in all files \n#    derived from or containing substantial portion of this text.\n#\n#  Please check updates at: http://tanzil.net/updates/\n#\n#====================================================================",
+  "doa": [
+    {
+      "id": "quran-dua-25-65-66",
+      "arab": "... رَبَّنَا ٱصْرِفْ عَنَّا عَذَابَ جَهَنَّمَ ۖ إِنَّ عَذَابَهَا كَانَ غَرَامًا إِنَّهَا سَآءَتْ مُسْتَقَرًّا وَمُقَامًا",
+      "arti": "Ya Tuhan kami, jauhkan azab neraka dari kami; sungguh azabnya adalah penderitaan yang terus melekat. Neraka adalah tempat tinggal dan tempat menetap yang buruk.",
+      "tags": [
+        "akhirat",
+        "neraka",
+        "keselamatan",
+        "hereafter",
+        "fire",
+        "safety",
+        "al-quran"
+      ],
+      "judul": "Keselamatan dari azab neraka",
+      "status": "disetujui",
+      "sumber": {
+        "kitab": "Al-Qur'an",
+        "nomor": "QS. Al-Furqan: 65-66",
+        "catatan": "Petikan bersumber dari teks Tanzil Project (tanzil.net). Tanda ... menunjukkan bagian ayat yang tidak ditampilkan; bukan lafaz bacaan. Transliterasi membantu pembacaan, bukan pengganti belajar tajwid.",
+        "derajat": "Al-Qur’an (bukan penilaian hadis)",
+        "kitab_en": "The Qur'an",
+        "nomor_en": "Qur'an, Al-Furqan: 65-66",
+        "catatan_en": "Excerpt from Tanzil Project text (tanzil.net). The ... marks omitted wording and is not recited. Transliteration is a reading aid, not a substitute for learning tajwid.",
+        "derajat_en": "Quranic text (not a hadith grading)",
+        "url": "https://quran.com/25/65"
+      },
+      "arti_en": "Our Lord, turn the punishment of the Fire away from us; its torment is enduring. It is a dreadful place to dwell and remain.",
+      "konteks": "Doa hamba-hamba Allah Yang Maha Pengasih, disertai rasa takut dan tanggung jawab terhadap amal.",
+      "situasi": "Keselamatan dari azab neraka",
+      "judul_en": "Safety from the Fire",
+      "created_at": "2026-10-13T10:47:24.982756+00:00",
+      "konteks_en": "The prayer of the servants of the Most Merciful, with fear of wrongdoing and responsibility for their deeds.",
+      "situasi_en": "Safety from the Fire",
+      "updated_at": "2026-10-13T14:51:23.044828+00:00",
+      "sumber_asal": "https://quran.com/duas/rabbana#25:65-66",
+      "diambil_pada": "2026-10-13",
+      "ditelaah_oleh": "Codex — telaah berbantuan AI",
+      "transliterasi": "... rabbanā iṣrif ‘annā ‘ażāba jahannama inna ‘ażābahā kāna gharāman innahā sā’at mustaqarran wamuqāman",
+      "catatan_telaah": "Telaah AI: petikan doa/zikir dipisahkan dari narasi, teks Arab dicocokkan kata per kata dengan sumber kanonik, terjemahan kedua bahasa diselaraskan dengan petikan, konteks dan batas pengamalan dicatat. Transliterasi ditelaah sebelum publikasi.",
+      "transliterasi_en": "... rabbanā iṣrif ʿannā ʿadhāba jahannama inna ʿadhābahā kāna gharāman innahā sāʾat mustaqarran wamuqāman",
+      "butuh_terjemahan_id": false,
+      "ditelaah_pada": "2026-10-13T16:48:12.053881+00:00",
+      "jenis_materi": "doa",
+      "status_verifikasi": "terverifikasi",
+      "duplicate_of": null,
+      "bukti_telaah": [
+        {
+          "url": "https://quran.com/25/65",
+          "catatan": "Petikan dibandingkan dengan teks Al-Qur’an Tanzil 1.1; batas kata 3–12. Terjemahan maknawi dan konteks ditelaah berbantuan AI."
+        },
+        {
+          "url": "https://quran.com/25/66",
+          "catatan": "Petikan dibandingkan dengan teks Al-Qur’an Tanzil 1.1; batas kata 1–4. Terjemahan maknawi dan konteks ditelaah berbantuan AI."
+        },
+        {
+          "url": "https://tanzil.net/download/",
+          "catatan": "Sumber teks Arab kanonik: Tanzil Quran Text 1.1, Uthmani. Kata yang dikutip dipertahankan apa adanya."
+        }
+      ]
+    },
+    {
+      "id": "quran-dua-25-74",
+      "arab": "... رَبَّنَا هَبْ لَنَا مِنْ أَزْوَٰجِنَا وَذُرِّيَّٰتِنَا قُرَّةَ أَعْيُنٍ وَٱجْعَلْنَا لِلْمُتَّقِينَ إِمَامًا",
+      "arti": "Ya Tuhan kami, anugerahkanlah kepada kami pasangan dan keturunan yang menyejukkan hati, serta jadikan kami teladan bagi orang-orang yang bertakwa.",
+      "tags": [
+        "keluarga",
+        "pasangan",
+        "anak",
+        "takwa",
+        "family",
+        "spouse",
+        "children",
+        "al-quran"
+      ],
+      "judul": "Keluarga yang menyejukkan hati",
+      "status": "disetujui",
+      "sumber": {
+        "kitab": "Al-Qur'an",
+        "nomor": "QS. Al-Furqan: 74",
+        "catatan": "Petikan bersumber dari teks Tanzil Project (tanzil.net). Tanda ... menunjukkan bagian ayat yang tidak ditampilkan; bukan lafaz bacaan. Transliterasi membantu pembacaan, bukan pengganti belajar tajwid.",
+        "derajat": "Al-Qur’an (bukan penilaian hadis)",
+        "kitab_en": "The Qur'an",
+        "nomor_en": "Qur'an, Al-Furqan: 74",
+        "catatan_en": "Excerpt from Tanzil Project text (tanzil.net). The ... marks omitted wording and is not recited. Transliteration is a reading aid, not a substitute for learning tajwid.",
+        "derajat_en": "Quranic text (not a hadith grading)",
+        "url": "https://quran.com/25/74"
+      },
+      "arti_en": "Our Lord, grant us spouses and descendants who bring joy to our hearts, and make us examples for those mindful of You.",
+      "konteks": "Doa untuk kesalehan keluarga dan keteladanan dalam takwa; tidak dibatasi pada keinginan memiliki pasangan atau anak.",
+      "situasi": "Keluarga yang menyejukkan hati",
+      "judul_en": "A family that brings joy",
+      "created_at": "2026-10-13T10:47:24.982756+00:00",
+      "konteks_en": "A prayer for a faithful family and an example of righteousness, not limited to finding a spouse or having a child.",
+      "situasi_en": "A family that brings joy",
+      "updated_at": "2026-10-13T14:51:23.044828+00:00",
+      "sumber_asal": "https://quran.com/duas/daily-life#25:74",
+      "diambil_pada": "2026-10-13",
+      "ditelaah_oleh": "Codex — telaah berbantuan AI",
+      "transliterasi": "... rabbanā hab lanā min azwājinā ważurriyyātinā qurrata a‘yunin waj‘alnā lilmuttaqīna imāman",
+      "catatan_telaah": "Telaah AI: petikan doa/zikir dipisahkan dari narasi, teks Arab dicocokkan kata per kata dengan sumber kanonik, terjemahan kedua bahasa diselaraskan dengan petikan, konteks dan batas pengamalan dicatat. Transliterasi ditelaah sebelum publikasi.",
+      "transliterasi_en": "... rabbanā hab lanā min azwājinā wadhurriyyātinā qurrata aʿyunin wajʿalnā lilmuttaqīna imāman",
+      "butuh_terjemahan_id": false,
+      "ditelaah_pada": "2026-10-13T16:48:12.053881+00:00",
+      "jenis_materi": "doa",
+      "status_verifikasi": "terverifikasi",
+      "duplicate_of": null,
+      "bukti_telaah": [
+        {
+          "url": "https://quran.com/25/74",
+          "catatan": "Petikan dibandingkan dengan teks Al-Qur’an Tanzil 1.1; batas kata 3–13. Terjemahan maknawi dan konteks ditelaah berbantuan AI."
+        },
+        {
+          "url": "https://tanzil.net/download/",
+          "catatan": "Sumber teks Arab kanonik: Tanzil Quran Text 1.1, Uthmani. Kata yang dikutip dipertahankan apa adanya."
+        }
+      ]
+    },
+    {
+      "id": "quran-dua-26-169",
+      "arab": "رَبِّ نَجِّنِى وَأَهْلِى مِمَّا يَعْمَلُونَ",
+      "arti": "Ya Tuhanku, selamatkan aku dan keluargaku dari apa yang mereka perbuat.",
+      "tags": [
+        "keluarga",
+        "keburukan",
+        "keselamatan",
+        "family",
+        "wrongdoing",
+        "safety",
+        "al-quran"
+      ],
+      "judul": "Keselamatan keluarga dari perbuatan buruk",
+      "status": "disetujui",
+      "sumber": {
+        "kitab": "Al-Qur'an",
+        "nomor": "QS. Ash-Shu'ara: 169",
+        "catatan": "Petikan bersumber dari teks Tanzil Project (tanzil.net). Tanda ... menunjukkan bagian ayat yang tidak ditampilkan; bukan lafaz bacaan. Transliterasi membantu pembacaan, bukan pengganti belajar tajwid.",
+        "derajat": "Al-Qur’an (bukan penilaian hadis)",
+        "kitab_en": "The Qur'an",
+        "nomor_en": "Qur'an, Ash-Shu'ara: 169",
+        "catatan_en": "Excerpt from Tanzil Project text (tanzil.net). The ... marks omitted wording and is not recited. Transliteration is a reading aid, not a substitute for learning tajwid.",
+        "derajat_en": "Quranic text (not a hadith grading)",
+        "url": "https://quran.com/26/169"
+      },
+      "arti_en": "My Lord, save me and my family from what they do.",
+      "konteks": "Doa Nabi Lut ketika menghadapi keburukan kaumnya. Permohonan keselamatan tidak membenarkan kekerasan terhadap orang lain.",
+      "situasi": "Keselamatan keluarga dari perbuatan buruk",
+      "judul_en": "Safety for family from wrongdoing",
+      "created_at": "2026-10-13T10:47:43.940962+00:00",
+      "konteks_en": "Lut's prayer amid his people's wrongdoing. Seeking safety does not justify violence against others.",
+      "situasi_en": "Safety for family from wrongdoing",
+      "updated_at": "2026-10-13T14:51:23.044828+00:00",
+      "sumber_asal": "https://quran.com/duas/prophet-lut#26:169",
+      "diambil_pada": "2026-10-13",
+      "ditelaah_oleh": "Codex — telaah berbantuan AI",
+      "transliterasi": "rabbi najjinī wa’ahlī mimmā ya‘malūna",
+      "catatan_telaah": "Telaah AI: petikan doa/zikir dipisahkan dari narasi, teks Arab dicocokkan kata per kata dengan sumber kanonik, terjemahan kedua bahasa diselaraskan dengan petikan, konteks dan batas pengamalan dicatat. Transliterasi ditelaah sebelum publikasi.",
+      "transliterasi_en": "rabbi najjinī waʾahlī mimmā yaʿmalūna",
+      "butuh_terjemahan_id": false,
+      "ditelaah_pada": "2026-10-13T16:48:12.053881+00:00",
+      "jenis_materi": "doa",
+      "status_verifikasi": "terverifikasi",
+      "duplicate_of": null,
+      "bukti_telaah": [
+        {
+          "url": "https://quran.com/26/169",
+          "catatan": "Petikan dibandingkan dengan teks Al-Qur’an Tanzil 1.1; batas kata 1–5. Terjemahan maknawi dan konteks ditelaah berbantuan AI."
+        },
+        {
+          "url": "https://tanzil.net/download/",
+          "catatan": "Sumber teks Arab kanonik: Tanzil Quran Text 1.1, Uthmani. Kata yang dikutip dipertahankan apa adanya."
+        }
+      ]
+    },
+    {
+      "id": "quran-dua-26-78-85",
+      "arab": "رَبِّ هَبْ لِى حُكْمًا وَأَلْحِقْنِى بِٱلصَّٰلِحِينَ وَٱجْعَل لِّى لِسَانَ صِدْقٍ فِى ٱلْـَٔاخِرِينَ وَٱجْعَلْنِى مِن وَرَثَةِ جَنَّةِ ٱلنَّعِيمِ",
+      "arti": "Ya Tuhanku, anugerahkan kepadaku hikmah dan himpunkanlah aku bersama orang-orang saleh. Jadikan aku dikenang dengan benar oleh generasi sesudahku, dan jadikan aku salah seorang pewaris surga yang penuh kenikmatan.",
+      "tags": [
+        "hikmah",
+        "saleh",
+        "surga",
+        "nama-baik",
+        "wisdom",
+        "righteous",
+        "paradise",
+        "al-quran"
+      ],
+      "judul": "Hikmah, nama baik, dan surga",
+      "status": "disetujui",
+      "sumber": {
+        "kitab": "Al-Qur'an",
+        "nomor": "QS. Ash-Shu'ara: 83-85",
+        "catatan": "Petikan bersumber dari teks Tanzil Project (tanzil.net). Tanda ... menunjukkan bagian ayat yang tidak ditampilkan; bukan lafaz bacaan. Transliterasi membantu pembacaan, bukan pengganti belajar tajwid.",
+        "derajat": "Al-Qur’an (bukan penilaian hadis)",
+        "kitab_en": "The Qur'an",
+        "nomor_en": "Qur'an, Ash-Shu'ara: 83-85",
+        "catatan_en": "Excerpt from Tanzil Project text (tanzil.net). The ... marks omitted wording and is not recited. Transliteration is a reading aid, not a substitute for learning tajwid.",
+        "derajat_en": "Quranic text (not a hadith grading)",
+        "url": "https://quran.com/26/83"
+      },
+      "arti_en": "My Lord, grant me wisdom and join me with the righteous. Grant me a truthful remembrance among later generations, and make me an inheritor of the Garden of Bliss.",
+      "konteks": "Doa Nabi Ibrahim pada ayat 83–85. Uraian tentang Allah pada ayat 78–82 menjadi latar, tidak dimasukkan sebagai lafaz permohonan.",
+      "situasi": "Hikmah, nama baik, dan surga",
+      "judul_en": "Wisdom, a truthful legacy, and Paradise",
+      "created_at": "2026-10-13T10:47:43.940962+00:00",
+      "konteks_en": "Ibrahim's prayer in verses 83–85; the preceding description of Allah is background rather than the petition itself.",
+      "situasi_en": "Wisdom, a truthful legacy, and Paradise",
+      "updated_at": "2026-10-13T14:51:23.044828+00:00",
+      "sumber_asal": "https://quran.com/duas/prophet-ibrahim#26:78-85",
+      "diambil_pada": "2026-10-13",
+      "ditelaah_oleh": "Codex — telaah berbantuan AI",
+      "transliterasi": "rabbi hab lī ḥukman wa’alḥiqnī bi-al-ṣāliḥīna waj‘al lī lisāna ṣidqin fī al-’ākhirīna waj‘alnī min waraṡati jannati al-na‘īmi",
+      "catatan_telaah": "Telaah AI: petikan doa/zikir dipisahkan dari narasi, teks Arab dicocokkan kata per kata dengan sumber kanonik, terjemahan kedua bahasa diselaraskan dengan petikan, konteks dan batas pengamalan dicatat. Transliterasi ditelaah sebelum publikasi.",
+      "transliterasi_en": "rabbi hab lī ḥukman waʾalḥiqnī bi-al-ṣāliḥīna wajʿal lī lisāna ṣidqin fī al-ʾākhirīna wajʿalnī min warathati jannati al-naʿīmi",
+      "butuh_terjemahan_id": false,
+      "ditelaah_pada": "2026-10-13T16:48:12.053881+00:00",
+      "jenis_materi": "doa",
+      "status_verifikasi": "terverifikasi",
+      "duplicate_of": null,
+      "bukti_telaah": [
+        {
+          "url": "https://quran.com/26/83",
+          "catatan": "Petikan dibandingkan dengan teks Al-Qur’an Tanzil 1.1; batas kata 1–6. Terjemahan maknawi dan konteks ditelaah berbantuan AI."
+        },
+        {
+          "url": "https://quran.com/26/84",
+          "catatan": "Petikan dibandingkan dengan teks Al-Qur’an Tanzil 1.1; batas kata 1–6. Terjemahan maknawi dan konteks ditelaah berbantuan AI."
+        },
+        {
+          "url": "https://quran.com/26/85",
+          "catatan": "Petikan dibandingkan dengan teks Al-Qur’an Tanzil 1.1; batas kata 1–5. Terjemahan maknawi dan konteks ditelaah berbantuan AI."
+        },
+        {
+          "url": "https://tanzil.net/download/",
+          "catatan": "Sumber teks Arab kanonik: Tanzil Quran Text 1.1, Uthmani. Kata yang dikutip dipertahankan apa adanya."
+        }
+      ]
+    },
+    {
+      "id": "quran-dua-26-87-89",
+      "arab": "وَلَا تُخْزِنِى يَوْمَ يُبْعَثُونَ يَوْمَ لَا يَنفَعُ مَالٌ وَلَا بَنُونَ إِلَّا مَنْ أَتَى ٱللَّهَ بِقَلْبٍ سَلِيمٍ",
+      "arti": "Jangan hinakan aku pada hari mereka dibangkitkan, ketika harta dan anak-anak tidak lagi berguna, kecuali bagi orang yang menghadap Allah dengan hati yang bersih.",
+      "tags": [
+        "hati-bersih",
+        "kiamat",
+        "akhirat",
+        "sound-heart",
+        "resurrection",
+        "al-quran"
+      ],
+      "judul": "Keselamatan pada hari kebangkitan",
+      "status": "disetujui",
+      "sumber": {
+        "kitab": "Al-Qur'an",
+        "nomor": "QS. Ash-Shu'ara: 87-89",
+        "catatan": "Petikan bersumber dari teks Tanzil Project (tanzil.net). Tanda ... menunjukkan bagian ayat yang tidak ditampilkan; bukan lafaz bacaan. Transliterasi membantu pembacaan, bukan pengganti belajar tajwid.",
+        "derajat": "Al-Qur’an (bukan penilaian hadis)",
+        "kitab_en": "The Qur'an",
+        "nomor_en": "Qur'an, Ash-Shu'ara: 87-89",
+        "catatan_en": "Excerpt from Tanzil Project text (tanzil.net). The ... marks omitted wording and is not recited. Transliteration is a reading aid, not a substitute for learning tajwid.",
+        "derajat_en": "Quranic text (not a hadith grading)",
+        "url": "https://quran.com/26/87"
+      },
+      "arti_en": "Do not disgrace me on the day people are raised, when wealth and children will not benefit anyone except those who come to Allah with a sound heart.",
+      "konteks": "Lanjutan doa Nabi Ibrahim. Fokusnya keselamatan akhirat dan hati yang bersih, bukan keuntungan dunia.",
+      "situasi": "Keselamatan pada hari kebangkitan",
+      "judul_en": "Safety on the Day of Resurrection",
+      "created_at": "2026-10-13T10:47:43.940962+00:00",
+      "konteks_en": "A continuation of Ibrahim's prayer focused on the next life and a sound heart, not worldly gain.",
+      "situasi_en": "Safety on the Day of Resurrection",
+      "updated_at": "2026-10-13T14:51:23.044828+00:00",
+      "sumber_asal": "https://quran.com/duas/prophet-ibrahim#26:87-89",
+      "diambil_pada": "2026-10-13",
+      "ditelaah_oleh": "Codex — telaah berbantuan AI",
+      "transliterasi": "walā tukhzinī yauma yub‘aṡūna yauma lā yanfa‘u mālun walā banūna illā man atā Allāha biqalbin salīmin",
+      "catatan_telaah": "Telaah AI: petikan doa/zikir dipisahkan dari narasi, teks Arab dicocokkan kata per kata dengan sumber kanonik, terjemahan kedua bahasa diselaraskan dengan petikan, konteks dan batas pengamalan dicatat. Transliterasi ditelaah sebelum publikasi.",
+      "transliterasi_en": "walā tukhzinī yawma yubʿathūna yawma lā yanfaʿu mālun walā banūna illā man atā Allāha biqalbin salīmin",
+      "butuh_terjemahan_id": false,
+      "ditelaah_pada": "2026-10-13T16:48:12.053881+00:00",
+      "jenis_materi": "doa",
+      "status_verifikasi": "terverifikasi",
+      "duplicate_of": null,
+      "bukti_telaah": [
+        {
+          "url": "https://quran.com/26/87",
+          "catatan": "Petikan dibandingkan dengan teks Al-Qur’an Tanzil 1.1; batas kata 1–4. Terjemahan maknawi dan konteks ditelaah berbantuan AI."
+        },
+        {
+          "url": "https://quran.com/26/88",
+          "catatan": "Petikan dibandingkan dengan teks Al-Qur’an Tanzil 1.1; batas kata 1–6. Terjemahan maknawi dan konteks ditelaah berbantuan AI."
+        },
+        {
+          "url": "https://quran.com/26/89",
+          "catatan": "Petikan dibandingkan dengan teks Al-Qur’an Tanzil 1.1; batas kata 1–6. Terjemahan maknawi dan konteks ditelaah berbantuan AI."
+        },
+        {
+          "url": "https://tanzil.net/download/",
+          "catatan": "Sumber teks Arab kanonik: Tanzil Quran Text 1.1, Uthmani. Kata yang dikutip dipertahankan apa adanya."
+        }
+      ]
+    }
+  ]
+}

@@ -3,6 +3,7 @@ import { getCorpusTayang } from './korpus-store';
 
 export interface Sumber {
   kitab: string;
+  url?: string;
   kitab_en?: string;
   nomor?: string;
   nomor_en?: string;
@@ -37,6 +38,11 @@ export interface DoaEntry {
   konteks_en: string;
   /** Wajib ada. Hanya 'disetujui' yang boleh disajikan ke publik. */
   status: StatusTelaah;
+  jenis_materi?: 'doa' | 'dzikir' | 'ayat_renungan';
+  status_verifikasi?: 'belum' | 'terverifikasi' | 'ditahan';
+  bukti_telaah?: Array<{ url: string; catatan: string }>;
+  ditelaah_pada?: string;
+  duplicate_of?: string;
   /** Catatan penelaah, mis. hasil verifikasi matan/nomor/derajat. */
   catatan_telaah?: string;
   /** Nama/inisial penelaah yang menyetujui. */
@@ -52,10 +58,19 @@ export interface DoaEntry {
 function tokenize(s: string): string[] {
   return s
     .toLowerCase()
-    .replace(/[^a-z0-9\s]/g, ' ')
+    .normalize('NFKD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9\s]/g, ' ')
     .split(/\s+/)
-    .filter((w) => w.length > 2);
+    .map(w => WORD_FORMS[w] ?? w)
+    .filter((w) => w.length > 2 && !STOP_WORDS.has(w));
 }
+
+const WORD_FORMS: Record<string, string> = {
+  travelling: 'travel', traveling: 'travel', traveller: 'travel', traveler: 'travel', journey: 'travel',
+  anxious: 'anxiety', worried: 'anxiety', worries: 'anxiety', worrying: 'anxiety',
+  illness: 'sick', illnesses: 'sick', healing: 'heal', forgiveness: 'forgive', forgiving: 'forgive',
+};
+
+const STOP_WORDS = new Set('saya aku kami kita anda ingin sedang akan untuk dari dengan pada yang dan atau ini itu doa bacaan membaca ketika tidak bukan lebih dalam the and for with from that this want would please prayer pray prayers recite when not can my you your our have has was are how what all some'.split(' '));
 
 type SinonimMap = Record<string, string[]>;
 
@@ -101,26 +116,31 @@ export interface ScoredEntry {
  */
 export async function retrieve(situasi: string, limit = 5): Promise<ScoredEntry[]> {
   const entries = await getCorpusTayang();
-  const words = tokenize(expandQuery(situasi));
+  const words = [...new Set(tokenize(expandQuery(situasi)))];
   if (words.length === 0) return [];
 
   return entries
+    .filter(entry => entry.jenis_materi !== 'ayat_renungan' && !entry.duplicate_of)
     .map((entry) => {
-      const hay = (
-        entry.tags.join(' ') +
-        ' ' +
-        entry.judul +
-        ' ' +
-        entry.situasi
-      ).toLowerCase();
+      const primary = tokenize([entry.tags.join(' '), entry.judul, entry.situasi, entry.judul_en, entry.situasi_en].join(' '));
+      const context = tokenize(entry.konteks + ' ' + entry.konteks_en);
       let skor = 0;
       for (const w of words) {
-        if (entry.tags.some((t) => t === w)) skor += 3;
-        else if (hay.includes(w)) skor += 1;
+        if (primary.includes(w)) skor += 4;
+        else if (context.includes(w)) skor += 1;
       }
       return { entry, skor };
     })
     .filter((s) => s.skor > 0)
     .sort((a, b) => b.skor - a.skor)
+    .filter((candidate, index, ranked) => {
+      const normalize = (text: string) => text.replace(/ٱ/g, 'ا').normalize('NFD').replace(/[\u064b-\u065f\u0670\u06d6-\u06ed]/g, '').replace(/[^\u0621-\u064a]/g, '');
+      const text = normalize(candidate.entry.arab);
+      return !ranked.slice(0, index).some(previous => {
+        const earlier = normalize(previous.entry.arab);
+        return earlier.includes(text) || text.includes(earlier);
+      });
+    })
     .slice(0, limit);
 }
+
