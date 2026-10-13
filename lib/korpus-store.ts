@@ -241,6 +241,22 @@ export async function getCorpusTayang(): Promise<DoaEntry[]> {
 
 // ---------------- Tulis (wajib Supabase; tidak ada fallback tulis) ----------------
 
+/**
+ * Dzikir pagi/petang yang sudah 'disetujui', diurut sesuai nomor urut sumber.
+ * Filter lewat tags: ['dzikir', 'pagi'|'petang', ...].
+ */
+export async function getDzikirTayang(jenis: 'pagi' | 'petang'): Promise<DoaEntry[]> {
+  const semua = await getCorpusTayang();
+  return semua
+    .filter((e) => e.tags.includes('dzikir') && e.tags.includes(jenis))
+    .sort((a, b) => nomorDzikir(a.id) - nomorDzikir(b.id));
+}
+
+function nomorDzikir(id: string): number {
+  const m = /-(\d+)$/.exec(id);
+  return m ? parseInt(m[1], 10) : 9999;
+}
+
 function butuhAdmin(): void {
   if (!supabaseAdminConfigured()) {
     throw new Error('Supabase belum dikonfigurasi. Isi SUPABASE_URL dan SUPABASE_SERVICE_ROLE_KEY di environment.');

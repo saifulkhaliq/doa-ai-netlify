@@ -8,6 +8,7 @@ export interface HowStep {
 export interface StringsShape {
   nav_home: string;
   nav_collection: string;
+  nav_dzikir: string;
   nav_about: string;
   beta_badge: string;
   beta_note: string;
@@ -55,6 +56,14 @@ export interface StringsShape {
   footer_head: string;
   footer_body: string;
   footer_note: string;
+  dzikir_title: string;
+  dzikir_sub: string;
+  dzikir_pagi: string;
+  dzikir_petang: string;
+  dzikir_loading: string;
+  dzikir_empty_title: string;
+  dzikir_empty_hint: string;
+  dzikir_repeat: string;
   api_not_configured: string;
   api_nomatch: string;
   api_nomatch_hint: string;
@@ -93,6 +102,7 @@ export const STRINGS: Record<Locale, StringsShape> = {
   id: {
     nav_home: 'Beranda',
     nav_collection: 'Koleksi',
+    nav_dzikir: 'Dzikir',
     nav_about: 'Tentang',
     beta_badge: 'Beta',
     beta_note:
@@ -158,6 +168,16 @@ export const STRINGS: Record<Locale, StringsShape> = {
       'DOA-AI membantu mencarikan, menyaring, dan menyesuaikan doa dari korpus yang terverifikasi manusia. Setiap doa ditampilkan bersama sumbernya agar dapat dipertanggungjawabkan.',
     footer_note:
       'Bukan fatwa dan bukan pengganti bertanya kepada ustadz atau ulama. Jika ragu tentang suatu amalan, tanyakan kepada yang berilmu.',
+    dzikir_title: 'Dzikir Pagi & Petang',
+    dzikir_sub:
+      'Kumpulan dzikir pagi dan petang dari kitab Hisn al-Muslim. Pilih waktunya, lalu baca satu per satu.',
+    dzikir_pagi: 'Pagi',
+    dzikir_petang: 'Petang',
+    dzikir_loading: 'Memuat dzikir…',
+    dzikir_empty_title: 'Belum ada dzikir yang tayang',
+    dzikir_empty_hint:
+      'Tim penelaah kami masih memverifikasi dzikir untuk waktu ini. Silakan kembali lagi nanti.',
+    dzikir_repeat: 'Dibaca',
     api_not_configured: 'Layanan AI belum dikonfigurasi oleh pengelola.',
     api_nomatch: 'Belum ada doa yang cocok di korpus kami untuk situasi ini.',
     api_nomatch_hint:
@@ -168,6 +188,7 @@ export const STRINGS: Record<Locale, StringsShape> = {
   en: {
     nav_home: 'Home',
     nav_collection: 'Collection',
+    nav_dzikir: 'Dhikr',
     nav_about: 'About',
     beta_badge: 'Beta',
     beta_note:
@@ -233,6 +254,16 @@ export const STRINGS: Record<Locale, StringsShape> = {
       'DOA-AI helps find, filter, and match du‘a from a human-verified corpus. Every du‘a is shown with its source so it stays accountable.',
     footer_note:
       'Not a fatwa and not a substitute for asking scholars. When in doubt about a practice, ask people of knowledge.',
+    dzikir_title: 'Morning & Evening Dhikr',
+    dzikir_sub:
+      'A collection of morning and evening adhkar from Hisn al-Muslim. Pick the time, then read one by one.',
+    dzikir_pagi: 'Morning',
+    dzikir_petang: 'Evening',
+    dzikir_loading: 'Loading adhkar…',
+    dzikir_empty_title: 'No adhkar published yet',
+    dzikir_empty_hint:
+      'Our review team is still verifying the adhkar for this time. Please check back later.',
+    dzikir_repeat: 'Read',
     api_not_configured: 'The AI service has not been configured by the administrator.',
     api_nomatch: 'No matching du‘a found in our corpus for this situation.',
     api_nomatch_hint:

@@ -69,6 +69,12 @@ export default function Header() {
             {t.nav_collection}
           </Link>
           <Link
+            href="/dzikir"
+            className="px-2.5 sm:px-3 py-2 rounded-lg text-muted-ink hover:text-emerald-ink hover:bg-sand transition-colors"
+          >
+            {t.nav_dzikir}
+          </Link>
+          <Link
             href="/tentang"
             className="px-2.5 sm:px-3 py-2 rounded-lg text-muted-ink hover:text-emerald-ink hover:bg-sand transition-colors"
           >
