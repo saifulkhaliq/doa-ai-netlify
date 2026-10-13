@@ -1,4 +1,4 @@
-import type { AiSettings } from './settings';
+import type { AiSettings, AiProvider } from './settings';
 import type { DoaEntry } from './corpus';
 import type { Locale } from './i18n';
 
@@ -28,19 +28,30 @@ interface LlmChoice {
   alasan: string;
 }
 
+type AttemptResult =
+  | { kind: 'ok'; tidakCocok: boolean; ranked: RankedDoa[] }
+  | { kind: 'failover'; error: string }
+  | { kind: 'fatal'; error: string };
+
+/** Status HTTP yang membuat percobaan pindah ke provider berikutnya. */
+function isFailoverStatus(status: number): boolean {
+  return status === 401 || status === 403 || status === 429 || status === 408 || status >= 500;
+}
+
 /**
- * Meminta LLM memilih dan mengurutkan kandidat.
+ * Satu percobaan ke satu provider.
  * CATATAN KEAMANAN: teks Arab & sumber SELALU diambil dari korpus di server,
  * tidak pernah dari output model. Fungsi ini hanya mengembalikan ID + alasan.
  */
-export async function rankCandidates(
-  settings: AiSettings,
+async function attemptProvider(
+  provider: AiProvider,
   situasi: string,
   candidates: DoaEntry[],
-  locale: Locale = 'id'
-): Promise<{ ok: true; ranked: RankedDoa[]; tidakCocok: boolean } | { ok: false; error: string }> {
+  locale: Locale,
+  timeoutMs: number
+): Promise<AttemptResult> {
   const body = {
-    model: settings.model,
+    model: provider.model,
     response_format: { type: 'json_object' },
     temperature: 0.2,
     max_tokens: 600,
@@ -58,19 +69,15 @@ export async function rankCandidates(
 
   const headers: Record<string, string> = {
     'Content-Type': 'application/json',
-    Authorization: `Bearer ${settings.apiKey}`,
+    Authorization: `Bearer ${provider.apiKey}`,
   };
-  if (settings.orgId) headers['OpenAI-Organization'] = settings.orgId;
+  if (provider.orgId) headers['OpenAI-Organization'] = provider.orgId;
 
   const ctrl = new AbortController();
-  // Batas waktu bisa diatur via LLM_TIMEOUT_MS; default 20 dtk agar aman di
-  // bawah timeout Function Netlify (default 10 dtk, bisa dinaikkan s.d. 26 dtk
-  // di dashboard). Bila tercapai, pemanggil memakai mode fallback tanpa AI.
-  const timeoutMs = Number(process.env.LLM_TIMEOUT_MS || 20000);
   const timer = setTimeout(() => ctrl.abort(), timeoutMs);
 
   try {
-    const res = await fetch(`${settings.baseUrl}/chat/completions`, {
+    const res = await fetch(`${provider.baseUrl}/chat/completions`, {
       method: 'POST',
       headers,
       body: JSON.stringify(body),
@@ -78,15 +85,23 @@ export async function rankCandidates(
     });
     if (!res.ok) {
       const detail = await res.text().catch(() => '');
-      return { ok: false, error: `Provider menjawab HTTP ${res.status}${detail ? ': ' + detail.slice(0, 200) : ''}` };
+      const msg = `HTTP ${res.status}${detail ? ': ' + detail.slice(0, 160) : ''}`;
+      return isFailoverStatus(res.status)
+        ? { kind: 'failover', error: msg }
+        : { kind: 'fatal', error: msg };
     }
-    const data = await res.json();
-    const text: string = data?.choices?.[0]?.message?.content ?? '';
+    let data: unknown;
+    try {
+      data = await res.json();
+    } catch {
+      return { kind: 'failover', error: 'jawaban bukan JSON valid' };
+    }
+    const text: string = (data as { choices?: Array<{ message?: { content?: string } }> })?.choices?.[0]?.message?.content ?? '';
     let parsed: { tidak_cocok?: boolean; pilihan?: LlmChoice[] };
     try {
       parsed = JSON.parse(text);
     } catch {
-      return { ok: false, error: 'Jawaban provider bukan JSON valid.' };
+      return { kind: 'failover', error: 'isi jawaban bukan JSON valid' };
     }
 
     const byId = new Map(candidates.map((c) => [c.id, c]));
@@ -98,13 +113,58 @@ export async function rankCandidates(
       }
     }
     if (parsed.tidak_cocok === true || ranked.length === 0) {
-      return { ok: true, ranked: [], tidakCocok: true };
+      return { kind: 'ok', tidakCocok: true, ranked: [] };
     }
-    return { ok: true, ranked, tidakCocok: false };
+    return { kind: 'ok', tidakCocok: false, ranked };
   } catch (e) {
     const msg = e instanceof Error && e.name === 'AbortError' ? 'waktu habis' : 'gagal terhubung';
-    return { ok: false, error: `Panggilan ke provider ${msg}.` };
+    return { kind: 'failover', error: msg };
   } finally {
     clearTimeout(timer);
   }
+}
+
+/**
+ * Meminta LLM memilih dan mengurutkan kandidat, dengan failover berurutan
+ * antar provider bila provider utama gagal (timeout, 429, 5xx, 401/403, dsb).
+ *
+ * Tiap provider mendapat jatah waktu sendiri sebesar LLM_TIMEOUT_MS
+ * (default 20 dtk; otomatis 8 dtk saat berjalan serverless di Netlify/Vercel
+ * bila tidak diatur, agar muat di bawah batas timeout Function).
+ * Kegagalan yang cepat (koneksi ditolak, 429, 5xx, auth) langsung dialihkan
+ * ke provider berikutnya dalam hitungan milidetik.
+ */
+export async function rankCandidates(
+  settings: AiSettings,
+  situasi: string,
+  candidates: DoaEntry[],
+  locale: Locale = 'id'
+): Promise<
+  | { ok: true; ranked: RankedDoa[]; tidakCocok: boolean; providerName: string }
+  | { ok: false; error: string }
+> {
+  let timeoutMs = Number(process.env.LLM_TIMEOUT_MS || 0);
+  if (!timeoutMs || timeoutMs <= 0) {
+    // Default: 20 dtk; 8 dtk di serverless (fungsi Netlify paket gratis
+    // dibatasi ~10 dtk, sehingga satu percobaan harus selesai di bawah itu).
+    timeoutMs = process.env.NETLIFY || process.env.VERCEL ? 8000 : 20000;
+  }
+  const errors: string[] = [];
+
+  for (const provider of settings.providers) {
+    const attempt = await attemptProvider(provider, situasi, candidates, locale, timeoutMs);
+    if (attempt.kind === 'ok') {
+      return { ok: true, ranked: attempt.ranked, tidakCocok: attempt.tidakCocok, providerName: provider.name };
+    }
+    if (attempt.kind === 'fatal') {
+      return { ok: false, error: `[${provider.name}] ${attempt.error}` };
+    }
+    errors.push(`[${provider.name}] ${attempt.error}`);
+    console.warn(`[doa-ai] Provider "${provider.name}" gagal (${attempt.error}); mencoba provider berikutnya.`);
+  }
+
+  if (errors.length === 0) {
+    return { ok: false, error: 'Tidak ada provider yang bisa dicoba.' };
+  }
+  return { ok: false, error: 'Semua provider gagal: ' + errors.join(' | ') };
 }

@@ -66,7 +66,7 @@ export async function POST(req: NextRequest) {
   }
 
   const { settings } = await loadSettings();
-  if (!settings?.apiKey) {
+  if (!settings || settings.providers.length === 0) {
     return NextResponse.json(
       { error: t.api_not_configured, code: 'NOT_CONFIGURED' },
       { status: 503 }
@@ -99,5 +99,6 @@ export async function POST(req: NextRequest) {
   return NextResponse.json({
     hasil: ranked.ranked.map((r) => toPublic(r.entry, r.alasan)),
     mode: 'ai',
+    provider: ranked.providerName,
   });
 }

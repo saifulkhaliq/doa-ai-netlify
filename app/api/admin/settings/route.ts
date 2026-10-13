@@ -1,6 +1,6 @@
 import { NextRequest, NextResponse } from 'next/server';
 import { ADMIN_COOKIE, verifyAdminSession } from '@/lib/admin-auth';
-import { getSettingsStatus, loadSettings, saveSettingsFile } from '@/lib/settings';
+import { getSettingsStatus, loadSettings, saveSettingsFile, MAX_PROVIDERS } from '@/lib/settings';
 
 
 function unauthorized(req: NextRequest) {
@@ -13,7 +13,7 @@ export async function GET(req: NextRequest) {
     return NextResponse.json({ error: 'Tidak diizinkan.' }, { status: 401 });
   }
   const status = await getSettingsStatus();
-  return NextResponse.json({ status });
+  return NextResponse.json({ status, maxProviders: MAX_PROVIDERS });
 }
 
 export async function POST(req: NextRequest) {
@@ -25,7 +25,7 @@ export async function POST(req: NextRequest) {
   if (source === 'env') {
     // Kunci dari environment variable tidak boleh ditimpa lewat UI.
     return NextResponse.json(
-      { error: 'Konfigurasi sedang diambil dari environment variable. Ubah melalui dashboard Vercel.' },
+      { error: 'Konfigurasi sedang diambil dari environment variable. Ubah melalui dashboard Netlify (Site settings → Environment variables).' },
       { status: 409 }
     );
   }
@@ -36,25 +36,28 @@ export async function POST(req: NextRequest) {
   } catch {
     return NextResponse.json({ error: 'Permintaan tidak valid.' }, { status: 400 });
   }
-  const b = body as { apiKey?: unknown; orgId?: unknown; baseUrl?: unknown; model?: unknown };
+  const b = body as { providers?: unknown };
 
-  const apiKey = String(b.apiKey ?? '').trim();
-  const baseUrl = String(b.baseUrl ?? '').trim();
-  const model = String(b.model ?? '').trim();
-  const orgId = String(b.orgId ?? '').trim();
-
-  if (!apiKey || !baseUrl || !model) {
-    return NextResponse.json(
-      { error: 'API Key, Base URL, dan Model wajib diisi.' },
-      { status: 400 }
-    );
+  if (!Array.isArray(b.providers) || b.providers.length === 0) {
+    return NextResponse.json({ error: 'Minimal satu provider harus diisi.' }, { status: 400 });
   }
 
   try {
-    await saveSettingsFile({ apiKey, orgId, baseUrl, model });
+    await saveSettingsFile({
+      providers: b.providers.map((p) => {
+        const o = (p ?? {}) as Record<string, unknown>;
+        return {
+          name: String(o.name ?? ''),
+          apiKey: String(o.apiKey ?? ''),
+          orgId: String(o.orgId ?? ''),
+          baseUrl: String(o.baseUrl ?? ''),
+          model: String(o.model ?? ''),
+        };
+      }),
+    });
   } catch (e) {
     const msg = e instanceof Error ? e.message : 'Gagal menyimpan.';
-    return NextResponse.json({ error: msg }, { status: 500 });
+    return NextResponse.json({ error: msg }, { status: 400 });
   }
 
   const status = await getSettingsStatus();

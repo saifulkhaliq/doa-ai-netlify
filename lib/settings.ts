@@ -3,23 +3,38 @@ import path from 'node:path';
 import { decryptText, encryptText } from './crypto';
 import { adminTokenConfigured } from './admin-auth';
 
-export interface AiSettings {
+/** Satu provider AI (OpenAI-compatible). Urutan array = urutan prioritas failover. */
+export interface AiProvider {
+  /** Label bebas untuk status/log, mis. "ZenMux". */
+  name: string;
   apiKey: string;
-  orgId?: string;
   baseUrl: string;
   model: string;
+  orgId?: string;
+}
+
+export interface AiSettings {
+  providers: AiProvider[];
   updatedAt: string;
 }
 
+/** Batas maksimal provider (sesuai permintaan: sekitar 3). */
+export const MAX_PROVIDERS = 3;
+
 export type SettingsSource = 'env' | 'file' | null;
+
+export interface ProviderStatus {
+  name: string;
+  model: string;
+  baseUrl: string;
+  apiKeyLast4?: string;
+  orgIdSet: boolean;
+}
 
 export interface SettingsStatus {
   configured: boolean;
   source: SettingsSource;
-  model?: string;
-  baseUrl?: string;
-  apiKeyLast4?: string;
-  orgIdSet: boolean;
+  providers: ProviderStatus[];
   /** false bila file pengaturan tidak persisten (mis. /tmp di Vercel) */
   filePersistent: boolean;
   adminEnabled: boolean;
@@ -37,48 +52,143 @@ export function isFilePersistent(): boolean {
   return !(process.env.VERCEL || process.env.NETLIFY) || !!process.env.SETTINGS_FILE;
 }
 
-export async function loadSettings(): Promise<{ settings: AiSettings | null; source: SettingsSource }> {
-  const envKey = (process.env.OPENAI_API_KEY || '').trim();
-  if (envKey) {
-    return {
-      source: 'env',
-      settings: {
-        apiKey: envKey,
-        orgId: (process.env.OPENAI_ORG_ID || '').trim() || undefined,
-        baseUrl: (process.env.OPENAI_BASE_URL || 'https://api.openai.com/v1').trim(),
-        model: (process.env.OPENAI_MODEL || 'gpt-4o-mini').trim(),
-        updatedAt: 'env',
+function defaultName(baseUrl: string, index: number): string {
+  try {
+    const host = new URL(baseUrl).hostname.replace(/^www\./, '');
+    if (host) return host;
+  } catch {
+    /* abaikan */
+  }
+  return `Provider ${index + 1}`;
+}
+
+function validBaseUrl(v: string): boolean {
+  return /^https?:\/\//i.test(v.trim());
+}
+
+interface EnvProviderInput {
+  name?: string;
+  apiKey: string;
+  baseUrl: string;
+  model: string;
+  orgId?: string;
+}
+
+function buildProvider(input: EnvProviderInput, index: number): AiProvider | null {
+  const apiKey = input.apiKey.trim();
+  if (!apiKey) return null;
+  const baseUrl = input.baseUrl.trim().replace(/\/+$/, '') || 'https://api.openai.com/v1';
+  if (!validBaseUrl(baseUrl)) {
+    console.warn(`[doa-ai] Provider ${index + 1} diabaikan: Base URL tidak valid.`);
+    return null;
+  }
+  const model = input.model.trim();
+  if (!model) {
+    console.warn(`[doa-ai] Provider ${index + 1} diabaikan: Model kosong.`);
+    return null;
+  }
+  return {
+    name: input.name?.trim() || defaultName(baseUrl, index),
+    apiKey,
+    baseUrl,
+    model,
+    orgId: input.orgId?.trim() || undefined,
+  };
+}
+
+/**
+ * Provider dari environment variable.
+ * Provider 1 memakai nama OPENAI_* (kompatibel dengan konfigurasi lama);
+ * provider 2 dan 3 memakai AI_PROVIDER_2_* / AI_PROVIDER_3_*.
+ */
+function providersFromEnv(): AiProvider[] {
+  const list: AiProvider[] = [];
+  const p1 = buildProvider(
+    {
+      name: process.env.AI_PROVIDER_1_NAME,
+      apiKey: process.env.OPENAI_API_KEY || '',
+      baseUrl: process.env.OPENAI_BASE_URL || 'https://api.openai.com/v1',
+      model: process.env.OPENAI_MODEL || 'gpt-4o-mini',
+      orgId: process.env.OPENAI_ORG_ID,
+    },
+    0
+  );
+  if (p1) list.push(p1);
+  for (let i = 2; i <= MAX_PROVIDERS; i++) {
+    const p = buildProvider(
+      {
+        name: process.env[`AI_PROVIDER_${i}_NAME`],
+        apiKey: process.env[`AI_PROVIDER_${i}_API_KEY`] || '',
+        baseUrl: process.env[`AI_PROVIDER_${i}_BASE_URL`] || '',
+        model: process.env[`AI_PROVIDER_${i}_MODEL`] || '',
+        orgId: process.env[`AI_PROVIDER_${i}_ORG_ID`],
       },
-    };
+      i - 1
+    );
+    if (p) list.push(p);
+  }
+  return list;
+}
+
+export async function loadSettings(): Promise<{ settings: AiSettings | null; source: SettingsSource }> {
+  const envProviders = providersFromEnv();
+  if (envProviders.length > 0) {
+    return { source: 'env', settings: { providers: envProviders, updatedAt: 'env' } };
   }
   try {
     const raw = await fs.readFile(/* turbopackIgnore: true */ settingsFilePath(), 'utf8');
     const secret = process.env.SETTINGS_SECRET;
     if (!secret) return { settings: null, source: null };
     const json = await decryptText(secret, raw);
-    return { settings: JSON.parse(json) as AiSettings, source: 'file' };
+    const parsed = JSON.parse(json) as Partial<AiSettings>;
+    const providers = Array.isArray(parsed.providers)
+      ? parsed.providers.filter((p) => p && typeof p.apiKey === 'string' && p.apiKey.trim())
+      : [];
+    if (providers.length === 0) return { settings: null, source: null };
+    return { settings: { providers, updatedAt: String(parsed.updatedAt || '') }, source: 'file' };
   } catch {
     return { settings: null, source: null };
   }
 }
 
 export async function saveSettingsFile(input: {
-  apiKey: string;
-  orgId?: string;
-  baseUrl: string;
-  model: string;
+  providers: Array<{
+    name?: string;
+    apiKey: string;
+    orgId?: string;
+    baseUrl: string;
+    model: string;
+  }>;
 }): Promise<void> {
   const secret = process.env.SETTINGS_SECRET;
   if (!secret) throw new Error('SETTINGS_SECRET belum diatur di environment.');
-  const payload: AiSettings = {
-    apiKey: input.apiKey.trim(),
-    orgId: input.orgId?.trim() || undefined,
-    baseUrl: input.baseUrl.trim().replace(/\/+$/, '') || 'https://api.openai.com/v1',
-    model: input.model.trim(),
-    updatedAt: new Date().toISOString(),
-  };
-  if (!payload.apiKey) throw new Error('API Key tidak boleh kosong.');
-  if (!payload.model) throw new Error('Model tidak boleh kosong.');
+  if (!Array.isArray(input.providers) || input.providers.length === 0) {
+    throw new Error('Minimal satu provider harus diisi.');
+  }
+  if (input.providers.length > MAX_PROVIDERS) {
+    throw new Error(`Maksimal ${MAX_PROVIDERS} provider.`);
+  }
+  const providers: AiProvider[] = [];
+  input.providers.forEach((raw, i) => {
+    const apiKey = String(raw.apiKey ?? '').trim();
+    const baseUrl = String(raw.baseUrl ?? '').trim().replace(/\/+$/, '');
+    const model = String(raw.model ?? '').trim();
+    const anyFilled = apiKey || baseUrl || model || String(raw.name ?? '').trim() || String(raw.orgId ?? '').trim();
+    if (!anyFilled) return; // slot provider opsional yang dikosongkan
+    if (!apiKey || !baseUrl || !model) {
+      throw new Error(`Provider ${i + 1}: API Key, Base URL, dan Model wajib diisi semua atau dikosongkan semua.`);
+    }
+    if (!validBaseUrl(baseUrl)) throw new Error(`Provider ${i + 1}: Base URL harus diawali http:// atau https://.`);
+    providers.push({
+      name: String(raw.name ?? '').trim() || defaultName(baseUrl, i),
+      apiKey,
+      baseUrl,
+      model,
+      orgId: String(raw.orgId ?? '').trim() || undefined,
+    });
+  });
+  if (providers.length === 0) throw new Error('Minimal satu provider harus diisi.');
+  const payload: AiSettings = { providers, updatedAt: new Date().toISOString() };
   const enc = await encryptText(secret, JSON.stringify(payload));
   await fs.writeFile(settingsFilePath(), enc, 'utf8');
 }
@@ -86,12 +196,15 @@ export async function saveSettingsFile(input: {
 export async function getSettingsStatus(): Promise<SettingsStatus> {
   const { settings, source } = await loadSettings();
   return {
-    configured: !!settings?.apiKey,
+    configured: !!settings && settings.providers.length > 0,
     source,
-    model: settings?.model,
-    baseUrl: settings?.baseUrl,
-    apiKeyLast4: settings?.apiKey ? '••••' + settings.apiKey.slice(-4) : undefined,
-    orgIdSet: !!settings?.orgId,
+    providers: (settings?.providers ?? []).map((p) => ({
+      name: p.name,
+      model: p.model,
+      baseUrl: p.baseUrl,
+      apiKeyLast4: '••••' + p.apiKey.slice(-4),
+      orgIdSet: !!p.orgId,
+    })),
     filePersistent: isFilePersistent(),
     adminEnabled: adminTokenConfigured(),
   };

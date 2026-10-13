@@ -25,14 +25,21 @@ navigasi publik).
    Build command `npm run build` dan publish directory `.next` sudah diatur di
    `netlify.toml`; runtime Next.js Netlify terdeteksi otomatis.
 3. Isi Environment Variables di dashboard (disarankan untuk produksi):
-   - `OPENAI_API_KEY` — kunci API provider (wajib agar layanan aktif)
+   - `OPENAI_API_KEY` — kunci API provider 1 (wajib agar layanan aktif)
+   - `OPENAI_BASE_URL` — endpoint OpenAI-compatible; untuk ZenMux:
+     `https://zenmux.ai/api/v1` (default `https://api.openai.com/v1`)
+   - `OPENAI_MODEL` — default `gpt-4o-mini`; untuk ZenMux memakai format
+     `provider/model`, mis. `openai/gpt-5-mini`
+   - `AI_PROVIDER_1_NAME` — opsional, label provider 1 (mis. `ZenMux`)
    - `OPENAI_ORG_ID` — opsional
-   - `OPENAI_BASE_URL` — default `https://api.openai.com/v1`
-   - `OPENAI_MODEL` — default `gpt-4o-mini`
+   - `AI_PROVIDER_2_*` / `AI_PROVIDER_3_*` — opsional, provider cadangan
+     (lihat `.env.example`; pola nama: `AI_PROVIDER_2_API_KEY`,
+     `AI_PROVIDER_2_BASE_URL`, `AI_PROVIDER_2_MODEL`, dst.)
    - `ADMIN_TOKEN` — token untuk membuka `/admin` (wajib)
    - `SETTINGS_SECRET` — kunci enkripsi penyimpanan panel admin (wajib bila
      memakai panel admin; buat acak 32 byte hex)
-   - `LLM_TIMEOUT_MS` — opsional, default `20000`
+   - `LLM_TIMEOUT_MS` — opsional; jatah waktu per provider dalam ms
+     (default `20000`, otomatis `8000` saat serverless bila tidak diatur)
 4. Pasang domain: Domain management → Add custom domain → `doa.ai.id`,
    lalu di pengelola DNS domain buat CNAME `doa` → `<nama-situs>.netlify.app`.
    Netlify menerbitkan sertifikat HTTPS otomatis.
@@ -63,6 +70,41 @@ sehingga domain kustom memakai Netlify.
    dengan jujur (tidak mengarang).
 5. Bila LLM gagal, aplikasi menampilkan hasil pencocokan langsung dengan
    penanda yang jelas.
+
+## Provider AI & failover (maksimal 3)
+
+Aplikasi mendukung hingga 3 provider yang kompatibel dengan OpenAI, dipakai
+berurutan sebagai cadangan. Bila provider 1 gagal (timeout, 429, 5xx, 401/403,
+atau koneksi putus), permintaan otomatis dialihkan ke provider 2, lalu 3.
+
+- Provider 1 memakai variabel `OPENAI_*` (kompatibel dengan konfigurasi lama):
+  `OPENAI_API_KEY`, `OPENAI_BASE_URL`, `OPENAI_MODEL`, `OPENAI_ORG_ID` (opsional),
+  `AI_PROVIDER_1_NAME` (opsional, default: nama host dari Base URL).
+- Provider 2: `AI_PROVIDER_2_NAME` (opsional), `AI_PROVIDER_2_API_KEY`,
+  `AI_PROVIDER_2_BASE_URL`, `AI_PROVIDER_2_MODEL`, `AI_PROVIDER_2_ORG_ID` (opsional).
+- Provider 3: pola yang sama dengan `AI_PROVIDER_3_*`.
+- Provider tanpa API Key diabaikan; provider 2/3 yang tidak lengkap (mis. tanpa
+  Base URL atau Model) dilewati dengan peringatan di log server.
+- Jika satu saja `*_API_KEY` diisi, seluruh konfigurasi diambil dari env dan
+  panel `/admin` dikunci. Tanpa env, provider bisa diatur lewat `/admin`
+  (maksimal 3, tersimpan terenkripsi).
+- Tiap provider mendapat jatah waktu `LLM_TIMEOUT_MS` (default 20 dtk; otomatis
+  8 dtk saat serverless di Netlify/Vercel bila tidak diatur, agar muat di bawah
+  batas ~10 dtk Function paket gratis). Kegagalan cepat (koneksi ditolak, 429,
+  5xx, auth) dialihkan dalam hitungan milidetik.
+- Status HTTP 400/404/422 TIDAK memicu failover (permintaan yang salah akan
+  gagal di semua provider); yang dicoba ulang hanya kegagalan transien.
+- Nama provider yang melayani permintaan disertakan di respons API (`provider`);
+  UI publik tidak menampilkannya.
+
+Contoh ZenMux sebagai provider utama:
+
+```
+OPENAI_API_KEY=<kunci-zenmux>
+OPENAI_BASE_URL=https://zenmux.ai/api/v1
+OPENAI_MODEL=openai/gpt-5-mini
+AI_PROVIDER_1_NAME=ZenMux
+```
 
 ## Keamanan
 
