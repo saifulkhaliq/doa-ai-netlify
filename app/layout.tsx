@@ -13,15 +13,67 @@ const amiri = Amiri({
   variable: "--font-amiri",
 });
 
+const SITE_URL = "https://doa.ai.id";
+const DESCRIPTION_ID =
+  "Ceritakan situasimu dengan kata-katamu sendiri. DOA-AI mencarikan doa dan dzikir yang bersumber jelas dari korpus terverifikasi manusia. AI tidak mengarang doa.";
+
 export const metadata: Metadata = {
-  title: "DOA-AI — Teman Doa Harianmu",
-  description:
-    "Ceritakan situasimu dengan kata-katamu sendiri. DOA-AI mencarikan doa dan dzikir yang bersumber jelas dari korpus terverifikasi. AI tidak mengarang doa.",
+  metadataBase: new URL(SITE_URL),
+  title: {
+    default: "DOA-AI — Teman Doa Harianmu",
+    template: "%s · DOA-AI",
+  },
+  description: DESCRIPTION_ID,
+  keywords: [
+    "doa",
+    "dzikir",
+    "doa harian",
+    "kumpulan doa",
+    "doa sehari-hari",
+    "du'a",
+    "dhikr",
+    "daily dua",
+    "islam",
+    "ahlussunnah",
+  ],
+  authors: [{ name: "DOA-AI" }],
+  creator: "DOA-AI",
+  robots: { index: true, follow: true },
+  alternates: { canonical: "/" },
+  openGraph: {
+    type: "website",
+    locale: "id_ID",
+    alternateLocale: ["en_US"],
+    url: "/",
+    siteName: "DOA-AI",
+    title: "DOA-AI — Teman Doa Harianmu",
+    description: DESCRIPTION_ID,
+  },
+  twitter: {
+    card: "summary",
+    title: "DOA-AI — Teman Doa Harianmu",
+    description: DESCRIPTION_ID,
+  },
+};
+
+const JSON_LD = {
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  name: "DOA-AI",
+  url: SITE_URL,
+  description: DESCRIPTION_ID,
+  inLanguage: ["id", "en"],
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="id" className={amiri.variable}>
+      <head>
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(JSON_LD) }}
+        />
+      </head>
       <body className="min-h-screen flex flex-col">
         <LocaleProvider>
           <Header />
