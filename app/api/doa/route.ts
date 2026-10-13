@@ -2,17 +2,22 @@ import { NextRequest, NextResponse } from 'next/server';
 import { loadSettings } from '@/lib/settings';
 import { retrieve, type DoaEntry } from '@/lib/corpus';
 import { rankCandidates } from '@/lib/llm';
-
+import { STRINGS, type Locale } from '@/lib/i18n';
 
 interface PublicDoa {
   id: string;
   judul: string;
+  judul_en: string;
   situasi: string;
+  situasi_en: string;
   arab: string;
   transliterasi: string;
+  transliterasi_en: string;
   arti: string;
+  arti_en: string;
   sumber: DoaEntry['sumber'];
   konteks: string;
+  konteks_en: string;
   alasan: string;
 }
 
@@ -24,71 +29,72 @@ function toPublic(entry: DoaEntry, alasan: string): PublicDoa {
   return {
     id: entry.id,
     judul: entry.judul,
+    judul_en: entry.judul_en,
     situasi: entry.situasi,
+    situasi_en: entry.situasi_en,
     arab: entry.arab,
     transliterasi: entry.transliterasi,
+    transliterasi_en: entry.transliterasi_en,
     arti: entry.arti,
+    arti_en: entry.arti_en,
     sumber: entry.sumber,
     konteks: entry.konteks,
+    konteks_en: entry.konteks_en,
     alasan,
   };
 }
 
-const SARAN_UMUM =
-  'Coba ceritakan dengan kata yang lebih umum, misalnya "cemas", "belajar", "sakit", "tidur", atau "bepergian".';
+function parseLocale(v: unknown): Locale {
+  return v === 'en' ? 'en' : 'id';
+}
 
 export async function POST(req: NextRequest) {
   let body: unknown;
   try {
     body = await req.json();
   } catch {
-    return NextResponse.json({ error: 'Permintaan tidak valid.' }, { status: 400 });
+    return NextResponse.json({ error: STRINGS.id.api_invalid }, { status: 400 });
   }
 
-  const situasi = String((body as { situasi?: unknown })?.situasi ?? '').trim();
+  const b = body as { situasi?: unknown; locale?: unknown };
+  const locale = parseLocale(b.locale);
+  const t = STRINGS[locale];
+  const situasi = String(b.situasi ?? '').trim();
+
   if (situasi.length < 3 || situasi.length > 500) {
-    return NextResponse.json(
-      { error: 'Ceritakan situasimu dalam 3 sampai 500 karakter.' },
-      { status: 400 }
-    );
+    return NextResponse.json({ error: t.api_short }, { status: 400 });
   }
 
   const { settings } = await loadSettings();
   if (!settings?.apiKey) {
     return NextResponse.json(
-      { error: 'Layanan AI belum dikonfigurasi oleh pengelola.', code: 'NOT_CONFIGURED' },
+      { error: t.api_not_configured, code: 'NOT_CONFIGURED' },
       { status: 503 }
     );
   }
 
-  const scored = retrieve(situasi, 3);
-  if (scored.length === 0) {
-    return NextResponse.json({
+  const nomatch = () =>
+    NextResponse.json({
       tidak_cocok: true,
-      pesan: `Belum ada doa yang cocok di korpus kami untuk situasi ini. ${SARAN_UMUM}`,
+      pesan: `${t.api_nomatch} ${t.api_nomatch_hint}`,
     });
-  }
+
+  const scored = retrieve(situasi, 3);
+  if (scored.length === 0) return nomatch();
 
   const candidates = scored.map((s) => s.entry);
-  const ranked = await rankCandidates(settings, situasi, candidates);
+  const ranked = await rankCandidates(settings, situasi, candidates, locale);
 
   if (!ranked.ok) {
     // Fallback jujur: tampilkan hasil pencocokan langsung tanpa AI.
     return NextResponse.json({
-      hasil: candidates.map((e) =>
-        toPublic(e, 'Ditampilkan dari pencocokan langsung karena layanan AI sedang tidak tersedia.')
-      ),
+      hasil: candidates.map((e) => toPublic(e, '')),
       mode: 'tanpa_ai',
-      peringatan: 'Penyusunan AI sedang tidak tersedia, menampilkan hasil pencocokan langsung.',
+      peringatan: t.warn_fallback,
     });
   }
 
-  if (ranked.tidakCocok || ranked.ranked.length === 0) {
-    return NextResponse.json({
-      tidak_cocok: true,
-      pesan: `Belum ada doa yang cocok di korpus kami untuk situasi ini. ${SARAN_UMUM}`,
-    });
-  }
+  if (ranked.tidakCocok || ranked.ranked.length === 0) return nomatch();
 
   return NextResponse.json({
     hasil: ranked.ranked.map((r) => toPublic(r.entry, r.alasan)),

@@ -1,4 +1,8 @@
-import Link from "next/link";
+'use client';
+
+import Link from 'next/link';
+import { useLocale } from './LocaleContext';
+import type { Locale } from '@/lib/i18n';
 
 function StarMark() {
   return (
@@ -12,33 +16,62 @@ function StarMark() {
   );
 }
 
+function LocaleToggle() {
+  const { locale, setLocale } = useLocale();
+  const btn = (l: Locale, label: string) => (
+    <button
+      key={l}
+      type="button"
+      onClick={() => setLocale(l)}
+      aria-pressed={locale === l}
+      className={`px-2.5 py-1.5 text-xs font-semibold rounded-md transition-colors min-h-[32px] cursor-pointer ${
+        locale === l ? 'bg-emerald-deep text-white' : 'text-muted-ink hover:text-emerald-ink'
+      }`}
+    >
+      {label}
+    </button>
+  );
+  return (
+    <div
+      className="flex items-center gap-0.5 rounded-lg border border-sand bg-white p-0.5"
+      role="group"
+      aria-label="Language / Bahasa"
+    >
+      {btn('id', 'ID')}
+      {btn('en', 'EN')}
+    </div>
+  );
+}
+
 export default function Header() {
+  const { t } = useLocale();
   return (
     <header className="w-full border-b border-sand bg-ivory/90 backdrop-blur sticky top-0 z-40">
-      <div className="max-w-3xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
-        <Link href="/" className="flex items-center gap-2.5" aria-label="DOA-AI beranda">
+      <div className="max-w-3xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-2">
+        <Link href="/" className="flex items-center gap-2.5" aria-label="DOA-AI home">
           <StarMark />
           <span className="font-bold text-lg tracking-tight text-emerald-ink">DOA-AI</span>
         </Link>
         <nav className="flex items-center gap-1 sm:gap-2 text-sm font-medium">
           <Link
             href="/"
-            className="px-3 py-2 rounded-lg text-muted-ink hover:text-emerald-ink hover:bg-sand transition-colors"
+            className="px-2.5 sm:px-3 py-2 rounded-lg text-muted-ink hover:text-emerald-ink hover:bg-sand transition-colors"
           >
-            Beranda
+            {t.nav_home}
           </Link>
           <Link
             href="/koleksi"
-            className="px-3 py-2 rounded-lg text-muted-ink hover:text-emerald-ink hover:bg-sand transition-colors"
+            className="px-2.5 sm:px-3 py-2 rounded-lg text-muted-ink hover:text-emerald-ink hover:bg-sand transition-colors"
           >
-            Koleksi
+            {t.nav_collection}
           </Link>
           <Link
             href="/tentang"
-            className="px-3 py-2 rounded-lg text-muted-ink hover:text-emerald-ink hover:bg-sand transition-colors"
+            className="px-2.5 sm:px-3 py-2 rounded-lg text-muted-ink hover:text-emerald-ink hover:bg-sand transition-colors"
           >
-            Tentang
+            {t.nav_about}
           </Link>
+          <LocaleToggle />
         </nav>
       </div>
     </header>

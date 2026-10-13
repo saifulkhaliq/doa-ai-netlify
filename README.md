@@ -88,6 +88,25 @@ hadits, dan derajat) sebelum dipakai produksi. Kebijakan sumber: Ahlussunnah
 wal Jamaah; kecualikan aliran menyimpang dan amalan tanpa sanad kuat
 (lihat halaman `/tentang`).
 
+## Lokalisasi (i18n)
+
+Antarmuka tersedia dalam Bahasa Indonesia dan Inggris (`lib/i18n.ts`).
+
+- Default bahasa ditentukan di sisi klien (`components/LocaleContext.tsx`): pengunjung dari **Indonesia, Malaysia, dan Brunei** (kode negara ID/MY/BN via ipapi.co) mendapat Bahasa Indonesia; selainnya Bahasa Inggris. Hasilnya disimpan di `localStorage` (`doa-ai-locale`).
+- Pengguna bisa mengganti bahasa kapan saja lewat tombol **ID/EN** di header.
+- Korpus (`data/corpus.json`) menyimpan varian Inggris per entri: `judul_en`, `situasi_en`, `konteks_en`, `transliterasi_en` (transliterasi Arab ke Inggris), `arti_en` (terjemahan Inggris), plus kata kunci Inggris di `tags` agar pencarian berbahasa Inggris tetap cocok.
+- `POST /api/doa` menerima `locale: "id" | "en"`; pesan API dan bahasa "alasan" dari LLM mengikuti locale.
+- Halaman `/admin` tetap berbahasa Indonesia (panel internal pengelola).
+
+## Standar sumber (patokan internal)
+
+Tetap menjadi acuan tim penelaah, tetapi **tidak ditampilkan di frontend**. Tersimpan di `SOURCE_STANDARD` (`lib/i18n.ts`):
+
+- Tidak memasukkan materi dari aliran menyimpang (Syiah, Mu'tazilah, Madkhaliyah, Khawarij, dan sejenisnya).
+- Tidak memasukkan doa/amalan tanpa sanad yang kuat, termasuk praktik tradisi lokal-budaya (mis. kejawen) atau amalan yang dinisbatkan ke organisasi tanpa dasar dalil yang jelas.
+
+Halaman `/tentang` hanya menampilkan pernyataan standar Ahlussunnah wal Jamaah dan proses verifikasi manusia, tanpa daftar pengecualian di atas.
+
 ## Struktur
 
 ```

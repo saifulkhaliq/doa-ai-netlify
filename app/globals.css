@@ -1,5 +1,4 @@
 @import "tailwindcss";
-@import url("https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&display=swap");
 
 /* Font Arab utama: Adobe Naskh lokal (public/fonts/). Amiri sebagai cadangan
    bila file font belum disalin ke repo (mis. push awal tanpa file biner). */
@@ -35,7 +34,7 @@ body {
 
 /* Teks Arab: selalu dibaca kanan-ke-kiri, font Naskh bersyakal. */
 .arab {
-  font-family: "Adobe Naskh", "Amiri", "Traditional Arabic", serif;
+  font-family: "Adobe Naskh", var(--font-amiri), "Amiri", "Traditional Arabic", serif;
   direction: rtl;
   unicode-bidi: isolate;
   line-height: 2.4;

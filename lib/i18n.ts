@@ -1,0 +1,237 @@
+export type Locale = 'id' | 'en';
+
+export interface HowStep {
+  judul: string;
+  isi: string;
+}
+
+export interface StringsShape {
+  nav_home: string;
+  nav_collection: string;
+  nav_about: string;
+  hero_badge: string;
+  hero_title_a: string;
+  hero_title_b: string;
+  hero_sub: string;
+  form_label: string;
+  form_placeholder: string;
+  form_button: string;
+  form_searching: string;
+  form_searching_note: string;
+  samples: string[];
+  warn_fallback: string;
+  notfound_title: string;
+  notfound_note: string;
+  error_title: string;
+  error_offline: string;
+  error_short: string;
+  card_transliteration: string;
+  card_meaning: string;
+  card_source: string;
+  card_when: string;
+  card_save: string;
+  card_saved: string;
+  how_title: string;
+  how_steps: HowStep[];
+  how_note: string;
+  koleksi_title: string;
+  koleksi_sub: string;
+  koleksi_empty_title: string;
+  koleksi_empty_sub: string;
+  koleksi_cta: string;
+  koleksi_delete: string;
+  tentang_title: string;
+  tentang_intro: string;
+  tentang_principle_title: string;
+  tentang_principle_head: string;
+  tentang_principle_body: string;
+  tentang_source_title: string;
+  tentang_source_p1: string;
+  tentang_source_p3: string;
+  tentang_limits_title: string;
+  tentang_limits: string[];
+  footer_head: string;
+  footer_body: string;
+  footer_note: string;
+  api_not_configured: string;
+  api_nomatch: string;
+  api_nomatch_hint: string;
+  api_invalid: string;
+  api_short: string;
+}
+
+/**
+ * PATOKAN SUMBER INTERNAL — tidak ditampilkan di frontend.
+ * Korpus DOA-AI tidak memasukkan materi dari daftar di bawah ini.
+ * Disimpan di sini (dan README) sebagai acuan tim penelaah, bukan untuk publik.
+ */
+export const SOURCE_STANDARD: Record<Locale, { intro: string; items: string[] }> = {
+  id: {
+    intro: 'Kami tidak memasukkan materi dari:',
+    items: [
+      'Aliran-aliran menyimpang seperti Syiah, Mu’tazilah, Madkhaliyah, dan Khawarij.',
+      'Doa atau amalan tanpa sanad yang kuat, termasuk praktik yang bersumber dari tradisi lokal-budaya seperti kejawen atau amalan yang dinisbatkan ke organisasi tanpa dasar dalil yang jelas.',
+    ],
+  },
+  en: {
+    intro: 'We do not include material from:',
+    items: [
+      'Deviant sects such as the Shi‘a, Mu‘tazila, Madkhalis, and Khawarij.',
+      'Du‘a or practices without a strong chain of narration, including practices rooted in local-cultural traditions or attributed to organizations without clear evidential basis.',
+    ],
+  },
+};
+
+/**
+ * Kamus antarmuka. Bahasa Indonesia untuk pengunjung Indonesia, Malaysia,
+ * dan Brunei; bahasa Inggris untuk selainnya (deteksi di sisi klien).
+ * Halaman /admin tetap berbahasa Indonesia (panel internal pengelola).
+ */
+export const STRINGS: Record<Locale, StringsShape> = {
+  id: {
+    nav_home: 'Beranda',
+    nav_collection: 'Koleksi',
+    nav_about: 'Tentang',
+    hero_badge: 'AI tidak mengarang doa',
+    hero_title_a: 'Ceritakan situasimu,',
+    hero_title_b: 'temukan doa yang bersumber.',
+    hero_sub:
+      'Tulis dengan kata-katamu sendiri. DOA-AI mencarikan doa dan dzikir yang sesuai dari korpus terverifikasi, lengkap dengan teks Arab, arti, dan sumbernya.',
+    form_label: 'Kamu sedang dalam situasi apa?',
+    form_placeholder: 'Contoh: lagi cemas soal pekerjaan besok…',
+    form_button: 'Carikan doa',
+    form_searching: 'Mencarikan doa…',
+    form_searching_note: 'Mencarikan doa yang sesuai dari korpus terverifikasi…',
+    samples: ['Lagi cemas soal pekerjaan', 'Mau keluar rumah', 'Mau belajar untuk ujian', 'Sedang sakit'],
+    warn_fallback: 'Penyusunan AI sedang tidak tersedia, menampilkan hasil pencocokan langsung.',
+    notfound_title: 'Belum ada doa yang cocok',
+    notfound_note: 'DOA-AI tidak mengarang doa baru. Korpus kami terus ditambah oleh tim penelaah.',
+    error_title: 'Terjadi kendala',
+    error_offline: 'Tidak dapat terhubung ke layanan. Periksa koneksimu lalu coba lagi.',
+    error_short: 'Ceritakan situasimu dalam 3 sampai 500 karakter.',
+    card_transliteration: 'Transliterasi',
+    card_meaning: 'Arti',
+    card_source: 'Sumber',
+    card_when: 'Kapan dibaca',
+    card_save: 'Simpan ke koleksi',
+    card_saved: 'Sudah tersimpan di koleksi',
+    how_title: 'Cara kerja DOA-AI',
+    how_steps: [
+      { judul: 'Kamu bercerita', isi: 'Tulis situasimu dengan bahasa sehari-hari, seperti bercerita ke teman.' },
+      { judul: 'Kami mencarikan', isi: 'DOA-AI memilih doa yang paling sesuai dari korpus yang sudah diverifikasi manusia.' },
+      { judul: 'Kamu meninjau', isi: 'Periksa teks, arti, dan sumbernya sebelum disimpan atau diamalkan.' },
+    ],
+    how_note:
+      'Teks Arab dan rujukan hadits selalu diambil apa adanya dari korpus terverifikasi. AI hanya membantu memilih dan menjelaskan, bukan menyusun redaksi doa.',
+    koleksi_title: 'Koleksi doamu',
+    koleksi_sub:
+      'Doa yang kamu simpan tersimpan di perangkat ini saja, tanpa akun dan tanpa dikirim ke mana pun.',
+    koleksi_empty_title: 'Koleksimu masih kosong',
+    koleksi_empty_sub: 'Cari doa dari beranda, lalu simpan yang kamu butuhkan.',
+    koleksi_cta: 'Cari doa',
+    koleksi_delete: 'Hapus dari koleksi',
+    tentang_title: 'Tentang DOA-AI',
+    tentang_intro:
+      'DOA-AI adalah pendamping doa dan dzikir harian. Kamu bercerita tentang situasimu dengan bahasa sehari-hari, lalu DOA-AI mencarikan doa yang sesuai dari korpus yang sudah diverifikasi manusia, lengkap dengan teks Arab, transliterasi, arti, dan sumbernya.',
+    tentang_principle_title: 'Prinsip utama kami',
+    tentang_principle_head: 'AI tidak mengarang doa.',
+    tentang_principle_body:
+      'AI di DOA-AI hanya membantu mencarikan, menyaring, dan menyesuaikan pilihan dari korpus terverifikasi. Teks Arab dan rujukan hadits selalu ditampilkan apa adanya dari korpus, tidak pernah disusun oleh mesin. Kalau tidak ada yang cocok, kami mengatakannya dengan jujur, bukan mengarang jawaban.',
+    tentang_source_title: 'Standar sumber kami',
+    tentang_source_p1:
+      'Korpus DOA-AI disusun mengikuti standar Ahlussunnah wal Jamaah. Setiap entri diverifikasi oleh penelaah manusia: matan dicek pada sumber primer, nomor hadits dicocokkan, dan derajat keshahihan dicantumkan apa adanya.',
+    tentang_source_p3:
+      'Popularitas suatu amalan di masyarakat bukan pengganti pemeriksaan sumber, sanad, dan derajat. Yang kami tampilkan hanyalah yang lolos verifikasi.',
+    tentang_limits_title: 'Batasan yang perlu kamu tahu',
+    tentang_limits: [
+      'DOA-AI bukan fatwa dan bukan pengganti bertanya kepada ustadz atau ulama.',
+      'Untuk masalah agama yang pelik atau butuh penjelasan hukum, tanyakan langsung kepada yang berilmu.',
+      'Korpus kami terus bertambah. Doa yang belum ada hari ini bisa tersedia di pembaruan berikutnya.',
+    ],
+    footer_head: 'DOA-AI tidak mengarang doa.',
+    footer_body:
+      'DOA-AI membantu mencarikan, menyaring, dan menyesuaikan doa dari korpus yang terverifikasi manusia. Setiap doa ditampilkan bersama sumbernya agar dapat dipertanggungjawabkan.',
+    footer_note:
+      'Bukan fatwa dan bukan pengganti bertanya kepada ustadz atau ulama. Jika ragu tentang suatu amalan, tanyakan kepada yang berilmu.',
+    api_not_configured: 'Layanan AI belum dikonfigurasi oleh pengelola.',
+    api_nomatch: 'Belum ada doa yang cocok di korpus kami untuk situasi ini.',
+    api_nomatch_hint:
+      'Coba ceritakan dengan kata yang lebih umum, misalnya "cemas", "belajar", "sakit", "tidur", atau "bepergian".',
+    api_invalid: 'Permintaan tidak valid.',
+    api_short: 'Ceritakan situasimu dalam 3 sampai 500 karakter.',
+  },
+  en: {
+    nav_home: 'Home',
+    nav_collection: 'Collection',
+    nav_about: 'About',
+    hero_badge: 'AI does not invent du‘a',
+    hero_title_a: 'Describe your situation,',
+    hero_title_b: 'find a sourced du‘a.',
+    hero_sub:
+      'Write in your own words. DOA-AI finds matching du‘a and dhikr from a human-verified corpus, complete with Arabic text, meaning, and sources.',
+    form_label: 'What situation are you in?',
+    form_placeholder: 'Example: feeling anxious about work tomorrow…',
+    form_button: 'Find a du‘a',
+    form_searching: 'Finding a du‘a…',
+    form_searching_note: 'Finding a matching du‘a from the verified corpus…',
+    samples: ['Feeling anxious about work', 'Leaving the house', 'Studying for an exam', 'Feeling sick'],
+    warn_fallback: 'AI ranking is currently unavailable; showing direct matches.',
+    notfound_title: 'No matching du‘a found',
+    notfound_note: 'DOA-AI does not invent new du‘a. Our corpus keeps growing through human review.',
+    error_title: 'Something went wrong',
+    error_offline: 'Could not reach the service. Check your connection and try again.',
+    error_short: 'Describe your situation in 3 to 500 characters.',
+    card_transliteration: 'Transliteration',
+    card_meaning: 'Meaning',
+    card_source: 'Source',
+    card_when: 'When to recite',
+    card_save: 'Save to collection',
+    card_saved: 'Saved to your collection',
+    how_title: 'How DOA-AI works',
+    how_steps: [
+      { judul: 'You describe', isi: 'Write your situation in everyday language, like telling a friend.' },
+      { judul: 'We find', isi: 'DOA-AI picks the most fitting du‘a from a human-verified corpus.' },
+      { judul: 'You review', isi: 'Check the text, meaning, and source before saving or practicing it.' },
+    ],
+    how_note:
+      'Arabic text and hadith references are always taken verbatim from the verified corpus. AI only helps select and explain, never composes du‘a wording.',
+    koleksi_title: 'Your du‘a collection',
+    koleksi_sub:
+      'Saved du‘a are stored only on this device — no account, nothing sent anywhere.',
+    koleksi_empty_title: 'Your collection is empty',
+    koleksi_empty_sub: 'Find a du‘a from the home page, then save the ones you need.',
+    koleksi_cta: 'Find a du‘a',
+    koleksi_delete: 'Remove from collection',
+    tentang_title: 'About DOA-AI',
+    tentang_intro:
+      'DOA-AI is a daily du‘a and dhikr companion. Describe your situation in everyday language, and DOA-AI finds a fitting du‘a from a human-verified corpus — complete with Arabic text, transliteration, meaning, and sources.',
+    tentang_principle_title: 'Our core principle',
+    tentang_principle_head: 'AI does not invent du‘a.',
+    tentang_principle_body:
+      'AI in DOA-AI only helps find, filter, and match selections from a verified corpus. Arabic text and hadith references are always shown verbatim from the corpus, never composed by a machine. When nothing fits, we say so honestly instead of inventing an answer.',
+    tentang_source_title: 'Our sourcing standard',
+    tentang_source_p1:
+      'The DOA-AI corpus follows the Ahlussunnah wal Jamaah standard. Every entry is verified by human reviewers: the text is checked against primary sources, hadith numbers are matched, and authenticity gradings are stated as they are.',
+    tentang_source_p3:
+      'The popularity of a practice is no substitute for checking sources, chains, and gradings. We only show what passes verification.',
+    tentang_limits_title: 'Limitations you should know',
+    tentang_limits: [
+      'DOA-AI is not a fatwa and not a substitute for asking scholars.',
+      'For complex religious matters, ask people of knowledge directly.',
+      'Our corpus keeps growing. A du‘a missing today may appear in a future update.',
+    ],
+    footer_head: 'DOA-AI does not invent du‘a.',
+    footer_body:
+      'DOA-AI helps find, filter, and match du‘a from a human-verified corpus. Every du‘a is shown with its source so it stays accountable.',
+    footer_note:
+      'Not a fatwa and not a substitute for asking scholars. When in doubt about a practice, ask people of knowledge.',
+    api_not_configured: 'The AI service has not been configured by the administrator.',
+    api_nomatch: 'No matching du‘a found in our corpus for this situation.',
+    api_nomatch_hint:
+      'Try describing it in more general words, for example "anxious", "study", "sick", "sleep", or "travel".',
+    api_invalid: 'Invalid request.',
+    api_short: 'Describe your situation in 3 to 500 characters.',
+  },
+};
+
+export type Strings = StringsShape;

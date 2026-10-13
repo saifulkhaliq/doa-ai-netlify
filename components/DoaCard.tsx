@@ -1,3 +1,6 @@
+import type { Locale } from '@/lib/i18n';
+import { STRINGS } from '@/lib/i18n';
+
 export interface Sumber {
   kitab: string;
   nomor?: string;
@@ -8,26 +11,36 @@ export interface Sumber {
 export interface PublicDoa {
   id: string;
   judul: string;
+  judul_en: string;
   situasi: string;
+  situasi_en: string;
   arab: string;
   transliterasi: string;
+  transliterasi_en: string;
   arti: string;
+  arti_en: string;
   sumber: Sumber;
   konteks: string;
+  konteks_en: string;
   alasan: string;
 }
 
 interface Props {
   doa: PublicDoa;
+  locale: Locale;
   onSave?: () => void;
   saved?: boolean;
 }
 
-export default function DoaCard({ doa, onSave, saved }: Props) {
+export default function DoaCard({ doa, locale, onSave, saved }: Props) {
+  const t = STRINGS[locale];
+  const en = locale === 'en';
   return (
     <article className="bg-white rounded-2xl border border-sand shadow-sm p-6 sm:p-8">
-      <p className="text-xs font-semibold uppercase tracking-widest text-gold">{doa.situasi}</p>
-      <h3 className="mt-1 text-xl font-bold text-emerald-ink">{doa.judul}</h3>
+      <p className="text-xs font-semibold uppercase tracking-widest text-gold">
+        {en ? doa.situasi_en : doa.situasi}
+      </p>
+      <h3 className="mt-1 text-xl font-bold text-emerald-ink">{en ? doa.judul_en : doa.judul}</h3>
 
       <p dir="rtl" className="arab text-[1.7rem] sm:text-4xl text-emerald-ink text-right mt-6">
         {doa.arab}
@@ -36,34 +49,36 @@ export default function DoaCard({ doa, onSave, saved }: Props) {
       <div className="mt-6 space-y-4 text-[15px] leading-relaxed">
         <div>
           <p className="text-xs font-semibold uppercase tracking-wider text-muted-ink mb-1">
-            Transliterasi
+            {t.card_transliteration}
           </p>
-          <p className="italic text-ink">{doa.transliterasi}</p>
+          <p className="italic text-ink">{en ? doa.transliterasi_en : doa.transliterasi}</p>
         </div>
         <div>
-          <p className="text-xs font-semibold uppercase tracking-wider text-muted-ink mb-1">Arti</p>
-          <p>{doa.arti}</p>
+          <p className="text-xs font-semibold uppercase tracking-wider text-muted-ink mb-1">
+            {t.card_meaning}
+          </p>
+          <p>{en ? doa.arti_en : doa.arti}</p>
         </div>
         <div className="rounded-xl bg-ivory border border-sand p-4">
-          <p className="text-xs font-semibold uppercase tracking-wider text-muted-ink mb-2">Sumber</p>
+          <p className="text-xs font-semibold uppercase tracking-wider text-muted-ink mb-2">
+            {t.card_source}
+          </p>
           <div className="flex flex-wrap items-center gap-2">
             <span className="inline-flex items-center rounded-full bg-emerald-deep text-white text-xs font-semibold px-3 py-1">
               {doa.sumber.derajat}
             </span>
             <span className="text-sm font-medium">
               {doa.sumber.kitab}
-              {doa.sumber.nomor ? ` no. ${doa.sumber.nomor}` : ""}
+              {doa.sumber.nomor ? ` no. ${doa.sumber.nomor}` : ''}
             </span>
           </div>
-          {doa.sumber.catatan && (
-            <p className="mt-2 text-sm text-muted-ink">{doa.sumber.catatan}</p>
-          )}
+          {doa.sumber.catatan && <p className="mt-2 text-sm text-muted-ink">{doa.sumber.catatan}</p>}
         </div>
         <div>
           <p className="text-xs font-semibold uppercase tracking-wider text-muted-ink mb-1">
-            Kapan dibaca
+            {t.card_when}
           </p>
-          <p className="text-sm">{doa.konteks}</p>
+          <p className="text-sm">{en ? doa.konteks_en : doa.konteks}</p>
         </div>
         {doa.alasan && (
           <p className="text-sm text-muted-ink border-l-2 border-gold pl-3">{doa.alasan}</p>
@@ -77,11 +92,11 @@ export default function DoaCard({ doa, onSave, saved }: Props) {
           disabled={saved}
           className={`mt-6 w-full sm:w-auto px-5 py-3 rounded-xl font-semibold text-sm transition-colors min-h-[44px] cursor-pointer ${
             saved
-              ? "bg-sand text-muted-ink cursor-default"
-              : "bg-emerald-deep text-white hover:bg-emerald-ink"
+              ? 'bg-sand text-muted-ink cursor-default'
+              : 'bg-emerald-deep text-white hover:bg-emerald-ink'
           }`}
         >
-          {saved ? "Sudah tersimpan di koleksi" : "Simpan ke koleksi"}
+          {saved ? t.card_saved : t.card_save}
         </button>
       )}
     </article>

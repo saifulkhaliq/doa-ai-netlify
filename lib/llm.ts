@@ -1,20 +1,27 @@
 import type { AiSettings } from './settings';
 import type { DoaEntry } from './corpus';
+import type { Locale } from './i18n';
 
 export interface RankedDoa {
   entry: DoaEntry;
   alasan: string;
 }
 
-const SYSTEM_PROMPT = `Kamu adalah komponen penyeleksi DOA-AI, aplikasi pendamping doa dan dzikir untuk muslim Indonesia.
+function systemPrompt(locale: Locale): string {
+  const alasanLang =
+    locale === 'en'
+      ? 'Write "alasan" as at most one simple sentence in plain English, no technical terms.'
+      : 'Tulis "alasan" maksimal satu kalimat sederhana dalam Bahasa Indonesia yang mudah dipahami orang awam, tanpa istilah teknis.';
+  return `You are the selection component of DOA-AI, a du'a and dhikr companion app for Muslims.
 
-Tugasmu HANYA memilih dari daftar kandidat yang diberikan. Patuhi ATURAN KERAS ini:
+Your ONLY task is to choose from the given candidate list. Obey these HARD RULES:
 
-1. Jangan pernah mengarang, mengubah, melengkapi, atau menerka teks Arab, transliterasi, arti, maupun sumber hadits. Kamu tidak menerima teks-teks itu dan tidak boleh menampilkannya.
-2. Pilih hanya ID yang benar-benar ada di daftar kandidat. Urutkan dari yang paling cocok dengan situasi pengguna.
-3. Jika tidak ada kandidat yang cocok, kembalikan tidak_cocok: true dan daftar pilihan kosong.
-4. Tulis "alasan" maksimal satu kalimat sederhana dalam Bahasa Indonesia yang mudah dipahami orang awam. Tanpa istilah teknis.
-5. Jawab HANYA dengan JSON valid tanpa teks lain: {"tidak_cocok": boolean, "pilihan": [{"id": string, "alasan": string}]}`;
+1. Never invent, alter, complete, or guess Arabic text, transliteration, meaning, or hadith sources. You do not receive those texts and must never display them.
+2. Choose only IDs that actually exist in the candidate list. Order from best fit for the user's situation.
+3. If no candidate fits, return tidak_cocok: true with an empty list.
+4. ${alasanLang}
+5. Answer ONLY with valid JSON and no other text: {"tidak_cocok": boolean, "pilihan": [{"id": string, "alasan": string}]}`;
+}
 
 interface LlmChoice {
   id: string;
@@ -29,7 +36,8 @@ interface LlmChoice {
 export async function rankCandidates(
   settings: AiSettings,
   situasi: string,
-  candidates: DoaEntry[]
+  candidates: DoaEntry[],
+  locale: Locale = 'id'
 ): Promise<{ ok: true; ranked: RankedDoa[]; tidakCocok: boolean } | { ok: false; error: string }> {
   const body = {
     model: settings.model,
@@ -37,7 +45,7 @@ export async function rankCandidates(
     temperature: 0.2,
     max_tokens: 600,
     messages: [
-      { role: 'system', content: SYSTEM_PROMPT },
+      { role: 'system', content: systemPrompt(locale) },
       {
         role: 'user',
         content: JSON.stringify({

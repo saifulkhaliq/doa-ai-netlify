@@ -10,13 +10,18 @@ export interface Sumber {
 export interface DoaEntry {
   id: string;
   judul: string;
+  judul_en: string;
   situasi: string;
+  situasi_en: string;
   tags: string[];
   arab: string;
   transliterasi: string;
+  transliterasi_en: string;
   arti: string;
+  arti_en: string;
   sumber: Sumber;
   konteks: string;
+  konteks_en: string;
 }
 
 const entries = (corpusData as { doa: DoaEntry[] }).doa;
