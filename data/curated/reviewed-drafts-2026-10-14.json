@@ -1,0 +1,1010 @@
+{
+  "_copyright": "# PLEASE DO NOT REMOVE OR CHANGE THIS COPYRIGHT BLOCK\n#====================================================================\n#\n#  Tanzil Quran Text (Uthmani, Version 1.1)\n#  Copyright (C) 2007-2026 Tanzil Project\n#  License: Creative Commons Attribution 3.0\n#\n#  This copy of the Quran text is carefully produced, highly \n#  verified and continuously monitored by a group of specialists \n#  at Tanzil Project.\n#\n#  TERMS OF USE:\n#\n#  - Permission is granted to copy and distribute verbatim copies \n#    of this text, but CHANGING IT IS NOT ALLOWED.\n#\n#  - This Quran text can be used in any website or application, \n#    provided that its source (Tanzil Project) is clearly indicated, \n#    and a link is made to tanzil.net to enable users to keep\n#    track of changes.\n#\n#  - This copyright notice shall be included in all verbatim copies \n#    of the text, and shall be reproduced appropriately in all files \n#    derived from or containing substantial portion of this text.\n#\n#  Please check updates at: http://tanzil.net/updates/\n#\n#====================================================================",
+  "doa": [
+    {
+      "id": "duas-174",
+      "judul": "Memohon perlindungan sebelum membaca dalam salat",
+      "judul_en": "Seeking refuge before recitation in prayer",
+      "situasi": "Memohon perlindungan sebelum membaca dalam salat",
+      "situasi_en": "Seeking refuge before recitation in prayer",
+      "tags": [
+        "salat",
+        "istiadzah",
+        "perlindungan",
+        "recitation",
+        "prayer",
+        "refuge"
+      ],
+      "arab": "أَعُوذُ بِاللَّهِ السَّمِيعِ الْعَلِيمِ مِنَ الشَّيْطَانِ الرَّجِيمِ مِنْ هَمْزِهِ وَنَفْخِهِ وَنَفْثِهِ",
+      "transliterasi": "A‘ūżu billāhi al-samī‘i al-‘alīmi mina al-syaiṭāni al-rajīmi min hamzihi wanafkhihi wanafṡihi",
+      "transliterasi_en": "Aʿūdhu billāhi al-samīʿi al-ʿalīmi mina al-shayṭāni al-rajīmi min hamzihi wanafkhihi wanafthihi",
+      "arti": "Aku berlindung kepada Allah Yang Maha Mendengar lagi Maha Mengetahui dari setan yang terkutuk: dari gangguan, kesombongan, dan bisikan buruknya.",
+      "arti_en": "I seek refuge in Allah, the All-Hearing, the All-Knowing, from the accursed Satan: from his disturbances, arrogance, and corrupt suggestions.",
+      "sumber": {
+        "kitab": "Sunan Abu Dawud",
+        "kitab_en": "Sunan Abi Dawud",
+        "nomor": "775",
+        "nomor_en": "775",
+        "url": "https://sunnah.com/abudawud:775",
+        "derajat": "Sahih (al-Albani)",
+        "derajat_en": "Sahih (al-Albani)",
+        "catatan": "Hanya petikan isti‘adzah dari matan 775; bukan gabungan takbir dan isti‘adzah impor. Abu Dawud juga mencatat pembahasan jalur mursal; penilaian sahih diatribusikan kepada al-Albani.",
+        "catatan_en": "Only the refuge prayer from report 775 is quoted, replacing the imported combination. Abu Dawud also discusses a mursal route; the sahih assessment is attributed to al-Albani."
+      },
+      "konteks": "Petikan isti‘adzah dalam riwayat Abu Said tentang pembukaan salat malam sebelum membaca Al-Qur’an. Ini satu bagian dari riwayat, bukan keseluruhan doa istiftah; urutan dan jumlah takbir tidak digabung dari versi berbeda.",
+      "konteks_en": "The refuge prayer in Abu Said's report about opening the night prayer before Quran recitation. It is one part of the report, not the complete opening prayer; takbir sequences from different versions are not combined.",
+      "status": "disetujui",
+      "catatan_telaah": "Telaah lanjutan selesai: lafaz, dua transliterasi, arti, rujukan dan batas pengamalan diperbaiki. Petikan isti‘adzah dalam riwayat Abu Said tentang pembukaan salat malam sebelum membaca Al-Qur’an. Ini satu bagian dari riwayat, bukan keseluruhan doa istiftah; urutan dan jumlah takbir tidak digabung dari versi berbeda.",
+      "ditelaah_oleh": "Codex — telaah berbantuan AI",
+      "sumber_asal": "https://duas.com/dua/174/dua-after-the-opening-takbeer-in-prayer-5",
+      "diambil_pada": "2026-10-13",
+      "butuh_terjemahan_id": false,
+      "created_at": "2026-10-13 10:38:31.229805+00",
+      "updated_at": "2026-10-13 23:18:36.479467+00",
+      "jenis_materi": "doa",
+      "status_verifikasi": "terverifikasi",
+      "bukti_telaah": [
+        {
+          "url": "https://sunnah.com/abudawud:775",
+          "catatan": "Petikan isti‘adzah dicocokkan kata demi kata; sifat al-Sami‘ al-‘Alim dan al-Rajim dipulihkan. Matan dan penilaian jalur dicatat terpisah."
+        }
+      ],
+      "ditelaah_pada": "2026-10-13T23:16:19.488790+00:00",
+      "duplicate_of": null
+    },
+    {
+      "id": "duas-378",
+      "judul": "Menyebut nama Allah saat menyembelih kurban",
+      "judul_en": "Invoking Allah's name when slaughtering a sacrifice",
+      "situasi": "Menyebut nama Allah saat menyembelih kurban",
+      "situasi_en": "Invoking Allah's name when slaughtering a sacrifice",
+      "tags": [
+        "kurban",
+        "menyembelih",
+        "tasmiyah",
+        "takbir",
+        "sacrifice",
+        "slaughter"
+      ],
+      "arab": "بِسْمِ اللَّهِ وَاللَّهُ أَكْبَرُ",
+      "transliterasi": "Bismi Allāhi wallāhu akbaru",
+      "transliterasi_en": "Bismi Allāhi wallāhu akbaru",
+      "arti": "Dengan nama Allah; Allah Mahabesar.",
+      "arti_en": "In Allah's name; Allah is the Greatest.",
+      "sumber": {
+        "kitab": "Sahih al-Bukhari",
+        "kitab_en": "Sahih al-Bukhari",
+        "nomor": "5565; redaksi ringkas Hisn 246",
+        "nomor_en": "5565; brief formula in Hisn 246",
+        "url": "https://sunnah.com/bukhari:5565",
+        "derajat": "Sahih; tasmiyah dan takbir",
+        "derajat_en": "Sahih; invoking Allah's name and takbir",
+        "catatan": "Bukhari meriwayatkan bahwa Nabi menyebut nama Allah dan bertakbir saat menyembelih. Formula ringkas ditulis dalam Hisn 246. Tambahan minka wa laka tidak dimasukkan; tidak disebut sebagai bagian matan Bukhari.",
+        "catatan_en": "Bukhari reports invoking Allah's name and saying takbir during slaughter. Hisn 246 supplies the brief formula. The addition minka wa laka is omitted and not attributed to Bukhari."
+      },
+      "konteks": "Dibaca ketika menyembelih kurban. Yang diterbitkan hanya tasmiyah dan takbir yang didukung riwayat sahih. Tambahan pada data impor tidak digabung ke dalam matan ini.",
+      "konteks_en": "Said when slaughtering the sacrifice. Only invoking Allah's name and takbir, supported by the sahih report, are published. The imported addition is not combined with this formula.",
+      "status": "disetujui",
+      "catatan_telaah": "Telaah lanjutan selesai: lafaz, dua transliterasi, arti, rujukan dan batas pengamalan diperbaiki. Dibaca ketika menyembelih kurban. Yang diterbitkan hanya tasmiyah dan takbir yang didukung riwayat sahih. Tambahan pada data impor tidak digabung ke dalam matan ini.",
+      "ditelaah_oleh": "Codex — telaah berbantuan AI",
+      "sumber_asal": "https://duas.com/dua/378/dua-when-slaughtering-or-offering-a-sacrifice",
+      "diambil_pada": "2026-10-13",
+      "butuh_terjemahan_id": false,
+      "created_at": "2026-10-13 10:38:15.925293+00",
+      "updated_at": "2026-10-13 23:18:38.099049+00",
+      "jenis_materi": "dzikir",
+      "status_verifikasi": "terverifikasi",
+      "bukti_telaah": [
+        {
+          "url": "https://sunnah.com/bukhari:5565",
+          "catatan": "Dasar tasmiyah dan takbir saat menyembelih dalam riwayat Anas."
+        },
+        {
+          "url": "https://sunnah.com/hisn:246",
+          "catatan": "Formula singkat ditelaah; tambahan minka wa laka pada impor tidak diterbitkan bersama dasar sahih."
+        }
+      ],
+      "ditelaah_pada": "2026-10-13T23:16:19.488790+00:00",
+      "duplicate_of": null
+    },
+    {
+      "id": "dzikir-pagi-19",
+      "judul": "Allah mencukupi: ikrar tawakal",
+      "judul_en": "Allah is sufficient: affirming trust",
+      "situasi": "Allah mencukupi: ikrar tawakal",
+      "situasi_en": "Allah is sufficient: affirming trust",
+      "tags": [
+        "tawakal",
+        "kecukupan",
+        "perlindungan",
+        "trust",
+        "reliance",
+        "protection"
+      ],
+      "arab": "... حَسْبِىَ ٱللَّهُ لَآ إِلَٰهَ إِلَّا هُوَ ۖ عَلَيْهِ تَوَكَّلْتُ ۖ وَهُوَ رَبُّ ٱلْعَرْشِ ٱلْعَظِيمِ",
+      "transliterasi": "... ḥasbiya Allāhu lā ilāha illā huwa ‘alaihi tawakkaltu wahuwa rabbu al-‘arsyi al-‘aẓīmi",
+      "transliterasi_en": "... ḥasbiya Allāhu lā ilāha illā huwa ʿalayhi tawakkaltu wahuwa rabbu al-ʿarshi al-ʿaẓīmi",
+      "arti": "Cukuplah Allah bagiku. Tidak ada tuhan selain Dia. Kepada-Nya aku bertawakal, dan Dialah Tuhan pemilik Arasy yang agung.",
+      "arti_en": "Allah is sufficient for me. There is no god but Him. In Him I place my trust, and He is the Lord of the mighty Throne.",
+      "sumber": {
+        "kitab": "Al-Qur’an",
+        "kitab_en": "The Quran",
+        "nomor": "QS. At-Taubah: 129",
+        "nomor_en": "Quran, At-Tawbah: 129",
+        "url": "https://quran.com/9/129",
+        "derajat": "Al-Qur’an; klaim tujuh kali tidak diterapkan",
+        "derajat_en": "Quranic text; no sevenfold practice assigned",
+        "catatan": "Petikan ayat dipertahankan menurut Tanzil 1.1. Abu Dawud 5081 adalah atsar Abu Darda; al-Albani menilai versi berkeutamaan khusus itu maudhu. Penilaian tersebut tidak mengenai keaslian ayat.",
+        "catatan_en": "The verse excerpt follows Tanzil 1.1. Abu Dawud 5081 is a report from Abu Darda; al-Albani grades its special-merit version fabricated. That assessment does not concern the authenticity of the Quranic words."
+      },
+      "konteks": "Petikan ikrar tawakal dari At-Taubah 9:129. Diterbitkan sebagai dzikir Al-Qur’an umum; tidak dimasukkan ke jadwal tujuh kali pagi–petang dan tidak membawa janji keutamaan riwayat tersebut.",
+      "konteks_en": "An affirmation of trust from At-Tawbah 9:129. Published as general Quranic remembrance, without a sevenfold morning-evening schedule or the disputed report's promise.",
+      "status": "disetujui",
+      "catatan_telaah": "Telaah lanjutan selesai: lafaz, dua transliterasi, arti, rujukan dan batas pengamalan diperbaiki. Petikan ikrar tawakal dari At-Taubah 9:129. Diterbitkan sebagai dzikir Al-Qur’an umum; tidak dimasukkan ke jadwal tujuh kali pagi–petang dan tidak membawa janji keutamaan riwayat tersebut.",
+      "ditelaah_oleh": "Codex — telaah berbantuan AI",
+      "sumber_asal": "https://github.com/kanglerian/api-dzikir-pagi-petang (dzikr.json, MIT)",
+      "diambil_pada": "2026-10-13",
+      "butuh_terjemahan_id": false,
+      "created_at": "2026-10-13 10:57:35.746312+00",
+      "updated_at": "2026-10-13 23:18:39.569868+00",
+      "jenis_materi": "dzikir",
+      "status_verifikasi": "terverifikasi",
+      "bukti_telaah": [
+        {
+          "url": "https://quran.com/9/129",
+          "catatan": "Petikan ayat kanonik, kata 4–17."
+        },
+        {
+          "url": "https://sunnah.com/abudawud:5081",
+          "catatan": "Atsar dan klaim tujuh kali dipisahkan dari keaslian lafaz Al-Qur’an."
+        },
+        {
+          "url": "https://tanzil.net/download/",
+          "catatan": "Lafaz Quran menggunakan teks kanonik Tanzil 1.1."
+        }
+      ],
+      "ditelaah_pada": "2026-10-13T23:16:19.488790+00:00",
+      "duplicate_of": null
+    },
+    {
+      "id": "dzikir-pagi-26",
+      "judul": "Memohon salawat dan salam bagi Nabi",
+      "judul_en": "Asking for blessings and peace upon the Prophet",
+      "situasi": "Memohon salawat dan salam bagi Nabi",
+      "situasi_en": "Asking for blessings and peace upon the Prophet",
+      "tags": [
+        "salawat",
+        "salam",
+        "nabi",
+        "blessings",
+        "peace",
+        "prophet"
+      ],
+      "arab": "اللَّهُمَّ صَلِّ وَسَلِّمْ عَلَى نَبِيِّنَا مُحَمَّدٍ",
+      "transliterasi": "Allāhumma ṣalli wasallim ‘alā nabiyyinā Muḥammadin",
+      "transliterasi_en": "Allāhumma ṣalli wasallim ʿalā nabiyyinā Muḥammadin",
+      "arti": "Ya Allah, limpahkanlah salawat dan salam kepada Nabi kami Muhammad.",
+      "arti_en": "O Allah, grant Your blessings and peace to our Prophet Muhammad.",
+      "sumber": {
+        "url": "https://sunnah.com/hisn/99",
+        "kitab": "Hisn al-Muslim; dasar perintah Al-Qur’an",
+        "nomor": "98; QS. Al-Ahzab: 56",
+        "catatan": "Formula salawat ini tercantum dalam Hisn 98; bukan kutipan lafaz ayat 33:56 atau klaim hadis sahih dengan redaksi ini. Perintah umum bersalawat dibedakan dari riwayat sepuluh kali pagi–petang.",
+        "derajat": "Perintah salawat dalam Al-Qur’an; tanpa jumlah khusus",
+        "kitab_en": "Hisn al-Muslim; Quranic basis for the command",
+        "nomor_en": "98; Quran, Al-Ahzab: 56",
+        "catatan_en": "This formula occurs in Hisn 98; it is not the text of verse 33:56 or a claim of a sahih hadith with this wording. The general command is separated from the tenfold morning-evening report.",
+        "derajat_en": "Quranic command for blessings; no special count"
+      },
+      "konteks": "Doa salawat umum sesuai perintah Al-Ahzab 33:56, memakai formula yang tercantum dalam Hisn. Jumlah sepuluh pagi–petang dan janji syafaat dari riwayat khusus tidak diterapkan pada entri ini.",
+      "konteks_en": "General prayer for blessings, following the command in Al-Ahzab 33:56 and using a formula found in Hisn. The tenfold morning-evening count and the special report's promise of intercession are not assigned.",
+      "status": "disetujui",
+      "catatan_telaah": "Telaah lanjutan selesai: lafaz, dua transliterasi, arti, rujukan dan batas pengamalan diperbaiki. Doa salawat umum sesuai perintah Al-Ahzab 33:56, memakai formula yang tercantum dalam Hisn. Jumlah sepuluh pagi–petang dan janji syafaat dari riwayat khusus tidak diterapkan pada entri ini.",
+      "ditelaah_oleh": "Codex — telaah berbantuan AI",
+      "sumber_asal": "https://github.com/kanglerian/api-dzikir-pagi-petang (dzikr.json, MIT)",
+      "diambil_pada": "2026-10-13",
+      "butuh_terjemahan_id": false,
+      "created_at": "2026-10-13 10:57:35.746312+00",
+      "updated_at": "2026-10-13 23:22:55.434717+00",
+      "jenis_materi": "dzikir",
+      "status_verifikasi": "terverifikasi",
+      "bukti_telaah": [
+        {
+          "url": "https://quran.com/33/56",
+          "catatan": "Dasar perintah umum salawat dan salam, bukan asal lafaz formula."
+        },
+        {
+          "url": "https://sunnah.com/hisn/99",
+          "catatan": "Sumber formula umum; pengkhususan sepuluh kali tidak diterapkan."
+        },
+        {
+          "url": "https://dorar.net/hadith-category/cat/27b330c81a71262833b06a326c85b637?new=&page=9",
+          "catatan": "Penilaian al-Albani dalam Silsilah Daifah 5788 atas riwayat keutamaan sepuluh kali dibedakan dari perintah umum."
+        }
+      ],
+      "ditelaah_pada": "2026-10-13 23:22:55.434717+00",
+      "duplicate_of": null
+    },
+    {
+      "id": "dzikir-petang-16",
+      "judul": "Petang di atas fitrah Islam",
+      "judul_en": "Entering evening upon the natural faith of Islam",
+      "situasi": "Petang di atas fitrah Islam",
+      "situasi_en": "Entering evening upon the natural faith of Islam",
+      "tags": [
+        "petang",
+        "fitrah",
+        "islam",
+        "tauhid",
+        "evening",
+        "faith",
+        "monotheism"
+      ],
+      "arab": "أَمْسَيْنَا عَلَى فِطْرَةِ الْإِسْلَامِ، وَعَلَى كَلِمَةِ الْإِخْلَاصِ، وَعَلَى دِينِ نَبِيِّنَا مُحَمَّدٍ، وَعَلَى مِلَّةِ أَبِينَا إِبْرَاهِيمَ، حَنِيفًا مُسْلِمًا وَمَا كَانَ مِنَ الْمُشْرِكِينَ",
+      "transliterasi": "amsainā ‘alā fiṭrati al-islāmi, wa‘alā kalimati al-’ikhlāṣi, wa‘alā dīni nabiyyinā muḥammadin, wa‘alā millati abīnā ibrāhīma, ḥanīfan musliman wamā kāna mina al-musyrikīna",
+      "transliterasi_en": "amsaynā ʿalā fiṭrati al-islāmi, waʿalā kalimati al-ʾikhlāṣi, waʿalā dīni nabiyyinā muḥammadin, waʿalā millati abīnā ibrāhīma, ḥanīfan musliman wamā kāna mina al-mushrikīna",
+      "arti": "Kami memasuki petang di atas fitrah Islam, kalimat keikhlasan, agama Nabi kami Muhammad, dan jalan agama bapak kami Ibrahim, yang lurus, berserah diri kepada Allah, dan bukan termasuk orang-orang musyrik.",
+      "arti_en": "We enter the evening upon the natural faith of Islam, the word of sincere devotion, the religion of our Prophet Muhammad, and the faith of our father Ibrahim, upright, submitted to Allah, and not among those who associate partners with Him.",
+      "sumber": {
+        "kitab": "Musnad Ahmad; Hisn al-Muslim",
+        "kitab_en": "Musnad Ahmad; Hisn al-Muslim",
+        "nomor": "15363; Hisn 90",
+        "nomor_en": "15363; Hisn 90",
+        "url": "https://sunnah.com/hisn/91",
+        "derajat": "Sanad sahih (Ibnu Baz); varian petang dalam Hisn",
+        "derajat_en": "Sahih chain (Ibn Baz); evening variant in Hisn",
+        "catatan": "Ibnu Baz menilai sanad riwayat yang menyebut pagi dan petang sahih (Majmu Fatawa 26/32). Hisn 90 secara eksplisit mengganti asbahna dengan amsayna saat petang. Jalur dengan lafaz sunnah tidak dicampur dengan jalur din.",
+        "catatan_en": "Ibn Baz grades the report mentioning morning and evening sahih (Majmu Fatawa 26/32). Hisn 90 explicitly uses amsayna in the evening. The sunnah and din wording routes are not combined."
+      },
+      "konteks": "Varian petang dicocokkan dengan catatan Hisn 90. Riwayat pagi–petang dan penilaian sanadnya juga ditelusuri melalui rujukan Ahmad 15363 serta penilaian Ibnu Baz. Tidak diberi keutamaan atau jumlah tambahan.",
+      "konteks_en": "The evening variant follows the note in Hisn 90. Morning-evening transmission and its grading are traced through Ahmad 15363 and Ibn Baz's assessment. No additional merit or repetition is assigned.",
+      "status": "disetujui",
+      "catatan_telaah": "Telaah lanjutan selesai: lafaz, dua transliterasi, arti, rujukan dan batas pengamalan diperbaiki. Varian petang dicocokkan dengan catatan Hisn 90. Riwayat pagi–petang dan penilaian sanadnya juga ditelusuri melalui rujukan Ahmad 15363 serta penilaian Ibnu Baz. Tidak diberi keutamaan atau jumlah tambahan.",
+      "ditelaah_oleh": "Codex — telaah berbantuan AI",
+      "sumber_asal": "https://github.com/kanglerian/api-dzikir-pagi-petang (dzikr.json, MIT)",
+      "diambil_pada": "2026-10-13",
+      "butuh_terjemahan_id": false,
+      "created_at": "2026-10-13 10:57:35.746312+00",
+      "updated_at": "2026-10-13 23:18:47.265848+00",
+      "jenis_materi": "dzikir",
+      "status_verifikasi": "terverifikasi",
+      "bukti_telaah": [
+        {
+          "url": "https://sunnah.com/hisn/91",
+          "catatan": "Varian amsayna dinyatakan eksplisit untuk petang; redaksi din dipakai."
+        },
+        {
+          "url": "https://dorar.net/hadith/sharh/146842",
+          "catatan": "Riwayat Ahmad 15363 yang menyebut pagi dan petang: sanad sahih menurut Ibnu Baz, Majmu Fatawa 26/32. Varian sunnah pada jalur lain dibedakan."
+        }
+      ],
+      "ditelaah_pada": "2026-10-13T23:16:19.488790+00:00",
+      "duplicate_of": null
+    },
+    {
+      "id": "quran-dua-11-56",
+      "judul": "Bertawakal kepada Allah",
+      "judul_en": "Placing trust in Allah",
+      "situasi": "Bertawakal kepada Allah",
+      "situasi_en": "Placing trust in Allah",
+      "tags": [
+        "tawakal",
+        "keteguhan",
+        "trust",
+        "steadfastness",
+        "al-quran"
+      ],
+      "arab": "إِنِّى تَوَكَّلْتُ عَلَى ٱللَّهِ رَبِّى وَرَبِّكُم ...",
+      "transliterasi": "innī tawakkaltu ‘alā Allāhi rabbī warabbikum...",
+      "transliterasi_en": "innī tawakkaltu ʿalā Allāhi rabbī warabbikum...",
+      "arti": "Sungguh, aku bertawakal kepada Allah, Tuhanku dan Tuhan kalian.",
+      "arti_en": "I place my trust in Allah, my Lord and your Lord.",
+      "sumber": {
+        "kitab": "Al-Qur’an",
+        "nomor": "QS. Hud: 56",
+        "catatan": "Teks Arab: Tanzil 1.1, dipertahankan apa adanya. Tanda ... menandai penghilangan teks dan tidak dibaca. Transliterasi merupakan bantuan baca, bukan panduan seluruh hukum tajwid.",
+        "derajat": "Al-Qur’an (bukan penilaian hadis)",
+        "kitab_en": "The Quran",
+        "nomor_en": "Qur'an, Hud: 56",
+        "catatan_en": "Arabic: Tanzil 1.1, retained unchanged. The ... marks omitted text and is not recited. Transliteration is a reading aid, not a guide to all tajwid rules.",
+        "derajat_en": "Quranic text (not a hadith grading)",
+        "url": "https://quran.com/11/56"
+      },
+      "konteks": "Ikrar Nabi Hud ketika menghadapi penolakan kaumnya. Ini ungkapan tawakal dalam Al-Qur’an, bukan doa dengan waktu atau jumlah khusus.",
+      "konteks_en": "Hud's declaration of trust when facing his people's rejection. This is a Quranic affirmation, with no special time or repetition assigned.",
+      "status": "disetujui",
+      "catatan_telaah": "Telaah lanjutan selesai: petikan pujian atau ikrar iman dipisahkan dari narasi; jenis materi, Arab, kedua transliterasi, arti, dan konteks diselaraskan. Tidak ditetapkan waktu, jumlah, atau keutamaan baru.",
+      "ditelaah_oleh": "Codex — telaah berbantuan AI",
+      "sumber_asal": "https://quran.com/duas/prophet-hud#11:56",
+      "diambil_pada": "2026-10-13",
+      "butuh_terjemahan_id": false,
+      "created_at": "2026-10-13 10:47:43.940962+00",
+      "updated_at": "2026-10-13 23:18:50.154955+00",
+      "jenis_materi": "dzikir",
+      "status_verifikasi": "terverifikasi",
+      "bukti_telaah": [
+        {
+          "url": "https://quran.com/11/56",
+          "catatan": "Petikan kanonik Tanzil 1.1, kata 1–6; arti kedua bahasa dan batas konteks diselaraskan."
+        },
+        {
+          "url": "https://tanzil.net/download/",
+          "catatan": "Kata Arab yang dikutip dipertahankan persis; penghilangan narasi berada di luar lafaz."
+        }
+      ],
+      "ditelaah_pada": "2026-10-13T23:16:19.488790+00:00",
+      "duplicate_of": null
+    },
+    {
+      "id": "quran-dua-11-88",
+      "judul": "Mengakui pertolongan Allah dalam usaha",
+      "judul_en": "Acknowledging Allah's help in our efforts",
+      "situasi": "Mengakui pertolongan Allah dalam usaha",
+      "situasi_en": "Acknowledging Allah's help in our efforts",
+      "tags": [
+        "usaha",
+        "tawakal",
+        "pertolongan",
+        "effort",
+        "trust",
+        "help",
+        "al-quran"
+      ],
+      "arab": "... وَمَا تَوْفِيقِىٓ إِلَّا بِٱللَّهِ ۚ عَلَيْهِ تَوَكَّلْتُ وَإِلَيْهِ أُنِيبُ",
+      "transliterasi": "... wamā taufīqī illā billāhi ‘alaihi tawakkaltu wa’ilaihi unību",
+      "transliterasi_en": "... wamā tawfīqī illā billāhi ʿalayhi tawakkaltu waʾilayhi unību",
+      "arti": "Keberhasilanku hanya berkat pertolongan Allah. Kepada-Nya aku bertawakal dan kepada-Nya aku kembali.",
+      "arti_en": "Any success I achieve is through Allah's help. In Him I trust, and to Him I turn.",
+      "sumber": {
+        "kitab": "Al-Qur’an",
+        "nomor": "QS. Hud: 88",
+        "catatan": "Teks Arab: Tanzil 1.1, dipertahankan apa adanya. Tanda ... menandai penghilangan teks dan tidak dibaca. Transliterasi merupakan bantuan baca, bukan panduan seluruh hukum tajwid.",
+        "derajat": "Al-Qur’an (bukan penilaian hadis)",
+        "kitab_en": "The Quran",
+        "nomor_en": "Qur'an, Hud: 88",
+        "catatan_en": "Arabic: Tanzil 1.1, retained unchanged. The ... marks omitted text and is not recited. Transliteration is a reading aid, not a guide to all tajwid rules.",
+        "derajat_en": "Quranic text (not a hadith grading)",
+        "url": "https://quran.com/11/88"
+      },
+      "konteks": "Petikan ikrar Nabi Syu’aib dalam seruannya memperbaiki perilaku kaumnya. Menghubungkan usaha, pertolongan Allah, dan tawakal; bukan jaminan keberhasilan duniawi.",
+      "konteks_en": "An excerpt from Shu'ayb's affirmation while calling his people to reform. It joins effort, Allah's aid, and trust, without promising worldly success.",
+      "status": "disetujui",
+      "catatan_telaah": "Telaah lanjutan selesai: petikan pujian atau ikrar iman dipisahkan dari narasi; jenis materi, Arab, kedua transliterasi, arti, dan konteks diselaraskan. Tidak ditetapkan waktu, jumlah, atau keutamaan baru.",
+      "ditelaah_oleh": "Codex — telaah berbantuan AI",
+      "sumber_asal": "https://quran.com/duas/prophet-shuayb#11:88",
+      "diambil_pada": "2026-10-13",
+      "butuh_terjemahan_id": false,
+      "created_at": "2026-10-13 10:47:43.940962+00",
+      "updated_at": "2026-10-13 23:18:51.341648+00",
+      "jenis_materi": "dzikir",
+      "status_verifikasi": "terverifikasi",
+      "bukti_telaah": [
+        {
+          "url": "https://quran.com/11/88",
+          "catatan": "Petikan kanonik Tanzil 1.1, kata 31–39; arti kedua bahasa dan batas konteks diselaraskan."
+        },
+        {
+          "url": "https://tanzil.net/download/",
+          "catatan": "Kata Arab yang dikutip dipertahankan persis; penghilangan narasi berada di luar lafaz."
+        }
+      ],
+      "ditelaah_pada": "2026-10-13T23:16:19.488790+00:00",
+      "duplicate_of": null
+    },
+    {
+      "id": "quran-dua-12-18",
+      "judul": "Bersabar dan memohon pertolongan Allah",
+      "judul_en": "Patience and seeking Allah's help",
+      "situasi": "Bersabar dan memohon pertolongan Allah",
+      "situasi_en": "Patience and seeking Allah's help",
+      "tags": [
+        "sabar",
+        "kesedihan",
+        "pertolongan",
+        "patience",
+        "grief",
+        "help",
+        "al-quran"
+      ],
+      "arab": "... فَصَبْرٌ جَمِيلٌ ۖ وَٱللَّهُ ٱلْمُسْتَعَانُ عَلَىٰ مَا تَصِفُونَ",
+      "transliterasi": "... faṣabrun jamīlun wallāhu al-musta‘ānu ‘alā mā taṣifūna",
+      "transliterasi_en": "... faṣabrun jamīlun wallāhu al-mustaʿānu ʿalā mā taṣifūna",
+      "arti": "Maka kesabaran yang indahlah yang kupilih. Hanya kepada Allah aku memohon pertolongan untuk menghadapi apa yang kalian ceritakan.",
+      "arti_en": "I choose patient endurance. It is Allah's help I seek in facing what you describe.",
+      "sumber": {
+        "kitab": "Al-Qur’an",
+        "nomor": "QS. Yusuf: 18",
+        "catatan": "Teks Arab: Tanzil 1.1, dipertahankan apa adanya. Tanda ... menandai penghilangan teks dan tidak dibaca. Transliterasi merupakan bantuan baca, bukan panduan seluruh hukum tajwid.",
+        "derajat": "Al-Qur’an (bukan penilaian hadis)",
+        "kitab_en": "The Quran",
+        "nomor_en": "Qur'an, Yusuf: 18",
+        "catatan_en": "Arabic: Tanzil 1.1, retained unchanged. The ... marks omitted text and is not recited. Transliteration is a reading aid, not a guide to all tajwid rules.",
+        "derajat_en": "Quranic text (not a hadith grading)",
+        "url": "https://quran.com/12/18"
+      },
+      "konteks": "Ucapan Nabi Yaqub ketika menerima cerita saudara-saudara Yusuf. Ini petikan sikap sabar dan mencari pertolongan Allah, bukan formula untuk menuduh seseorang berdusta.",
+      "konteks_en": "Yaqub's words on hearing Yusuf's brothers' account. This affirms patience and seeking Allah's help; it is not a formula for accusing someone of lying.",
+      "status": "disetujui",
+      "catatan_telaah": "Telaah lanjutan selesai: petikan pujian atau ikrar iman dipisahkan dari narasi; jenis materi, Arab, kedua transliterasi, arti, dan konteks diselaraskan. Tidak ditetapkan waktu, jumlah, atau keutamaan baru.",
+      "ditelaah_oleh": "Codex — telaah berbantuan AI",
+      "sumber_asal": "https://quran.com/duas/prophet-yaqub#12:18",
+      "diambil_pada": "2026-10-13",
+      "butuh_terjemahan_id": false,
+      "created_at": "2026-10-13 10:47:43.940962+00",
+      "updated_at": "2026-10-13 23:18:52.534023+00",
+      "jenis_materi": "dzikir",
+      "status_verifikasi": "terverifikasi",
+      "bukti_telaah": [
+        {
+          "url": "https://quran.com/12/18",
+          "catatan": "Petikan kanonik Tanzil 1.1, kata 14–21; arti kedua bahasa dan batas konteks diselaraskan."
+        },
+        {
+          "url": "https://tanzil.net/download/",
+          "catatan": "Kata Arab yang dikutip dipertahankan persis; penghilangan narasi berada di luar lafaz."
+        }
+      ],
+      "ditelaah_pada": "2026-10-13T23:16:19.488790+00:00",
+      "duplicate_of": null
+    },
+    {
+      "id": "quran-dua-12-67",
+      "judul": "Bertawakal sambil berikhtiar",
+      "judul_en": "Trusting Allah while taking practical steps",
+      "situasi": "Bertawakal sambil berikhtiar",
+      "situasi_en": "Trusting Allah while taking practical steps",
+      "tags": [
+        "tawakal",
+        "ikhtiar",
+        "perjalanan",
+        "trust",
+        "effort",
+        "travel",
+        "al-quran"
+      ],
+      "arab": "... عَلَيْهِ تَوَكَّلْتُ ۖ وَعَلَيْهِ فَلْيَتَوَكَّلِ ٱلْمُتَوَكِّلُونَ",
+      "transliterasi": "... ‘alaihi tawakkaltu wa‘alaihi falyatawakkali al-mutawakkilūna",
+      "transliterasi_en": "... ʿalayhi tawakkaltu waʿalayhi falyatawakkali al-mutawakkilūna",
+      "arti": "Kepada-Nya aku bertawakal, dan kepada-Nya hendaklah orang-orang yang bertawakal menyandarkan diri.",
+      "arti_en": "In Him I place my trust, and in Him let those who trust place their reliance.",
+      "sumber": {
+        "kitab": "Al-Qur’an",
+        "nomor": "QS. Yusuf: 67",
+        "catatan": "Teks Arab: Tanzil 1.1, dipertahankan apa adanya. Tanda ... menandai penghilangan teks dan tidak dibaca. Transliterasi merupakan bantuan baca, bukan panduan seluruh hukum tajwid.",
+        "derajat": "Al-Qur’an (bukan penilaian hadis)",
+        "kitab_en": "The Quran",
+        "nomor_en": "Qur'an, Yusuf: 67",
+        "catatan_en": "Arabic: Tanzil 1.1, retained unchanged. The ... marks omitted text and is not recited. Transliteration is a reading aid, not a guide to all tajwid rules.",
+        "derajat_en": "Quranic text (not a hadith grading)",
+        "url": "https://quran.com/12/67"
+      },
+      "konteks": "Petikan nasihat Nabi Yaqub kepada anak-anaknya ketika mereka berangkat. Tawakal disertai ikhtiar; petikan tidak menetapkan ritual perjalanan atau menjamin terbebas dari bahaya.",
+      "konteks_en": "An excerpt from Yaqub's counsel before his sons' journey. Trust accompanies practical effort; this establishes no travel ritual or guarantee against harm.",
+      "status": "disetujui",
+      "catatan_telaah": "Telaah lanjutan selesai: petikan pujian atau ikrar iman dipisahkan dari narasi; jenis materi, Arab, kedua transliterasi, arti, dan konteks diselaraskan. Tidak ditetapkan waktu, jumlah, atau keutamaan baru.",
+      "ditelaah_oleh": "Codex — telaah berbantuan AI",
+      "sumber_asal": "https://quran.com/duas/prophet-yaqub#12:67",
+      "diambil_pada": "2026-10-13",
+      "butuh_terjemahan_id": false,
+      "created_at": "2026-10-13 10:47:43.940962+00",
+      "updated_at": "2026-10-13 23:18:52.534023+00",
+      "jenis_materi": "dzikir",
+      "status_verifikasi": "terverifikasi",
+      "bukti_telaah": [
+        {
+          "url": "https://quran.com/12/67",
+          "catatan": "Petikan kanonik Tanzil 1.1, kata 26–31; arti kedua bahasa dan batas konteks diselaraskan."
+        },
+        {
+          "url": "https://tanzil.net/download/",
+          "catatan": "Kata Arab yang dikutip dipertahankan persis; penghilangan narasi berada di luar lafaz."
+        }
+      ],
+      "ditelaah_pada": "2026-10-13T23:16:19.488790+00:00",
+      "duplicate_of": null
+    },
+    {
+      "id": "quran-dua-12-86",
+      "judul": "Mengadukan kesedihan kepada Allah",
+      "judul_en": "Bringing grief before Allah",
+      "situasi": "Mengadukan kesedihan kepada Allah",
+      "situasi_en": "Bringing grief before Allah",
+      "tags": [
+        "duka",
+        "kesedihan",
+        "kehilangan",
+        "grief",
+        "sorrow",
+        "loss",
+        "al-quran"
+      ],
+      "arab": "... إِنَّمَآ أَشْكُوا۟ بَثِّى وَحُزْنِىٓ إِلَى ٱللَّهِ ...",
+      "transliterasi": "... innamā asykū baṡṡī waḥuznī ilā Allāhi...",
+      "transliterasi_en": "... innamā ashkū baththī waḥuznī ilā Allāhi...",
+      "arti": "Hanya kepada Allah aku mengadukan kesedihan dan dukacitaku.",
+      "arti_en": "To Allah alone I bring my anguish and sorrow.",
+      "sumber": {
+        "kitab": "Al-Qur’an",
+        "nomor": "QS. Yusuf: 86",
+        "catatan": "Teks Arab: Tanzil 1.1, dipertahankan apa adanya. Tanda ... menandai penghilangan teks dan tidak dibaca. Transliterasi merupakan bantuan baca, bukan panduan seluruh hukum tajwid.",
+        "derajat": "Al-Qur’an (bukan penilaian hadis)",
+        "kitab_en": "The Quran",
+        "nomor_en": "Qur'an, Yusuf: 86",
+        "catatan_en": "Arabic: Tanzil 1.1, retained unchanged. The ... marks omitted text and is not recited. Transliteration is a reading aid, not a guide to all tajwid rules.",
+        "derajat_en": "Quranic text (not a hadith grading)",
+        "url": "https://quran.com/12/86"
+      },
+      "konteks": "Ucapan Nabi Yaqub dalam kesedihannya atas Yusuf. Petikan mengarahkan keluh kesah kepada Allah; narasi tentang pengetahuan khusus Nabi Yaqub tidak dimasukkan ke dalam bacaan.",
+      "konteks_en": "Yaqub's words in his grief over Yusuf. The excerpt directs sorrow to Allah; the following statement about Yaqub's particular knowledge is omitted.",
+      "status": "disetujui",
+      "catatan_telaah": "Telaah lanjutan selesai: petikan pujian atau ikrar iman dipisahkan dari narasi; jenis materi, Arab, kedua transliterasi, arti, dan konteks diselaraskan. Tidak ditetapkan waktu, jumlah, atau keutamaan baru.",
+      "ditelaah_oleh": "Codex — telaah berbantuan AI",
+      "sumber_asal": "https://quran.com/duas/prophet-yaqub#12:86",
+      "diambil_pada": "2026-10-13",
+      "butuh_terjemahan_id": false,
+      "created_at": "2026-10-13 10:47:43.940962+00",
+      "updated_at": "2026-10-13 23:18:52.534023+00",
+      "jenis_materi": "dzikir",
+      "status_verifikasi": "terverifikasi",
+      "bukti_telaah": [
+        {
+          "url": "https://quran.com/12/86",
+          "catatan": "Petikan kanonik Tanzil 1.1, kata 2–7; arti kedua bahasa dan batas konteks diselaraskan."
+        },
+        {
+          "url": "https://tanzil.net/download/",
+          "catatan": "Kata Arab yang dikutip dipertahankan persis; penghilangan narasi berada di luar lafaz."
+        }
+      ],
+      "ditelaah_pada": "2026-10-13T23:16:19.488790+00:00",
+      "duplicate_of": null
+    },
+    {
+      "id": "quran-dua-19-7-15",
+      "judul": "Permohonan tanda Nabi Zakaria",
+      "judul_en": "Zakariya's request for a sign",
+      "situasi": "Permohonan tanda Nabi Zakaria",
+      "situasi_en": "Zakariya's request for a sign",
+      "tags": [
+        "zakaria",
+        "tanda",
+        "kisah",
+        "zakariya",
+        "sign",
+        "account",
+        "al-quran"
+      ],
+      "arab": "... رَبِّ ٱجْعَل لِّىٓ ءَايَةً ...",
+      "transliterasi": "... rabbi ij‘al lī āyatan...",
+      "transliterasi_en": "... rabbi ijʿal lī āyatan...",
+      "arti": "Ya Tuhanku, berilah aku sebuah tanda.",
+      "arti_en": "My Lord, grant me a sign.",
+      "sumber": {
+        "kitab": "Al-Qur’an",
+        "nomor": "QS. Maryam: 10",
+        "catatan": "Teks Arab: Tanzil 1.1, dipertahankan apa adanya. Tanda ... menandai penghilangan teks dan tidak dibaca. Transliterasi merupakan bantuan baca, bukan panduan seluruh hukum tajwid.",
+        "derajat": "Al-Qur’an (bukan penilaian hadis)",
+        "kitab_en": "The Quran",
+        "nomor_en": "Qur'an, Maryam: 10",
+        "catatan_en": "Arabic: Tanzil 1.1, retained unchanged. The ... marks omitted text and is not recited. Transliteration is a reading aid, not a guide to all tajwid rules.",
+        "derajat_en": "Quranic text (not a hadith grading)",
+        "url": "https://quran.com/19/10"
+      },
+      "konteks": "Petikan permohonan Nabi Zakaria setelah kabar kelahiran Yahya. Tanda yang diberikan adalah kejadian khusus dalam kisah tersebut; bukan petunjuk mencari pertanda, ramalan, atau jaminan mukjizat bagi pembaca.",
+      "konteks_en": "Zakariya's request after the announcement of Yahya's birth. The sign belongs to that particular account; this is not a method of divination or a promise of a miracle for the reader.",
+      "status": "disetujui",
+      "catatan_telaah": "Telaah lanjutan selesai: petikan permohonan dipisahkan dari narasi; jenis materi, Arab, kedua transliterasi, arti, dan konteks diselaraskan. Tidak ditetapkan waktu, jumlah, atau keutamaan baru.",
+      "ditelaah_oleh": "Codex — telaah berbantuan AI",
+      "sumber_asal": "https://quran.com/duas/prophet-yahya#19:7-15",
+      "diambil_pada": "2026-10-13",
+      "butuh_terjemahan_id": false,
+      "created_at": "2026-10-13 10:47:43.940962+00",
+      "updated_at": "2026-10-13 23:18:55.063864+00",
+      "jenis_materi": "doa",
+      "status_verifikasi": "terverifikasi",
+      "bukti_telaah": [
+        {
+          "url": "https://quran.com/19/10",
+          "catatan": "Petikan kanonik Tanzil 1.1, kata 2–5; arti kedua bahasa dan batas konteks diselaraskan."
+        },
+        {
+          "url": "https://tanzil.net/download/",
+          "catatan": "Kata Arab yang dikutip dipertahankan persis; penghilangan narasi berada di luar lafaz."
+        }
+      ],
+      "ditelaah_pada": "2026-10-13T23:16:19.488790+00:00",
+      "duplicate_of": null
+    },
+    {
+      "id": "quran-dua-26-80",
+      "judul": "Mengakui Allah sebagai penyembuh",
+      "judul_en": "Affirming Allah as the healer",
+      "situasi": "Mengakui Allah sebagai penyembuh",
+      "situasi_en": "Affirming Allah as the healer",
+      "tags": [
+        "sakit",
+        "kesembuhan",
+        "iman",
+        "illness",
+        "healing",
+        "faith",
+        "al-quran"
+      ],
+      "arab": "وَإِذَا مَرِضْتُ فَهُوَ يَشْفِينِ",
+      "transliterasi": "wa’iżā mariḍtu fahuwa yasyfīni",
+      "transliterasi_en": "waʾidhā mariḍtu fahuwa yashfīni",
+      "arti": "Dan apabila aku sakit, Dialah yang menyembuhkanku.",
+      "arti_en": "When I fall ill, He is the One who heals me.",
+      "sumber": {
+        "kitab": "Al-Qur’an",
+        "nomor": "QS. Ash-Shu'ara: 80",
+        "catatan": "Teks Arab: Tanzil 1.1, dipertahankan apa adanya. Tanda ... menandai penghilangan teks dan tidak dibaca. Transliterasi merupakan bantuan baca, bukan panduan seluruh hukum tajwid.",
+        "derajat": "Al-Qur’an (bukan penilaian hadis)",
+        "kitab_en": "The Quran",
+        "nomor_en": "Qur'an, Ash-Shu'ara: 80",
+        "catatan_en": "Arabic: Tanzil 1.1, retained unchanged. The ... marks omitted text and is not recited. Transliteration is a reading aid, not a guide to all tajwid rules.",
+        "derajat_en": "Quranic text (not a hadith grading)",
+        "url": "https://quran.com/26/80"
+      },
+      "konteks": "Bagian dari penjelasan Nabi Ibrahim tentang Tuhannya. Ini pengakuan iman, bukan permohonan langsung atau bacaan dengan jaminan sembuh. Ikhtiar pengobatan tetap diperlukan.",
+      "konteks_en": "Part of Ibrahim's account of his Lord. This affirms faith rather than making a direct request or promising a cure. Seeking appropriate treatment remains necessary.",
+      "status": "disetujui",
+      "catatan_telaah": "Telaah lanjutan selesai: petikan pujian atau ikrar iman dipisahkan dari narasi; jenis materi, Arab, kedua transliterasi, arti, dan konteks diselaraskan. Tidak ditetapkan waktu, jumlah, atau keutamaan baru.",
+      "ditelaah_oleh": "Codex — telaah berbantuan AI",
+      "sumber_asal": "https://quran.com/duas/pain-sickness#26:80",
+      "diambil_pada": "2026-10-13",
+      "butuh_terjemahan_id": false,
+      "created_at": "2026-10-13 10:47:53.854645+00",
+      "updated_at": "2026-10-13 23:18:59.984019+00",
+      "jenis_materi": "dzikir",
+      "status_verifikasi": "terverifikasi",
+      "bukti_telaah": [
+        {
+          "url": "https://quran.com/26/80",
+          "catatan": "Petikan kanonik Tanzil 1.1, kata 1–4; arti kedua bahasa dan batas konteks diselaraskan."
+        },
+        {
+          "url": "https://tanzil.net/download/",
+          "catatan": "Kata Arab yang dikutip dipertahankan persis; penghilangan narasi berada di luar lafaz."
+        }
+      ],
+      "ditelaah_pada": "2026-10-13T23:16:19.488790+00:00",
+      "duplicate_of": null
+    },
+    {
+      "id": "quran-dua-27-15",
+      "judul": "Bersyukur atas ilmu dan karunia Allah",
+      "judul_en": "Gratitude for knowledge and Allah's gifts",
+      "situasi": "Bersyukur atas ilmu dan karunia Allah",
+      "situasi_en": "Gratitude for knowledge and Allah's gifts",
+      "tags": [
+        "syukur",
+        "ilmu",
+        "karunia",
+        "gratitude",
+        "knowledge",
+        "gifts",
+        "al-quran"
+      ],
+      "arab": "... ٱلْحَمْدُ لِلَّهِ ٱلَّذِى فَضَّلَنَا عَلَىٰ كَثِيرٍ مِّنْ عِبَادِهِ ٱلْمُؤْمِنِينَ",
+      "transliterasi": "... al-ḥamdu lillāhi al-lażī faḍḍalanā ‘alā kaṡīrin min ‘ibādihi al-mu’minīna",
+      "transliterasi_en": "... al-ḥamdu lillāhi al-ladhī faḍḍalanā ʿalā kathīrin min ʿibādihi al-muʾminīna",
+      "arti": "Segala puji bagi Allah yang telah menganugerahkan kepada kami kelebihan atas banyak hamba-Nya yang beriman.",
+      "arti_en": "All praise belongs to Allah, who has favoured us above many of His believing servants.",
+      "sumber": {
+        "kitab": "Al-Qur’an",
+        "nomor": "QS. An-Naml: 15",
+        "catatan": "Teks Arab: Tanzil 1.1, dipertahankan apa adanya. Tanda ... menandai penghilangan teks dan tidak dibaca. Transliterasi merupakan bantuan baca, bukan panduan seluruh hukum tajwid.",
+        "derajat": "Al-Qur’an (bukan penilaian hadis)",
+        "kitab_en": "The Quran",
+        "nomor_en": "Qur'an, An-Naml: 15",
+        "catatan_en": "Arabic: Tanzil 1.1, retained unchanged. The ... marks omitted text and is not recited. Transliteration is a reading aid, not a guide to all tajwid rules.",
+        "derajat_en": "Quranic text (not a hadith grading)",
+        "url": "https://quran.com/27/15"
+      },
+      "konteks": "Pujian Nabi Dawud dan Sulaiman setelah menerima ilmu. Konteks kenabian dipertahankan agar petikan tidak dipakai sebagai klaim bahwa pembaca lebih mulia daripada orang lain.",
+      "konteks_en": "Dawud and Sulayman's praise after receiving knowledge. The prophetic context is retained so the excerpt is not used to claim superiority over other people.",
+      "status": "disetujui",
+      "catatan_telaah": "Telaah lanjutan selesai: petikan pujian atau ikrar iman dipisahkan dari narasi; jenis materi, Arab, kedua transliterasi, arti, dan konteks diselaraskan. Tidak ditetapkan waktu, jumlah, atau keutamaan baru.",
+      "ditelaah_oleh": "Codex — telaah berbantuan AI",
+      "sumber_asal": "https://quran.com/duas/prophet-dawud#27:15",
+      "diambil_pada": "2026-10-13",
+      "butuh_terjemahan_id": false,
+      "created_at": "2026-10-13 10:47:43.940962+00",
+      "updated_at": "2026-10-13 23:19:01.320209+00",
+      "jenis_materi": "dzikir",
+      "status_verifikasi": "terverifikasi",
+      "bukti_telaah": [
+        {
+          "url": "https://quran.com/27/15",
+          "catatan": "Petikan kanonik Tanzil 1.1, kata 8–16; arti kedua bahasa dan batas konteks diselaraskan."
+        },
+        {
+          "url": "https://tanzil.net/download/",
+          "catatan": "Kata Arab yang dikutip dipertahankan persis; penghilangan narasi berada di luar lafaz."
+        }
+      ],
+      "ditelaah_pada": "2026-10-13T23:16:19.488790+00:00",
+      "duplicate_of": null
+    },
+    {
+      "id": "quran-dua-27-40",
+      "judul": "Mengakui karunia sebagai ujian syukur",
+      "judul_en": "Recognising a gift as a test of gratitude",
+      "situasi": "Mengakui karunia sebagai ujian syukur",
+      "situasi_en": "Recognising a gift as a test of gratitude",
+      "tags": [
+        "syukur",
+        "nikmat",
+        "ujian",
+        "gratitude",
+        "blessing",
+        "test",
+        "al-quran"
+      ],
+      "arab": "... هَٰذَا مِن فَضْلِ رَبِّى لِيَبْلُوَنِىٓ ءَأَشْكُرُ أَمْ أَكْفُرُ ...",
+      "transliterasi": "... hāżā min faḍli rabbī liyabluwanī a’asykuru am akfuru...",
+      "transliterasi_en": "... hādhā min faḍli rabbī liyabluwanī aʾashkuru am akfuru...",
+      "arti": "Ini adalah karunia Tuhanku untuk mengujiku: apakah aku bersyukur atau mengingkari nikmat-Nya.",
+      "arti_en": "This is a gift from my Lord to test whether I am grateful or ungrateful.",
+      "sumber": {
+        "kitab": "Al-Qur’an",
+        "nomor": "QS. An-Naml: 40",
+        "catatan": "Teks Arab: Tanzil 1.1, dipertahankan apa adanya. Tanda ... menandai penghilangan teks dan tidak dibaca. Transliterasi merupakan bantuan baca, bukan panduan seluruh hukum tajwid.",
+        "derajat": "Al-Qur’an (bukan penilaian hadis)",
+        "kitab_en": "The Quran",
+        "nomor_en": "Qur'an, An-Naml: 40",
+        "catatan_en": "Arabic: Tanzil 1.1, retained unchanged. The ... marks omitted text and is not recited. Transliteration is a reading aid, not a guide to all tajwid rules.",
+        "derajat_en": "Quranic text (not a hadith grading)",
+        "url": "https://quran.com/27/40"
+      },
+      "konteks": "Ucapan Nabi Sulaiman ketika melihat singgasana di hadapannya. Petikan menekankan bahwa nikmat merupakan ujian syukur; tidak memuat cara memperoleh kekuatan luar biasa.",
+      "konteks_en": "Sulayman's words on seeing the throne before him. The excerpt treats a blessing as a test of gratitude, without teaching a way to gain extraordinary powers.",
+      "status": "disetujui",
+      "catatan_telaah": "Telaah lanjutan selesai: petikan pujian atau ikrar iman dipisahkan dari narasi; jenis materi, Arab, kedua transliterasi, arti, dan konteks diselaraskan. Tidak ditetapkan waktu, jumlah, atau keutamaan baru.",
+      "ditelaah_oleh": "Codex — telaah berbantuan AI",
+      "sumber_asal": "https://quran.com/duas/prophet-sulayman#27:40",
+      "diambil_pada": "2026-10-13",
+      "butuh_terjemahan_id": false,
+      "created_at": "2026-10-13 10:47:43.940962+00",
+      "updated_at": "2026-10-13 23:19:01.320209+00",
+      "jenis_materi": "dzikir",
+      "status_verifikasi": "terverifikasi",
+      "bukti_telaah": [
+        {
+          "url": "https://quran.com/27/40",
+          "catatan": "Petikan kanonik Tanzil 1.1, kata 21–28; arti kedua bahasa dan batas konteks diselaraskan."
+        },
+        {
+          "url": "https://tanzil.net/download/",
+          "catatan": "Kata Arab yang dikutip dipertahankan persis; penghilangan narasi berada di luar lafaz."
+        }
+      ],
+      "ditelaah_pada": "2026-10-13T23:16:19.488790+00:00",
+      "duplicate_of": null
+    },
+    {
+      "id": "quran-dua-6-162",
+      "judul": "Menyerahkan ibadah dan hidup kepada Allah",
+      "judul_en": "Dedicating worship and life to Allah",
+      "situasi": "Menyerahkan ibadah dan hidup kepada Allah",
+      "situasi_en": "Dedicating worship and life to Allah",
+      "tags": [
+        "ikhlas",
+        "ibadah",
+        "penyerahan",
+        "sincerity",
+        "worship",
+        "devotion",
+        "al-quran"
+      ],
+      "arab": "... إِنَّ صَلَاتِى وَنُسُكِى وَمَحْيَاىَ وَمَمَاتِى لِلَّهِ رَبِّ ٱلْعَٰلَمِينَ",
+      "transliterasi": "... inna ṣalātī wanusukī wamaḥyāya wamamātī lillāhi rabbi al-‘ālamīna",
+      "transliterasi_en": "... inna ṣalātī wanusukī wamaḥyāya wamamātī lillāhi rabbi al-ʿālamīna",
+      "arti": "Sesungguhnya salatku, persembahanku, hidupku, dan matiku hanyalah untuk Allah, Tuhan semesta alam.",
+      "arti_en": "My prayer, my sacrifice, my life, and my death are for Allah, Lord of all worlds.",
+      "sumber": {
+        "kitab": "Al-Qur’an",
+        "nomor": "QS. Al-An'am: 162",
+        "catatan": "Teks Arab: Tanzil 1.1, dipertahankan apa adanya. Tanda ... menandai penghilangan teks dan tidak dibaca. Transliterasi merupakan bantuan baca, bukan panduan seluruh hukum tajwid.",
+        "derajat": "Al-Qur’an (bukan penilaian hadis)",
+        "kitab_en": "The Quran",
+        "nomor_en": "Qur'an, Al-An'am: 162",
+        "catatan_en": "Arabic: Tanzil 1.1, retained unchanged. The ... marks omitted text and is not recited. Transliteration is a reading aid, not a guide to all tajwid rules.",
+        "derajat_en": "Quranic text (not a hadith grading)",
+        "url": "https://quran.com/6/162"
+      },
+      "konteks": "Ikrar keikhlasan dalam Al-Qur’an. Lafaz sejenis terdapat dalam istiftah Muslim 771a, tetapi petikan satu ayat ini tidak disajikan sebagai keseluruhan doa istiftah riwayat tersebut.",
+      "konteks_en": "A Quranic declaration of sincerity. Related wording occurs in the opening prayer in Muslim 771a, but this single-verse excerpt is not presented as that complete transmitted prayer.",
+      "status": "disetujui",
+      "catatan_telaah": "Telaah lanjutan selesai: petikan pujian atau ikrar iman dipisahkan dari narasi; jenis materi, Arab, kedua transliterasi, arti, dan konteks diselaraskan. Tidak ditetapkan waktu, jumlah, atau keutamaan baru.",
+      "ditelaah_oleh": "Codex — telaah berbantuan AI",
+      "sumber_asal": "https://quran.com/duas/sincerity#6:162",
+      "diambil_pada": "2026-10-13",
+      "butuh_terjemahan_id": false,
+      "created_at": "2026-10-13 10:47:53.854645+00",
+      "updated_at": "2026-10-13 23:19:06.062765+00",
+      "jenis_materi": "dzikir",
+      "status_verifikasi": "terverifikasi",
+      "bukti_telaah": [
+        {
+          "url": "https://quran.com/6/162",
+          "catatan": "Petikan kanonik Tanzil 1.1, kata 2–9; arti kedua bahasa dan batas konteks diselaraskan."
+        },
+        {
+          "url": "https://tanzil.net/download/",
+          "catatan": "Kata Arab yang dikutip dipertahankan persis; penghilangan narasi berada di luar lafaz."
+        }
+      ],
+      "ditelaah_pada": "2026-10-13T23:16:19.488790+00:00",
+      "duplicate_of": null
+    },
+    {
+      "id": "quran-dua-6-79",
+      "judul": "Menghadapkan diri kepada Pencipta",
+      "judul_en": "Turning to the Creator",
+      "situasi": "Menghadapkan diri kepada Pencipta",
+      "situasi_en": "Turning to the Creator",
+      "tags": [
+        "tauhid",
+        "ikhlas",
+        "iman",
+        "monotheism",
+        "sincerity",
+        "faith",
+        "al-quran"
+      ],
+      "arab": "إِنِّى وَجَّهْتُ وَجْهِىَ لِلَّذِى فَطَرَ ٱلسَّمَٰوَٰتِ وَٱلْأَرْضَ حَنِيفًا ۖ وَمَآ أَنَا۠ مِنَ ٱلْمُشْرِكِينَ",
+      "transliterasi": "innī wajjahtu wajhiya lil-lażī faṭara al-samāwāti wa-al-’arḍa ḥanīfan wamā anā mina al-musyrikīna",
+      "transliterasi_en": "innī wajjahtu wajhiya lil-ladhī faṭara al-samāwāti wa-al-ʾarḍa ḥanīfan wamā anā mina al-mushrikīna",
+      "arti": "Sesungguhnya aku menghadapkan diriku dengan lurus kepada Dia yang menciptakan langit dan bumi, dan aku bukan termasuk orang-orang musyrik.",
+      "arti_en": "I turn in sincere devotion to the One who created the heavens and the earth, and I am not among those who associate partners with Him.",
+      "sumber": {
+        "kitab": "Al-Qur’an",
+        "nomor": "QS. Al-An'am: 79",
+        "catatan": "Teks Arab: Tanzil 1.1, dipertahankan apa adanya. Tanda ... menandai penghilangan teks dan tidak dibaca. Transliterasi merupakan bantuan baca, bukan panduan seluruh hukum tajwid.",
+        "derajat": "Al-Qur’an (bukan penilaian hadis)",
+        "kitab_en": "The Quran",
+        "nomor_en": "Qur'an, Al-An'am: 79",
+        "catatan_en": "Arabic: Tanzil 1.1, retained unchanged. The ... marks omitted text and is not recited. Transliteration is a reading aid, not a guide to all tajwid rules.",
+        "derajat_en": "Quranic text (not a hadith grading)",
+        "url": "https://quran.com/6/79"
+      },
+      "konteks": "Ikrar tauhid Nabi Ibrahim dalam kisah penolakannya terhadap penyembahan selain Allah. Lafaz ayat dipertahankan; tidak digabung dengan varian istiftah hadis untuk membentuk riwayat baru.",
+      "konteks_en": "Ibrahim's affirmation of monotheism while rejecting worship of anything besides Allah. The Quranic wording is retained without stitching it to a hadith opening prayer.",
+      "status": "disetujui",
+      "catatan_telaah": "Telaah lanjutan selesai: petikan pujian atau ikrar iman dipisahkan dari narasi; jenis materi, Arab, kedua transliterasi, arti, dan konteks diselaraskan. Tidak ditetapkan waktu, jumlah, atau keutamaan baru.",
+      "ditelaah_oleh": "Codex — telaah berbantuan AI",
+      "sumber_asal": "https://quran.com/duas/sincerity#6:79",
+      "diambil_pada": "2026-10-13",
+      "butuh_terjemahan_id": false,
+      "created_at": "2026-10-13 10:47:53.854645+00",
+      "updated_at": "2026-10-13 23:19:07.370965+00",
+      "jenis_materi": "dzikir",
+      "status_verifikasi": "terverifikasi",
+      "bukti_telaah": [
+        {
+          "url": "https://quran.com/6/79",
+          "catatan": "Petikan kanonik Tanzil 1.1, kata 1–13; arti kedua bahasa dan batas konteks diselaraskan."
+        },
+        {
+          "url": "https://tanzil.net/download/",
+          "catatan": "Kata Arab yang dikutip dipertahankan persis; penghilangan narasi berada di luar lafaz."
+        }
+      ],
+      "ditelaah_pada": "2026-10-13T23:16:19.488790+00:00",
+      "duplicate_of": null
+    },
+    {
+      "id": "quran-dua-7-43",
+      "judul": "Bersyukur atas petunjuk Allah",
+      "judul_en": "Gratitude for Allah's guidance",
+      "situasi": "Bersyukur atas petunjuk Allah",
+      "situasi_en": "Gratitude for Allah's guidance",
+      "tags": [
+        "syukur",
+        "petunjuk",
+        "hidayah",
+        "gratitude",
+        "guidance",
+        "al-quran"
+      ],
+      "arab": "... ٱلْحَمْدُ لِلَّهِ ٱلَّذِى هَدَىٰنَا لِهَٰذَا وَمَا كُنَّا لِنَهْتَدِىَ لَوْلَآ أَنْ هَدَىٰنَا ٱللَّهُ ...",
+      "transliterasi": "... al-ḥamdu lillāhi al-lażī hadānā lihāżā wamā kunnā linahtadiya laulā an hadānā Allāhu...",
+      "transliterasi_en": "... al-ḥamdu lillāhi al-ladhī hadānā lihādhā wamā kunnā linahtadiya lawlā an hadānā Allāhu...",
+      "arti": "Segala puji bagi Allah yang telah menuntun kami kepada ini. Kami tidak akan mendapat petunjuk sekiranya Allah tidak membimbing kami.",
+      "arti_en": "All praise belongs to Allah for guiding us to this. We would not have found guidance had Allah not guided us.",
+      "sumber": {
+        "kitab": "Al-Qur’an",
+        "nomor": "QS. Al-A'raf: 43",
+        "catatan": "Teks Arab: Tanzil 1.1, dipertahankan apa adanya. Tanda ... menandai penghilangan teks dan tidak dibaca. Transliterasi merupakan bantuan baca, bukan panduan seluruh hukum tajwid.",
+        "derajat": "Al-Qur’an (bukan penilaian hadis)",
+        "kitab_en": "The Quran",
+        "nomor_en": "Qur'an, Al-A'raf: 43",
+        "catatan_en": "Arabic: Tanzil 1.1, retained unchanged. The ... marks omitted text and is not recited. Transliteration is a reading aid, not a guide to all tajwid rules.",
+        "derajat_en": "Quranic text (not a hadith grading)",
+        "url": "https://quran.com/7/43"
+      },
+      "konteks": "Pujian penghuni surga dalam Al-Qur’an; kata ini merujuk pada nikmat dan petunjuk yang mereka terima. Disajikan sebagai petikan pujian, bukan klaim bahwa pembaca telah dipastikan masuk surga.",
+      "konteks_en": "The praise of Paradise's inhabitants in the Quran; this refers to the blessing and guidance they received. It is presented as praise, not as a claim that the reader's entry to Paradise is guaranteed.",
+      "status": "disetujui",
+      "catatan_telaah": "Telaah lanjutan selesai: petikan pujian atau ikrar iman dipisahkan dari narasi; jenis materi, Arab, kedua transliterasi, arti, dan konteks diselaraskan. Tidak ditetapkan waktu, jumlah, atau keutamaan baru.",
+      "ditelaah_oleh": "Codex — telaah berbantuan AI",
+      "sumber_asal": "https://quran.com/duas/gratitude#7:43",
+      "diambil_pada": "2026-10-13",
+      "butuh_terjemahan_id": false,
+      "created_at": "2026-10-13 10:47:53.854645+00",
+      "updated_at": "2026-10-13 23:19:08.588215+00",
+      "jenis_materi": "dzikir",
+      "status_verifikasi": "terverifikasi",
+      "bukti_telaah": [
+        {
+          "url": "https://quran.com/7/43",
+          "catatan": "Petikan kanonik Tanzil 1.1, kata 13–24; arti kedua bahasa dan batas konteks diselaraskan."
+        },
+        {
+          "url": "https://tanzil.net/download/",
+          "catatan": "Kata Arab yang dikutip dipertahankan persis; penghilangan narasi berada di luar lafaz."
+        }
+      ],
+      "ditelaah_pada": "2026-10-13T23:16:19.488790+00:00",
+      "duplicate_of": null
+    },
+    {
+      "id": "quran-dua-7-54",
+      "judul": "Memuji Allah Tuhan semesta alam",
+      "judul_en": "Praising Allah, Lord of all worlds",
+      "situasi": "Memuji Allah Tuhan semesta alam",
+      "situasi_en": "Praising Allah, Lord of all worlds",
+      "tags": [
+        "pujian",
+        "kebesaran",
+        "iman",
+        "praise",
+        "greatness",
+        "faith",
+        "al-quran"
+      ],
+      "arab": "... تَبَارَكَ ٱللَّهُ رَبُّ ٱلْعَٰلَمِينَ",
+      "transliterasi": "... tabāraka Allāhu rabbu al-‘ālamīna",
+      "transliterasi_en": "... tabāraka Allāhu rabbu al-ʿālamīna",
+      "arti": "Mahaberkah Allah, Tuhan semesta alam.",
+      "arti_en": "Blessed is Allah, Lord of all worlds.",
+      "sumber": {
+        "kitab": "Al-Qur’an",
+        "nomor": "QS. Al-A'raf: 54",
+        "catatan": "Teks Arab: Tanzil 1.1, dipertahankan apa adanya. Tanda ... menandai penghilangan teks dan tidak dibaca. Transliterasi merupakan bantuan baca, bukan panduan seluruh hukum tajwid.",
+        "derajat": "Al-Qur’an (bukan penilaian hadis)",
+        "kitab_en": "The Quran",
+        "nomor_en": "Qur'an, Al-A'raf: 54",
+        "catatan_en": "Arabic: Tanzil 1.1, retained unchanged. The ... marks omitted text and is not recited. Transliteration is a reading aid, not a guide to all tajwid rules.",
+        "derajat_en": "Quranic text (not a hadith grading)",
+        "url": "https://quran.com/7/54"
+      },
+      "konteks": "Petikan pujian pada akhir ayat tentang penciptaan dan kekuasaan Allah. Tidak disertai klaim jumlah bacaan, waktu khusus, atau hasil tertentu.",
+      "konteks_en": "The praise at the end of the verse about Allah's creation and authority. No fixed repetition, special time, or particular outcome is assigned.",
+      "status": "disetujui",
+      "catatan_telaah": "Telaah lanjutan selesai: petikan pujian atau ikrar iman dipisahkan dari narasi; jenis materi, Arab, kedua transliterasi, arti, dan konteks diselaraskan. Tidak ditetapkan waktu, jumlah, atau keutamaan baru.",
+      "ditelaah_oleh": "Codex — telaah berbantuan AI",
+      "sumber_asal": "https://quran.com/duas/day-night#7:54",
+      "diambil_pada": "2026-10-13",
+      "butuh_terjemahan_id": false,
+      "created_at": "2026-10-13 10:47:53.854645+00",
+      "updated_at": "2026-10-13 23:19:08.588215+00",
+      "jenis_materi": "dzikir",
+      "status_verifikasi": "terverifikasi",
+      "bukti_telaah": [
+        {
+          "url": "https://quran.com/7/54",
+          "catatan": "Petikan kanonik Tanzil 1.1, kata 31–34; arti kedua bahasa dan batas konteks diselaraskan."
+        },
+        {
+          "url": "https://tanzil.net/download/",
+          "catatan": "Kata Arab yang dikutip dipertahankan persis; penghilangan narasi berada di luar lafaz."
+        }
+      ],
+      "ditelaah_pada": "2026-10-13T23:16:19.488790+00:00",
+      "duplicate_of": null
+    }
+  ]
+}
