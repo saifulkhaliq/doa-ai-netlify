@@ -156,7 +156,7 @@ export const STRINGS: Record<Locale, StringsShape> = {
     api_not_configured: 'Layanan AI belum dikonfigurasi oleh pengelola.',
     api_nomatch: 'Belum ada doa yang cocok di korpus kami untuk situasi ini.',
     api_nomatch_hint:
-      'Coba ceritakan dengan kata yang lebih umum, misalnya "cemas", "belajar", "sakit", "tidur", atau "bepergian".',
+      'Korpus kami masih tahap awal dan terus dilengkapi oleh tim penelaah; saat ini baru mencakup doa-doa umum harian.',
     api_invalid: 'Permintaan tidak valid.',
     api_short: 'Ceritakan situasimu dalam 3 sampai 500 karakter.',
   },
@@ -228,7 +228,7 @@ export const STRINGS: Record<Locale, StringsShape> = {
     api_not_configured: 'The AI service has not been configured by the administrator.',
     api_nomatch: 'No matching du‘a found in our corpus for this situation.',
     api_nomatch_hint:
-      'Try describing it in more general words, for example "anxious", "study", "sick", "sleep", or "travel".',
+      'Our corpus is still in its early stages and being expanded by our review team; it currently covers common daily du‘a.',
     api_invalid: 'Invalid request.',
     api_short: 'Describe your situation in 3 to 500 characters.',
   },
