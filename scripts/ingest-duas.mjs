@@ -21,10 +21,15 @@
  * internal tim penelaah; SEBELUM TAYANG perlu kajian lisensi + verifikasi
  * matan/nomor/derajat oleh dewan penelaah.
  *
- * Pakai: node scripts/ingest-duas.mjs [--dry-run] [--limit 12] [--terms hajj,umrah,tawaf]
+ * Pakai: node scripts/ingest-duas.mjs [--dry-run] [--limit 12] [--terms hajj,umrah,tawaf] [--sql-out berkas.sql]
  *   --dry-run    : hanya pratinjau, tidak menulis ke Supabase
  *   --limit N    : batasi jumlah halaman doa yang diambil (default 12)
  *   --terms a,b  : istilah pencarian di duas.com (default: hajj,umrah,tawaf,arafah,talbiyah)
+ *   --sql-out F  : JANGAN tulis ke Supabase; tulis draf sebagai pernyataan
+ *                  INSERT ... ON CONFLICT DO NOTHING ke berkas SQL F.
+ *                  Dedup memakai data/corpus.json lokal. Berkas SQL dijalankan
+ *                  manual di Supabase SQL Editor (pola ini dipakai saat akses
+ *                  API service_role tidak tersedia).
  *
  * Cara kerja: halaman PENCARIAN duas.com (server-rendered) dipanen untuk
  * mendapatkan URL halaman doa (format /dua/<id>/<slug> — slug WAJIB, tanpa
@@ -52,6 +57,7 @@ const ISTILAH = (ambilNilai('--terms', 'hajj,umrah,tawaf,arafah,talbiyah') || ''
   .map((s) => s.trim())
   .filter(Boolean);
 const TUNDA_MS = 1200;
+const SQL_OUT = ambilNilai('--sql-out', '');
 
 const HARI_INI = new Date().toISOString().slice(0, 10);
 
@@ -258,14 +264,76 @@ function parseHalamanDua(html, info) {
   };
 }
 
+/** Tulis draf sebagai berkas SQL (INSERT ... ON CONFLICT DO NOTHING). */
+import fs from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+function qstr(s) {
+  return `'${String(s ?? '').replace(/'/g, "''")}'`;
+}
+function qarr(items) {
+  return `ARRAY[${items.map((t) => qstr(t)).join(', ')}]`;
+}
+function qjson(o) {
+  return `${qstr(JSON.stringify(o))}::jsonb`;
+}
+
+function tulisSQL(berkas, drafBaru) {
+  const kolom =
+    '(id, judul, judul_en, situasi, situasi_en, tags, arab, transliterasi, transliterasi_en, ' +
+    'arti, arti_en, sumber, konteks, konteks_en, status, catatan_telaah, sumber_asal, diambil_pada, butuh_terjemahan_id)';
+  const baris = drafBaru.map((d) => {
+    const sumber = {
+      kitab: d.sumber.kitab,
+      ...(d.sumber.nomor ? { nomor: d.sumber.nomor } : {}),
+      derajat: d.sumber.derajat,
+      ...(d.sumber.catatan ? { catatan: d.sumber.catatan } : {}),
+      ...(d.sumber.catatan
+        ? { catatan_en: 'References listed at the source: ' + d.sumber.catatan.replace(/^Rujukan tercantum di sumber:\s*/, '') }
+        : {}),
+    };
+    const nilai = [
+      qstr(d.id), qstr(d.judul), qstr(d.judul_en), qstr(d.situasi), qstr(d.situasi_en),
+      qarr(d.tags), qstr(d.arab), qstr(d.transliterasi), qstr(d.transliterasi_en),
+      qstr(d.arti), qstr(d.arti_en), qjson(sumber), qstr(d.konteks), qstr(d.konteks_en),
+      qstr('draf'), qstr(d.catatan_telaah), qstr(d.sumber_asal), qstr(d.diambil_pada), 'true',
+    ];
+    return `  (${nilai.join(', ')})`;
+  });
+  const sql =
+    `-- Draf ingestion duas.com (${drafBaru.length} entri), dibuat ${HARI_INI}.\n` +
+    `-- Jalankan di Supabase SQL Editor. Aman diulang: ON CONFLICT DO NOTHING.\n` +
+    `-- SEMUA entri berstatus 'draf' — TIDAK ada yang otomatis tayang.\n` +
+    `INSERT INTO doa_entries ${kolom}\nVALUES\n${baris.join(',\n')}\nON CONFLICT (id) DO NOTHING;\n`;
+  fs.writeFileSync(berkas, sql);
+}
+
+/** Baca korpus lokal untuk dedup saat mode --sql-out (tanpa akses Supabase). */
+function bacaKorpusLokal() {
+  try {
+    const dirIni = path.dirname(fileURLToPath(import.meta.url));
+    const p = path.join(dirIni, '..', 'data', 'corpus.json');
+    const d = JSON.parse(fs.readFileSync(p, 'utf8'));
+    return Array.isArray(d.doa) ? d.doa : [];
+  } catch {
+    return [];
+  }
+}
+
 async function utama() {
-  console.log(`[ingest] duas.com, istilah=[${ISTILAH.join(', ')}], limit=${LIMIT}${DRY_RUN ? ' (DRY RUN)' : ''}`);
+  console.log(`[ingest] duas.com, istilah=[${ISTILAH.join(', ')}], limit=${LIMIT}${DRY_RUN ? ' (DRY RUN)' : ''}${SQL_OUT ? ` (SQL OUT: ${SQL_OUT})` : ''}`);
 
   let ada, idAda;
   if (DRY_RUN) {
     ada = new Set();
     idAda = new Set();
     console.log('[ingest] dry-run: dedup hanya dalam batch ini.');
+  } else if (SQL_OUT) {
+    const lokal = bacaKorpusLokal();
+    ada = new Set(lokal.map((e) => hashArab(e.arab ?? '')));
+    idAda = new Set(lokal.map((e) => String(e.id).toLowerCase()));
+    console.log(`[ingest] dedup dari data/corpus.json lokal: ${lokal.length} entri`);
   } else {
     if (!sbSiap()) {
       console.error('[ingest] GAGAL: SUPABASE_URL dan SUPABASE_SERVICE_ROLE_KEY wajib diisi di environment.');
@@ -355,6 +423,11 @@ async function utama() {
   }
   if (drafBaru.length === 0) {
     console.log('[ingest] tidak ada draf baru; tidak ada yang ditulis.');
+    return;
+  }
+  if (SQL_OUT) {
+    tulisSQL(SQL_OUT, drafBaru);
+    console.log(`[ingest] ${drafBaru.length} draf ditulis ke ${SQL_OUT} (status draf; jalankan di SQL Editor, lalu telaah di /admin).`);
     return;
   }
   const hasil = await sbInsertDraf(drafBaru);
