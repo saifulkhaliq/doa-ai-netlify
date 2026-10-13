@@ -81,14 +81,15 @@ async function attemptProvider(
 ): Promise<AttemptResult> {
   const mulai = Date.now();
   const latensi = () => Date.now() - mulai;
+  let reportedUsage: { prompt_tokens?: number; completion_tokens?: number; total_tokens?: number } = {};
 
   const catatGagal = (tipe: string) =>
     catatPenggunaan({
       provider_name: provider.name,
       model: provider.model,
-      prompt_tokens: 0,
-      completion_tokens: 0,
-      total_tokens: 0,
+      prompt_tokens: Number(reportedUsage.prompt_tokens ?? 0),
+      completion_tokens: Number(reportedUsage.completion_tokens ?? 0),
+      total_tokens: Number(reportedUsage.total_tokens ?? 0),
       latency_ms: latensi(),
       success: false,
       error_type: tipe,
@@ -141,13 +142,14 @@ async function attemptProvider(
       return { kind: 'failover', error: 'jawaban bukan JSON valid' };
     }
     const text: string = (data as { choices?: Array<{ message?: { content?: string } }> })?.choices?.[0]?.message?.content ?? '';
+    // Ambil info token dari respons (OpenAI-compatible)
+    const usage = (data as { usage?: { prompt_tokens?: number; completion_tokens?: number; total_tokens?: number } })?.usage;
+    reportedUsage = usage ?? {};
     const finishReason = (data as { choices?: Array<{ finish_reason?: string }> })?.choices?.[0]?.finish_reason;
     if (finishReason === 'length') {
       catatGagal('output_limit');
       return { kind: 'failover', error: 'batas keluaran model tercapai' };
     }
-    // Ambil info token dari respons (OpenAI-compatible)
-    const usage = (data as { usage?: { prompt_tokens?: number; completion_tokens?: number; total_tokens?: number } })?.usage;
     const catatSukses = () =>
       catatPenggunaan({
         provider_name: provider.name,
