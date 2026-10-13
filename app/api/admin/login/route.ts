@@ -33,7 +33,7 @@ export async function POST(req: NextRequest) {
     httpOnly: true,
     secure: process.env.NODE_ENV === 'production',
     sameSite: 'lax',
-    path: '/admin',
+    path: '/', // harus '/' agar terkirim juga ke /api/admin/*
     maxAge: 12 * 60 * 60,
   });
   return res;
