@@ -2,8 +2,9 @@ import type { AiSettings, AiProvider } from './settings';
 import type { DoaEntry } from './corpus';
 import type { Locale } from './i18n';
 import { sbFetch, supabaseAdminConfigured } from './supabase';
+import { after } from 'next/server';
 
-/** Catat penggunaan ke tabel llm_usage (fire-and-forget, jangan blokir respons). */
+/** Pencatatan mengikuti lifecycle respons serverless, tanpa memblokir bacaan. */
 function catatPenggunaan(entry: {
   provider_name: string;
   model: string;
@@ -16,9 +17,20 @@ function catatPenggunaan(entry: {
   locale: string;
 }): void {
   if (!supabaseAdminConfigured()) return;
-  sbFetch('POST', 'llm_usage', { body: entry }, 'service').catch(() => {
-    /* abaikan: pencatatan tidak boleh menggagalkan permintaan */
+  after(async () => {
+    try { await sbFetch('POST', 'llm_usage', { body: entry }, 'service'); }
+    catch { /* pencatatan tidak boleh menggagalkan permintaan */ }
   });
+}
+
+export function modelParameters(model: string): Record<string, unknown> {
+  const name = model.toLowerCase().split('/').pop() || '';
+  if (/^gpt-5(?:-mini|-nano)?(?:-\d{4}-\d{2}-\d{2})?$/.test(name)) {
+    return { max_completion_tokens: 1024, reasoning_effort: 'minimal' };
+  }
+  if (/^o[134](?:-|$)/.test(name)) return { max_completion_tokens: 2048, reasoning_effort: 'low' };
+  if (/^gpt-(?:5\.|6)/.test(name)) return { max_completion_tokens: 2048, reasoning_effort: 'low' };
+  return { max_tokens: 300, temperature: 0.2 };
 }
 
 export interface RankedDoa {
@@ -69,14 +81,15 @@ async function attemptProvider(
 ): Promise<AttemptResult> {
   const mulai = Date.now();
   const latensi = () => Date.now() - mulai;
+  let reportedUsage: { prompt_tokens?: number; completion_tokens?: number; total_tokens?: number } = {};
 
   const catatGagal = (tipe: string) =>
     catatPenggunaan({
       provider_name: provider.name,
       model: provider.model,
-      prompt_tokens: 0,
-      completion_tokens: 0,
-      total_tokens: 0,
+      prompt_tokens: Number(reportedUsage.prompt_tokens ?? 0),
+      completion_tokens: Number(reportedUsage.completion_tokens ?? 0),
+      total_tokens: Number(reportedUsage.total_tokens ?? 0),
       latency_ms: latensi(),
       success: false,
       error_type: tipe,
@@ -85,8 +98,7 @@ async function attemptProvider(
   const body = {
     model: provider.model,
     response_format: { type: 'json_object' },
-    temperature: 0.2,
-    max_tokens: 200,
+    ...modelParameters(provider.model),
     messages: [
       { role: 'system', content: systemPrompt() },
       {
@@ -116,8 +128,7 @@ async function attemptProvider(
       signal: ctrl.signal,
     });
     if (!res.ok) {
-      const detail = await res.text().catch(() => '');
-      const msg = `HTTP ${res.status}${detail ? ': ' + detail.slice(0, 160) : ''}`;
+      const msg = `HTTP ${res.status}`;
       catatGagal(`http_${res.status}`);
       return isFailoverStatus(res.status)
         ? { kind: 'failover', error: msg }
@@ -133,6 +144,12 @@ async function attemptProvider(
     const text: string = (data as { choices?: Array<{ message?: { content?: string } }> })?.choices?.[0]?.message?.content ?? '';
     // Ambil info token dari respons (OpenAI-compatible)
     const usage = (data as { usage?: { prompt_tokens?: number; completion_tokens?: number; total_tokens?: number } })?.usage;
+    reportedUsage = usage ?? {};
+    const finishReason = (data as { choices?: Array<{ finish_reason?: string }> })?.choices?.[0]?.finish_reason;
+    if (finishReason === 'length') {
+      catatGagal('output_limit');
+      return { kind: 'failover', error: 'batas keluaran model tercapai' };
+    }
     const catatSukses = () =>
       catatPenggunaan({
         provider_name: provider.name,
@@ -154,14 +171,21 @@ async function attemptProvider(
 
     const byId = new Map(candidates.map((c) => [c.id, c]));
     const ranked: RankedDoa[] = [];
-    if (!parsed || typeof parsed !== 'object' || !Array.isArray(parsed.pilihan) || typeof parsed.tidak_cocok !== 'boolean') return { kind: 'failover', error: 'format pilihan tidak valid' };
+    if (!parsed || typeof parsed !== 'object' || !Array.isArray(parsed.pilihan) || typeof parsed.tidak_cocok !== 'boolean') {
+      catatGagal('format_invalid');
+      return { kind: 'failover', error: 'format pilihan tidak valid' };
+    }
     for (const p of parsed.pilihan.slice(0, 3)) {
       const entry = typeof p?.id === 'string' ? byId.get(p.id) : undefined;
       if (entry && !ranked.some((r) => r.entry.id === entry.id)) {
         ranked.push({ entry, alasan: '' });
       }
     }
-    if (parsed.tidak_cocok === true || ranked.length === 0) {
+    if (!parsed.tidak_cocok && ranked.length === 0) {
+      catatGagal('candidate_id_invalid');
+      return { kind: 'failover', error: 'ID pilihan tidak ada dalam kandidat' };
+    }
+    if (parsed.tidak_cocok === true) {
       catatSukses();
       return { kind: 'ok', tidakCocok: true, ranked: [] };
     }
@@ -180,9 +204,7 @@ async function attemptProvider(
  * Meminta LLM memilih dan mengurutkan kandidat, dengan failover berurutan
  * antar provider bila provider utama gagal (timeout, 429, 5xx, 401/403, dsb).
  *
- * Tiap provider mendapat jatah waktu sendiri sebesar LLM_TIMEOUT_MS
- * (default 20 dtk; otomatis 8 dtk saat berjalan serverless di Netlify/Vercel
- * bila tidak diatur, agar muat di bawah batas timeout Function).
+ * Seluruh provider berbagi LLM_TIMEOUT_MS (default 15 dtk, maksimum 20 dtk).
  * Kegagalan yang cepat (koneksi ditolak, 429, 5xx, auth) langsung dialihkan
  * ke provider berikutnya dalam hitungan milidetik.
  */
@@ -197,9 +219,8 @@ export async function rankCandidates(
 > {
   let timeoutMs = Number(process.env.LLM_TIMEOUT_MS || 0);
   if (!timeoutMs || timeoutMs <= 0) {
-    // Default: 20 dtk; 8 dtk di serverless (fungsi Netlify paket gratis
-    // dibatasi ~10 dtk, sehingga satu percobaan harus selesai di bawah itu).
-    timeoutMs = process.env.NETLIFY || process.env.VERCEL ? 8000 : 20000;
+    // Model reasoning memerlukan ruang waktu untuk menghasilkan pilihan lengkap.
+    timeoutMs = 15000;
   }
   const errors: string[] = [];
 

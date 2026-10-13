@@ -18,7 +18,7 @@ delete process.env.SUPABASE_ANON_KEY;
 delete process.env.SUPABASE_SERVICE_ROLE_KEY;
 const { normalizeCorpusEntry, publicationIssues, getCorpusTayang, getDzikirTayang } = require('../lib/korpus-store.ts');
 const { retrieve } = require('../lib/corpus.ts');
-const { rankCandidates } = require('../lib/llm.ts');
+const { rankCandidates, modelParameters } = require('../lib/llm.ts');
 const { verifyAdminSession, makeAdminSession } = require('../lib/admin-auth.ts');
 const { hmacHex } = require('../lib/crypto.ts');
 const { POST } = require('../app/api/doa/route.ts');
@@ -28,7 +28,14 @@ const { NextRequest } = require('next/server');
 
 (async () => {
   const corpus = await getCorpusTayang();
+  const reasoning = modelParameters('openai/gpt-5-mini');
+  assert.equal(reasoning.reasoning_effort, 'minimal');
+  assert(reasoning.max_completion_tokens >= 1024);
+  assert(!('max_tokens' in reasoning) && !('temperature' in reasoning));
+  assert('max_tokens' in modelParameters('generic-model'));
   assert.equal(corpus.length, 116);
+  assert(corpus.find(e => e.id === 'dzikir-pagi-5').transliterasi.includes('ilāhi al-nāsi'));
+  assert(corpus.find(e => e.id === 'quran-dua-14-37-38').transliterasi.includes('liyuqīmū al-ṣalāta'));
   for (const e of corpus) assert.deepEqual(publicationIssues(e), [], e.id);
   const sample = corpus[0];
   assert.equal(normalizeCorpusEntry({ ...sample, arti_en: '' }).status, 'draf');
@@ -71,6 +78,8 @@ const { NextRequest } = require('next/server');
   assert(sent.konteks && !sent.arab && !sent.sumber);
   global.fetch = async () => Response.json({ choices: [{ message: { content: 'null' } }] });
   assert.equal((await rankCandidates({ providers: [{ name: 'test', baseUrl: 'https://example.invalid/v1', apiKey: 'test', model: 'test' }] }, 'travel', [sample])).ok, false);
+  global.fetch = async () => Response.json({ choices: [{ finish_reason: 'length', message: { content: '{' } }] });
+  assert.equal((await rankCandidates({ providers: [{ name: 'test', baseUrl: 'https://example.invalid/v1', apiKey: 'test', model: 'openai/gpt-5-mini' }] }, 'travel', [sample])).ok, false);
   global.fetch = realFetch;
   for (const body of [null, [], {}, { situasi: 123 }, { situasi: ['travel'] }, { situasi: {} }, { situasi: 'aa' }, { situasi: 'a'.repeat(501) }]) {
     const response = await POST(new NextRequest('http://localhost/api/doa', { method: 'POST', body: JSON.stringify(body), headers: { 'Content-Type': 'application/json' } }));
