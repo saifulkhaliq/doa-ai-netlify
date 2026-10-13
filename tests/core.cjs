@@ -25,6 +25,16 @@ const { POST } = require('../app/api/doa/route.ts');
 const { GET: collection } = require('../app/api/koleksi/route.ts');
 const { GET: dhikr } = require('../app/api/dzikir/route.ts');
 const { NextRequest } = require('next/server');
+const { ROUTES, routeLocale, localizedPath } = require('../lib/routes.ts');
+for (const route of Object.values(ROUTES)) {
+  assert.equal(localizedPath(route.id, 'en'), route.en);
+  assert.equal(localizedPath(route.en, 'id'), route.id);
+  assert.equal(routeLocale(route.en), 'en');
+  assert.equal(routeLocale(route.id), 'id');
+}
+assert.equal(localizedPath('/en/dhikr/', 'id'), '/dzikir');
+assert.equal(localizedPath('/admin', 'en'), '/admin');
+assert.equal(routeLocale('/not-a-page'), undefined);
 
 (async () => {
   const corpus = await getCorpusTayang();

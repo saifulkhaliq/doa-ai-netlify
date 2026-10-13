@@ -90,7 +90,7 @@ export default function HomeClient() {
           value={situasi}
           onChange={(e) => setSituasi(e.target.value)}
           placeholder={t.form_placeholder}
-          className="w-full rounded-xl border border-sand bg-ivory px-4 py-3 text-base leading-relaxed placeholder:text-muted-ink focus:outline-none focus:ring-2 focus:ring-emerald-deep focus:border-emerald-deep resize-y"
+          className="w-full rounded-xl border border-sand bg-ivory px-4 py-3 text-base leading-relaxed placeholder:text-muted-ink situation-input resize-y"
         />
         <p id="situasi-limit" className="mt-2 text-xs text-muted-ink text-right">{situasi.length}/500</p>
         <div className="mt-3 flex flex-wrap gap-2">

@@ -4,6 +4,7 @@ import { useEffect, useState } from 'react';
 import Link from 'next/link';
 import DoaCard, { type PublicDoa } from '@/components/DoaCard';
 import { useLocale } from '@/components/LocaleContext';
+import { ROUTES } from '@/lib/routes';
 import { useCollectionIds } from './useCollectionIds';
 
 export default function KoleksiClient() {
@@ -26,7 +27,9 @@ export default function KoleksiClient() {
   const daftar = current?.list ?? [];
 
   function hapus(id: string) {
-    saveIds(ids.filter(entryId => entryId !== id));
+    const next = ids.filter(entryId => entryId !== id);
+    if (current && !current.error) setResult({ ...current, key: next.join(','), list: daftar.filter(doa => doa.id !== id) });
+    saveIds(next);
   }
 
   return (
@@ -42,27 +45,33 @@ export default function KoleksiClient() {
           <p className="font-semibold text-emerald-ink">{t.koleksi_empty_title}</p>
           <p className="mt-2 text-sm text-muted-ink">{t.koleksi_empty_sub}</p>
           <Link
-            href="/"
+            href={ROUTES.home[locale]}
             className="inline-block mt-5 px-5 py-3 rounded-xl bg-emerald-deep text-white text-sm font-semibold hover:bg-emerald-ink transition-colors min-h-[44px]"
           >
             {t.koleksi_cta}
           </Link>
         </div>
       ) : current && !current.error ? (
-        <div className="mt-8 space-y-6">
-          {daftar.map((doa) => (
-            <div key={doa.id} className="relative">
-              <DoaCard doa={doa} locale={locale} />
-              <button
-                type="button"
-                onClick={() => hapus(doa.id)}
-                className="mt-3 min-h-11 text-sm font-medium text-red-700 hover:text-red-900 px-3 py-2 cursor-pointer"
-                aria-label={`${t.koleksi_delete}: ${locale === 'en' ? doa.judul_en : doa.judul}`}
-              >
-                {t.koleksi_delete}
-              </button>
-            </div>
-          ))}
+        <div className="mt-8 space-y-3">
+          {daftar.map((doa) => {
+            const title = locale === 'en' ? doa.judul_en : doa.judul;
+            return <details key={doa.id} className="collection-entry rounded-2xl border border-sand bg-white overflow-hidden">
+              <summary className="disclosure-summary px-5 py-4 text-emerald-ink">
+                <h2 className="text-base font-semibold">{title}</h2>
+                <svg className="disclosure-chevron shrink-0" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m6 9 6 6 6-6" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" /></svg>
+              </summary>
+              <div className="border-t border-sand">
+                <DoaCard doa={doa} locale={locale} embedded />
+                <div className="border-t border-sand bg-ivory px-5 py-4">
+                  <p className="text-xs text-muted-ink mb-2">{locale === 'en' ? 'Saved prayer: ' : 'Doa tersimpan: '}{title}</p>
+                  <button type="button" onClick={() => hapus(doa.id)} className="collection-remove inline-flex items-center gap-2 min-h-11 rounded-xl border border-red-200 bg-white px-4 py-2 text-sm font-semibold text-red-700 hover:bg-red-50" aria-label={`${t.koleksi_delete}: ${title}`}>
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13M10 11v5M14 11v5" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" /></svg>
+                    {t.koleksi_delete}
+                  </button>
+                </div>
+              </div>
+            </details>;
+          })}
         </div>
       ) : null}
     </div>

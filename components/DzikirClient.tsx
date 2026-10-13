@@ -3,6 +3,7 @@ import { useEffect, useRef, useState } from 'react';
 import { useLocale } from './LocaleContext';
 import type { Sumber } from './DoaCard';
 import { useStoredValue } from './useStoredValue';
+import ReadingNavigation from './ReadingNavigation';
 
 interface DzikirItem {
   id: string; judul: string; judul_en: string; arab: string;
@@ -66,7 +67,7 @@ export default function DzikirClient() {
       {(['pagi', 'petang'] as const).map(value => <button key={value} type="button" aria-pressed={jenis === value} onClick={() => { if (jenis !== value) { setLoading(true); setFailed(false); setJenis(value); setIndex(0); } }} className={`min-h-12 rounded-xl font-semibold ${jenis === value ? 'bg-emerald-deep text-white' : 'text-muted-ink hover:bg-ivory'}`}>{value === 'pagi' ? t.dzikir_pagi : t.dzikir_petang}</button>)}
     </div>
     <details className="mt-4 rounded-2xl border border-sand bg-white p-4">
-      <summary className="min-h-11 font-semibold text-emerald-ink">{en ? 'Reading preferences' : 'Atur tampilan bacaan'}</summary>
+      <summary className="disclosure-summary min-h-11 font-semibold text-emerald-ink"><span>{en ? 'Reading preferences' : 'Atur tampilan bacaan'}</span><svg className="disclosure-chevron shrink-0" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m6 9 6 6 6-6" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" /></svg></summary>
       <fieldset className="mt-2 grid grid-cols-1 min-[400px]:grid-cols-2 gap-2">
         <legend className="sr-only">{en ? 'Visible content' : 'Konten yang ditampilkan'}</legend>
         {(['transliterasi', 'arti', 'sumber', 'bersama'] as const).map(key => <label key={key} className="reading-toggle"><input type="checkbox" checked={prefs[key]} onChange={e => changePrefs({ [key]: e.target.checked })} />{key === 'transliterasi' ? t.card_transliteration : key === 'arti' ? t.card_meaning : key === 'sumber' ? t.card_source : en ? 'Shared morning & evening' : 'Bacaan yang sama pagi & petang'}</label>)}
@@ -81,7 +82,7 @@ export default function DzikirClient() {
       {loading ? <p className="py-10 text-center text-muted-ink">{t.dzikir_loading}</p> : failed ? <div role="alert" className="reading-card text-center"><p>{en ? 'Could not load the readings.' : 'Bacaan belum berhasil dimuat.'}</p><button className="reader-button mt-4" onClick={() => { setLoading(true); setFailed(false); setRetry(n => n + 1); }}>{en ? 'Try again' : 'Coba lagi'}</button></div> : <>
         <p className="mb-4 text-sm text-muted-ink">{visible.length} {en ? 'readings' : 'bacaan'} · {common} {en ? 'shared' : 'bacaan bersama'}</p>
         {visible.length === 0 && <div className="reading-card text-center"><p>{daftar.length ? (en ? 'All readings are hidden by your filter.' : 'Semua bacaan tersembunyi oleh filter.') : t.dzikir_empty_title}</p>{daftar.length > 0 && <button className="reader-button mt-4" onClick={() => changePrefs({ bersama: true })}>{en ? 'Show shared readings' : 'Tampilkan bacaan bersama'}</button>}</div>}
-        {prefs.mode === 'swipe' && visible.length > 0 && <div className="reader-controls mb-4"><button className="reader-button" disabled={current === 0} onClick={() => move(-1)}>{en ? 'Previous' : 'Sebelumnya'}</button><span className="text-sm text-muted-ink">{current + 1} / {visible.length}</span><button className="reader-button" disabled={current === visible.length - 1} onClick={() => move(1)}>{en ? 'Next' : 'Berikutnya'}</button></div>}
+        {prefs.mode === 'swipe' && visible.length > 0 && <div className="mb-4"><ReadingNavigation current={current} total={visible.length} en={en} position="top" onMove={move} /></div>}
         <div className="space-y-5" onTouchStart={e => { touch.current = (e.target as HTMLElement).closest('button,a,input,select,textarea') ? null : { x: e.touches[0].clientX, y: e.touches[0].clientY }; }} onTouchCancel={() => { touch.current = null; }} onTouchEnd={e => {
           const start = touch.current; touch.current = null;
           if (prefs.mode !== 'swipe' || !start) return;
@@ -104,6 +105,7 @@ export default function DzikirClient() {
             </article>;
           })}
         </div>
+        {prefs.mode === 'swipe' && visible.length > 0 && <div className="mt-4"><ReadingNavigation current={current} total={visible.length} en={en} position="bottom" onMove={move} /></div>}
       </>}
     </div>
   </div>;
