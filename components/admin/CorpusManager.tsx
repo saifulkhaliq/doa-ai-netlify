@@ -87,7 +87,7 @@ function entryKeForm(e: DoaEntry): Record<string, string> {
   };
 }
 
-function formKePerubahan(f: Record<string, string>, butuhTerjemahan: boolean) {
+function formKePerubahan(f: Record<string, string>) {
   return {
     id: f.id.trim(),
     judul: f.judul.trim(),
@@ -114,7 +114,6 @@ function formKePerubahan(f: Record<string, string>, butuhTerjemahan: boolean) {
     ditelaah_oleh: f.ditelaah_oleh.trim() || undefined,
     sumber_asal: f.sumber_asal.trim() || undefined,
     diambil_pada: f.diambil_pada.trim() || undefined,
-    butuh_terjemahan_id: butuhTerjemahan || undefined,
   };
 }
 
@@ -138,7 +137,6 @@ export default function CorpusManager() {
   const [modalBuka, setModalBuka] = useState(false);
   const [modeEdit, setModeEdit] = useState(false);
   const [form, setForm] = useState<Record<string, string>>(FORM_KOSONG);
-  const [butuhTerjemahan, setButuhTerjemahan] = useState(false);
 
   const [error, setError] = useState("");
   const [ok, setOk] = useState("");
@@ -185,7 +183,6 @@ export default function CorpusManager() {
   function bukaTambah() {
     setModeEdit(false);
     setForm({ ...FORM_KOSONG });
-    setButuhTerjemahan(false);
     setError("");
     setModalBuka(true);
   }
@@ -193,7 +190,6 @@ export default function CorpusManager() {
   function bukaUbah(e: DoaEntry) {
     setModeEdit(true);
     setForm(entryKeForm(e));
-    setButuhTerjemahan(!!e.butuh_terjemahan_id);
     setError("");
     setModalBuka(true);
   }
@@ -202,7 +198,7 @@ export default function CorpusManager() {
     e.preventDefault();
     setError("");
     setOk("");
-    const perubahan = formKePerubahan(form, butuhTerjemahan);
+    const perubahan = formKePerubahan(form);
     if (!perubahan.id) {
       setError("ID wajib diisi (huruf kecil, angka, strip, mis. doa-tawaf-1).");
       return;
@@ -493,7 +489,7 @@ export default function CorpusManager() {
             </Field>
 
             <div className="grid sm:grid-cols-2 gap-4">
-              <Field id="cm-judul" title="Judul (Indonesia)" wajib={!butuhTerjemahan}>
+              <Field id="cm-judul" title="Judul (Indonesia)" wajib>
                 <input id="cm-judul" value={form.judul} onChange={(e) => setForm({ ...form, judul: e.target.value })} autoComplete="off" className={inputCls} />
               </Field>
               <Field id="cm-judul-en" title="Judul (Inggris)">
@@ -513,7 +509,7 @@ export default function CorpusManager() {
             </Field>
 
             <div className="grid sm:grid-cols-2 gap-4">
-              <Field id="cm-transliterasi" title="Transliterasi (Indonesia)" wajib={!butuhTerjemahan}>
+              <Field id="cm-transliterasi" title="Transliterasi (Indonesia)" wajib>
                 <input id="cm-transliterasi" value={form.transliterasi} onChange={(e) => setForm({ ...form, transliterasi: e.target.value })} autoComplete="off" className={inputCls} />
               </Field>
               <Field id="cm-transliterasi-en" title="Transliterasi (Inggris)">
@@ -522,7 +518,7 @@ export default function CorpusManager() {
             </div>
 
             <div className="grid sm:grid-cols-2 gap-4">
-              <Field id="cm-arti" title="Arti (Indonesia)" wajib={!butuhTerjemahan}>
+              <Field id="cm-arti" title="Arti (Indonesia)" wajib>
                 <textarea id="cm-arti" value={form.arti} onChange={(e) => setForm({ ...form, arti: e.target.value })} className={areaCls} />
               </Field>
               <Field id="cm-arti-en" title="Arti (Inggris)">
@@ -531,7 +527,7 @@ export default function CorpusManager() {
             </div>
 
             <div className="grid sm:grid-cols-2 gap-4">
-              <Field id="cm-konteks" title="Konteks (Indonesia)" wajib={!butuhTerjemahan}>
+              <Field id="cm-konteks" title="Konteks (Indonesia)" wajib>
                 <textarea id="cm-konteks" value={form.konteks} onChange={(e) => setForm({ ...form, konteks: e.target.value })} className={areaCls} />
               </Field>
               <Field id="cm-konteks-en" title="Konteks (Inggris)">
@@ -605,22 +601,6 @@ export default function CorpusManager() {
                 <input id="cm-diambil-pada" type="date" value={form.diambil_pada} onChange={(e) => setForm({ ...form, diambil_pada: e.target.value })} className={inputCls} />
               </Field>
             </div>
-
-            <label className="flex items-start gap-3 text-sm cursor-pointer">
-              <input
-                type="checkbox"
-                checked={butuhTerjemahan}
-                onChange={(e) => setButuhTerjemahan(e.target.checked)}
-                className="w-5 h-5 mt-0.5 accent-emerald-700 cursor-pointer"
-              />
-              <span>
-                <span className="font-semibold text-emerald-ink">Butuh terjemahan Indonesia</span>
-                <span className="block text-muted-ink text-xs mt-0.5 leading-relaxed">
-                  Centang bila field Indonesia masih kosong (mis. hasil ingestion). Field wajib
-                  Indonesia boleh dikosongkan selama status tetap draf.
-                </span>
-              </span>
-            </label>
 
             {error && <p className="text-sm text-red-700">{error}</p>}
 
