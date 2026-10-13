@@ -1,0 +1,46 @@
+import Link from "next/link";
+
+function StarMark() {
+  return (
+    <svg width="30" height="30" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+      <path
+        d="M16 2l3.2 8.1L28 11l-6.6 5.6L23.5 26 16 21l-7.5 5 2.1-9.4L4 11l8.8-.9L16 2z"
+        fill="#b98f2f"
+      />
+      <circle cx="16" cy="15" r="3.4" fill="#0b5b45" />
+    </svg>
+  );
+}
+
+export default function Header() {
+  return (
+    <header className="w-full border-b border-sand bg-ivory/90 backdrop-blur sticky top-0 z-40">
+      <div className="max-w-3xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
+        <Link href="/" className="flex items-center gap-2.5" aria-label="DOA-AI beranda">
+          <StarMark />
+          <span className="font-bold text-lg tracking-tight text-emerald-ink">DOA-AI</span>
+        </Link>
+        <nav className="flex items-center gap-1 sm:gap-2 text-sm font-medium">
+          <Link
+            href="/"
+            className="px-3 py-2 rounded-lg text-muted-ink hover:text-emerald-ink hover:bg-sand transition-colors"
+          >
+            Beranda
+          </Link>
+          <Link
+            href="/koleksi"
+            className="px-3 py-2 rounded-lg text-muted-ink hover:text-emerald-ink hover:bg-sand transition-colors"
+          >
+            Koleksi
+          </Link>
+          <Link
+            href="/tentang"
+            className="px-3 py-2 rounded-lg text-muted-ink hover:text-emerald-ink hover:bg-sand transition-colors"
+          >
+            Tentang
+          </Link>
+        </nav>
+      </div>
+    </header>
+  );
+}

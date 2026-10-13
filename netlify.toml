@@ -1,0 +1,20 @@
+# DOA-AI — konfigurasi Netlify
+# Cara pakai: hubungkan repo ini ke Netlify (Add new site → Import from Git),
+# lalu atur Environment Variables di dashboard. Domain doa.ai.id dipasang via
+# Domain management → Add custom domain (CNAME ke situs Netlify ini).
+
+[build]
+  command = "npm run build"
+  publish = ".next"
+
+[build.environment]
+  NODE_VERSION = "22"
+
+# Catatan:
+# - Runtime Next.js Netlify otomatis dipakai (App Router + Route Handlers
+#   berjalan sebagai Functions).
+# - Timeout default Function Netlify 10 detik; naikkan di dashboard
+#   (Site settings → Functions, maks 26 dtk) bila panggilan LLM sering lambat.
+#   Bila LLM gagal/lambat, aplikasi otomatis memakai mode fallback tanpa AI.
+# - Filesystem Function bersifat ephemeral: gunakan Environment Variables
+#   untuk OPENAI_API_KEY dkk di produksi (panel /admin hanya untuk non-prod).

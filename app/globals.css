@@ -1,0 +1,46 @@
+@import "tailwindcss";
+@import url("https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&display=swap");
+
+/* Font Arab utama: Adobe Naskh lokal (public/fonts/). Amiri sebagai cadangan
+   bila file font belum disalin ke repo (mis. push awal tanpa file biner). */
+@font-face {
+  font-family: "Adobe Naskh";
+  src: url("/fonts/AdobeNaskh-Medium.ttf") format("truetype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@theme {
+  --color-ivory: #faf6ee;
+  --color-sand: #f0e8d5;
+  --color-emerald-deep: #0b5b45;
+  --color-emerald-ink: #073b2d;
+  --color-gold: #b98f2f;
+  --color-gold-soft: #f4ead0;
+  --color-ink: #232a31;
+  --color-muted-ink: #5c6670;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--color-ivory);
+  color: var(--color-ink);
+  font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Teks Arab: selalu dibaca kanan-ke-kiri, font Naskh bersyakal. */
+.arab {
+  font-family: "Adobe Naskh", "Amiri", "Traditional Arabic", serif;
+  direction: rtl;
+  unicode-bidi: isolate;
+  line-height: 2.4;
+}
+
+::selection {
+  background: var(--color-gold-soft);
+}
