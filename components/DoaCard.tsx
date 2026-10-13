@@ -68,9 +68,11 @@ export default function DoaCard({ doa, locale, onSave, saved }: Props) {
             {t.card_source}
           </p>
           <div className="flex flex-wrap items-center gap-2">
-            <span className="inline-flex items-center rounded-full bg-emerald-deep text-white text-xs font-semibold px-3 py-1">
-              {en ? doa.sumber.derajat_en || doa.sumber.derajat : doa.sumber.derajat}
-            </span>
+            {(en ? doa.sumber.derajat_en || doa.sumber.derajat : doa.sumber.derajat) && (
+              <span className="inline-flex items-center rounded-full bg-emerald-deep text-white text-xs font-semibold px-3 py-1">
+                {en ? doa.sumber.derajat_en || doa.sumber.derajat : doa.sumber.derajat}
+              </span>
+            )}
             <span className="text-sm font-medium">
               {en ? doa.sumber.kitab_en || doa.sumber.kitab : doa.sumber.kitab}
               {(en ? doa.sumber.nomor_en || doa.sumber.nomor : doa.sumber.nomor) ? ` no. ${(en ? doa.sumber.nomor_en || doa.sumber.nomor : doa.sumber.nomor)}` : ''}
