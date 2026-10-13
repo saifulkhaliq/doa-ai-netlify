@@ -3,8 +3,11 @@ import { getCorpusTayang } from './korpus-store';
 
 export interface Sumber {
   kitab: string;
+  kitab_en?: string;
   nomor?: string;
+  nomor_en?: string;
   derajat: string;
+  derajat_en?: string;
   catatan?: string;
   catatan_en?: string;
 }
