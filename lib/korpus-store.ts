@@ -1,0 +1,318 @@
+import fs from 'node:fs/promises';
+import path from 'node:path';
+import { sbFetch, supabaseAdminConfigured, supabasePublicConfigured } from './supabase';
+import type { DoaEntry, StatusTelaah } from './corpus';
+
+/**
+ * Lapisan akses data korpus — Supabase (Postgres) sebagai database internal.
+ *
+ * - Publik: baca via anon key, RLS membatasi hanya status='disetujui'.
+ * - Admin: baca/tulis via service_role key (bypass RLS).
+ * - Fallback BACA: bila env Supabase belum dikonfigurasi, baca dari
+ *   data/corpus.json repo (seed) agar situs tidak kosong.
+ * - TULIS tanpa Supabase: kembalikan error jelas 'Supabase belum dikonfigurasi'.
+ *
+ * Aturan keamanan (fail-safe, bukan fail-open):
+ * - Status selain 'draf'/'disetujui' dinormalisasi menjadi 'draf'.
+ * - Entri 'disetujui' yang field Indonesianya belum lengkap OTOMATIS
+ *   diturunkan menjadi 'draf' (tidak pernah sebaliknya: tidak ada
+ *   mekanisme auto-approve di mana pun).
+ * - id dan arab selalu wajib; tanpa keduanya entri ditolak.
+ */
+
+export type KorpusOrigin = 'supabase' | 'seed';
+
+export const MAX_CORPUS_ENTRIES = 200;
+
+/** Field Indonesia yang wajib terisi agar sebuah entri layak tayang. */
+export const WAJIB_INDONESIA = ['judul', 'arti', 'transliterasi', 'konteks'] as const;
+
+const TABEL = 'doa_entries';
+
+/** Baris DB (snake_case) -> DoaEntry. */
+function dariBaris(r: Record<string, unknown>): DoaEntry {
+  const s = (r.sumber ?? {}) as Record<string, unknown>;
+  return {
+    id: String(r.id ?? ''),
+    judul: String(r.judul ?? ''),
+    judul_en: String(r.judul_en ?? ''),
+    situasi: String(r.situasi ?? ''),
+    situasi_en: String(r.situasi_en ?? ''),
+    tags: Array.isArray(r.tags) ? (r.tags as unknown[]).map((t) => String(t)) : [],
+    arab: String(r.arab ?? ''),
+    transliterasi: String(r.transliterasi ?? ''),
+    transliterasi_en: String(r.transliterasi_en ?? ''),
+    arti: String(r.arti ?? ''),
+    arti_en: String(r.arti_en ?? ''),
+    sumber: {
+      kitab: String(s.kitab ?? ''),
+      nomor: s.nomor ? String(s.nomor) : undefined,
+      derajat: String(s.derajat ?? ''),
+      catatan: s.catatan ? String(s.catatan) : undefined,
+    },
+    konteks: String(r.konteks ?? ''),
+    konteks_en: String(r.konteks_en ?? ''),
+    status: r.status === 'disetujui' ? 'disetujui' : 'draf',
+    catatan_telaah: r.catatan_telaah ? String(r.catatan_telaah) : undefined,
+    ditelaah_oleh: r.ditelaah_oleh ? String(r.ditelaah_oleh) : undefined,
+    sumber_asal: r.sumber_asal ? String(r.sumber_asal) : undefined,
+    diambil_pada: r.diambil_pada ? String(r.diambil_pada).slice(0, 10) : undefined,
+    butuh_terjemahan_id: r.butuh_terjemahan_id === true ? true : undefined,
+  };
+}
+
+/** DoaEntry -> baris DB (snake_case). */
+function keBaris(e: DoaEntry): Record<string, unknown> {
+  return {
+    id: e.id,
+    judul: e.judul,
+    judul_en: e.judul_en,
+    situasi: e.situasi,
+    situasi_en: e.situasi_en,
+    tags: e.tags,
+    arab: e.arab,
+    transliterasi: e.transliterasi,
+    transliterasi_en: e.transliterasi_en,
+    arti: e.arti,
+    arti_en: e.arti_en,
+    sumber: {
+      kitab: e.sumber.kitab,
+      nomor: e.sumber.nomor ?? null,
+      derajat: e.sumber.derajat,
+      catatan: e.sumber.catatan ?? null,
+    },
+    konteks: e.konteks,
+    konteks_en: e.konteks_en,
+    status: e.status,
+    catatan_telaah: e.catatan_telaah ?? null,
+    ditelaah_oleh: e.ditelaah_oleh ?? null,
+    sumber_asal: e.sumber_asal ?? null,
+    diambil_pada: e.diambil_pada ?? null,
+    butuh_terjemahan_id: e.butuh_terjemahan_id === true,
+  };
+}
+
+// ---------------- Validasi (dipakai admin API + ingestion) ----------------
+
+const ID_RE = /^[a-z0-9][a-z0-9_-]{1,78}$/i;
+
+function str(v: unknown, maks = 8000): string {
+  const s = String(v ?? '').trim();
+  if (s.length > maks) throw new Error(`Field melebihi ${maks} karakter.`);
+  return s;
+}
+
+function asStatus(v: unknown): StatusTelaah {
+  return v === 'disetujui' ? 'disetujui' : 'draf';
+}
+
+/** Daftar field Indonesia yang masih kosong pada sebuah entri. */
+export function fieldIndonesiaKosong(e: DoaEntry): string[] {
+  return WAJIB_INDONESIA.filter((f) => !String(e[f] ?? '').trim());
+}
+
+/**
+ * Normalisasi + validasi SATU entri.
+ * - id & arab wajib (selain itu: throw).
+ * - judul boleh kosong HANYA untuk draf bertanda butuh_terjemahan_id.
+ * - 'disetujui' dengan field Indonesia belum lengkap -> DITURUNKAN
+ *   menjadi 'draf' dengan catatan (fail-safe; tidak pernah menaikkan).
+ */
+export function normalizeCorpusEntry(raw: unknown): DoaEntry {
+  const o = (raw ?? {}) as Record<string, unknown>;
+  const id = str(o.id, 80);
+  if (!id) throw new Error('Setiap entri korpus wajib punya id.');
+  if (!ID_RE.test(id)) throw new Error(`ID entri tidak valid: "${id.slice(0, 40)}".`);
+  const arab = str(o.arab, 8000);
+  if (!arab) throw new Error(`Entri "${id}": teks Arab wajib diisi.`);
+
+  const butuhTerjemahan = o.butuh_terjemahan_id === true;
+  const judul = str(o.judul, 200);
+  if (!judul && !butuhTerjemahan) {
+    throw new Error(`Entri "${id}": judul wajib diisi (atau tandai butuh_terjemahan_id untuk draf ingestion).`);
+  }
+
+  const s = o.sumber && typeof o.sumber === 'object' ? (o.sumber as Record<string, unknown>) : {};
+  const entry: DoaEntry = {
+    id,
+    judul,
+    judul_en: str(o.judul_en, 200),
+    situasi: str(o.situasi, 300),
+    situasi_en: str(o.situasi_en, 300),
+    tags: Array.isArray(o.tags)
+      ? (o.tags as unknown[]).map((t) => String(t ?? '').trim().toLowerCase()).filter(Boolean).slice(0, 40)
+      : [],
+    arab,
+    transliterasi: str(o.transliterasi, 4000),
+    transliterasi_en: str(o.transliterasi_en, 4000),
+    arti: str(o.arti, 8000),
+    arti_en: str(o.arti_en, 8000),
+    sumber: {
+      kitab: str(s.kitab, 200),
+      nomor: str(s.nomor, 100) || undefined,
+      derajat: str(s.derajat, 200),
+      catatan: str(s.catatan, 1000) || undefined,
+    },
+    konteks: str(o.konteks, 2000),
+    konteks_en: str(o.konteks_en, 2000),
+    status: asStatus(o.status),
+    catatan_telaah: str(o.catatan_telaah, 2000) || undefined,
+    ditelaah_oleh: str(o.ditelaah_oleh, 120) || undefined,
+    sumber_asal: str(o.sumber_asal, 500) || undefined,
+    diambil_pada: str(o.diambil_pada, 20) || undefined,
+    butuh_terjemahan_id: butuhTerjemahan || undefined,
+  };
+
+  if (entry.status === 'disetujui') {
+    const kurang = fieldIndonesiaKosong(entry);
+    if (kurang.length > 0) {
+      entry.status = 'draf';
+      const note = `Otomatis dikembalikan ke draf saat validasi: field belum lengkap (${kurang.join(', ')}).`;
+      entry.catatan_telaah = entry.catatan_telaah ? `${entry.catatan_telaah} | ${note}` : note;
+    }
+  }
+  return entry;
+}
+
+/** Normalisasi SELURUH korpus (array atau { doa: [...] }). Duplikat id dibuang. */
+export function normalizeCorpus(input: unknown): DoaEntry[] {
+  const rawList = Array.isArray(input) ? input : (input as { doa?: unknown } | null)?.doa;
+  if (!Array.isArray(rawList)) throw new Error('Format korpus tidak valid.');
+  if (rawList.length > MAX_CORPUS_ENTRIES) {
+    throw new Error(`Maksimal ${MAX_CORPUS_ENTRIES} entri korpus.`);
+  }
+  const seen = new Set<string>();
+  const out: DoaEntry[] = [];
+  for (const raw of rawList) {
+    const e = normalizeCorpusEntry(raw);
+    const key = e.id.toLowerCase();
+    if (seen.has(key)) continue;
+    seen.add(key);
+    out.push(e);
+  }
+  return out;
+}
+
+// ---------------- Baca ----------------
+
+function seedPath(): string {
+  return path.join(process.cwd(), 'data', 'corpus.json');
+}
+
+async function dariSeed(): Promise<DoaEntry[]> {
+  try {
+    const raw = await fs.readFile(/* turbopackIgnore: true */ seedPath(), 'utf8');
+    return normalizeCorpus(JSON.parse(raw));
+  } catch {
+    return [];
+  }
+}
+
+/**
+ * Seluruh entri (termasuk draf) — HANYA untuk admin (service_role).
+ * Fallback ke seed repo bila Supabase belum dikonfigurasi.
+ */
+export async function getCorpusSemua(): Promise<{ entries: DoaEntry[]; origin: KorpusOrigin }> {
+  if (!supabaseAdminConfigured()) {
+    return { entries: await dariSeed(), origin: 'seed' };
+  }
+  const rows = await sbFetch<Record<string, unknown>[]>('GET', TABEL, {
+    query: { select: '*', order: 'created_at.desc' },
+  }, 'service');
+  return { entries: rows.map(dariBaris), origin: 'supabase' };
+}
+
+/**
+ * Hanya entri 'disetujui' — satu-satunya yang boleh dipakai jalur publik.
+ * Baca via anon key (RLS menegakkan filter di database). Fallback ke seed.
+ */
+export async function getCorpusTayang(): Promise<DoaEntry[]> {
+  if (!supabasePublicConfigured()) {
+    return (await dariSeed()).filter((e) => e.status === 'disetujui');
+  }
+  const rows = await sbFetch<Record<string, unknown>[]>('GET', TABEL, {
+    query: { select: '*', status: 'eq.disetujui', order: 'created_at.asc' },
+  }, 'anon');
+  return rows.map(dariBaris).filter((e) => e.status === 'disetujui');
+}
+
+// ---------------- Tulis (wajib Supabase; tidak ada fallback tulis) ----------------
+
+function butuhAdmin(): void {
+  if (!supabaseAdminConfigured()) {
+    throw new Error('Supabase belum dikonfigurasi. Isi SUPABASE_URL dan SUPABASE_SERVICE_ROLE_KEY di environment.');
+  }
+}
+
+async function ambilSatu(id: string): Promise<DoaEntry | null> {
+  const rows = await sbFetch<Record<string, unknown>[]>('GET', TABEL, {
+    query: { select: '*', id: `eq.${id}` },
+  }, 'service');
+  return rows.length > 0 ? dariBaris(rows[0]) : null;
+}
+
+/**
+ * Tambah DRAF baru. Status SELALU dipaksa 'draf' — tidak ada jalur yang bisa
+ * membuat entri langsung 'disetujui' dari sini.
+ */
+export async function tambahDraf(input: unknown): Promise<DoaEntry> {
+  butuhAdmin();
+  const entry = normalizeCorpusEntry({ ...((input ?? {}) as Record<string, unknown>), status: 'draf' });
+  const duplikat = await ambilSatu(entry.id);
+  if (duplikat) throw new Error(`ID "${entry.id}" sudah dipakai entri lain.`);
+  const rows = await sbFetch<Record<string, unknown>[]>('POST', TABEL, {
+    body: keBaris(entry),
+    returning: true,
+  }, 'service');
+  if (rows.length === 0) throw new Error('Gagal menyimpan draf ke Supabase.');
+  return dariBaris(rows[0]);
+}
+
+/**
+ * Edit field / ubah status / catat telaah. Body patch parsial; id dikunci.
+ * Menaikkan ke 'disetujui' DITOLAK bila field Indonesia wajib masih kosong.
+ */
+export async function updateEntri(id: string, patch: Record<string, unknown>): Promise<DoaEntry> {
+  butuhAdmin();
+  const idStr = String(id ?? '').trim();
+  if (!idStr) throw new Error('ID entri wajib disertakan.');
+  const lama = await ambilSatu(idStr);
+  if (!lama) throw new Error(`Entri "${idStr}" tidak ditemukan.`);
+
+  const bersih = { ...(patch ?? {}) } as Record<string, unknown>;
+  delete bersih.id; // id tidak boleh diubah
+  const merged = normalizeCorpusEntry({ ...lama, ...bersih });
+
+  if (merged.status === 'disetujui') {
+    const kurang = fieldIndonesiaKosong(merged);
+    if (kurang.length > 0) {
+      throw new Error(
+        `Tidak dapat disetujui: field Indonesia wajib belum lengkap (${kurang.join(', ')}). ` +
+        'Lengkapi dulu atau tetap simpan sebagai draf.'
+      );
+    }
+  }
+
+  const rows = await sbFetch<Record<string, unknown>[]>('PATCH', TABEL, {
+    query: { id: `eq.${idStr}` },
+    body: keBaris(merged),
+    returning: true,
+  }, 'service');
+  if (rows.length === 0) throw new Error(`Entri "${idStr}" tidak ditemukan.`);
+  return dariBaris(rows[0]);
+}
+
+/** Persetujuan eksplisit oleh manusia — satu-satunya jalan menuju 'disetujui'. */
+export async function setujuiEntri(id: string): Promise<DoaEntry> {
+  return updateEntri(id, { status: 'disetujui' });
+}
+
+/** Hapus entri permanen. */
+export async function hapusEntri(id: string): Promise<void> {
+  butuhAdmin();
+  const idStr = String(id ?? '').trim();
+  if (!idStr) throw new Error('ID entri wajib disertakan.');
+  const lama = await ambilSatu(idStr);
+  if (!lama) throw new Error(`Entri "${idStr}" tidak ditemukan.`);
+  await sbFetch('DELETE', TABEL, { query: { id: `eq.${idStr}` } }, 'service');
+}
