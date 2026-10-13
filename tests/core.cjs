@@ -34,6 +34,8 @@ const { NextRequest } = require('next/server');
   assert(!('max_tokens' in reasoning) && !('temperature' in reasoning));
   assert('max_tokens' in modelParameters('generic-model'));
   assert.equal(corpus.length, 116);
+  assert(corpus.find(e => e.id === 'dzikir-pagi-5').transliterasi.includes('ilāhi al-nāsi'));
+  assert(corpus.find(e => e.id === 'quran-dua-14-37-38').transliterasi.includes('liyuqīmū al-ṣalāta'));
   for (const e of corpus) assert.deepEqual(publicationIssues(e), [], e.id);
   const sample = corpus[0];
   assert.equal(normalizeCorpusEntry({ ...sample, arti_en: '' }).status, 'draf');
