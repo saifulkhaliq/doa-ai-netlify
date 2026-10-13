@@ -2,6 +2,7 @@
 
 import { useEffect, useState } from "react";
 import CorpusManager from "@/components/admin/CorpusManager";
+import UsageDashboard from "@/components/admin/UsageDashboard";
 
 interface ProviderStatus {
   name: string;
@@ -349,6 +350,8 @@ export default function Admin() {
       )}
 
       <CorpusManager />
+
+      <UsageDashboard />
     </div>
   );
 }
