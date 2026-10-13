@@ -48,11 +48,13 @@ export default function Header() {
   return (
     <header className="w-full border-b border-sand bg-ivory/90 backdrop-blur sticky top-0 z-40">
       <div className="max-w-3xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-2">
-        <Link href="/" className="flex items-center gap-2.5" aria-label="DOA-AI home">
+        <Link href="/" className="flex items-center gap-2.5 shrink-0" aria-label="DOA-AI home">
           <StarMark />
-          <span className="font-bold text-lg tracking-tight text-emerald-ink">DOA-AI</span>
-          <span className="text-[10px] font-bold uppercase tracking-wider text-amber-800 bg-amber-100 border border-amber-200 rounded-full px-2 py-0.5">
-            {t.beta_badge}
+          <span className="flex flex-col items-start gap-1 sm:flex-row sm:items-center sm:gap-2">
+            <span className="font-bold text-lg tracking-tight text-emerald-ink leading-none">DOA-AI</span>
+            <span className="text-[8px] sm:text-[10px] font-bold uppercase tracking-wider text-amber-800 bg-amber-100 border border-amber-200 rounded-full px-1.5 sm:px-2 py-px sm:py-0.5 leading-tight">
+              {t.beta_badge}
+            </span>
           </span>
         </Link>
         <nav className="flex items-center gap-1 sm:gap-2 text-sm font-medium">
