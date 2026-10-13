@@ -3,8 +3,11 @@ import { STRINGS } from '@/lib/i18n';
 
 export interface Sumber {
   kitab: string;
+  kitab_en?: string;
   nomor?: string;
+  nomor_en?: string;
   derajat: string;
+  derajat_en?: string;
   catatan?: string;
   catatan_en?: string;
 }
@@ -66,11 +69,11 @@ export default function DoaCard({ doa, locale, onSave, saved }: Props) {
           </p>
           <div className="flex flex-wrap items-center gap-2">
             <span className="inline-flex items-center rounded-full bg-emerald-deep text-white text-xs font-semibold px-3 py-1">
-              {doa.sumber.derajat}
+              {en ? doa.sumber.derajat_en || doa.sumber.derajat : doa.sumber.derajat}
             </span>
             <span className="text-sm font-medium">
-              {doa.sumber.kitab}
-              {doa.sumber.nomor ? ` no. ${doa.sumber.nomor}` : ''}
+              {en ? doa.sumber.kitab_en || doa.sumber.kitab : doa.sumber.kitab}
+              {(en ? doa.sumber.nomor_en || doa.sumber.nomor : doa.sumber.nomor) ? ` no. ${(en ? doa.sumber.nomor_en || doa.sumber.nomor : doa.sumber.nomor)}` : ''}
             </span>
           </div>
           {doa.sumber.catatan && (
