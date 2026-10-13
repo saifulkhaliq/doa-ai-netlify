@@ -14,7 +14,7 @@ interface DoaEntry {
   transliterasi_en: string;
   arti: string;
   arti_en: string;
-  sumber: { kitab: string; nomor?: string; derajat: string; catatan?: string };
+  sumber: { kitab: string; nomor?: string; derajat: string; catatan?: string; catatan_en?: string };
   konteks: string;
   konteks_en: string;
   status: "draf" | "disetujui";
@@ -50,6 +50,7 @@ const FORM_KOSONG: Record<string, string> = {
   nomor: "",
   derajat: "",
   catatan_sumber: "",
+  catatan_en_sumber: "",
   status: "draf",
   catatan_telaah: "",
   ditelaah_oleh: "",
@@ -77,6 +78,7 @@ function entryKeForm(e: DoaEntry): Record<string, string> {
     nomor: e.sumber?.nomor ?? "",
     derajat: e.sumber?.derajat ?? "",
     catatan_sumber: e.sumber?.catatan ?? "",
+    catatan_en_sumber: e.sumber?.catatan_en ?? "",
     status: e.status,
     catatan_telaah: e.catatan_telaah ?? "",
     ditelaah_oleh: e.ditelaah_oleh ?? "",
@@ -105,6 +107,7 @@ function formKePerubahan(f: Record<string, string>, butuhTerjemahan: boolean) {
       nomor: f.nomor.trim() || undefined,
       derajat: f.derajat.trim(),
       catatan: f.catatan_sumber.trim() || undefined,
+      catatan_en: f.catatan_en_sumber.trim() || undefined,
     },
     status: f.status as "draf" | "disetujui",
     catatan_telaah: f.catatan_telaah.trim() || undefined,
@@ -560,6 +563,9 @@ export default function CorpusManager() {
                 </Field>
                 <Field id="cm-catatan-sumber" title="Catatan sumber">
                   <input id="cm-catatan-sumber" value={form.catatan_sumber} onChange={(e) => setForm({ ...form, catatan_sumber: e.target.value })} autoComplete="off" className={inputCls} />
+                </Field>
+                <Field id="cm-catatan-en-sumber" title="Catatan sumber (Inggris)">
+                  <input id="cm-catatan-en-sumber" value={form.catatan_en_sumber} onChange={(e) => setForm({ ...form, catatan_en_sumber: e.target.value })} autoComplete="off" className={inputCls} />
                 </Field>
               </div>
             </div>
