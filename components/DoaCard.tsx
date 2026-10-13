@@ -6,6 +6,7 @@ export interface Sumber {
   nomor?: string;
   derajat: string;
   catatan?: string;
+  catatan_en?: string;
 }
 
 export interface PublicDoa {
@@ -72,7 +73,11 @@ export default function DoaCard({ doa, locale, onSave, saved }: Props) {
               {doa.sumber.nomor ? ` no. ${doa.sumber.nomor}` : ''}
             </span>
           </div>
-          {doa.sumber.catatan && <p className="mt-2 text-sm text-muted-ink">{doa.sumber.catatan}</p>}
+          {doa.sumber.catatan && (
+            <p className="mt-2 text-sm text-muted-ink">
+              {en ? doa.sumber.catatan_en || doa.sumber.catatan : doa.sumber.catatan}
+            </p>
+          )}
         </div>
         <div>
           <p className="text-xs font-semibold uppercase tracking-wider text-muted-ink mb-1">

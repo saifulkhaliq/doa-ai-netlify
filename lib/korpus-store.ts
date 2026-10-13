@@ -152,6 +152,7 @@ export function normalizeCorpusEntry(raw: unknown): DoaEntry {
       nomor: str(s.nomor, 100) || undefined,
       derajat: str(s.derajat, 200),
       catatan: str(s.catatan, 1000) || undefined,
+      catatan_en: str(s.catatan_en, 1000) || undefined,
     },
     konteks: str(o.konteks, 2000),
     konteks_en: str(o.konteks_en, 2000),

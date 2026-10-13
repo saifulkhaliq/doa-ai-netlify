@@ -56,6 +56,7 @@
    "situasi": "Keluar rumah / bepergian",
    "sumber": {
     "catatan": "Juga diriwayatkan At-Tirmidzi no. 3426",
+    "catatan_en": "Also narrated by At-Tirmidzi no. 3426",
     "derajat": "Shahih",
     "kitab": "Sunan Abu Dawud",
     "nomor": "5095"
@@ -99,6 +100,7 @@
    "situasi": "Belajar / menuntut ilmu",
    "sumber": {
     "catatan": "Dishahihkan oleh para peneliti hadits",
+    "catatan_en": "Graded sahih by hadith researchers",
     "derajat": "Shahih",
     "kitab": "Sunan Ibnu Majah",
     "nomor": "925"
@@ -215,6 +217,7 @@
    "situasi": "Sakit / memohon kesembuhan",
    "sumber": {
     "catatan": "Juga diriwayatkan Imam Muslim",
+    "catatan_en": "Also narrated by Imam Muslim",
     "derajat": "Shahih",
     "kitab": "Shahih Al-Bukhari",
     "nomor": "5743"
@@ -269,7 +272,8 @@
     "kitab": "Hisn al-Muslim",
     "nomor": "duas.com #371 (Dua No 213)",
     "derajat": "(perlu telaah)",
-    "catatan": "Rujukan tercantum di sumber: Bukhari No# 1549, 1550, 5915; Muslim No# 1184, 1218; Abu Dawud No# 1812, 1905; At-Tirmidhi No# 825, 826; An-Nasa'i No# 2747, 2748, 2749, 2750, 2751; Ibn Majah No# 2918, 2919, 3074"
+    "catatan": "Rujukan tercantum di sumber: Bukhari No# 1549, 1550, 5915; Muslim No# 1184, 1218; Abu Dawud No# 1812, 1905; At-Tirmidhi No# 825, 826; An-Nasa'i No# 2747, 2748, 2749, 2750, 2751; Ibn Majah No# 2918, 2919, 3074",
+    "catatan_en": "References listed at the source: Bukhari No# 1549, 1550, 5915; Muslim No# 1184, 1218; Abu Dawud No# 1812, 1905; At-Tirmidhi No# 825, 826; An-Nasa'i No# 2747, 2748, 2749, 2750, 2751; Ibn Majah No# 2918, 2919, 3074"
    },
    "konteks": "",
    "konteks_en": "",
@@ -298,7 +302,8 @@
     "kitab": "Hisn al-Muslim",
     "nomor": "duas.com #588",
     "derajat": "(perlu telaah)",
-    "catatan": "Rujukan tercantum di sumber: Bukhari No# 1797; Muslim No# 1344"
+    "catatan": "Rujukan tercantum di sumber: Bukhari No# 1797; Muslim No# 1344",
+    "catatan_en": "References listed at the source: Bukhari No# 1797; Muslim No# 1344"
    },
    "konteks": "",
    "konteks_en": "",
@@ -327,7 +332,8 @@
     "kitab": "Hisn al-Muslim",
     "nomor": "duas.com #175 (Dua No 32)",
     "derajat": "(perlu telaah)",
-    "catatan": "Rujukan tercantum di sumber: Bukhari No# 1120, 6317, 7385, 7499; Muslim No# 769; Abu Dawud No# 771; At-Tirmidhi No# 3418; An-Nasa'i No# 1619; Ibn Majah No# 1355"
+    "catatan": "Rujukan tercantum di sumber: Bukhari No# 1120, 6317, 7385, 7499; Muslim No# 769; Abu Dawud No# 771; At-Tirmidhi No# 3418; An-Nasa'i No# 1619; Ibn Majah No# 1355",
+    "catatan_en": "References listed at the source: Bukhari No# 1120, 6317, 7385, 7499; Muslim No# 769; Abu Dawud No# 771; At-Tirmidhi No# 3418; An-Nasa'i No# 1619; Ibn Majah No# 1355"
    },
    "konteks": "",
    "konteks_en": "",
@@ -356,7 +362,8 @@
     "kitab": "Hisn al-Muslim",
     "nomor": "duas.com #194 (Dua No 50)",
     "derajat": "(perlu telaah)",
-    "catatan": "Rujukan tercantum di sumber: Abu Dawud No# 1414; At-Tirmidhi No# 580, 3425; An-Nasa'i No# 1129"
+    "catatan": "Rujukan tercantum di sumber: Abu Dawud No# 1414; At-Tirmidhi No# 580, 3425; An-Nasa'i No# 1129",
+    "catatan_en": "References listed at the source: Abu Dawud No# 1414; At-Tirmidhi No# 580, 3425; An-Nasa'i No# 1129"
    },
    "konteks": "",
    "konteks_en": "",
@@ -385,7 +392,8 @@
     "kitab": "Hisn al-Muslim",
     "nomor": "duas.com #264 (Dua No 110)",
     "derajat": "(perlu telaah)",
-    "catatan": "Rujukan tercantum di sumber: Muslim No# 486; Abu Dawud No# 879, 1427; At-Tirmidhi No# 3493, 3566; An-Nasa'i No# 169, 1100, 1130, 1747; Ibn Majah No# 1179, 3841"
+    "catatan": "Rujukan tercantum di sumber: Muslim No# 486; Abu Dawud No# 879, 1427; At-Tirmidhi No# 3493, 3566; An-Nasa'i No# 169, 1100, 1130, 1747; Ibn Majah No# 1179, 3841",
+    "catatan_en": "References listed at the source: Muslim No# 486; Abu Dawud No# 879, 1427; At-Tirmidhi No# 3493, 3566; An-Nasa'i No# 169, 1100, 1130, 1747; Ibn Majah No# 1179, 3841"
    },
    "konteks": "",
    "konteks_en": "",
@@ -414,7 +422,8 @@
     "kitab": "Hisn al-Muslim",
     "nomor": "duas.com #265 (Dua No 111)",
     "derajat": "(perlu telaah)",
-    "catatan": "Rujukan tercantum di sumber: Sahih Ibn Khuzaimah No# 1100 declared sahih by Al-Albani"
+    "catatan": "Rujukan tercantum di sumber: Sahih Ibn Khuzaimah No# 1100 declared sahih by Al-Albani",
+    "catatan_en": "References listed at the source: Sahih Ibn Khuzaimah No# 1100 declared sahih by Al-Albani"
    },
    "konteks": "",
    "konteks_en": "",
@@ -443,7 +452,8 @@
     "kitab": "Hisn al-Muslim",
     "nomor": "duas.com #266 (Dua No 112)",
     "derajat": "(perlu telaah)",
-    "catatan": "Rujukan tercantum di sumber: Abu Dawud No# 1423; At-Tirmidhi No# 462, 463; An-Nasa'i No# 1702, 1729, 1730, 1731, 1732, 1733, 1734, 1735, 1736, 1737, 1739, 1740, 1741, 1750, 1751, 1752, 1753, 1754; Ibn Majah No# 1171, 1172, 1173"
+    "catatan": "Rujukan tercantum di sumber: Abu Dawud No# 1423; At-Tirmidhi No# 462, 463; An-Nasa'i No# 1702, 1729, 1730, 1731, 1732, 1733, 1734, 1735, 1736, 1737, 1739, 1740, 1741, 1750, 1751, 1752, 1753, 1754; Ibn Majah No# 1171, 1172, 1173",
+    "catatan_en": "References listed at the source: Abu Dawud No# 1423; At-Tirmidhi No# 462, 463; An-Nasa'i No# 1702, 1729, 1730, 1731, 1732, 1733, 1734, 1735, 1736, 1737, 1739, 1740, 1741, 1750, 1751, 1752, 1753, 1754; Ibn Majah No# 1171, 1172, 1173"
    },
    "konteks": "",
    "konteks_en": "",
@@ -472,7 +482,8 @@
     "kitab": "Hisn al-Muslim",
     "nomor": "duas.com #267 (Dua No 113)",
     "derajat": "(perlu telaah)",
-    "catatan": "Rujukan tercantum di sumber: Abu Dawud No# 1430; An-Nasa'i No# 1699, 1701, 1729, 1732, 1733, 1734, 1736, 1740, 1741, 1750, 1751, 1752, 1753"
+    "catatan": "Rujukan tercantum di sumber: Abu Dawud No# 1430; An-Nasa'i No# 1699, 1701, 1729, 1732, 1733, 1734, 1736, 1740, 1741, 1750, 1751, 1752, 1753",
+    "catatan_en": "References listed at the source: Abu Dawud No# 1430; An-Nasa'i No# 1699, 1701, 1729, 1732, 1733, 1734, 1736, 1740, 1741, 1750, 1751, 1752, 1753"
    },
    "konteks": "",
    "konteks_en": "",
@@ -501,7 +512,8 @@
     "kitab": "Hisn al-Muslim",
     "nomor": "duas.com #281 (Dua No 127)",
     "derajat": "(perlu telaah)",
-    "catatan": "Rujukan tercantum di sumber: Muslim No# 2203"
+    "catatan": "Rujukan tercantum di sumber: Muslim No# 2203",
+    "catatan_en": "References listed at the source: Muslim No# 2203"
    },
    "konteks": "",
    "konteks_en": "",
@@ -530,7 +542,8 @@
     "kitab": "Hisn al-Muslim",
     "nomor": "duas.com #373 (Dua No 215)",
     "derajat": "(perlu telaah)",
-    "catatan": "Rujukan tercantum di sumber: Sahih Ibn Hibban No# 3826"
+    "catatan": "Rujukan tercantum di sumber: Sahih Ibn Hibban No# 3826",
+    "catatan_en": "References listed at the source: Sahih Ibn Hibban No# 3826"
    },
    "konteks": "",
    "konteks_en": "",
@@ -559,7 +572,8 @@
     "kitab": "Hisn al-Muslim",
     "nomor": "duas.com #374 (Dua No 216)",
     "derajat": "(perlu telaah)",
-    "catatan": "Rujukan tercantum di sumber: Muslim No# 1218; Abu Dawud No# 1905; At-Tirmidhi No# 862; Ibn Majah No# 3074"
+    "catatan": "Rujukan tercantum di sumber: Muslim No# 1218; Abu Dawud No# 1905; At-Tirmidhi No# 862; Ibn Majah No# 3074",
+    "catatan_en": "References listed at the source: Muslim No# 1218; Abu Dawud No# 1905; At-Tirmidhi No# 862; Ibn Majah No# 3074"
    },
    "konteks": "",
    "konteks_en": "",

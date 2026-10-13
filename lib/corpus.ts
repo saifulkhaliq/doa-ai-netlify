@@ -6,6 +6,7 @@ export interface Sumber {
   nomor?: string;
   derajat: string;
   catatan?: string;
+  catatan_en?: string;
 }
 
 /**
