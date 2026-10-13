@@ -151,7 +151,7 @@ export function normalizeCorpusEntry(raw: unknown): DoaEntry {
     arti_en: str(o.arti_en, 8000),
     sumber: {
       kitab: str(s.kitab, 200),
-      nomor: str(s.nomor, 100) || undefined,
+      nomor: str(s.nomor, 500) || undefined,
       derajat: str(s.derajat, 200),
       catatan: str(s.catatan, 1000) || undefined,
       catatan_en: str(s.catatan_en, 1000) || undefined,

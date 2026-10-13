@@ -10,6 +10,8 @@ export interface StringsShape {
   nav_collection: string;
   nav_dzikir: string;
   nav_about: string;
+  nav_menu: string;
+  nav_close: string;
   beta_badge: string;
   beta_note: string;
   hero_badge: string;
@@ -103,6 +105,8 @@ export const STRINGS: Record<Locale, StringsShape> = {
     nav_home: 'Beranda',
     nav_collection: 'Koleksi',
     nav_dzikir: 'Dzikir',
+    nav_menu: 'Menu',
+    nav_close: 'Tutup menu',
     nav_about: 'Tentang',
     beta_badge: 'Beta',
     beta_note:
@@ -189,6 +193,8 @@ export const STRINGS: Record<Locale, StringsShape> = {
     nav_home: 'Home',
     nav_collection: 'Collection',
     nav_dzikir: 'Dhikr',
+    nav_menu: 'Menu',
+    nav_close: 'Close menu',
     nav_about: 'About',
     beta_badge: 'Beta',
     beta_note:
