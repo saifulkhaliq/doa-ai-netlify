@@ -1,0 +1,144 @@
+# Alur Kerja Korpus DOA-AI: Ingest → Draf → Telaah → Tayang
+
+Dokumen ini menjelaskan cara menambah entri korpus doa dengan aman.
+Prinsip yang tidak bisa ditawar: **tidak ada entri yang tayang ke publik
+tanpa persetujuan manusia**. Tidak ada mekanisme auto-approve di mana pun
+di sistem ini — skrip ingestion, API admin, maupun validasi store semuanya
+dirancang fail-safe ke arah draf, bukan ke arah tayang.
+
+## Ringkasan alur
+
+```
+Situs rujukan (mis. duas.com)
+        │  scripts/ingest-duas.mjs  (otomatis, hanya membaca + insert draf)
+        ▼
+Supabase tabel doa_entries, status='draf'
+        │  panel /admin → "Korpus doa" → tab "Draf perlu telaah"
+        ▼  (manusia: verifikasi matan, nomor hadits, derajat;
+            lengkapi judul/arti/transliterasi/konteks Indonesia)
+Tombol "Setujui & tayangkan"  →  status='disetujui'
+        │
+        ▼
+Tayang ke publik (API /api/doa hanya membaca entri 'disetujui';
+RLS database juga menegakkannya)
+```
+
+## 1. Setup Supabase (sekali saja, oleh Saif)
+
+1. Buat project di https://supabase.com/dashboard (paket gratis cukup).
+2. Buka **SQL Editor** → tempel seluruh isi
+   `supabase/migrations/001_korpus.sql` → **Run**. Ini membuat tabel
+   `doa_entries` + `heartbeat`, mengaktifkan RLS, dan mengisi 6 entri awal
+   (status `disetujui` sementara, dengan catatan wajib verifikasi ulang).
+3. Buka **Project Settings → API**, salin:
+   - `Project URL` → `SUPABASE_URL`
+   - `anon public key` → `SUPABASE_ANON_KEY`
+   - `service_role secret key` → `SUPABASE_SERVICE_ROLE_KEY`
+4. **Jangan tempel kunci di chat.** Isi ketiganya di Netlify:
+   Site settings → Environment variables, lalu **trigger redeploy manual**.
+   Untuk development lokal, isi di file `.env` (jangan commit).
+
+Catatan keamanan:
+- `service_role` key **hanya dipakai di server** (`/api/admin`, skrip
+  ingestion). Tidak pernah dikirim ke browser.
+- Kebijakan RLS: peran publik (`anon`) hanya boleh `SELECT` baris dengan
+  `status='disetujui'`. Kalaupun ada bug di kode, draf tidak bisa bocor
+  lewat API publik — database sendiri yang menolak.
+
+## 2. Menambah draf
+
+### A. Lewat skrip ingestion (pilot: duas.com)
+
+```bash
+# Pratinjau dulu (tidak menulis apa pun, tidak butuh kredensial):
+node scripts/ingest-duas.mjs --dry-run --limit 12
+
+# Benar-benar menambah draf ke Supabase (butuh SUPABASE_URL +
+# SUPABASE_SERVICE_ROLE_KEY di environment):
+node scripts/ingest-duas.mjs --limit 12
+
+# Opsi lain:
+node scripts/ingest-duas.mjs --terms hajj,umrah,tawaf --limit 15
+```
+
+Yang dilakukan skrip:
+- Memanen halaman pencarian duas.com (server-rendered) untuk istilah yang
+  diberikan, mengambil URL halaman doa (format `/dua/<id>/<slug>` — slug
+  wajib, tanpa slug server mengembalikan halaman tanpa konten).
+- Mengekstrak: teks Arab (`div.arabic`), terjemahan Inggris + transliterasi
+  (panel `contentTitle`/`hiddenContent`), rujukan (`Sources:`), nomor doa.
+- Insert **status 'draf'** dengan field Indonesia dikosongkan +
+  `butuh_terjemahan_id: true`, `sumber_asal` (URL), `diambil_pada`,
+  `sumber: { kitab: 'Hisn al-Muslim', derajat: '(perlu telaah)' }`.
+- Dedup berdasarkan hash teks Arab ternormalisasi — tidak pernah duplikat.
+
+Batasan yang diketahui:
+- Struktur HTML duas.com bisa berubah sewaktu-waktu — skrip melewati halaman
+  yang gagal di-parse dengan peringatan, bukan menebak.
+- Lisensi duas.com adalah **CC BY-ND 3.0** (NoDerivs). Mengutip verbatim
+  dengan atribusi boleh; menerjemahkan/mengadaptasi lalu mempublikasikan
+  hasilnya berisiko melanggar klausul ND. Draf ingestion adalah acuan internal;
+  SEBELUM TAYANG perlu kajian lisensi + verifikasi dewan penelaah.
+
+### B. Lewat panel /admin
+
+Buka `/admin` → bagian **Korpus doa** → tombol **+ Tambah draf**.
+Entri baru selalu tersimpan sebagai draf (server memaksa `status: 'draf'`
+apa pun yang dikirim klien). Isi semua field, terutama teks Arab (wajib).
+
+## 3. Menelaah & menyetujui
+
+1. Buka `/admin` → **Korpus doa** → tab **Draf perlu telaah**.
+2. Klik **Ubah** pada sebuah draf. Periksa terhadap sumber primer:
+   - teks Arab (matan) sudah benar dan lengkap,
+   - nomor hadits/kitab sesuai,
+   - derajat keshahihan jelas (bukan "(perlu telaah)").
+3. Lengkapi field Indonesia: **judul, arti, transliterasi, konteks**
+   (wajib sebelum bisa disetujui), plus `tags` agar mudah ditemukan.
+4. Isi **catatan telaah** (hasil verifikasi) dan **ditelaah oleh**.
+5. Klik **Setujui & tayangkan** — atau pilih status `disetujui` di form lalu
+   simpan. Server **menolak** persetujuan bila field Indonesia wajib masih
+   kosong, dengan pesan error yang jelas.
+
+Menolak draf: tombol **Hapus** (dengan konfirmasi).
+
+## 4. Jaminan "draf tidak pernah tayang"
+
+- `retrieve()` di `lib/corpus.ts` hanya membaca entri `disetujui`
+  (via `getCorpusTayang()`); API publik `/api/doa` memakai fungsi ini.
+- **RLS di Postgres**: policy `publik baca yang disetujui` memastikan peran
+  `anon` (dipakai API publik) tidak bisa SELECT baris draf — bahkan bila
+  ada bug di kode aplikasi.
+- Halaman `/koleksi` hanya menampilkan doa yang pernah **disimpan pengguna**
+  dari hasil API (localStorage) — tidak membaca korpus langsung.
+- Validasi store (`normalizeCorpusEntry`): status selain draf/disetujui →
+  draf; entri `disetujui` yang field Indonesianya belum lengkap → **otomatis
+  diturunkan ke draf** (fail-safe; tidak ada jalur yang menaikkan status
+  secara otomatis).
+- API admin: POST selalu memaksa `draf`; PUT menolak `disetujui` bila
+  `judul/arti/transliterasi/konteks` kosong (HTTP 400 + pesan jelas).
+- Tanpa env Supabase: baca publik fallback ke seed `data/corpus.json`
+  (6 entri awal); **tulis** mengembalikan error jelas
+  `Supabase belum dikonfigurasi` (HTTP 503) — tidak ada tulis diam-diam.
+
+## 5. Heartbeat cron (terpisah)
+
+Tabel `heartbeat` (kolom `id`, `created_at`, `sumber`) disediakan untuk cron
+monitoring terpisah bila nanti dibutuhkan (mis. cron Netlify Scheduled
+Functions yang menulis detak tiap eksekusi memakai service_role key).
+Belum ada cron yang dibangun — ini hanya skema siap pakai.
+
+## 6. File terkait
+
+- `supabase/migrations/001_korpus.sql` — skema + RLS + seed (jalankan sekali)
+- `lib/supabase.ts` — klien PostgREST (anon vs service_role)
+- `lib/korpus-store.ts` — akses data: baca publik/admin, tambahDraf,
+  updateEntri, hapusEntri, setujuiEntri, validasi
+- `lib/corpus.ts` — `retrieve()` (gating publik)
+- `app/api/admin/corpus/route.ts` — CRUD admin (proteksi sesi admin)
+- `components/admin/CorpusManager.tsx` — UI telaah
+- `scripts/ingest-duas.mjs` — ingestion pilot
+
+---
+
+*Ditulis 2026-10-13 (revisi: migrasi Supabase).*

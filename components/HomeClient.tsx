@@ -81,6 +81,7 @@ export default function HomeClient() {
           {t.hero_title_b}
         </h1>
         <p className="mt-4 text-muted-ink leading-relaxed max-w-xl mx-auto">{t.hero_sub}</p>
+        <p className="mt-3 text-xs text-amber-700 max-w-xl mx-auto">{t.beta_note}</p>
       </section>
 
       <section className="mt-8 bg-white rounded-2xl border border-sand shadow-sm p-5 sm:p-6">

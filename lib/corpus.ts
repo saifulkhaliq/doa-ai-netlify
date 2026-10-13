@@ -1,5 +1,5 @@
-import corpusData from '../data/corpus.json';
 import sinonimData from '../data/sinonim.json';
+import { getCorpusTayang } from './korpus-store';
 
 export interface Sumber {
   kitab: string;
@@ -7,6 +7,14 @@ export interface Sumber {
   derajat: string;
   catatan?: string;
 }
+
+/**
+ * Status telaah entri korpus.
+ * - 'draf': BELUM boleh disajikan ke publik. Menunggu telaah manusia.
+ * - 'disetujui': sudah ditelaah dan boleh tayang.
+ * TIDAK ADA jalur otomatis yang mengubah 'draf' menjadi 'disetujui'.
+ */
+export type StatusTelaah = 'draf' | 'disetujui';
 
 export interface DoaEntry {
   id: string;
@@ -23,16 +31,18 @@ export interface DoaEntry {
   sumber: Sumber;
   konteks: string;
   konteks_en: string;
-}
-
-const entries = (corpusData as { doa: DoaEntry[] }).doa;
-
-export function getCorpus(): DoaEntry[] {
-  return entries;
-}
-
-export function getById(id: string): DoaEntry | undefined {
-  return entries.find((e) => e.id === id);
+  /** Wajib ada. Hanya 'disetujui' yang boleh disajikan ke publik. */
+  status: StatusTelaah;
+  /** Catatan penelaah, mis. hasil verifikasi matan/nomor/derajat. */
+  catatan_telaah?: string;
+  /** Nama/inisial penelaah yang menyetujui. */
+  ditelaah_oleh?: string;
+  /** URL asal untuk hasil ingestion/scraping (provenance). */
+  sumber_asal?: string;
+  /** Tanggal pengambilan (YYYY-MM-DD) untuk hasil ingestion. */
+  diambil_pada?: string;
+  /** true bila field Indonesia masih kosong dan menunggu penerjemah. */
+  butuh_terjemahan_id?: boolean;
 }
 
 function tokenize(s: string): string[] {
@@ -80,11 +90,13 @@ export interface ScoredEntry {
 }
 
 /**
- * Pencocokan kata kunci sederhana di sisi server, dengan perluasan sinonim.
- * Hanya dipakai untuk memilih KANDIDAT dari korpus terverifikasi,
- * bukan untuk menyusun jawaban.
+ * Pencocokan kata kunci di sisi server, dengan perluasan sinonim.
+ * HANYA memakai entri berstatus 'disetujui' — draf tidak pernah
+ * lolos dari fungsi ini, sehingga tidak ada jalur publik yang
+ * menyajikan entri belum ditelaah.
  */
-export function retrieve(situasi: string, limit = 5): ScoredEntry[] {
+export async function retrieve(situasi: string, limit = 5): Promise<ScoredEntry[]> {
+  const entries = await getCorpusTayang();
   const words = tokenize(expandQuery(situasi));
   if (words.length === 0) return [];
 

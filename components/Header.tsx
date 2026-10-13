@@ -51,6 +51,9 @@ export default function Header() {
         <Link href="/" className="flex items-center gap-2.5" aria-label="DOA-AI home">
           <StarMark />
           <span className="font-bold text-lg tracking-tight text-emerald-ink">DOA-AI</span>
+          <span className="text-[10px] font-bold uppercase tracking-wider text-amber-800 bg-amber-100 border border-amber-200 rounded-full px-2 py-0.5">
+            {t.beta_badge}
+          </span>
         </Link>
         <nav className="flex items-center gap-1 sm:gap-2 text-sm font-medium">
           <Link

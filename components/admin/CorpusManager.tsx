@@ -1,0 +1,637 @@
+"use client";
+
+import { useEffect, useMemo, useState } from "react";
+
+interface DoaEntry {
+  id: string;
+  judul: string;
+  judul_en: string;
+  situasi: string;
+  situasi_en: string;
+  tags: string[];
+  arab: string;
+  transliterasi: string;
+  transliterasi_en: string;
+  arti: string;
+  arti_en: string;
+  sumber: { kitab: string; nomor?: string; derajat: string; catatan?: string };
+  konteks: string;
+  konteks_en: string;
+  status: "draf" | "disetujui";
+  catatan_telaah?: string;
+  ditelaah_oleh?: string;
+  sumber_asal?: string;
+  diambil_pada?: string;
+  butuh_terjemahan_id?: boolean;
+}
+
+const inputCls =
+  "w-full rounded-xl border border-sand bg-ivory px-4 py-3 focus:outline-none focus:ring-2 focus:ring-emerald-deep text-sm";
+const labelCls = "block text-sm font-semibold mb-1.5 text-emerald-ink";
+const areaCls = inputCls + " min-h-[90px]";
+
+type Tab = "tayang" | "draf";
+
+const FORM_KOSONG: Record<string, string> = {
+  id: "",
+  judul: "",
+  judul_en: "",
+  situasi: "",
+  situasi_en: "",
+  tags: "",
+  arab: "",
+  transliterasi: "",
+  transliterasi_en: "",
+  arti: "",
+  arti_en: "",
+  konteks: "",
+  konteks_en: "",
+  kitab: "",
+  nomor: "",
+  derajat: "",
+  catatan_sumber: "",
+  status: "draf",
+  catatan_telaah: "",
+  ditelaah_oleh: "",
+  sumber_asal: "",
+  diambil_pada: "",
+};
+
+function entryKeForm(e: DoaEntry): Record<string, string> {
+  return {
+    ...FORM_KOSONG,
+    id: e.id,
+    judul: e.judul,
+    judul_en: e.judul_en,
+    situasi: e.situasi,
+    situasi_en: e.situasi_en,
+    tags: (e.tags ?? []).join(", "),
+    arab: e.arab,
+    transliterasi: e.transliterasi,
+    transliterasi_en: e.transliterasi_en,
+    arti: e.arti,
+    arti_en: e.arti_en,
+    konteks: e.konteks,
+    konteks_en: e.konteks_en,
+    kitab: e.sumber?.kitab ?? "",
+    nomor: e.sumber?.nomor ?? "",
+    derajat: e.sumber?.derajat ?? "",
+    catatan_sumber: e.sumber?.catatan ?? "",
+    status: e.status,
+    catatan_telaah: e.catatan_telaah ?? "",
+    ditelaah_oleh: e.ditelaah_oleh ?? "",
+    sumber_asal: e.sumber_asal ?? "",
+    diambil_pada: e.diambil_pada ?? "",
+  };
+}
+
+function formKePerubahan(f: Record<string, string>, butuhTerjemahan: boolean) {
+  return {
+    id: f.id.trim(),
+    judul: f.judul.trim(),
+    judul_en: f.judul_en.trim(),
+    situasi: f.situasi.trim(),
+    situasi_en: f.situasi_en.trim(),
+    tags: f.tags.split(",").map((t) => t.trim().toLowerCase()).filter(Boolean),
+    arab: f.arab.trim(),
+    transliterasi: f.transliterasi.trim(),
+    transliterasi_en: f.transliterasi_en.trim(),
+    arti: f.arti.trim(),
+    arti_en: f.arti_en.trim(),
+    konteks: f.konteks.trim(),
+    konteks_en: f.konteks_en.trim(),
+    sumber: {
+      kitab: f.kitab.trim(),
+      nomor: f.nomor.trim() || undefined,
+      derajat: f.derajat.trim(),
+      catatan: f.catatan_sumber.trim() || undefined,
+    },
+    status: f.status as "draf" | "disetujui",
+    catatan_telaah: f.catatan_telaah.trim() || undefined,
+    ditelaah_oleh: f.ditelaah_oleh.trim() || undefined,
+    sumber_asal: f.sumber_asal.trim() || undefined,
+    diambil_pada: f.diambil_pada.trim() || undefined,
+    butuh_terjemahan_id: butuhTerjemahan || undefined,
+  };
+}
+
+function Field({ id, title, children, wajib }: { id: string; title: string; children: React.ReactNode; wajib?: boolean }) {
+  return (
+    <div>
+      <label htmlFor={id} className={labelCls}>
+        {title} {wajib ? <span className="text-red-700">*</span> : <span className="font-normal text-muted-ink">(opsional)</span>}
+      </label>
+      {children}
+    </div>
+  );
+}
+
+export default function CorpusManager() {
+  const [daftar, setDaftar] = useState<DoaEntry[]>([]);
+  const [origin, setOrigin] = useState<string | null>(null);
+  const [memuat, setMemuat] = useState(true);
+  const [tab, setTab] = useState<Tab>("draf");
+
+  const [modalBuka, setModalBuka] = useState(false);
+  const [modeEdit, setModeEdit] = useState(false);
+  const [form, setForm] = useState<Record<string, string>>(FORM_KOSONG);
+  const [butuhTerjemahan, setButuhTerjemahan] = useState(false);
+
+  const [error, setError] = useState("");
+  const [ok, setOk] = useState("");
+  const [peringatan, setPeringatan] = useState("");
+  const [menyimpan, setMenyimpan] = useState(false);
+  async function muat() {
+    setMemuat(true);
+    try {
+      const r = await fetch("/api/admin/corpus");
+      if (r.ok) {
+        const d = await r.json();
+        setDaftar(d.entries ?? []);
+        setOrigin(d.origin ?? null);
+      }
+    } finally {
+      setMemuat(false);
+    }
+  }
+
+  useEffect(() => {
+    muat();
+  }, []);
+
+  const tayang = useMemo(() => daftar.filter((e) => e.status === "disetujui"), [daftar]);
+  const draf = useMemo(() => daftar.filter((e) => e.status !== "disetujui"), [daftar]);
+  const tampil = tab === "tayang" ? tayang : draf;
+
+  function terapkanRespons(data: {
+    entries?: DoaEntry[];
+    origin?: string;
+    tersimpan_sementara?: boolean;
+    peringatan?: string;
+    error?: string;
+  }) {
+    if (data.entries) setDaftar(data.entries);
+    if (data.origin) setOrigin(data.origin);
+    if (data.tersimpan_sementara) {
+      setPeringatan(data.peringatan ?? "Tersimpan sementara di server (akan hilang saat redeploy).");
+    } else {
+      setPeringatan("");
+    }
+  }
+
+  function bukaTambah() {
+    setModeEdit(false);
+    setForm({ ...FORM_KOSONG });
+    setButuhTerjemahan(false);
+    setError("");
+    setModalBuka(true);
+  }
+
+  function bukaUbah(e: DoaEntry) {
+    setModeEdit(true);
+    setForm(entryKeForm(e));
+    setButuhTerjemahan(!!e.butuh_terjemahan_id);
+    setError("");
+    setModalBuka(true);
+  }
+
+  async function simpanForm(e: React.FormEvent) {
+    e.preventDefault();
+    setError("");
+    setOk("");
+    const perubahan = formKePerubahan(form, butuhTerjemahan);
+    if (!perubahan.id) {
+      setError("ID wajib diisi (huruf kecil, angka, strip, mis. doa-tawaf-1).");
+      return;
+    }
+    if (!perubahan.arab) {
+      setError("Teks Arab wajib diisi.");
+      return;
+    }
+    setMenyimpan(true);
+    try {
+      const url = "/api/admin/corpus";
+      const res = await fetch(url, {
+        method: modeEdit ? "PUT" : "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(modeEdit ? { id: perubahan.id, perubahan } : { entry: perubahan }),
+      });
+      const data = await res.json();
+      if (!res.ok) {
+        setError(data?.error ?? "Gagal menyimpan.");
+        return;
+      }
+      terapkanRespons(data);
+      setModalBuka(false);
+      setOk(modeEdit ? "Entri diperbarui." : "Draf baru ditambahkan (belum tayang).");
+    } catch {
+      setError("Tidak dapat terhubung ke server.");
+    } finally {
+      setMenyimpan(false);
+    }
+  }
+
+  async function setujui(e: DoaEntry) {
+    setError("");
+    setOk("");
+    setMenyimpan(true);
+    try {
+      const res = await fetch("/api/admin/corpus", {
+        method: "PUT",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ id: e.id, perubahan: { status: "disetujui" } }),
+      });
+      const data = await res.json();
+      if (!res.ok) {
+        setError(data?.error ?? "Gagal menyetujui.");
+        return;
+      }
+      terapkanRespons(data);
+      setOk(`"${e.judul || e.judul_en || e.id}" disetujui dan tayang.`);
+    } catch {
+      setError("Tidak dapat terhubung ke server.");
+    } finally {
+      setMenyimpan(false);
+    }
+  }
+
+  async function hapus(e: DoaEntry) {
+    if (!window.confirm(`Hapus entri "${e.judul || e.judul_en || e.id}"? Tindakan ini tidak bisa dibatalkan.`)) return;
+    setError("");
+    setOk("");
+    try {
+      const res = await fetch("/api/admin/corpus", {
+        method: "DELETE",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ id: e.id }),
+      });
+      const data = await res.json();
+      if (!res.ok) {
+        setError(data?.error ?? "Gagal menghapus.");
+        return;
+      }
+      terapkanRespons(data);
+      setOk("Entri dihapus.");
+    } catch {
+      setError("Tidak dapat terhubung ke server.");
+    }
+  }
+
+  function salinJson() {
+    const json = JSON.stringify({ doa: daftar }, null, 1);
+    navigator.clipboard
+      .writeText(json)
+      .then(() => setOk("JSON korpus disalin ke clipboard — tempel ke data/corpus.json lalu push manual."))
+      .catch(() => setError("Gagal menyalin ke clipboard."));
+  }
+
+  if (memuat) {
+    return (
+      <div className="mt-8 bg-white rounded-2xl border border-sand p-6 text-sm text-muted-ink">
+        Memuat korpus…
+      </div>
+    );
+  }
+
+  return (
+    <section className="mt-8">
+      <h2 className="text-xl font-bold text-emerald-ink">Korpus doa</h2>
+      <p className="mt-1.5 text-sm text-muted-ink leading-relaxed">
+        Kelola entri korpus doa. Hanya entri berstatus <strong>disetujui</strong> yang disajikan
+        ke publik; <strong>draf</strong> tidak pernah tayang sebelum disetujui manusia di sini.
+        {origin && (
+          <>
+            {" "}Sumber data saat ini:{" "}
+            <span className="font-semibold">
+              {origin === "supabase"
+                ? "Supabase (database internal)"
+                : "seed bawaan repo (Supabase belum dikonfigurasi)"}
+            </span>
+            .
+          </>
+        )}
+      </p>
+
+      {origin === "seed" && (
+        <div className="mt-4 rounded-2xl border border-amber-300 bg-amber-50 p-5 text-sm text-amber-900 leading-relaxed">
+          <p className="font-bold">Mode baca-saja sementara</p>
+          <p className="mt-1">
+            Supabase belum dikonfigurasi, jadi korpus dibaca dari seed repo. Penambahan,
+            pengubahan, dan persetujuan butuh Supabase — isi{" "}
+            <code className="bg-amber-100 px-1.5 py-0.5 rounded">SUPABASE_URL</code>,{" "}
+            <code className="bg-amber-100 px-1.5 py-0.5 rounded">SUPABASE_ANON_KEY</code>, dan{" "}
+            <code className="bg-amber-100 px-1.5 py-0.5 rounded">SUPABASE_SERVICE_ROLE_KEY</code>{" "}
+            di environment (lihat docs/korpus-workflow.md).
+          </p>
+        </div>
+      )}
+
+      {peringatan && (
+        <div className="mt-4 rounded-2xl border border-amber-300 bg-amber-50 p-5 text-sm text-amber-900 leading-relaxed">
+          <p className="font-bold">Penyimpanan sementara</p>
+          <p className="mt-1">{peringatan}</p>
+          <button
+            type="button"
+            onClick={salinJson}
+            className="mt-3 px-4 py-2.5 rounded-xl border border-amber-700 text-amber-900 text-sm font-semibold hover:bg-amber-100 min-h-[44px] cursor-pointer"
+          >
+            Salin JSON korpus
+          </button>
+        </div>
+      )}
+
+      {(
+        <>
+          <div className="mt-4 flex gap-2">
+            {(["draf", "tayang"] as Tab[]).map((t) => (
+              <button
+                key={t}
+                type="button"
+                onClick={() => setTab(t)}
+                className={`px-5 py-2.5 rounded-xl text-sm font-semibold min-h-[44px] cursor-pointer transition-colors ${
+                  tab === t
+                    ? "bg-emerald-deep text-white"
+                    : "border border-sand bg-white text-emerald-ink hover:bg-ivory"
+                }`}
+              >
+                {t === "draf" ? `Draf perlu telaah (${draf.length})` : `Tayang (${tayang.length})`}
+              </button>
+            ))}
+            <button
+              type="button"
+              onClick={bukaTambah}
+              className="ml-auto px-5 py-2.5 rounded-xl border border-emerald-deep text-emerald-deep text-sm font-semibold hover:bg-emerald-deep hover:text-white transition-colors min-h-[44px] cursor-pointer"
+            >
+              + Tambah draf
+            </button>
+          </div>
+
+          <div className="mt-4 space-y-3">
+            {tampil.length === 0 && (
+              <p className="text-sm text-muted-ink bg-white rounded-2xl border border-sand p-5">
+                {tab === "draf" ? "Tidak ada draf menunggu telaah." : "Belum ada entri yang tayang."}
+              </p>
+            )}
+            {tampil.map((e) => (
+              <div key={e.id} className="bg-white rounded-2xl border border-sand p-4">
+                <div className="flex items-start gap-3">
+                  <div className="flex-1 min-w-0">
+                    <p className="font-semibold text-emerald-ink text-sm">
+                      {e.judul || e.judul_en || <span className="text-muted-ink italic">(belum ada judul)</span>}
+                    </p>
+                    <p className="text-xs text-muted-ink mt-0.5">
+                      <code className="bg-ivory px-1 py-0.5 rounded">{e.id}</code>
+                      {e.sumber?.kitab && <> · {e.sumber.kitab}{e.sumber.nomor ? ` no. ${e.sumber.nomor}` : ""}</>}
+                      {e.sumber?.derajat && <> · {e.sumber.derajat}</>}
+                    </p>
+                    <div className="mt-2 flex flex-wrap gap-1.5">
+                      <span
+                        className={`text-xs font-semibold px-2.5 py-1 rounded-full ${
+                          e.status === "disetujui"
+                            ? "bg-emerald-100 text-emerald-900"
+                            : "bg-amber-100 text-amber-900"
+                        }`}
+                      >
+                        {e.status === "disetujui" ? "Disetujui · tayang" : "Draf · belum tayang"}
+                      </span>
+                      {e.butuh_terjemahan_id && (
+                        <span className="text-xs font-semibold px-2.5 py-1 rounded-full bg-sky-100 text-sky-900">
+                          Butuh terjemahan ID
+                        </span>
+                      )}
+                    </div>
+                    {e.sumber_asal && (
+                      <p className="mt-1.5 text-xs">
+                        <a
+                          href={e.sumber_asal}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="text-emerald-deep underline break-all"
+                        >
+                          Sumber asal ↗
+                        </a>
+                        {e.diambil_pada && <span className="text-muted-ink"> · diambil {e.diambil_pada}</span>}
+                      </p>
+                    )}
+                    {e.catatan_telaah && (
+                      <p className="mt-1.5 text-xs text-muted-ink italic leading-relaxed">
+                        Telaah: {e.catatan_telaah}
+                        {e.ditelaah_oleh && <> — {e.ditelaah_oleh}</>}
+                      </p>
+                    )}
+                  </div>
+                  <div className="flex flex-col gap-1.5 shrink-0">
+                    <button
+                      type="button"
+                      onClick={() => bukaUbah(e)}
+                      className="text-sm font-medium text-emerald-deep hover:text-emerald-ink px-3 py-2 cursor-pointer"
+                    >
+                      Ubah
+                    </button>
+                    {e.status !== "disetujui" && (
+                      <button
+                        type="button"
+                        onClick={() => setujui(e)}
+                        disabled={menyimpan}
+                        className="text-sm font-semibold text-white bg-emerald-deep hover:bg-emerald-ink px-3 py-2 rounded-xl disabled:opacity-50 cursor-pointer"
+                      >
+                        Setujui &amp; tayangkan
+                      </button>
+                    )}
+                    <button
+                      type="button"
+                      onClick={() => hapus(e)}
+                      className="text-sm font-medium text-red-700 hover:text-red-900 px-3 py-2 cursor-pointer"
+                    >
+                      Hapus
+                    </button>
+                  </div>
+                </div>
+              </div>
+            ))}
+          </div>
+
+          {error && <p className="mt-3 text-sm text-red-700">{error}</p>}
+          {ok && <p className="mt-3 text-sm text-emerald-deep font-medium">{ok}</p>}
+        </>
+      )}
+
+      {modalBuka && (
+        <div className="fixed inset-0 z-50 flex items-start justify-center overflow-y-auto bg-black/40 p-4">
+          <form
+            onSubmit={simpanForm}
+            className="my-8 w-full max-w-2xl bg-white rounded-2xl border border-sand p-6 space-y-4"
+          >
+            <p className="text-lg font-bold text-emerald-ink">
+              {modeEdit ? "Ubah entri korpus" : "Tambah draf baru"}
+            </p>
+            {!modeEdit && (
+              <p className="text-sm text-muted-ink leading-relaxed">
+                Entri baru selalu tersimpan sebagai <strong>draf</strong> dan tidak tayang
+                sebelum disetujui manusia.
+              </p>
+            )}
+
+            <Field id="cm-id" title="ID" wajib>
+              <input
+                id="cm-id"
+                value={form.id}
+                onChange={(e) => setForm({ ...form, id: e.target.value })}
+                disabled={modeEdit}
+                placeholder="doa-tawaf-1"
+                autoComplete="off"
+                className={inputCls + (modeEdit ? " opacity-60" : "")}
+              />
+            </Field>
+
+            <div className="grid sm:grid-cols-2 gap-4">
+              <Field id="cm-judul" title="Judul (Indonesia)" wajib={!butuhTerjemahan}>
+                <input id="cm-judul" value={form.judul} onChange={(e) => setForm({ ...form, judul: e.target.value })} autoComplete="off" className={inputCls} />
+              </Field>
+              <Field id="cm-judul-en" title="Judul (Inggris)">
+                <input id="cm-judul-en" value={form.judul_en} onChange={(e) => setForm({ ...form, judul_en: e.target.value })} autoComplete="off" className={inputCls} />
+              </Field>
+            </div>
+
+            <Field id="cm-arab" title="Teks Arab" wajib>
+              <textarea
+                id="cm-arab"
+                value={form.arab}
+                onChange={(e) => setForm({ ...form, arab: e.target.value })}
+                dir="rtl"
+                lang="ar"
+                className={areaCls}
+              />
+            </Field>
+
+            <div className="grid sm:grid-cols-2 gap-4">
+              <Field id="cm-transliterasi" title="Transliterasi (Indonesia)" wajib={!butuhTerjemahan}>
+                <input id="cm-transliterasi" value={form.transliterasi} onChange={(e) => setForm({ ...form, transliterasi: e.target.value })} autoComplete="off" className={inputCls} />
+              </Field>
+              <Field id="cm-transliterasi-en" title="Transliterasi (Inggris)">
+                <input id="cm-transliterasi-en" value={form.transliterasi_en} onChange={(e) => setForm({ ...form, transliterasi_en: e.target.value })} autoComplete="off" className={inputCls} />
+              </Field>
+            </div>
+
+            <div className="grid sm:grid-cols-2 gap-4">
+              <Field id="cm-arti" title="Arti (Indonesia)" wajib={!butuhTerjemahan}>
+                <textarea id="cm-arti" value={form.arti} onChange={(e) => setForm({ ...form, arti: e.target.value })} className={areaCls} />
+              </Field>
+              <Field id="cm-arti-en" title="Arti (Inggris)">
+                <textarea id="cm-arti-en" value={form.arti_en} onChange={(e) => setForm({ ...form, arti_en: e.target.value })} className={areaCls} />
+              </Field>
+            </div>
+
+            <div className="grid sm:grid-cols-2 gap-4">
+              <Field id="cm-konteks" title="Konteks (Indonesia)" wajib={!butuhTerjemahan}>
+                <textarea id="cm-konteks" value={form.konteks} onChange={(e) => setForm({ ...form, konteks: e.target.value })} className={areaCls} />
+              </Field>
+              <Field id="cm-konteks-en" title="Konteks (Inggris)">
+                <textarea id="cm-konteks-en" value={form.konteks_en} onChange={(e) => setForm({ ...form, konteks_en: e.target.value })} className={areaCls} />
+              </Field>
+            </div>
+
+            <div className="grid sm:grid-cols-2 gap-4">
+              <Field id="cm-situasi" title="Situasi (Indonesia)">
+                <input id="cm-situasi" value={form.situasi} onChange={(e) => setForm({ ...form, situasi: e.target.value })} autoComplete="off" className={inputCls} />
+              </Field>
+              <Field id="cm-situasi-en" title="Situasi (Inggris)">
+                <input id="cm-situasi-en" value={form.situasi_en} onChange={(e) => setForm({ ...form, situasi_en: e.target.value })} autoComplete="off" className={inputCls} />
+              </Field>
+            </div>
+
+            <Field id="cm-tags" title="Tag (pisahkan koma)">
+              <input id="cm-tags" value={form.tags} onChange={(e) => setForm({ ...form, tags: e.target.value })} placeholder="tawaf, umrah, haji" autoComplete="off" className={inputCls} />
+            </Field>
+
+            <div className="rounded-xl border border-sand p-4 space-y-4">
+              <p className="text-sm font-bold text-emerald-ink">Sumber hadits</p>
+              <div className="grid sm:grid-cols-2 gap-4">
+                <Field id="cm-kitab" title="Kitab">
+                  <input id="cm-kitab" value={form.kitab} onChange={(e) => setForm({ ...form, kitab: e.target.value })} autoComplete="off" className={inputCls} />
+                </Field>
+                <Field id="cm-nomor" title="Nomor">
+                  <input id="cm-nomor" value={form.nomor} onChange={(e) => setForm({ ...form, nomor: e.target.value })} autoComplete="off" className={inputCls} />
+                </Field>
+              </div>
+              <div className="grid sm:grid-cols-2 gap-4">
+                <Field id="cm-derajat" title="Derajat">
+                  <input id="cm-derajat" value={form.derajat} onChange={(e) => setForm({ ...form, derajat: e.target.value })} placeholder="Shahih / Hasan / (perlu telaah)" autoComplete="off" className={inputCls} />
+                </Field>
+                <Field id="cm-catatan-sumber" title="Catatan sumber">
+                  <input id="cm-catatan-sumber" value={form.catatan_sumber} onChange={(e) => setForm({ ...form, catatan_sumber: e.target.value })} autoComplete="off" className={inputCls} />
+                </Field>
+              </div>
+            </div>
+
+            <div className="grid sm:grid-cols-2 gap-4">
+              <Field id="cm-status" title="Status" wajib>
+                <select id="cm-status" value={form.status} onChange={(e) => setForm({ ...form, status: e.target.value })} className={inputCls}>
+                  <option value="draf">draf — belum tayang</option>
+                  <option value="disetujui">disetujui — tayang ke publik</option>
+                </select>
+              </Field>
+              <Field id="cm-ditelaah" title="Ditelaah oleh">
+                <input id="cm-ditelaah-oleh" value={form.ditelaah_oleh} onChange={(e) => setForm({ ...form, ditelaah_oleh: e.target.value })} autoComplete="off" className={inputCls} />
+              </Field>
+            </div>
+
+            <Field id="cm-catatan-telaah" title="Catatan telaah">
+              <textarea
+                id="cm-catatan-telaah"
+                value={form.catatan_telaah}
+                onChange={(e) => setForm({ ...form, catatan_telaah: e.target.value })}
+                placeholder="Hasil verifikasi matan, nomor hadits, derajat…"
+                className={areaCls}
+              />
+            </Field>
+
+            <div className="grid sm:grid-cols-2 gap-4">
+              <Field id="cm-sumber-asal" title="URL sumber asal (provenance)">
+                <input id="cm-sumber-asal" value={form.sumber_asal} onChange={(e) => setForm({ ...form, sumber_asal: e.target.value })} inputMode="url" autoComplete="off" className={inputCls} />
+              </Field>
+              <Field id="cm-diambil" title="Diambil pada">
+                <input id="cm-diambil-pada" type="date" value={form.diambil_pada} onChange={(e) => setForm({ ...form, diambil_pada: e.target.value })} className={inputCls} />
+              </Field>
+            </div>
+
+            <label className="flex items-start gap-3 text-sm cursor-pointer">
+              <input
+                type="checkbox"
+                checked={butuhTerjemahan}
+                onChange={(e) => setButuhTerjemahan(e.target.checked)}
+                className="w-5 h-5 mt-0.5 accent-emerald-700 cursor-pointer"
+              />
+              <span>
+                <span className="font-semibold text-emerald-ink">Butuh terjemahan Indonesia</span>
+                <span className="block text-muted-ink text-xs mt-0.5 leading-relaxed">
+                  Centang bila field Indonesia masih kosong (mis. hasil ingestion). Field wajib
+                  Indonesia boleh dikosongkan selama status tetap draf.
+                </span>
+              </span>
+            </label>
+
+            {error && <p className="text-sm text-red-700">{error}</p>}
+
+            <div className="flex gap-3 pt-1">
+              <button
+                type="submit"
+                disabled={menyimpan}
+                className="flex-1 px-5 py-3.5 rounded-xl bg-emerald-deep text-white font-semibold hover:bg-emerald-ink transition-colors disabled:opacity-50 min-h-[48px] cursor-pointer"
+              >
+                {menyimpan ? "Menyimpan…" : modeEdit ? "Simpan perubahan" : "Simpan sebagai draf"}
+              </button>
+              <button
+                type="button"
+                onClick={() => setModalBuka(false)}
+                className="px-5 py-3.5 rounded-xl border border-sand text-emerald-ink font-semibold hover:bg-ivory min-h-[48px] cursor-pointer"
+              >
+                Batal
+              </button>
+            </div>
+          </form>
+        </div>
+      )}
+    </section>
+  );
+}

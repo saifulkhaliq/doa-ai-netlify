@@ -9,6 +9,8 @@ export interface StringsShape {
   nav_home: string;
   nav_collection: string;
   nav_about: string;
+  beta_badge: string;
+  beta_note: string;
   hero_badge: string;
   hero_title_a: string;
   hero_title_b: string;
@@ -92,6 +94,9 @@ export const STRINGS: Record<Locale, StringsShape> = {
     nav_home: 'Beranda',
     nav_collection: 'Koleksi',
     nav_about: 'Tentang',
+    beta_badge: 'Beta',
+    beta_note:
+      'Versi beta: koleksi doa masih dalam tahap verifikasi oleh tim penelaah.',
     hero_badge: 'AI tidak mengarang doa',
     hero_title_a: 'Ceritakan situasimu,',
     hero_title_b: 'temukan doa yang bersumber.',
@@ -164,6 +169,9 @@ export const STRINGS: Record<Locale, StringsShape> = {
     nav_home: 'Home',
     nav_collection: 'Collection',
     nav_about: 'About',
+    beta_badge: 'Beta',
+    beta_note:
+      'Beta version: our du‘a collection is still being verified by our review team.',
     hero_badge: 'AI does not invent du‘a',
     hero_title_a: 'Describe your situation,',
     hero_title_b: 'find a sourced du‘a.',

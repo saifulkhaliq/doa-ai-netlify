@@ -2,6 +2,7 @@
 
 import { useEffect, useState } from "react";
 import SourcesManager from "@/components/admin/SourcesManager";
+import CorpusManager from "@/components/admin/CorpusManager";
 
 interface ProviderStatus {
   name: string;
@@ -349,6 +350,8 @@ export default function Admin() {
       )}
 
       <SourcesManager />
+
+      <CorpusManager />
     </div>
   );
 }
