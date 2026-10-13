@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import SourcesManager from "@/components/admin/SourcesManager";
 
 interface ProviderStatus {
   name: string;
@@ -346,6 +347,8 @@ export default function Admin() {
           </button>
         </form>
       )}
+
+      <SourcesManager />
     </div>
   );
 }

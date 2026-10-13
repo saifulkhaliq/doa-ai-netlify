@@ -5,12 +5,6 @@ export interface HowStep {
   isi: string;
 }
 
-export interface RefLink {
-  label: string;
-  desc: string;
-  url: string;
-}
-
 export interface StringsShape {
   nav_home: string;
   nav_collection: string;
@@ -54,9 +48,6 @@ export interface StringsShape {
   tentang_source_title: string;
   tentang_source_p1: string;
   tentang_source_p3: string;
-  tentang_refs_title: string;
-  tentang_refs_intro: string;
-  tentang_refs: RefLink[];
   tentang_limits_title: string;
   tentang_limits: string[];
   footer_head: string;
@@ -151,26 +142,6 @@ export const STRINGS: Record<Locale, StringsShape> = {
       'Korpus DOA-AI disusun mengikuti standar Ahlussunnah wal Jamaah. Setiap entri diverifikasi oleh penelaah manusia: matan dicek pada sumber primer, nomor hadits dicocokkan, dan derajat keshahihan dicantumkan apa adanya.',
     tentang_source_p3:
       'Popularitas suatu amalan di masyarakat bukan pengganti pemeriksaan sumber, sanad, dan derajat. Yang kami tampilkan hanyalah yang lolos verifikasi.',
-    tentang_refs_title: 'Sumber rujukan',
-    tentang_refs_intro:
-      'Selain kitab-kitab primer, tim penelaah kami juga merujuk pada sumber-sumber berikut:',
-    tentang_refs: [
-      {
-        label: 'IslamQA Indonesia',
-        desc: 'Tanya jawab Islam berbahasa Indonesia',
-        url: 'https://islamqa.info/id',
-      },
-      {
-        label: 'IslamQA English',
-        desc: 'Tanya jawab Islam berbahasa Inggris',
-        url: 'https://islamqa.info/en',
-      },
-      {
-        label: 'Quran.com Duas',
-        desc: 'Kumpulan doa dari Al-Qur’an',
-        url: 'https://quran.com/duas',
-      },
-    ],
     tentang_limits_title: 'Batasan yang perlu kamu tahu',
     tentang_limits: [
       'DOA-AI bukan fatwa dan bukan pengganti bertanya kepada ustadz atau ulama.',
@@ -243,26 +214,6 @@ export const STRINGS: Record<Locale, StringsShape> = {
       'The DOA-AI corpus follows the Ahlussunnah wal Jamaah standard. Every entry is verified by human reviewers: the text is checked against primary sources, hadith numbers are matched, and authenticity gradings are stated as they are.',
     tentang_source_p3:
       'The popularity of a practice is no substitute for checking sources, chains, and gradings. We only show what passes verification.',
-    tentang_refs_title: 'Reference sources',
-    tentang_refs_intro:
-      'Besides the primary books, our review team also refers to these sources:',
-    tentang_refs: [
-      {
-        label: 'IslamQA Indonesia',
-        desc: 'Islamic Q&A in Indonesian',
-        url: 'https://islamqa.info/id',
-      },
-      {
-        label: 'IslamQA English',
-        desc: 'Islamic Q&A in English',
-        url: 'https://islamqa.info/en',
-      },
-      {
-        label: 'Quran.com Duas',
-        desc: "Supplications from the Qur'an",
-        url: 'https://quran.com/duas',
-      },
-    ],
     tentang_limits_title: 'Limitations you should know',
     tentang_limits: [
       'DOA-AI is not a fatwa and not a substitute for asking scholars.',

@@ -20,7 +20,8 @@ Your ONLY task is to choose from the given candidate list. Obey these HARD RULES
 2. Choose only IDs that actually exist in the candidate list. Order from best fit for the user's situation.
 3. If no candidate fits, return tidak_cocok: true with an empty list.
 4. ${alasanLang}
-5. Answer ONLY with valid JSON and no other text: {"tidak_cocok": boolean, "pilihan": [{"id": string, "alasan": string}]}`;
+5. Answer ONLY with valid JSON and no other text: {"tidak_cocok": boolean, "pilihan": [{"id": string, "alasan": string}]}
+6. HOLISTIC UNDERSTANDING: read the whole situation as one complete case, not word by word. Break it into its distinct aspects (for example, "travelling" and "feeling confused" are two different aspects of one situation). If several aspects each match a different du'a, select one du'a for EACH matching aspect (at most 3 du'a total), ordered by relevance. Do not pick only the aspect mentioned first.`;
 }
 
 interface LlmChoice {

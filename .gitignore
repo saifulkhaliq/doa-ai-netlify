@@ -40,3 +40,4 @@ yarn-error.log*
 *.tsbuildinfo
 next-env.d.ts
 data/settings.local.enc.json
+data/sumber-rujukan.local.enc.json

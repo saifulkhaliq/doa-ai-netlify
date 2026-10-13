@@ -79,7 +79,9 @@ export async function POST(req: NextRequest) {
       pesan: `${t.api_nomatch} ${t.api_nomatch_hint}`,
     });
 
-  const scored = retrieve(situasi, 3);
+  // Ambil 5 kandidat agar LLM bisa menilai aspek ganda secara holistik
+  // (mis. bepergian + kebingungan), lalu LLM menyaring yang benar-benar cocok.
+  const scored = retrieve(situasi, 5);
   if (scored.length === 0) return nomatch();
 
   const candidates = scored.map((s) => s.entry);

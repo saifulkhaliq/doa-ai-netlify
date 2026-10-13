@@ -24,26 +24,6 @@ export default function Tentang() {
       </section>
 
       <section className="mt-10">
-        <h2 className="text-xl font-bold text-emerald-ink">{t.tentang_refs_title}</h2>
-        <p className="mt-3 text-[15px] leading-relaxed">{t.tentang_refs_intro}</p>
-        <ul className="mt-4 space-y-3">
-          {t.tentang_refs.map((r) => (
-            <li key={r.url} className="bg-white rounded-2xl border border-sand p-4">
-              <a
-                href={r.url}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="font-semibold text-emerald-deep hover:text-emerald-ink underline underline-offset-2"
-              >
-                {r.label}
-              </a>
-              <p className="mt-1 text-sm text-muted-ink">{r.desc}</p>
-            </li>
-          ))}
-        </ul>
-      </section>
-
-      <section className="mt-10">
         <h2 className="text-xl font-bold text-emerald-ink">{t.tentang_limits_title}</h2>
         <ul className="mt-4 space-y-2.5 text-[15px] leading-relaxed">
           {t.tentang_limits.map((p: string) => (
