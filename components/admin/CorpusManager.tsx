@@ -32,6 +32,8 @@ const areaCls = inputCls + " min-h-[90px]";
 
 type Tab = "tayang" | "draf";
 
+const PER_HALAMAN = 20;
+
 const FORM_KOSONG: Record<string, string> = {
   id: "",
   judul: "",
@@ -133,6 +135,7 @@ export default function CorpusManager() {
   const [origin, setOrigin] = useState<string | null>(null);
   const [memuat, setMemuat] = useState(true);
   const [tab, setTab] = useState<Tab>("draf");
+  const [halaman, setHalaman] = useState(1);
 
   const [modalBuka, setModalBuka] = useState(false);
   const [modeEdit, setModeEdit] = useState(false);
@@ -163,6 +166,14 @@ export default function CorpusManager() {
   const tayang = useMemo(() => daftar.filter((e) => e.status === "disetujui"), [daftar]);
   const draf = useMemo(() => daftar.filter((e) => e.status !== "disetujui"), [daftar]);
   const tampil = tab === "tayang" ? tayang : draf;
+  const totalHalaman = Math.max(1, Math.ceil(tampil.length / PER_HALAMAN));
+  const halamanAktif = Math.min(halaman, totalHalaman);
+  const tampilHalaman = tampil.slice((halamanAktif - 1) * PER_HALAMAN, halamanAktif * PER_HALAMAN);
+
+  function gantiTab(t: Tab) {
+    setTab(t);
+    setHalaman(1);
+  }
 
   function terapkanRespons(data: {
     entries?: DoaEntry[];
@@ -346,7 +357,7 @@ export default function CorpusManager() {
               <button
                 key={t}
                 type="button"
-                onClick={() => setTab(t)}
+                onClick={() => gantiTab(t)}
                 className={`px-5 py-2.5 rounded-xl text-sm font-semibold min-h-[44px] cursor-pointer transition-colors ${
                   tab === t
                     ? "bg-emerald-deep text-white"
@@ -371,7 +382,7 @@ export default function CorpusManager() {
                 {tab === "draf" ? "Tidak ada draf menunggu telaah." : "Belum ada entri yang tayang."}
               </p>
             )}
-            {tampil.map((e) => (
+            {tampilHalaman.map((e) => (
               <div key={e.id} className="bg-white rounded-2xl border border-sand p-4">
                 <div className="flex items-start gap-3">
                   <div className="flex-1 min-w-0">
@@ -454,6 +465,60 @@ export default function CorpusManager() {
               </div>
             ))}
           </div>
+
+          {totalHalaman > 1 && (
+            <div className="mt-4 flex flex-wrap items-center justify-between gap-3">
+              <p className="text-xs text-muted-ink">
+                Menampilkan {(halamanAktif - 1) * PER_HALAMAN + 1}–
+                {Math.min(halamanAktif * PER_HALAMAN, tampil.length)} dari {tampil.length} entri
+              </p>
+              <div className="flex items-center gap-1.5">
+                <button
+                  type="button"
+                  onClick={() => setHalaman((h) => Math.max(1, h - 1))}
+                  disabled={halamanAktif <= 1}
+                  className="px-3.5 py-2 rounded-xl border border-sand bg-white text-sm font-semibold text-emerald-ink hover:bg-ivory disabled:opacity-40 disabled:cursor-default min-h-[40px] cursor-pointer"
+                >
+                  ‹ Sebelumnya
+                </button>
+                {Array.from({ length: totalHalaman }, (_, i) => i + 1)
+                  .filter((p) => p === 1 || p === totalHalaman || Math.abs(p - halamanAktif) <= 2)
+                  .reduce<(number | "…")[]>((acc, p, _, arr) => {
+                    const prev = acc[acc.length - 1];
+                    if (typeof prev === "number" && p - prev > 1) acc.push("…");
+                    acc.push(p);
+                    return acc;
+                  }, [])
+                  .map((p, i) =>
+                    p === "…" ? (
+                      <span key={`e${i}`} className="px-1 text-sm text-muted-ink">…</span>
+                    ) : (
+                      <button
+                        key={p}
+                        type="button"
+                        onClick={() => setHalaman(p)}
+                        aria-current={p === halamanAktif ? "page" : undefined}
+                        className={`w-10 h-10 rounded-xl text-sm font-semibold transition-colors cursor-pointer ${
+                          p === halamanAktif
+                            ? "bg-emerald-deep text-white"
+                            : "border border-sand bg-white text-emerald-ink hover:bg-ivory"
+                        }`}
+                      >
+                        {p}
+                      </button>
+                    )
+                  )}
+                <button
+                  type="button"
+                  onClick={() => setHalaman((h) => Math.min(totalHalaman, h + 1))}
+                  disabled={halamanAktif >= totalHalaman}
+                  className="px-3.5 py-2 rounded-xl border border-sand bg-white text-sm font-semibold text-emerald-ink hover:bg-ivory disabled:opacity-40 disabled:cursor-default min-h-[40px] cursor-pointer"
+                >
+                  Berikutnya ›
+                </button>
+              </div>
+            </div>
+          )}
 
           {error && <p className="mt-3 text-sm text-red-700">{error}</p>}
           {ok && <p className="mt-3 text-sm text-emerald-deep font-medium">{ok}</p>}
