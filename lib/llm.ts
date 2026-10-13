@@ -1,6 +1,25 @@
 import type { AiSettings, AiProvider } from './settings';
 import type { DoaEntry } from './corpus';
 import type { Locale } from './i18n';
+import { sbFetch, supabaseAdminConfigured } from './supabase';
+
+/** Catat penggunaan ke tabel llm_usage (fire-and-forget, jangan blokir respons). */
+function catatPenggunaan(entry: {
+  provider_name: string;
+  model: string;
+  prompt_tokens: number;
+  completion_tokens: number;
+  total_tokens: number;
+  latency_ms: number;
+  success: boolean;
+  error_type?: string;
+  locale: string;
+}): void {
+  if (!supabaseAdminConfigured()) return;
+  sbFetch('POST', 'llm_usage', { body: entry }, 'service').catch(() => {
+    /* abaikan: pencatatan tidak boleh menggagalkan permintaan */
+  });
+}
 
 export interface RankedDoa {
   entry: DoaEntry;
@@ -51,6 +70,21 @@ async function attemptProvider(
   locale: Locale,
   timeoutMs: number
 ): Promise<AttemptResult> {
+  const mulai = Date.now();
+  const latensi = () => Date.now() - mulai;
+
+  const catatGagal = (tipe: string) =>
+    catatPenggunaan({
+      provider_name: provider.name,
+      model: provider.model,
+      prompt_tokens: 0,
+      completion_tokens: 0,
+      total_tokens: 0,
+      latency_ms: latensi(),
+      success: false,
+      error_type: tipe,
+      locale,
+    });
   const body = {
     model: provider.model,
     response_format: { type: 'json_object' },
@@ -87,6 +121,7 @@ async function attemptProvider(
     if (!res.ok) {
       const detail = await res.text().catch(() => '');
       const msg = `HTTP ${res.status}${detail ? ': ' + detail.slice(0, 160) : ''}`;
+      catatGagal(`http_${res.status}`);
       return isFailoverStatus(res.status)
         ? { kind: 'failover', error: msg }
         : { kind: 'fatal', error: msg };
@@ -95,13 +130,28 @@ async function attemptProvider(
     try {
       data = await res.json();
     } catch {
+      catatGagal('json_invalid');
       return { kind: 'failover', error: 'jawaban bukan JSON valid' };
     }
     const text: string = (data as { choices?: Array<{ message?: { content?: string } }> })?.choices?.[0]?.message?.content ?? '';
+    // Ambil info token dari respons (OpenAI-compatible)
+    const usage = (data as { usage?: { prompt_tokens?: number; completion_tokens?: number; total_tokens?: number } })?.usage;
+    const catatSukses = () =>
+      catatPenggunaan({
+        provider_name: provider.name,
+        model: provider.model,
+        prompt_tokens: Number(usage?.prompt_tokens ?? 0),
+        completion_tokens: Number(usage?.completion_tokens ?? 0),
+        total_tokens: Number(usage?.total_tokens ?? 0),
+        latency_ms: latensi(),
+        success: true,
+        locale,
+      });
     let parsed: { tidak_cocok?: boolean; pilihan?: LlmChoice[] };
     try {
       parsed = JSON.parse(text);
     } catch {
+      catatGagal('isi_bukan_json');
       return { kind: 'failover', error: 'isi jawaban bukan JSON valid' };
     }
 
@@ -114,11 +164,14 @@ async function attemptProvider(
       }
     }
     if (parsed.tidak_cocok === true || ranked.length === 0) {
+      catatSukses();
       return { kind: 'ok', tidakCocok: true, ranked: [] };
     }
+    catatSukses();
     return { kind: 'ok', tidakCocok: false, ranked };
   } catch (e) {
     const msg = e instanceof Error && e.name === 'AbortError' ? 'waktu habis' : 'gagal terhubung';
+    catatGagal(e instanceof Error && e.name === 'AbortError' ? 'timeout' : 'koneksi');
     return { kind: 'failover', error: msg };
   } finally {
     clearTimeout(timer);
