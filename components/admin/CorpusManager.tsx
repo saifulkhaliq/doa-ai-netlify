@@ -14,7 +14,7 @@ interface DoaEntry {
   transliterasi_en: string;
   arti: string;
   arti_en: string;
-  sumber: { kitab: string; nomor?: string; derajat: string; catatan?: string; catatan_en?: string };
+  sumber: { kitab: string; kitab_en?: string; nomor?: string; nomor_en?: string; derajat: string; derajat_en?: string; catatan?: string; catatan_en?: string };
   konteks: string;
   konteks_en: string;
   status: "draf" | "disetujui";
@@ -49,8 +49,11 @@ const FORM_KOSONG: Record<string, string> = {
   konteks: "",
   konteks_en: "",
   kitab: "",
+  kitab_en: "",
   nomor: "",
+  nomor_en: "",
   derajat: "",
+  derajat_en: "",
   catatan_sumber: "",
   catatan_en_sumber: "",
   status: "draf",
@@ -77,8 +80,11 @@ function entryKeForm(e: DoaEntry): Record<string, string> {
     konteks: e.konteks,
     konteks_en: e.konteks_en,
     kitab: e.sumber?.kitab ?? "",
+    kitab_en: e.sumber?.kitab_en ?? "",
     nomor: e.sumber?.nomor ?? "",
+    nomor_en: e.sumber?.nomor_en ?? "",
     derajat: e.sumber?.derajat ?? "",
+    derajat_en: e.sumber?.derajat_en ?? "",
     catatan_sumber: e.sumber?.catatan ?? "",
     catatan_en_sumber: e.sumber?.catatan_en ?? "",
     status: e.status,
@@ -106,8 +112,11 @@ function formKePerubahan(f: Record<string, string>) {
     konteks_en: f.konteks_en.trim(),
     sumber: {
       kitab: f.kitab.trim(),
+      kitab_en: f.kitab_en.trim() || undefined,
       nomor: f.nomor.trim() || undefined,
+      nomor_en: f.nomor_en.trim() || undefined,
       derajat: f.derajat.trim(),
+      derajat_en: f.derajat_en.trim() || undefined,
       catatan: f.catatan_sumber.trim() || undefined,
       catatan_en: f.catatan_en_sumber.trim() || undefined,
     },
@@ -616,17 +625,30 @@ export default function CorpusManager() {
             <div className="rounded-xl border border-sand p-4 space-y-4">
               <p className="text-sm font-bold text-emerald-ink">Sumber hadits</p>
               <div className="grid sm:grid-cols-2 gap-4">
-                <Field id="cm-kitab" title="Kitab">
+                <Field id="cm-kitab" title="Kitab (Indonesia)">
                   <input id="cm-kitab" value={form.kitab} onChange={(e) => setForm({ ...form, kitab: e.target.value })} autoComplete="off" className={inputCls} />
                 </Field>
-                <Field id="cm-nomor" title="Nomor">
-                  <input id="cm-nomor" value={form.nomor} onChange={(e) => setForm({ ...form, nomor: e.target.value })} autoComplete="off" className={inputCls} />
+                <Field id="cm-kitab-en" title="Kitab (Inggris)">
+                  <input id="cm-kitab-en" value={form.kitab_en} onChange={(e) => setForm({ ...form, kitab_en: e.target.value })} autoComplete="off" className={inputCls} />
                 </Field>
               </div>
               <div className="grid sm:grid-cols-2 gap-4">
-                <Field id="cm-derajat" title="Derajat">
+                <Field id="cm-nomor" title="Nomor (Indonesia)">
+                  <input id="cm-nomor" value={form.nomor} onChange={(e) => setForm({ ...form, nomor: e.target.value })} autoComplete="off" className={inputCls} />
+                </Field>
+                <Field id="cm-nomor-en" title="Nomor (Inggris)">
+                  <input id="cm-nomor-en" value={form.nomor_en} onChange={(e) => setForm({ ...form, nomor_en: e.target.value })} autoComplete="off" className={inputCls} />
+                </Field>
+              </div>
+              <div className="grid sm:grid-cols-2 gap-4">
+                <Field id="cm-derajat" title="Derajat (Indonesia)">
                   <input id="cm-derajat" value={form.derajat} onChange={(e) => setForm({ ...form, derajat: e.target.value })} placeholder="Shahih / Hasan / (perlu telaah)" autoComplete="off" className={inputCls} />
                 </Field>
+                <Field id="cm-derajat-en" title="Derajat (Inggris)">
+                  <input id="cm-derajat-en" value={form.derajat_en} onChange={(e) => setForm({ ...form, derajat_en: e.target.value })} placeholder="Sahih / Hasan / (needs review)" autoComplete="off" className={inputCls} />
+                </Field>
+              </div>
+              <div className="grid sm:grid-cols-2 gap-4">
                 <Field id="cm-catatan-sumber" title="Catatan sumber">
                   <input id="cm-catatan-sumber" value={form.catatan_sumber} onChange={(e) => setForm({ ...form, catatan_sumber: e.target.value })} autoComplete="off" className={inputCls} />
                 </Field>
