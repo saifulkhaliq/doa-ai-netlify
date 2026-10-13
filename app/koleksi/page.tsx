@@ -1,14 +1,8 @@
-import type { Metadata } from "next";
-import KoleksiClient from "@/components/KoleksiClient";
+import KoleksiClient from '@/components/KoleksiClient';
+import { pageMetadata } from '@/lib/page-metadata';
 
-export const metadata: Metadata = {
-  title: "Koleksi Doa",
-  description:
-    "Koleksi doa yang kamu simpan dari DOA-AI. Tersimpan hanya di perangkatmu, tanpa akun.",
-  alternates: { canonical: "/koleksi" },
-  robots: { index: true, follow: true },
-};
+export const metadata = pageMetadata('collection', 'id');
 
-export default function Koleksi() {
+export default function Page() {
   return <KoleksiClient />;
 }

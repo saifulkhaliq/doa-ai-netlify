@@ -31,3 +31,13 @@ button, a { transition: background-color 180ms ease, color 180ms ease; }
 .reader-button:disabled { opacity: .45; }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, *::before, *::after { animation: none !important; transition: none !important; } }
 
+
+.disclosure-summary { display: flex; align-items: center; justify-content: space-between; gap: 1rem; list-style: none; }
+.disclosure-summary::-webkit-details-marker { display: none; }
+.disclosure-chevron { transition: transform 180ms ease; }
+details[open] > .disclosure-summary .disclosure-chevron { transform: rotate(180deg); }
+.reading-navigation { display: grid; grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); align-items: center; gap: .5rem; }
+.reading-navigation > button:first-child { justify-self: start; }
+.reading-navigation > button:last-child { justify-self: end; }
+.reading-navigation .reader-button { padding-inline: .75rem; font-size: .875rem; }
+.situation-input:focus, .situation-input:focus-visible { outline: none; border-color: var(--color-emerald-deep); box-shadow: 0 0 0 1px var(--color-emerald-deep); }

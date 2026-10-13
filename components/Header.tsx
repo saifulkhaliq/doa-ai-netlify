@@ -6,6 +6,7 @@ import { useEffect, useState } from 'react';
 import { useLocale } from './LocaleContext';
 import type { Locale } from '@/lib/i18n';
 import BrandMark from './BrandMark';
+import { ROUTES } from '@/lib/routes';
 
 function LocaleToggle() {
   const { locale, setLocale } = useLocale();
@@ -62,10 +63,10 @@ export default function Header() {
   const [menuBuka, setMenuBuka] = useState(false);
 
   const tautan = [
-    { href: '/', label: t.nav_home },
-    { href: '/koleksi', label: t.nav_collection },
-    { href: '/dzikir', label: t.nav_dzikir },
-    { href: '/tentang', label: t.nav_about },
+    { href: ROUTES.home[locale], label: t.nav_home },
+    { href: ROUTES.collection[locale], label: t.nav_collection },
+    { href: ROUTES.dhikr[locale], label: t.nav_dzikir },
+    { href: ROUTES.about[locale], label: t.nav_about },
   ];
 
   // Tutup menu dengan tombol Escape (aksesibilitas keyboard).
@@ -84,7 +85,7 @@ export default function Header() {
     <header className="w-full border-b border-sand bg-ivory/90 backdrop-blur sticky top-0 z-40">
       <div className="max-w-3xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-2">
         <Link
-          href="/"
+          href={ROUTES.home[locale]}
           className="flex items-center gap-2.5 shrink-0"
           aria-label={locale === 'en' ? 'DOA-AI home' : 'Beranda DOA-AI'}
           onClick={tutup}
@@ -99,7 +100,7 @@ export default function Header() {
         </Link>
 
         {/* Tablet/desktop: navigasi penuh */}
-        <nav className="hidden md:flex items-center gap-1 sm:gap-2 text-sm font-medium" aria-label="Utama">
+        <nav className="hidden md:flex items-center gap-1 sm:gap-2 text-sm font-medium" aria-label={locale === 'en' ? 'Main navigation' : 'Utama'}>
           {tautan.map((l) => {
             const sedangAktif = pathname === l.href;
             return (

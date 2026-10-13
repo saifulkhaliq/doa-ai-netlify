@@ -1,6 +1,8 @@
 'use client';
 
 import { createContext, useCallback, useContext, useEffect, useSyncExternalStore } from 'react';
+import { usePathname, useRouter } from 'next/navigation';
+import { localizedPath, routeLocale } from '@/lib/routes';
 import { useStoredValue } from './useStoredValue';
 import type { Locale } from '@/lib/i18n';
 import { STRINGS, type Strings } from '@/lib/i18n';
@@ -24,8 +26,16 @@ function validateLocale(raw: unknown): Locale { return raw === 'en' ? 'en' : 'id
 function detectLanguage(): Locale { return navigator.languages?.some(l => /^(id|ms)(-|$)/i.test(l)) ? 'id' : 'en'; }
 
 export function LocaleProvider({ children }: { children: React.ReactNode }) {
-  const [locale, setStoredLocale] = useStoredValue<Locale>(KEY, 'id', validateLocale, detectLanguage);
-  const setLocale = useCallback((l: Locale) => setStoredLocale(l), [setStoredLocale]);
+  const [storedLocale, setStoredLocale] = useStoredValue<Locale>(KEY, 'id', validateLocale, detectLanguage);
+  const pathname = usePathname();
+  const router = useRouter();
+  // A shared URL determines its language, independent of the recipient's saved preference.
+  const locale = routeLocale(pathname) ?? storedLocale;
+  const setLocale = useCallback((l: Locale) => {
+    setStoredLocale(l);
+    const target = localizedPath(pathname, l);
+    if (target !== pathname) router.push(target + window.location.search + window.location.hash, { scroll: false });
+  }, [pathname, router, setStoredLocale]);
   const ready = useSyncExternalStore(() => () => {}, () => true, () => false);
   useEffect(() => { document.documentElement.lang = locale; }, [locale]);
 
