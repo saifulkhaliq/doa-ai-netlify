@@ -67,9 +67,11 @@ function DzikirCard({ item, locale }: { item: DzikirItem; locale: Locale }) {
             {t.card_source}
           </p>
           <div className="flex flex-wrap items-center gap-2">
-            <span className="inline-flex items-center rounded-full bg-emerald-deep text-white text-xs font-semibold px-3 py-1">
-              {en ? item.sumber.derajat_en || item.sumber.derajat : item.sumber.derajat}
-            </span>
+            {(en ? item.sumber.derajat_en || item.sumber.derajat : item.sumber.derajat) && (
+              <span className="inline-flex items-center rounded-full bg-emerald-deep text-white text-xs font-semibold px-3 py-1">
+                {en ? item.sumber.derajat_en || item.sumber.derajat : item.sumber.derajat}
+              </span>
+            )}
             <span className="text-sm font-medium">
               {en ? item.sumber.kitab_en || item.sumber.kitab : item.sumber.kitab}
               {(en ? item.sumber.nomor_en || item.sumber.nomor : item.sumber.nomor) ? ` no. ${(en ? item.sumber.nomor_en || item.sumber.nomor : item.sumber.nomor)}` : ''}
