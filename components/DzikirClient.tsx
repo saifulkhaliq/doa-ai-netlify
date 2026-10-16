@@ -4,6 +4,7 @@ import { useLocale } from './LocaleContext';
 import type { Sumber } from './DoaCard';
 import { useStoredValue } from './useStoredValue';
 import ReadingNavigation from './ReadingNavigation';
+import SourceGrade from './SourceGrade';
 import { dhikrIndex, EMPTY_DHIKR_SESSION, validateDhikrSession } from '@/lib/dhikr-session';
 
 interface DzikirItem {
@@ -103,7 +104,7 @@ export default function DzikirClient() {
               <div className="mt-7 space-y-5">
                 {prefs.transliterasi && <div><h3 className="text-xs font-semibold uppercase tracking-wider text-muted">{t.card_transliteration}</h3><p className="mt-2 italic">{en ? item.transliterasi_en : item.transliterasi}</p></div>}
                 {prefs.arti && <div><h3 className="text-xs font-semibold uppercase tracking-wider text-muted">{t.card_meaning}</h3><p className="mt-2">{en ? item.arti_en : item.arti}</p></div>}
-                {prefs.sumber && <div className="rounded-xl bg-paper p-4"><h3 className="text-xs font-semibold uppercase tracking-wider text-muted">{t.card_source}</h3><p className="mt-2 font-medium">{en ? item.sumber.kitab_en || item.sumber.kitab : item.sumber.kitab} · {en ? item.sumber.nomor_en : item.sumber.nomor}</p><p className="mt-1 text-sm">{en ? item.sumber.derajat_en : item.sumber.derajat}</p><p className="mt-2 text-sm text-muted">{en ? item.sumber.catatan_en : item.sumber.catatan}</p>{item.sumber.url && <a href={item.sumber.url} target="_blank" rel="noopener noreferrer" className="inline-flex items-center min-h-11 underline text-sm text-brand">{en ? 'Read the reference' : 'Buka rujukan'}</a>}</div>}
+                {prefs.sumber && <div className="rounded-xl bg-paper p-4"><h3 className="text-xs font-semibold uppercase tracking-wider text-muted">{t.card_source}</h3><p className="mt-2 font-medium">{en ? item.sumber.kitab_en || item.sumber.kitab : item.sumber.kitab} · {en ? item.sumber.nomor_en : item.sumber.nomor}</p><SourceGrade sumber={item.sumber} locale={locale} className="mt-2" /><p className="mt-2 text-sm text-muted">{en ? item.sumber.catatan_en : item.sumber.catatan}</p>{item.sumber.url && <a href={item.sumber.url} target="_blank" rel="noopener noreferrer" className="inline-flex items-center min-h-11 underline text-sm text-brand">{en ? 'Read the reference' : 'Buka rujukan'}</a>}</div>}
                 <p className="text-sm text-muted">{en ? item.konteks_en : item.konteks}</p>
               </div>
               <div className="reader-controls mt-6 border-t border-line pt-4"><button type="button" className="reader-button !bg-brand !text-white" disabled={count >= item.ulang} onClick={() => setCount(key, Math.min(item.ulang, count + 1))}>{count >= item.ulang ? (en ? 'Completed' : 'Selesai') : (en ? 'Count reading' : 'Hitung bacaan')} · {count}/{item.ulang}</button><button type="button" className="reader-button" disabled={count === 0} aria-label={(en ? 'Reset count: ' : 'Ulang hitungan: ') + (en ? item.judul_en : item.judul)} onClick={() => setCount(key, 0)}>{en ? 'Reset' : 'Ulang'}</button></div>
