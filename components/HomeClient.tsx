@@ -64,22 +64,19 @@ export default function HomeClient() {
   }
 
   return (
-    <div className="pt-10 sm:pt-14">
-      <section className="text-center">
-        <p className="inline-flex items-center rounded-full bg-gold-soft text-emerald-ink text-xs font-semibold px-4 py-1.5">
-          {t.hero_badge}
-        </p>
-        <h1 className="mt-4 text-3xl sm:text-4xl font-bold tracking-tight text-emerald-ink">
-          {t.hero_title_a}
-          <br />
+    <div className="home-page pt-10 sm:pt-16">
+      <section className="home-intro">
+        <h1 className="text-3xl sm:text-5xl font-normal tracking-tight text-heading">
+          {t.hero_title_a}{' '}
+          <br className="hidden sm:block" />
           {t.hero_title_b}
         </h1>
-        <p className="mt-4 text-muted-ink leading-relaxed max-w-xl mx-auto">{t.hero_sub}</p>
-        <p className="mt-3 text-xs text-amber-700 max-w-xl mx-auto">{t.beta_note}</p>
+        <p className="mt-5 text-muted leading-relaxed max-w-xl">{t.hero_sub}</p>
+        <p className="mt-3 text-sm text-muted max-w-xl">{t.beta_note}</p>
       </section>
 
-      <section className="mt-8 bg-white rounded-2xl border border-sand shadow-sm p-5 sm:p-6">
-        <label htmlFor="situasi" className="block text-sm font-semibold text-emerald-ink mb-2">
+      <section className="search-panel mt-8 bg-white rounded-2xl border border-line p-5 sm:p-7">
+        <label htmlFor="situasi" className="block text-base font-semibold text-heading mb-3">
           {t.form_label}
         </label>
         <textarea
@@ -90,9 +87,9 @@ export default function HomeClient() {
           value={situasi}
           onChange={(e) => setSituasi(e.target.value)}
           placeholder={t.form_placeholder}
-          className="w-full rounded-xl border border-sand bg-ivory px-4 py-3 text-base leading-relaxed placeholder:text-muted-ink situation-input resize-y"
+          className="w-full rounded-xl border border-line bg-paper px-4 py-3 text-base leading-relaxed placeholder:text-muted situation-input resize-y"
         />
-        <p id="situasi-limit" className="mt-2 text-xs text-muted-ink text-right">{situasi.length}/500</p>
+        <p id="situasi-limit" className="mt-2 text-xs text-muted text-right">{situasi.length}/500</p>
         <div className="mt-3 flex flex-wrap gap-2">
           {t.samples.map((c: string) => (
             <button
@@ -100,7 +97,7 @@ export default function HomeClient() {
               type="button"
               onClick={() => carikan(c)}
               disabled={status === "loading"}
-              className="text-sm px-3.5 py-2 rounded-full bg-ivory border border-sand text-emerald-ink font-medium hover:bg-sand transition-colors min-h-[44px] cursor-pointer"
+              className="sample-query text-sm px-3 py-2 rounded-lg text-brand font-medium hover:bg-paper transition-colors min-h-[44px] cursor-pointer"
             >
               {c}
             </button>
@@ -110,7 +107,7 @@ export default function HomeClient() {
           type="button"
           onClick={() => carikan()}
           disabled={status === 'loading' || situasi.trim().length < 3}
-          className="mt-4 w-full px-5 py-3.5 rounded-xl bg-emerald-deep text-white font-semibold hover:bg-emerald-ink transition-colors disabled:opacity-50 disabled:cursor-not-allowed min-h-[48px] cursor-pointer"
+          className="mt-4 w-full px-5 py-3.5 rounded-xl bg-brand text-white font-semibold hover:bg-heading transition-colors disabled:opacity-50 disabled:cursor-not-allowed min-h-[48px] cursor-pointer"
         >
           {status === 'loading' ? t.form_searching : t.form_button}
         </button>
@@ -118,13 +115,13 @@ export default function HomeClient() {
 
       <section className="mt-8 space-y-6" aria-live="polite">
         {status === 'loading' && (
-          <div className="bg-white rounded-2xl border border-sand p-8 text-center text-muted-ink">
+          <div className="bg-white rounded-2xl border border-line p-8 text-center text-muted">
             <p className="animate-pulse">{t.form_searching_note}</p>
           </div>
         )}
 
         {peringatan && (
-          <div className="rounded-xl bg-gold-soft border border-gold/40 px-4 py-3 text-sm text-emerald-ink">
+          <div className="rounded-xl bg-accent-soft border border-accent/40 px-4 py-3 text-sm text-heading">
             {peringatan}
           </div>
         )}
@@ -141,35 +138,32 @@ export default function HomeClient() {
           ))}
 
         {status === 'tidak_cocok' && (
-          <div className="bg-white rounded-2xl border border-sand p-8 text-center">
-            <p className="font-semibold text-emerald-ink">{t.notfound_title}</p>
-            <p className="mt-2 text-sm text-muted-ink leading-relaxed max-w-md mx-auto">{pesan}</p>
-            <p className="mt-3 text-xs text-muted-ink">{t.notfound_note}</p>
+          <div className="bg-white rounded-2xl border border-line p-8 text-center">
+            <p className="font-semibold text-heading">{t.notfound_title}</p>
+            <p className="mt-2 text-sm text-muted leading-relaxed max-w-md mx-auto">{pesan}</p>
+            <p className="mt-3 text-xs text-muted">{t.notfound_note}</p>
           </div>
         )}
 
         {status === 'error' && (
           <div className="bg-white rounded-2xl border border-red-200 p-8 text-center">
             <p className="font-semibold text-red-700">{t.error_title}</p>
-            <p className="mt-2 text-sm text-muted-ink">{pesan}</p>
+            <p className="mt-2 text-sm text-muted">{pesan}</p>
           </div>
         )}
       </section>
 
       <section className="mt-14">
-        <h2 className="text-xl font-bold text-emerald-ink text-center">{t.how_title}</h2>
-        <div className="mt-6 grid gap-4 sm:grid-cols-3">
-          {t.how_steps.map((s, i) => (
-            <div key={s.judul} className="bg-white rounded-2xl border border-sand p-5">
-              <p className="w-8 h-8 rounded-full bg-emerald-deep text-white font-bold flex items-center justify-center text-sm">
-                {i + 1}
-              </p>
-              <p className="mt-3 font-semibold text-emerald-ink">{s.judul}</p>
-              <p className="mt-1.5 text-sm text-muted-ink leading-relaxed">{s.isi}</p>
-            </div>
+        <h2 className="text-xl font-semibold text-heading">{t.how_title}</h2>
+        <ol className="how-steps mt-6">
+          {t.how_steps.map((step) => (
+            <li key={step.judul}>
+              <p className="font-semibold text-heading">{step.judul}</p>
+              <p className="mt-1 text-sm text-muted leading-relaxed">{step.isi}</p>
+            </li>
           ))}
-        </div>
-        <p className="mt-6 text-center text-sm text-muted-ink max-w-xl mx-auto leading-relaxed">
+        </ol>
+        <p className="mt-6 text-sm text-muted max-w-prose leading-relaxed">
           {t.how_note}
         </p>
       </section>

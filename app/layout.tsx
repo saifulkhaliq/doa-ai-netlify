@@ -1,16 +1,19 @@
 import type { Metadata } from "next";
-import { Amiri } from "next/font/google";
+import localFont from "next/font/local";
 import "./globals.css";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import { LocaleProvider } from "@/components/LocaleContext";
 
-const amiri = Amiri({
-  subsets: ["arabic", "latin"],
-  weight: ["400", "700"],
-  style: ["normal", "italic"],
-  display: "swap",
-  variable: "--font-amiri",
+const hafs = localFont({
+  src: './fonts/kfgqpc-hafs-v018.ttf',
+  weight: '400', style: 'normal', display: 'swap', preload: false,
+  variable: '--font-hafs', adjustFontFallback: false,
+});
+const editorial = localFont({
+  src: './fonts/noto-serif-regular.ttf',
+  weight: '400', style: 'normal', display: 'swap', preload: false,
+  variable: '--font-editorial',
 });
 
 const SITE_URL = "https://doa.ai.id";
@@ -67,7 +70,7 @@ const JSON_LD = {
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="id" className={amiri.variable}>
+    <html lang="id" className={`${hafs.variable} ${editorial.variable}`}>
       <head>
         <script
           type="application/ld+json"

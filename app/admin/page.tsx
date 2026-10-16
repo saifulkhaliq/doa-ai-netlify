@@ -43,8 +43,8 @@ export default function Admin() {
   if (!masuk) {
     return (
       <div className="pt-10 sm:pt-14 max-w-xl mx-auto px-4">
-        <h1 className="text-2xl font-bold text-emerald-ink">Admin DOA-AI</h1>
-        <p className="text-sm text-muted-ink mt-2">Masuk dengan token admin untuk mengelola.</p>
+        <h1 className="text-2xl font-bold text-heading">Admin DOA-AI</h1>
+        <p className="text-sm text-muted mt-2">Masuk dengan token admin untuk mengelola.</p>
         <form onSubmit={login} className="mt-6 space-y-4">
           <div>
             <label htmlFor="token" className="block text-sm font-semibold mb-1.5">
@@ -56,13 +56,13 @@ export default function Admin() {
               value={token}
               onChange={(e) => setToken(e.target.value)}
               autoComplete="off"
-              className="w-full rounded-xl border border-sand bg-ivory px-4 py-3 focus:outline-none focus:ring-2 focus:ring-emerald-deep"
+              className="w-full rounded-xl border border-line bg-paper px-4 py-3 focus:outline-none focus:ring-2 focus:ring-brand"
             />
           </div>
           {tokenError && <p className="text-sm text-red-700">{tokenError}</p>}
           <button
             type="submit"
-            className="w-full px-5 py-3.5 rounded-xl bg-emerald-deep text-white font-semibold hover:bg-emerald-ink transition-colors min-h-[48px] cursor-pointer"
+            className="w-full px-5 py-3.5 rounded-xl bg-brand text-white font-semibold hover:bg-heading transition-colors min-h-[48px] cursor-pointer"
           >
             Masuk
           </button>
@@ -74,18 +74,18 @@ export default function Admin() {
   return (
     <div className="pt-10 sm:pt-14 max-w-xl mx-auto px-4 pb-16">
       <div className="flex items-center justify-between">
-        <h1 className="text-2xl font-bold text-emerald-ink">Admin DOA-AI</h1>
+        <h1 className="text-2xl font-bold text-heading">Admin DOA-AI</h1>
         <button
           type="button"
           onClick={keluar}
-          className="text-sm font-medium text-muted-ink hover:text-emerald-ink px-3 py-2 cursor-pointer"
+          className="text-sm font-medium text-muted hover:text-heading px-3 py-2 cursor-pointer"
         >
           Keluar
         </button>
       </div>
 
       {/* Navigasi tab */}
-      <div className="mt-6 flex gap-2 border-b border-sand">
+      <div className="mt-6 flex gap-2 border-b border-line">
         {(
           [
             { id: 'ai', label: 'AI' },
@@ -98,8 +98,8 @@ export default function Admin() {
             onClick={() => setTab(t.id)}
             className={`px-5 py-3 text-sm font-semibold border-b-2 -mb-px transition-colors cursor-pointer ${
               tab === t.id
-                ? 'border-emerald-deep text-emerald-deep'
-                : 'border-transparent text-muted-ink hover:text-emerald-ink'
+                ? 'border-brand text-brand'
+                : 'border-transparent text-muted hover:text-heading'
             }`}
           >
             {t.label}
@@ -119,3 +119,4 @@ export default function Admin() {
     </div>
   );
 }
+

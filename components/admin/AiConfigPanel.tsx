@@ -51,23 +51,23 @@ function ProviderCard({
     onChange({ ...value, [k]: e.target.value });
   const idp = (k: string) => `p${index}-${k}`;
   const inputCls =
-    'w-full rounded-xl border border-sand bg-ivory px-4 py-3 focus:outline-none focus:ring-2 focus:ring-emerald-deep';
+    'w-full rounded-xl border border-line bg-paper px-4 py-3 focus:outline-none focus:ring-2 focus:ring-brand';
   return (
-    <fieldset className="rounded-2xl border border-sand p-5 space-y-4">
-      <legend className="px-2 text-sm font-bold text-emerald-ink">
+    <fieldset className="rounded-2xl border border-line p-5 space-y-4">
+      <legend className="px-2 text-sm font-bold text-heading">
         Provider {index + 1}
         {utama ? (
-          <span className="ml-2 rounded-full bg-emerald-deep text-white text-xs font-semibold px-2.5 py-0.5">
+          <span className="ml-2 rounded-full bg-brand text-white text-xs font-semibold px-2.5 py-0.5">
             Utama
           </span>
         ) : (
-          <span className="ml-2 text-xs font-normal text-muted-ink">(cadangan, opsional)</span>
+          <span className="ml-2 text-xs font-normal text-muted">(cadangan, opsional)</span>
         )}
       </legend>
 
       <div>
         <label htmlFor={idp('name')} className="block text-sm font-semibold mb-1.5">
-          Nama <span className="font-normal text-muted-ink">(opsional, mis. ZenMux)</span>
+          Nama <span className="font-normal text-muted">(opsional, mis. ZenMux)</span>
         </label>
         <input id={idp('name')} type="text" value={value.name} onChange={set('name')} autoComplete="off" className={inputCls} />
       </div>
@@ -89,7 +89,7 @@ function ProviderCard({
 
       <div>
         <label htmlFor={idp('orgId')} className="block text-sm font-semibold mb-1.5">
-          Organization ID <span className="font-normal text-muted-ink">(opsional)</span>
+          Organization ID <span className="font-normal text-muted">(opsional)</span>
         </label>
         <input id={idp('orgId')} type="text" value={value.orgId} onChange={set('orgId')} placeholder="org-…" autoComplete="off" className={inputCls} />
       </div>
@@ -107,7 +107,7 @@ function ProviderCard({
           autoComplete="off"
           className={inputCls}
         />
-        <p className="mt-1.5 text-xs text-muted-ink">
+        <p className="mt-1.5 text-xs text-muted">
           Endpoint yang kompatibel dengan OpenAI. Contoh ZenMux: https://zenmux.ai/api/v1
         </p>
       </div>
@@ -179,7 +179,7 @@ export default function AiConfigPanel() {
 
   return (
     <div>
-      <h2 className="text-lg font-bold text-emerald-ink mb-4">Konfigurasi AI</h2>
+      <h2 className="text-lg font-bold text-heading mb-4">Konfigurasi AI</h2>
 
       <datalist id="model-saran">
         {MODEL_SARAN.map((m) => (
@@ -188,11 +188,11 @@ export default function AiConfigPanel() {
       </datalist>
 
       {status && (
-        <div className="rounded-2xl border border-sand bg-white p-5 text-sm space-y-1.5">
+        <div className="rounded-2xl border border-line bg-white p-5 text-sm space-y-1.5">
           <p>
             <span className="font-semibold">Status:</span>{' '}
             {status.configured ? (
-              <span className="text-emerald-deep font-semibold">Terkonfigurasi</span>
+              <span className="text-brand font-semibold">Terkonfigurasi</span>
             ) : (
               <span className="text-red-700 font-semibold">Belum dikonfigurasi</span>
             )}
@@ -205,22 +205,22 @@ export default function AiConfigPanel() {
               </p>
               <div className="pt-1 space-y-2">
                 {status.providers.map((p, i) => (
-                  <div key={i} className="rounded-xl bg-ivory border border-sand px-3.5 py-2.5">
+                  <div key={i} className="rounded-xl bg-paper border border-line px-3.5 py-2.5">
                     <p className="font-semibold">
                       {i + 1}. {p.name}
-                      {i === 0 && <span className="ml-2 text-xs font-normal text-muted-ink">(utama)</span>}
+                      {i === 0 && <span className="ml-2 text-xs font-normal text-muted">(utama)</span>}
                     </p>
-                    <p className="text-muted-ink text-[13px] mt-0.5">
+                    <p className="text-muted text-[13px] mt-0.5">
                       {p.model} · {p.baseUrl}
                     </p>
-                    <p className="text-muted-ink text-[13px]">
+                    <p className="text-muted text-[13px]">
                       API Key: {p.apiKeyLast4} (disamarkan)
                       {p.orgIdSet ? ' · Org ID terisi' : ''}
                     </p>
                   </div>
                 ))}
               </div>
-              <p className="text-xs text-muted-ink pt-1">
+              <p className="text-xs text-muted pt-1">
                 Bila provider utama gagal (timeout, 429, 5xx, atau auth), permintaan otomatis
                 dialihkan ke provider cadangan berikutnya dalam satu anggaran waktu.
               </p>
@@ -236,14 +236,14 @@ export default function AiConfigPanel() {
       )}
 
       {status?.source === 'env' ? (
-        <div className="mt-6 rounded-2xl border border-sand bg-white p-6 text-sm text-muted-ink leading-relaxed">
+        <div className="mt-6 rounded-2xl border border-line bg-white p-6 text-sm text-muted leading-relaxed">
           Konfigurasi sedang diambil dari environment variable dan tidak dapat diubah lewat
           panel ini. Ubah melalui dashboard Netlify (Site settings → Environment variables).
         </div>
       ) : (
         <form onSubmit={simpan} className="mt-6 space-y-5">
           {forms.map((f, i) => (
-            <div key={i} className="bg-white rounded-2xl border border-sand p-1">
+            <div key={i} className="bg-white rounded-2xl border border-line p-1">
               <ProviderCard
                 index={i}
                 value={f}
@@ -253,19 +253,19 @@ export default function AiConfigPanel() {
             </div>
           ))}
 
-          <p className="text-xs text-muted-ink leading-relaxed px-1">
+          <p className="text-xs text-muted leading-relaxed px-1">
             Provider 1 wajib diisi. Provider 2 dan 3 opsional sebagai cadangan: isi semua
             kolomnya atau kosongkan semua. API Key disimpan terenkripsi di server dan tidak
             pernah ditampilkan ulang secara penuh.
           </p>
 
           {simpanError && <p className="text-sm text-red-700">{simpanError}</p>}
-          {simpanOk && <p className="text-sm text-emerald-deep font-medium">{simpanOk}</p>}
+          {simpanOk && <p className="text-sm text-brand font-medium">{simpanOk}</p>}
 
           <button
             type="submit"
             disabled={menyimpan}
-            className="w-full px-5 py-3.5 rounded-xl bg-emerald-deep text-white font-semibold hover:bg-emerald-ink transition-colors disabled:opacity-50 min-h-[48px] cursor-pointer"
+            className="w-full px-5 py-3.5 rounded-xl bg-brand text-white font-semibold hover:bg-heading transition-colors disabled:opacity-50 min-h-[48px] cursor-pointer"
           >
             {menyimpan ? 'Menyimpan…' : 'Simpan konfigurasi'}
           </button>
@@ -274,3 +274,4 @@ export default function AiConfigPanel() {
     </div>
   );
 }
+

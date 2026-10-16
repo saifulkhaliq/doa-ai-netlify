@@ -19,3 +19,10 @@ to the browser tab, with a safe fallback when storage is unavailable. See
 `docs/dhikr-reader-state.md` for the required regression scenarios before changing
 locale routing, reading state, filters, or storage hooks.
 
+## Visual and font commitments
+
+Follow DESIGN.md for the user's modern paper/ink/slate/clay palette. Do not
+restore the previous green identity or bypass semantic color roles. Arabic uses
+the original KFGQPC HAFS Uthmanic Script 0.18; retain its license and original
+font bytes. Visual work must preserve exact corpus text and all reader progress.
+
