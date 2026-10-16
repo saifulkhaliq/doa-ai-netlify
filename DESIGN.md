@@ -18,6 +18,11 @@ boundary/scrollbar #7d9186 is a derived supporting shade for visible controls.
 Logo and favicon follow the primary green. Keep red for destructive/error states.
 Keep the existing single focus treatment, reading progress and search state.
 
+User refinement: page background only uses `canvas` #eef2ef, a quiet gray-green.
+Apply canvas to body only. Keep paper, panels, inputs, header, buttons, text,
+logo and favicon at their existing reference colors. Do not replace paper with
+canvas globally.
+
 Calculated sRGB contrast against white / pale panel:
 - heading: 14.32 / 13.31
 - ink: 10.32 / 9.6
