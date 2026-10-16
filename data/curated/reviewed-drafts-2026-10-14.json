@@ -34,22 +34,26 @@
       "konteks": "Petikan isti‘adzah dalam riwayat Abu Said tentang pembukaan salat malam sebelum membaca Al-Qur’an. Ini satu bagian dari riwayat, bukan keseluruhan doa istiftah; urutan dan jumlah takbir tidak digabung dari versi berbeda.",
       "konteks_en": "The refuge prayer in Abu Said's report about opening the night prayer before Quran recitation. It is one part of the report, not the complete opening prayer; takbir sequences from different versions are not combined.",
       "status": "disetujui",
-      "catatan_telaah": "Telaah lanjutan selesai: lafaz, dua transliterasi, arti, rujukan dan batas pengamalan diperbaiki. Petikan isti‘adzah dalam riwayat Abu Said tentang pembukaan salat malam sebelum membaca Al-Qur’an. Ini satu bagian dari riwayat, bukan keseluruhan doa istiftah; urutan dan jumlah takbir tidak digabung dari versi berbeda.",
+      "catatan_telaah": "Telaah lanjutan selesai: lafaz, dua transliterasi, arti, rujukan dan batas pengamalan diperbaiki. Petikan isti‘adzah dalam riwayat Abu Said tentang pembukaan salat malam sebelum membaca Al-Qur’an. Ini satu bagian dari riwayat, bukan keseluruhan doa istiftah; urutan dan jumlah takbir tidak digabung dari versi berbeda. Tahap 7: Abu Dawud 775: petikan istiadzah dan sifat al-Sami al-Alim sesuai. Keterangan jalur mursal oleh Abu Dawud tetap dibedakan dari penilaian sahih al-Albani. Tidak ditambahkan gabungan takbir atau jumlah bacaan dari riwayat lain.",
       "ditelaah_oleh": "Codex — telaah berbantuan AI",
       "sumber_asal": "https://duas.com/dua/174/dua-after-the-opening-takbeer-in-prayer-5",
       "diambil_pada": "2026-10-13",
       "butuh_terjemahan_id": false,
       "created_at": "2026-10-13 10:38:31.229805+00",
-      "updated_at": "2026-10-13 23:18:36.479467+00",
+      "updated_at": "2026-10-16 13:47:03.118361+00",
       "jenis_materi": "doa",
       "status_verifikasi": "terverifikasi",
       "bukti_telaah": [
         {
           "url": "https://sunnah.com/abudawud:775",
           "catatan": "Petikan isti‘adzah dicocokkan kata demi kata; sifat al-Sami‘ al-‘Alim dan al-Rajim dipulihkan. Matan dan penilaian jalur dicatat terpisah."
+        },
+        {
+          "url": "https://sunnah.com/abudawud:775",
+          "catatan": "Tahap 7: Abu Dawud 775: petikan istiadzah dan sifat al-Sami al-Alim sesuai. Keterangan jalur mursal oleh Abu Dawud tetap dibedakan dari penilaian sahih al-Albani. Tidak ditambahkan gabungan takbir atau jumlah bacaan dari riwayat lain."
         }
       ],
-      "ditelaah_pada": "2026-10-13T23:16:19.488790+00:00",
+      "ditelaah_pada": "2026-10-16 13:46:12.479271+00",
       "duplicate_of": null
     },
     {

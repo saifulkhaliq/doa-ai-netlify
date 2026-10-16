@@ -4,24 +4,20 @@
     {
       "id": "duas-154",
       "arab": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْخُبُثِ وَالْخَبَائِثِ",
-      "arti": "Ya Allah, aku berlindung kepada-Mu dari segala kejahatan dan dari para pelaku kejahatan.",
+      "arti": "Ya Allah, aku berlindung kepada-Mu dari setan laki-laki dan setan perempuan.",
       "tags": [
         "adab",
         "kejahatan",
-        "umrah",
-        "haji",
         "setan",
         "kamar-mandi",
         "berlindung",
-        "mina",
-        "hajj",
         "masuk-toilet",
         "toilet",
         "kebersihan",
         "perlindungan",
         "najis"
       ],
-      "judul": "Sebelum masuk kamar mandi",
+      "judul": "Sebelum masuk toilet",
       "status": "disetujui",
       "sumber": {
         "kitab": "Sahih al-Bukhari",
@@ -34,29 +30,33 @@
         "catatan": "Lafaz dan konteks dicocokkan dengan rujukan. Transliterasi merupakan bantuan baca, bukan pengganti tajwid.",
         "catatan_en": "Wording and context checked against the reference. Transliteration is a reading aid, not a substitute for tajwid."
       },
-      "arti_en": "O Allah, I seek refuge with you from all evil and evil-doers.",
+      "arti_en": "O Allah, I seek refuge in You from male and female devils.",
       "konteks": "Dibaca sebelum masuk tempat buang hajat. Makna al-khubuts dan al-khaba’its mencakup kejahatan serta setan laki-laki dan perempuan menurut penafsiran yang masyhur.",
-      "situasi": "Sebelum masuk kamar mandi",
-      "judul_en": "before entering the toilet",
+      "situasi": "Sebelum memasuki tempat buang hajat",
+      "judul_en": "Before entering the toilet",
       "created_at": "2026-10-13T10:38:31.229805+00:00",
       "konteks_en": "Recited before entering the toilet. The wording seeks protection from evil; a common interpretation refers to male and female devils.",
-      "situasi_en": "before entering the toilet",
-      "updated_at": "2026-10-13T14:51:23.044828+00:00",
+      "situasi_en": "Before entering the toilet",
+      "updated_at": "2026-10-16 13:47:03.118361+00",
       "sumber_asal": "https://duas.com/dua/154/dua-before-entering-the-toilet",
       "diambil_pada": "2026-10-13",
       "ditelaah_oleh": "Codex — telaah berbantuan AI",
       "transliterasi": "Allāhumma innī a‘ūżu bika mina al-khubuṡi wa-al-khabā’iṡi",
-      "catatan_telaah": "Telaah berbantuan AI: sumber, penilaian riwayat, kesesuaian lafaz dan dua bahasa diperiksa; konteks dibatasi sesuai riwayat. ",
+      "catatan_telaah": "Telaah berbantuan AI: sumber, penilaian riwayat, kesesuaian lafaz dan dua bahasa diperiksa; konteks dibatasi sesuai riwayat. Tahap 7: Bukhari 142: lafaz sesuai. Judul toilet diperjelas; arti mengikuti penjelasan setan laki-laki/perempuan dengan makna umum kejahatan dicatat di konteks. Tag haji/umrah/Mina dihapus.",
       "transliterasi_en": "Allāhumma innī aʿūdhu bika mina al-khubuthi wa-al-khabāʾithi",
       "butuh_terjemahan_id": false,
       "status_verifikasi": "terverifikasi",
       "jenis_materi": "doa",
       "duplicate_of": null,
-      "ditelaah_pada": "2026-10-13T16:55:20.303354+00:00",
+      "ditelaah_pada": "2026-10-16 13:46:12.479271+00",
       "bukti_telaah": [
         {
           "url": "https://sunnah.com/bukhari:142",
           "catatan": "Sahih; Dibaca sebelum masuk tempat buang hajat. Makna al-khubuts dan al-khaba’its mencakup kejahatan serta setan laki-laki dan perempuan menurut penafsiran yang masyhur. "
+        },
+        {
+          "url": "https://sunnah.com/bukhari:142",
+          "catatan": "Tahap 7: Bukhari 142: lafaz sesuai. Judul toilet diperjelas; arti mengikuti penjelasan setan laki-laki/perempuan dengan makna umum kejahatan dicatat di konteks. Tag haji/umrah/Mina dihapus."
         }
       ]
     },
@@ -65,14 +65,10 @@
       "arab": "أَعُوذُ بِاللهِ الْعَظِيمِ وَبِوَجْهِهِ الْكَرِيمِ وَسُلْطَانِهِ الْقَدِيمِ مِنَ الشَّيْطَانِ الرَّجِيمِ",
       "arti": "Aku berlindung kepada Allah Yang Mahaagung, kepada Wajah-Nya yang mulia, dan kepada kekuasaan-Nya yang kekal, dari setan yang terkutuk.",
       "tags": [
-        "umrah",
-        "haji",
         "setan",
         "masuk-masjid",
         "masjid",
         "berlindung",
-        "mina",
-        "hajj",
         "perlindungan",
         "adab-masjid",
         "ibadah"
@@ -90,29 +86,33 @@
         "catatan": "Lafaz dan konteks dicocokkan dengan rujukan. Transliterasi merupakan bantuan baca, bukan pengganti tajwid.",
         "catatan_en": "Wording and context checked against the reference. Transliteration is a reading aid, not a substitute for tajwid."
       },
-      "arti_en": "I seek refuge with Allah, The Supreme and with His Noble Face, and His eternal authority from the accursed devil.",
+      "arti_en": "I seek refuge in Allah, the Magnificent, in His noble Face, and in His eternal authority, from the accursed Satan.",
       "konteks": "Dibaca ketika memasuki masjid; bukan doa keluar masjid.",
       "situasi": "Ketika memasuki masjid",
-      "judul_en": "upon entering the mosque",
+      "judul_en": "Upon entering the mosque",
       "created_at": "2026-10-13T10:38:31.229805+00:00",
       "konteks_en": "Recited on entering the mosque, rather than on leaving it.",
       "situasi_en": "upon entering the mosque",
-      "updated_at": "2026-10-13T14:51:23.044828+00:00",
+      "updated_at": "2026-10-16 13:47:03.118361+00",
       "sumber_asal": "https://duas.com/dua/164/dua-upon-entering-the-mosque-1",
       "diambil_pada": "2026-10-13",
       "ditelaah_oleh": "Codex — telaah berbantuan AI",
       "transliterasi": "a‘ūżu billāhi al-‘aẓīmi wabiwajhihi al-karīmi wasulṭānihi al-qadīmi mina al-syaiṭāni al-rajīmi",
-      "catatan_telaah": "Telaah berbantuan AI: sumber, penilaian riwayat, kesesuaian lafaz dan dua bahasa diperiksa; konteks dibatasi sesuai riwayat. ",
+      "catatan_telaah": "Telaah berbantuan AI: sumber, penilaian riwayat, kesesuaian lafaz dan dua bahasa diperiksa; konteks dibatasi sesuai riwayat. Tahap 7: Abu Dawud 466: lafaz masuk masjid dan penilaian sahih al-Albani sesuai. Arti Inggris diperhalus tanpa mengubah sifat wajah dan kekuasaan. Tag haji/umrah/Mina dihapus.",
       "transliterasi_en": "aʿūdhu billāhi al-ʿaẓīmi wabiwajhihi al-karīmi wasulṭānihi al-qadīmi mina al-shayṭāni al-rajīmi",
       "butuh_terjemahan_id": false,
       "status_verifikasi": "terverifikasi",
       "jenis_materi": "doa",
       "duplicate_of": null,
-      "ditelaah_pada": "2026-10-13T16:55:20.303354+00:00",
+      "ditelaah_pada": "2026-10-16 13:46:12.479271+00",
       "bukti_telaah": [
         {
           "url": "https://sunnah.com/abudawud:466",
           "catatan": "Sahih (al-Albani); Dibaca ketika memasuki masjid; bukan doa keluar masjid. "
+        },
+        {
+          "url": "https://sunnah.com/abudawud:466",
+          "catatan": "Tahap 7: Abu Dawud 466: lafaz masuk masjid dan penilaian sahih al-Albani sesuai. Arti Inggris diperhalus tanpa mengubah sifat wajah dan kekuasaan. Tag haji/umrah/Mina dihapus."
         }
       ]
     },
@@ -123,15 +123,11 @@
       "tags": [
         "mendengar-adzan",
         "adzan",
-        "mina",
-        "hajj",
         "panggilan-shalat",
         "shalat",
         "menjawab-adzan",
-        "umrah",
         "dzikir-adzan",
-        "muadzin",
-        "haji"
+        "muadzin"
       ],
       "judul": "Jawaban atas ajakan dalam azan",
       "status": "disetujui",
@@ -148,37 +144,39 @@
       },
       "arti_en": "There is no power or strength except through Allah.",
       "konteks": "Jawaban ketika muazin mengucapkan hayya ‘alash-shalah dan hayya ‘alal-falah. Kalimat azan lainnya dijawab dengan menirukan muazin, sebagaimana urutan riwayat.",
-      "situasi": "Jawaban atas ajakan dalam azan",
+      "situasi": "Saat mendengar hayya alash-shalah dan hayya alal-falah dalam azan",
       "judul_en": "Responding to the call to prayer",
       "created_at": "2026-10-13T10:38:31.229805+00:00",
       "konteks_en": "Said in response to the muezzin’s invitations to prayer and success. Other phrases are repeated after the muezzin as described in the report.",
-      "situasi_en": "Responding to the call to prayer",
-      "updated_at": "2026-10-13T14:51:23.044828+00:00",
+      "situasi_en": "When hearing the invitations to prayer and success in the adhan",
+      "updated_at": "2026-10-16 13:47:03.118361+00",
       "sumber_asal": "https://duas.com/dua/166/dua-while-hearing-the-adhaan",
       "diambil_pada": "2026-10-13",
       "ditelaah_oleh": "Codex — telaah berbantuan AI",
       "transliterasi": "lā ḥaula walā quwwata illā billāhi",
-      "catatan_telaah": "Telaah berbantuan AI: sumber, penilaian riwayat, kesesuaian lafaz dan dua bahasa diperiksa; konteks dibatasi sesuai riwayat. ",
+      "catatan_telaah": "Telaah berbantuan AI: sumber, penilaian riwayat, kesesuaian lafaz dan dua bahasa diperiksa; konteks dibatasi sesuai riwayat. Tahap 7: Muslim 385: hawqalah merupakan jawaban atas dua hayya, bukan jawaban tunggal untuk seluruh azan. Konteks dipertahankan dan situasi diperjelas; tag ritual haji/umrah/Mina dihapus.",
       "transliterasi_en": "lā ḥawla walā quwwata illā billāhi",
       "butuh_terjemahan_id": false,
       "status_verifikasi": "terverifikasi",
       "jenis_materi": "dzikir",
       "duplicate_of": null,
-      "ditelaah_pada": "2026-10-13T16:55:20.303354+00:00",
+      "ditelaah_pada": "2026-10-16 13:46:12.479271+00",
       "bukti_telaah": [
         {
           "url": "https://sunnah.com/muslim:385",
           "catatan": "Sahih; Jawaban ketika muazin mengucapkan hayya ‘alash-shalah dan hayya ‘alal-falah. Kalimat azan lainnya dijawab dengan menirukan muazin, sebagaimana urutan riwayat. "
+        },
+        {
+          "url": "https://sunnah.com/muslim:385",
+          "catatan": "Tahap 7: Muslim 385: hawqalah merupakan jawaban atas dua hayya, bukan jawaban tunggal untuk seluruh azan. Konteks dipertahankan dan situasi diperjelas; tag ritual haji/umrah/Mina dihapus."
         }
       ]
     },
     {
       "id": "duas-170",
-      "arab": "اللَّهُمَّ بَاعِدْ بَيْنِي وَبَيْنَ خَطَايَايَ كَمَا بَاعَدْتَ بَيْنَ الْمَشْرِقِ وَالْمَغْرِبِ ، اللَّهُمَّ نَقِّنِي مِنْ خَطَايَايَ كَمَا يُنَقَّى الثَّوْبُ الأَبْيَضُ مِنَ الدَّنَسِ ، اللّهُمَّ اغْسِلْنِي مِنْ خَطَايَايَ بِالثَّلْجِ وَالْمَاءِ وَالْبَرْدِ",
-      "arti": "Ya Allah, jauhkanlah aku dari dosa-dosaku sebagaimana Engkau menjauhkan timur dari barat. Ya Allah, sucikanlah aku dari dosa-dosaku sebagaimana pakaian putih disucikan dari kotoran. Ya Allah, bersihkanlah aku dari dosa-dosaku dengan salju, air, dan es.",
+      "arab": "اللَّهُمَّ بَاعِدْ بَيْنِي وَبَيْنَ خَطَايَايَ كَمَا بَاعَدْتَ بَيْنَ الْمَشْرِقِ وَالْمَغْرِبِ ، اللَّهُمَّ نَقِّنِي مِنْ خَطَايَايَ كَمَا يُنَقَّى الثَّوْبُ الأَبْيَضُ مِنَ الدَّنَسِ ، اللّهُمَّ اغْسِلْنِي مِنْ خَطَايَايَ بِالثَّلْجِ وَالْمَاءِ وَالْبَرَدِ",
+      "arti": "Ya Allah, jauhkanlah aku dari dosa-dosaku sebagaimana Engkau menjauhkan timur dari barat. Ya Allah, sucikanlah aku dari dosa-dosaku sebagaimana pakaian putih disucikan dari kotoran. Ya Allah, bersihkanlah aku dari dosa-dosaku dengan salju, air, dan hujan es.",
       "tags": [
-        "mina",
-        "hajj",
         "taubat",
         "ampunan",
         "doa-iftitah",
@@ -186,8 +184,6 @@
         "istighfar",
         "takbiratul-ihram",
         "shalat",
-        "umrah",
-        "haji",
         "dosa"
       ],
       "judul": "Istiftah: memohon penyucian dosa",
@@ -203,48 +199,48 @@
         "catatan": "Lafaz dan konteks dicocokkan dengan rujukan. Transliterasi merupakan bantuan baca, bukan pengganti tajwid.",
         "catatan_en": "Wording and context checked against the reference. Transliteration is a reading aid, not a substitute for tajwid."
       },
-      "arti_en": "O Allah, distance me from my sins just as You have distanced The East from The West, O Allah, purify me of my sins as a white robe is purified of filth, O Allah, cleanse me of my sins with snow, water, and ice.",
+      "arti_en": "O Allah, keep me far from my sins as You have separated east from west. O Allah, purify me of my sins as a white garment is cleansed of dirt. O Allah, wash away my sins with snow, water, and hail.",
       "konteks": "Salah satu doa pembuka salat, dibaca setelah takbiratul ihram dan sebelum Al-Fatihah. Berbagai doa istiftah adalah pilihan riwayat; tidak harus dirangkai seluruhnya.",
       "situasi": "Istiftah: memohon penyucian dosa",
       "judul_en": "Opening prayer: cleansing from sin",
       "created_at": "2026-10-13T10:38:31.229805+00:00",
       "konteks_en": "One opening prayer after the initial takbir and before al-Fatihah. Narrated opening prayers are alternatives; they need not all be combined.",
       "situasi_en": "Opening prayer: cleansing from sin",
-      "updated_at": "2026-10-13T14:51:23.044828+00:00",
+      "updated_at": "2026-10-16 13:47:03.118361+00",
       "sumber_asal": "https://duas.com/dua/170/dua-after-the-opening-takbeer-in-prayer-1",
       "diambil_pada": "2026-10-13",
       "ditelaah_oleh": "Codex — telaah berbantuan AI",
-      "transliterasi": "Allāhumma bā‘id bainī wabaina khaṭāyāya kamā bā‘adta baina al-masyriqi wa-al-maghribi, Allāhumma naqqinī min khaṭāyāya kamā yunaqqā al-ṡaubu al-’abyaḍu mina al-danasi, Allāhumma ighsilnī min khaṭāyāya bi-al-ṡalji wa-al-mā’i wa-al-bardi",
-      "catatan_telaah": "Telaah berbantuan AI: sumber, penilaian riwayat, kesesuaian lafaz dan dua bahasa diperiksa; konteks dibatasi sesuai riwayat. ",
-      "transliterasi_en": "Allāhumma bāʿid baynī wabayna khaṭāyāya kamā bāʿadta bayna al-mashriqi wa-al-maghribi, Allāhumma naqqinī min khaṭāyāya kamā yunaqqā al-thawbu al-ʾabyaḍu mina al-danasi, Allāhumma ighsilnī min khaṭāyāya bi-al-thalji wa-al-māʾi wa-al-bardi",
+      "transliterasi": "Allāhumma bā‘id bainī wabaina khaṭāyāya kamā bā‘adta baina al-masyriqi wa-al-maghribi, Allāhumma naqqinī min khaṭāyāya kamā yunaqqā al-ṡaubu al-’abyaḍu mina al-danasi, Allāhumma ighsilnī min khaṭāyāya bi-al-ṡalji wa-al-mā’i wa-al-baradi",
+      "catatan_telaah": "Telaah berbantuan AI: sumber, penilaian riwayat, kesesuaian lafaz dan dua bahasa diperiksa; konteks dibatasi sesuai riwayat. Tahap 7: Muslim 598a: barad berarti hujan es. Harakat al-bardi dikoreksi menjadi al-baradi, kedua transliterasi diselaraskan, arti Indonesia hujan es dan Inggris hail. Konteks setelah takbir sebelum bacaan dipertahankan; tag haji/umrah/Mina dihapus.",
+      "transliterasi_en": "Allāhumma bāʿid baynī wabayna khaṭāyāya kamā bāʿadta bayna al-mashriqi wa-al-maghribi, Allāhumma naqqinī min khaṭāyāya kamā yunaqqā al-thawbu al-ʾabyaḍu mina al-danasi, Allāhumma ighsilnī min khaṭāyāya bi-al-thalji wa-al-māʾi wa-al-baradi",
       "butuh_terjemahan_id": false,
       "status_verifikasi": "terverifikasi",
       "jenis_materi": "doa",
       "duplicate_of": null,
-      "ditelaah_pada": "2026-10-13T16:55:20.303354+00:00",
+      "ditelaah_pada": "2026-10-16 13:46:12.479271+00",
       "bukti_telaah": [
         {
           "url": "https://sunnah.com/muslim:598a",
           "catatan": "Sahih; Salah satu doa pembuka salat, dibaca setelah takbiratul ihram dan sebelum Al-Fatihah. Berbagai doa istiftah adalah pilihan riwayat; tidak harus dirangkai seluruhnya. "
+        },
+        {
+          "url": "https://sunnah.com/muslim:598a",
+          "catatan": "Tahap 7: Muslim 598a: barad berarti hujan es. Harakat al-bardi dikoreksi menjadi al-baradi, kedua transliterasi diselaraskan, arti Indonesia hujan es dan Inggris hail. Konteks setelah takbir sebelum bacaan dipertahankan; tag haji/umrah/Mina dihapus."
         }
       ]
     },
     {
       "id": "duas-172",
       "arab": "وَجَّهْتُ وَجْهِيَ لِلَّذِي فَطَرَ السَّمَوَاتِ وَالأَرْضَ حَنِيفًا وَمَا أَنَا مِنَ الْمُشْرِكِينَ ، إِنَّ صَلاتِي وَنُسُكِي وَمَحْيَايَ وَمَمَاتِي لِلهِ رَبِّ الْعَالَمِينَ ، لَا شَرِيكَ لَهُ وَبِذَلِكَ أُمِرْتُ وَأَنَا مِنَ الْمُسْلِمِينَ اللَّهُمَّ أَنْتَ الْمَلِكُ لَا إِلَهَ إِلَّا أَنْتَ ، أَنْتَ رَبِّي وَأَنَا عَبْدُكَ ، ظَلَمْتُ نَفْسِي وَاعْتَرَفْتُ بِذَنْبِي فَاغْفِرْ لِي ذُنُوبِي جَمِيعًا إِنَّهُ لَا يَغْفِرُ الذُّنُوبَ إِلَّا أَنْتَ ، وَاهْدِنِي لِأَحْسَنِ الأَخْلاقِ لَا يَهْدِي لِأَحْسَنِهَا إِلَّا أَنْتَ ، وَاصْرِفْ عَنِّي سَيِّئَهَا لَا يَصْرِفُ عَنِّي سَيِّئَهَا إِلَّا أَنْتَ لَبَّيْكَ وَسَعْدَيْكَ ، وَالْخَيْرُ كُلُّهُ فِي يَدَيْكَ وَالشَّرُّ لَيْسَ إِلَيْكَ ، أَنَا بِكَ وَإِلَيْكَ ، تَبَارَكْتَ وَتَعَالَيْتَ ، أَسْتَغْفِرُكَ وَأَتُوْبُ إِلَيْكَ",
-      "arti": "Aku hadapkan wajahku dengan tulus kepada Dzat yang menciptakan langit dan bumi, dan aku bukanlah termasuk orang-orang yang menyekutukan Allah. Sesungguhnya salatku, ibadahku, hidupku, dan matiku hanyalah untuk Allah, Tuhan semesta alam, tiada sekutu bagi-Nya. Demikianlah aku diperintah, dan aku termasuk orang-orang muslim. Ya Allah, Engkaulah Raja, tiada tuhan yang berhak disembah selain Engkau. Engkaulah Tuhanku dan aku hamba-Mu. Aku telah menzalimi diriku sendiri dan aku mengakui dosaku, maka ampunilah seluruh dosaku, karena tiada yang dapat mengampuni dosa selain Engkau. Bimbinglah aku kepada akhlak yang terbaik, karena tiada yang dapat membimbing kepadanya selain Engkau, dan jauhkanlah aku dari akhlak yang buruk, karena tiada yang dapat menjauhkannya selain Engkau. Inilah aku, memenuhi panggilan-Mu, dengan senang hati mengabdi kepada-Mu. Segala kebaikan ada di tangan-Mu, dan keburukan tidak dinisbatkan kepada-Mu. Aku ada karena kehendak-Mu dan kepada-Mulah aku kembali. Mahasuci dan Mahatinggi Engkau, aku memohon ampunan-Mu dan bertobat kepada-Mu.",
+      "arti": "Aku hadapkan wajahku dengan tulus kepada Dzat yang menciptakan langit dan bumi, dan aku bukanlah termasuk orang-orang yang menyekutukan Allah. Sesungguhnya salatku, ibadahku, hidupku, dan matiku hanyalah untuk Allah, Tuhan semesta alam, tiada sekutu bagi-Nya. Demikianlah aku diperintah, dan aku termasuk orang-orang muslim. Ya Allah, Engkaulah Raja, tiada tuhan yang berhak disembah selain Engkau. Engkaulah Tuhanku dan aku hamba-Mu. Aku telah menzalimi diriku sendiri dan aku mengakui dosaku, maka ampunilah seluruh dosaku, karena tiada yang dapat mengampuni dosa selain Engkau. Bimbinglah aku kepada akhlak yang terbaik, karena tiada yang dapat membimbing kepadanya selain Engkau, dan jauhkanlah aku dari akhlak yang buruk, karena tiada yang dapat menjauhkannya selain Engkau. Inilah aku, memenuhi panggilan-Mu, dengan senang hati mengabdi kepada-Mu. Segala kebaikan ada di tangan-Mu, dan keburukan tidak dinisbatkan kepada-Mu. Aku ada karena kehendak-Mu dan kepada-Mulah aku kembali. Mahaberkah dan Mahatinggi Engkau, aku memohon ampunan-Mu dan bertobat kepada-Mu.",
       "tags": [
         "tauhid",
-        "mina",
-        "hajj",
         "menghadap-kiblat",
         "doa-iftitah",
         "takbiratul-ihram",
         "shalat",
         "langit-bumi",
-        "ikhlas",
-        "umrah",
-        "haji"
+        "ikhlas"
       ],
       "judul": "Istiftah: penyerahan diri dan akhlak yang baik",
       "status": "disetujui",
@@ -259,29 +255,33 @@
         "catatan": "Lafaz dan konteks dicocokkan dengan rujukan. Transliterasi merupakan bantuan baca, bukan pengganti tajwid.",
         "catatan_en": "Wording and context checked against the reference. Transliteration is a reading aid, not a substitute for tajwid."
       },
-      "arti_en": "I have turned my face sincerely towards Him who has brought forth the heavens and the Earth and I am not of those who associate (others with Allah). Indeed my prayer, my sacrifice, my life and my death are for Allah, Lord of the worlds, no partner has He, with this I am commanded and I am of the Muslims. O Allah, You are the Sovereign, none has the right to be worshiped except You. You are my Lord and I am Your slave, I have wronged my own soul and have acknowledged my sin, so forgive me all my sins for no one forgives sins except You. Guide me to the best of characters for none can guide to it other than You, and deliver me from the worst of characters for none can deliver me from it other than You. Here I am, in answer to Your call, happy to serve you. All good is within your hands and evil is not attributed to You. I exist by your will and will return to you. Blessed and High are You, I seek Your forgiveness and I repent unto You.\"",
+      "arti_en": "I have turned my face sincerely towards Him who has brought forth the heavens and the Earth and I am not of those who associate (others with Allah). Indeed my prayer, my sacrifice, my life and my death are for Allah, Lord of the worlds, no partner has He, with this I am commanded and I am of the Muslims. O Allah, You are the Sovereign, none has the right to be worshiped except You. You are my Lord and I am Your slave, I have wronged my own soul and have acknowledged my sin, so forgive me all my sins for no one forgives sins except You. Guide me to the best of characters for none can guide to it other than You, and deliver me from the worst of characters for none can deliver me from it other than You. Here I am, in answer to Your call, happy to serve you. All good is within your hands and evil is not attributed to You. I exist by your will and will return to you. Blessed and High are You, I seek Your forgiveness and I repent unto You.",
       "konteks": "Doa pembuka salat dalam riwayat Ali. Bagian pujian dan permohonan dipertahankan; uraian teologis tambahan dipisahkan dari arti lafaz.",
       "situasi": "Istiftah: penyerahan diri dan akhlak yang baik",
       "judul_en": "Opening prayer: devotion and good character",
       "created_at": "2026-10-13T10:38:31.229805+00:00",
       "konteks_en": "An opening prayer in Ali’s report. Praise and supplication are retained; additional theological commentary is separated from the translation.",
       "situasi_en": "Opening prayer: devotion and good character",
-      "updated_at": "2026-10-13T14:51:23.044828+00:00",
+      "updated_at": "2026-10-16 13:47:03.118361+00",
       "sumber_asal": "https://duas.com/dua/172/dua-after-the-opening-takbeer-in-prayer-3",
       "diambil_pada": "2026-10-13",
       "ditelaah_oleh": "Codex — telaah berbantuan AI",
-      "transliterasi": "wajjahtu wajhiya lillażī faṭara al-samāwāti wa-al-’arḍa ḥanīfan wamā anā mina al-musyrikīna, inna ṣalātī wanusukī wamaḥyāya wamamātī lillāhi rabbi al-‘ālamīna, lā syarīka lahu wabiżalika umirtu wa’anā mina al-muslimīna Allāhumma anta al-maliku lā ilāha illā anta, anta rabbī wa’anā ‘abduka, ẓalamtu nafsī wa‘taraftu biżanbī faghfir lī żunūbī jamī‘an innahu lā yaghfiru al-żunūba illā anta, wahdinī li’aḥsani al-akhlāqi lā yahdī li’aḥsanihā illā anta, waṣrif ‘annī sayyi’ahā lā yaṣrifu ‘annī sayyi’ahā illā anta labbaika wasa‘daika, wa-al-khairu kulluhu fī yadaika wa-al-syarru laisa ilaika, anā bika wa’ilaika, tabārakta wata‘ālaita, astaghfiruka wa’atūbu ilaika",
-      "catatan_telaah": "Telaah berbantuan AI: sumber, penilaian riwayat, kesesuaian lafaz dan dua bahasa diperiksa; konteks dibatasi sesuai riwayat. ",
-      "transliterasi_en": "wajjahtu wajhiya lilladhī faṭara al-samāwāti wa-al-ʾarḍa ḥanīfan wamā anā mina al-mushrikīna, inna ṣalātī wanusukī wamaḥyāya wamamātī lillāhi rabbi al-ʿālamīna, lā sharīka lahu wabidhalika umirtu waʾanā mina al-muslimīna Allāhumma anta al-maliku lā ilāha illā anta, anta rabbī waʾanā ʿabduka, ẓalamtu nafsī waʿtaraftu bidhanbī faghfir lī dhunūbī jamīʿan innahu lā yaghfiru al-dhunūba illā anta, wahdinī liʾaḥsani al-akhlāqi lā yahdī liʾaḥsanihā illā anta, waṣrif ʿannī sayyiʾahā lā yaṣrifu ʿannī sayyiʾahā illā anta labbayka wasaʿdayka, wa-al-khayru kulluhu fī yadayka wa-al-sharru laysa ilayka, anā bika waʾilayka, tabārakta wataʿālayta, astaghfiruka waʾatūbu ilayka",
+      "transliterasi": "wajjahtu wajhiya lillażī faṭara al-samāwāti wa-al-’arḍa ḥanīfan wamā anā mina al-musyrikīna, inna ṣalātī wanusukī wamaḥyāya wamamātī lillāhi rabbi al-‘ālamīna, lā syarīka lahu wabiżālika umirtu wa’anā mina al-muslimīna Allāhumma anta al-maliku lā ilāha illā anta, anta rabbī wa’anā ‘abduka, ẓalamtu nafsī wa‘taraftu biżanbī faghfir lī żunūbī jamī‘an innahu lā yaghfiru al-żunūba illā anta, wahdinī li’aḥsani al-akhlāqi lā yahdī li’aḥsanihā illā anta, waṣrif ‘annī sayyi’ahā lā yaṣrifu ‘annī sayyi’ahā illā anta labbaika wasa‘daika, wa-al-khairu kulluhu fī yadaika wa-al-syarru laisa ilaika, anā bika wa’ilaika, tabārakta wata‘ālaita, astaghfiruka wa’atūbu ilaika",
+      "catatan_telaah": "Telaah berbantuan AI: sumber, penilaian riwayat, kesesuaian lafaz dan dua bahasa diperiksa; konteks dibatasi sesuai riwayat. Tahap 7: Muslim 771a: petikan pembukaan sesuai, tanpa menyatukan bacaan rukuk/sujud dari bagian selanjutnya. Vokal panjang bidhalika dikoreksi menjadi bidhālika (ID biżālika). Tabarakta diterjemahkan Mahaberkah; tanda kutip tersesat pada akhir Inggris dibuang. Tag haji/umrah/Mina dihapus.",
+      "transliterasi_en": "wajjahtu wajhiya lilladhī faṭara al-samāwāti wa-al-ʾarḍa ḥanīfan wamā anā mina al-mushrikīna, inna ṣalātī wanusukī wamaḥyāya wamamātī lillāhi rabbi al-ʿālamīna, lā sharīka lahu wabidhālika umirtu waʾanā mina al-muslimīna Allāhumma anta al-maliku lā ilāha illā anta, anta rabbī waʾanā ʿabduka, ẓalamtu nafsī waʿtaraftu bidhanbī faghfir lī dhunūbī jamīʿan innahu lā yaghfiru al-dhunūba illā anta, wahdinī liʾaḥsani al-akhlāqi lā yahdī liʾaḥsanihā illā anta, waṣrif ʿannī sayyiʾahā lā yaṣrifu ʿannī sayyiʾahā illā anta labbayka wasaʿdayka, wa-al-khayru kulluhu fī yadayka wa-al-sharru laysa ilayka, anā bika waʾilayka, tabārakta wataʿālayta, astaghfiruka waʾatūbu ilayka",
       "butuh_terjemahan_id": false,
       "status_verifikasi": "terverifikasi",
       "jenis_materi": "doa",
       "duplicate_of": null,
-      "ditelaah_pada": "2026-10-13T16:55:20.303354+00:00",
+      "ditelaah_pada": "2026-10-16 13:46:12.479271+00",
       "bukti_telaah": [
         {
           "url": "https://sunnah.com/muslim:771a",
           "catatan": "Sahih; Doa pembuka salat dalam riwayat Ali. Bagian pujian dan permohonan dipertahankan; uraian teologis tambahan dipisahkan dari arti lafaz. "
+        },
+        {
+          "url": "https://sunnah.com/muslim:771a",
+          "catatan": "Tahap 7: Muslim 771a: petikan pembukaan sesuai, tanpa menyatukan bacaan rukuk/sujud dari bagian selanjutnya. Vokal panjang bidhalika dikoreksi menjadi bidhālika (ID biżālika). Tabarakta diterjemahkan Mahaberkah; tanda kutip tersesat pada akhir Inggris dibuang. Tag haji/umrah/Mina dihapus."
         }
       ]
     }

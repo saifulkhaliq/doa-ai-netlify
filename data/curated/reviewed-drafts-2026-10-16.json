@@ -35,13 +35,13 @@
       "konteks": "Permohonan tobat dan kesucian sesudah wudu, sebagai tambahan setelah syahadat. Al-Albani menilai tambahan ini sahih dalam Tamam al-Minnah hlm. 96 dan Sahih at-Tirmidzi no. 55. At-Tirmidzi mencatat persoalan sanad dan edisi Darussalam menilainya daif. Publikasi mengikuti penilaian al-Albani dengan perbedaan tersebut dicatat. Keutamaan delapan pintu surga tidak dinisbatkan kepada petikan tambahan ini saja.",
       "konteks_en": "A request for repentance and purity after wudu, following the testimony of faith. Al-Albani grades this addition sahih in Tamam al-Minnah p. 96 and Sahih al-Tirmidhi no. 55. Al-Tirmidhi notes chain problems and the Darussalam edition grades it weak. Publication follows al-Albani while recording the disagreement. The virtue concerning eight gates of Paradise is not attributed to this short addition alone.",
       "status": "disetujui",
-      "catatan_telaah": "Tahap 3: keputusan ditahan direvisi setelah ditemukan penilaian sahih al-Albani atas tambahan yang sama. Tidak menganggap perbedaan penilaian sebagai kesepakatan; tag haji/umrah/Mina yang tidak relevan dihapus.",
+      "catatan_telaah": "Tahap 3: keputusan ditahan direvisi setelah ditemukan penilaian sahih al-Albani atas tambahan yang sama. Tidak menganggap perbedaan penilaian sebagai kesepakatan; tag haji/umrah/Mina yang tidak relevan dihapus. Tahap 7: Tambahan wudu dicocokkan ulang dengan Tirmidzi 55 dan Dorar 68365. Label daif Darussalam dan sahih al-Albani dalam Tamam al-Minnah 96 tetap terpisah. Keutamaan delapan pintu tidak dinisbatkan pada petikan tambahan saja. Lafaz, arti dan transliterasi dipertahankan.",
       "ditelaah_oleh": "Codex — telaah berbantuan AI",
       "sumber_asal": "https://duas.com/dua/158/dua-upon-completing-ablution-2",
       "diambil_pada": "2026-10-13",
       "butuh_terjemahan_id": false,
       "created_at": "2026-10-13 10:38:31.229805+00",
-      "updated_at": "2026-10-16 07:50:39.928109+00",
+      "updated_at": "2026-10-16 13:47:03.118361+00",
       "jenis_materi": "doa",
       "status_verifikasi": "terverifikasi",
       "bukti_telaah": [
@@ -52,9 +52,17 @@
         {
           "url": "https://dorar.net/hadith/sharh/68365",
           "catatan": "Dorar merekam penilaian sahih al-Albani untuk tambahan ini: Tamam al-Minnah 96 dan Sahih at-Tirmidzi 55."
+        },
+        {
+          "url": "https://sunnah.com/tirmidhi:55",
+          "catatan": "Tahap 7: Tambahan wudu dicocokkan ulang dengan Tirmidzi 55 dan Dorar 68365. Label daif Darussalam dan sahih al-Albani dalam Tamam al-Minnah 96 tetap terpisah. Keutamaan delapan pintu tidak dinisbatkan pada petikan tambahan saja. Lafaz, arti dan transliterasi dipertahankan."
+        },
+        {
+          "url": "https://dorar.net/hadith/sharh/68365",
+          "catatan": "Tahap 7: perbandingan penilaian pada tambahan yang sama dipertahankan; tidak dinyatakan sebagai kesepakatan."
         }
       ],
-      "ditelaah_pada": "2026-10-16 07:46:52.729682+00",
+      "ditelaah_pada": "2026-10-16 13:46:12.479271+00",
       "duplicate_of": null
     },
     {
