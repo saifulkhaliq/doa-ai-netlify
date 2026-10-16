@@ -31,3 +31,7 @@ routes and API with the public seed corpus and lexical fallback. Input-only
 switching and EN to ID to EN after searching passed; Arabic arrays were compared
 in order and the unsent edited draft was retained. Core tests, lint and the
 production build passed. No production administrator login was used.
+
+Search reliability: keep request cancellation scoped to the shared provider.
+See search-reliability-2026-10-16.md for error classification, deadlines and
+the single recovery attempt that bypasses AI.

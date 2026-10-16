@@ -3,6 +3,7 @@
 import { createContext, useContext, useEffect, useRef, useState } from 'react';
 import type { PublicDoa } from './DoaCard';
 import { useLocale } from './LocaleContext';
+import { SearchFailure, searchPrayers } from '@/lib/prayer-search-client';
 
 type Status = 'idle' | 'loading' | 'hasil' | 'tidak_cocok' | 'error';
 type SearchContext = {
@@ -39,33 +40,21 @@ export function HomeSearchProvider({ children }: { children: React.ReactNode }) 
     setStatus('loading');
     setTanpaAI(false);
     try {
-      const res = await fetch('/api/doa', {
-        method: 'POST',
-        signal: controller.signal,
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ situasi: query, locale }),
-      });
-      const data = await res.json();
+      const data = await searchPrayers(query, locale, controller.signal);
       if (controller.signal.aborted) return;
-      if (!res.ok) {
-        setStatus('error');
-        setPesan(data?.error ?? t.error_title);
-        return;
-      }
-      if (data.tidak_cocok) {
+      setTanpaAI(data.kind === 'results' && data.fallback);
+      if (data.kind === 'no_match') {
         setStatus('tidak_cocok');
-        setPesan(data.pesan ?? '');
+        setPesan(data.message);
         return;
       }
-      const daftar: PublicDoa[] = data.hasil ?? [];
-      setHasil(daftar);
-      setTanpaAI(data.mode === 'tanpa_ai');
-
+      setHasil(data.hasil);
       setStatus('hasil');
-    } catch {
+    } catch (error) {
       if (controller.signal.aborted) return;
       setStatus('error');
-      setPesan(t.error_offline);
+      const kind = error instanceof SearchFailure ? error.kind : 'server';
+      setPesan(kind === 'offline' ? t.error_offline : kind === 'timeout' ? t.error_timeout : kind === 'network' ? t.error_network : kind === 'input' ? t.error_short : t.error_service);
     }
   }
 

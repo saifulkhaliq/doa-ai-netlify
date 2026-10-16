@@ -104,6 +104,7 @@ export default function HomeClient() {
           <div className="bg-surface rounded-2xl border border-red-200 p-8 text-center">
             <p className="font-semibold text-red-700">{t.error_title}</p>
             <p className="mt-2 text-sm text-muted">{pesan}</p>
+            <button type="button" className="reader-button mt-4" onClick={() => carikan()}>{t.error_retry}</button>
           </div>
         )}
       </section>
