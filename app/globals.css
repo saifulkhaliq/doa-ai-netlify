@@ -67,5 +67,6 @@ main > div, main > section, main > article { padding-bottom: 1rem; }
 .quran-verse-ending { white-space: nowrap; }
 .ayah-marker { display: inline-block; margin-inline: .12em; font-family: var(--font-hafs), var(--font-quran-fallback), serif; font-size: 1em; font-weight: 400; line-height: 1; direction: rtl; unicode-bidi: isolate; white-space: nowrap; vertical-align: baseline; }
 
-/* Hafs pause signs are high glyphs: bring them closer to their own reading line. */
-.waqf-mark { display: inline-block; position: relative; top: .4em; }
+/* Lower Hafs pause signs toward their own line. Preserve the existing space as
+   their shaping base; collapsing it produces a dotted-circle placeholder. */
+.waqf-mark { display: inline-block; position: relative; top: .7em; white-space: pre; }
