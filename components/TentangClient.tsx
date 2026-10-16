@@ -1,9 +1,10 @@
 'use client';
 
 import { useLocale } from '@/components/LocaleContext';
+import AboutCredits from './AboutCredits';
 
 export default function TentangClient() {
-  const { t } = useLocale();
+  const { t, locale } = useLocale();
   return (
     <div className="pt-10 sm:pt-14">
       <h1 className="text-2xl sm:text-3xl font-bold text-heading">{t.tentang_title}</h1>
@@ -22,6 +23,8 @@ export default function TentangClient() {
         <p className="mt-3 text-[15px] leading-relaxed">{t.tentang_source_p1}</p>
         <p className="mt-4 text-[15px] leading-relaxed">{t.tentang_source_p3}</p>
       </section>
+
+      <AboutCredits locale={locale} />
 
       <section className="mt-10">
         <h2 className="text-xl font-bold text-heading">{t.tentang_limits_title}</h2>
