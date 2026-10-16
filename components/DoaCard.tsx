@@ -43,6 +43,7 @@ export default function DoaCard({ doa, locale, onSave, saved, embedded = false }
   const en = locale === 'en';
   const title = en ? doa.judul_en : doa.judul;
   const situation = en ? doa.situasi_en : doa.situasi;
+  const derajat = (en ? doa.sumber.derajat_en?.trim() || doa.sumber.derajat : doa.sumber.derajat)?.trim();
   return (
     <article className={embedded ? "px-5 pb-6 pt-2 sm:px-6" : "reading-card"} aria-label={embedded ? title : undefined}>
       {situation && situation !== title && <p className="text-xs font-semibold uppercase tracking-widest text-accent">{situation}</p>}
@@ -70,9 +71,9 @@ export default function DoaCard({ doa, locale, onSave, saved, embedded = false }
             {t.card_source}
           </p>
           <div className="flex flex-wrap items-center gap-2">
-            {(en ? doa.sumber.derajat_en || doa.sumber.derajat : doa.sumber.derajat) && (
-              <span className="inline-flex items-center rounded-full bg-paper text-brand text-xs font-semibold px-3 py-1">
-                {en ? doa.sumber.derajat_en || doa.sumber.derajat : doa.sumber.derajat}
+            {derajat && (
+              <span className="inline-flex items-center rounded-full bg-accent-soft text-brand text-xs font-semibold px-3 py-1">
+                {derajat}
               </span>
             )}
             <span className="text-sm font-medium">
