@@ -9,15 +9,11 @@
         "doa-safar",
         "safar",
         "bepergian",
-        "hajj",
         "berangkat",
         "takbir",
         "kendaraan",
-        "safa",
-        "umrah",
         "musafir",
-        "perjalanan",
-        "haji"
+        "perjalanan"
       ],
       "judul": "Doa memulai perjalanan",
       "status": "disetujui",
@@ -39,22 +35,26 @@
       "created_at": "2026-10-13T10:38:31.229805+00:00",
       "konteks_en": "A prayer when beginning a journey; the report starts with three takbirs after mounting. The Quranic words about transport are part of this narrated recitation and are retained.",
       "situasi_en": "Prayer when beginning a journey",
-      "updated_at": "2026-10-13T14:51:23.044828+00:00",
+      "updated_at": "2026-10-16 13:51:18.883234+00",
       "sumber_asal": "https://duas.com/dua/349/dua-when-undertaking-a-journey-1",
       "diambil_pada": "2026-10-13",
       "ditelaah_oleh": "Codex — telaah berbantuan AI",
       "transliterasi": "Allāhu akbaru, Allāhu akbaru, Allāhu akbaru, subḥāna al-lażī sakhkhara lanā hāżā wamā kunnā lahu muqrinīna, wa’innā ilā rabbinā lamunqalibūna, Allāhumma innā nas’aluka fī safarinā hāżā al-birra wa-al-taqwā, wamina al-‘amali mā tarḍā, Allāhumma hawwin ‘alainā safaranā hāżā waṭwi ‘annā bu‘dahu, Allāhumma anta al-ṣāḥibu fī al-safari, wa-al-khalīfatu fī al-’ahli, Allāhumma innī a‘ūżu bika min wa‘ṡā’i al-safari, waka’ābati al-manẓari, wasū’i al-munqalabi fī al-māli wa-al-’ahli.",
-      "catatan_telaah": "Telaah berbantuan AI: sumber, penilaian riwayat, kesesuaian lafaz dan dua bahasa diperiksa; konteks dibatasi sesuai riwayat. ",
+      "catatan_telaah": "Telaah berbantuan AI: sumber, penilaian riwayat, kesesuaian lafaz dan dua bahasa diperiksa; konteks dibatasi sesuai riwayat. Tahap 8: Muslim 1342: lafaz berangkat dan takbir tiga kali sesuai. Ayat tentang kendaraan tetap bagian bacaan yang diriwayatkan. Tidak digabung dengan susunan lain Abu Dawud 2598. Tag ritual haji/umrah/Safa dihapus tanpa membatasi relevansinya bagi perjalanan haji.",
       "transliterasi_en": "Allāhu akbaru, Allāhu akbaru, Allāhu akbaru, subḥāna al-ladhī sakhkhara lanā hādhā wamā kunnā lahu muqrinīna, waʾinnā ilā rabbinā lamunqalibūna, Allāhumma innā nasʾaluka fī safarinā hādhā al-birra wa-al-taqwā, wamina al-ʿamali mā tarḍā, Allāhumma hawwin ʿalaynā safaranā hādhā waṭwi ʿannā buʿdahu, Allāhumma anta al-ṣāḥibu fī al-safari, wa-al-khalīfatu fī al-ʾahli, Allāhumma innī aʿūdhu bika min waʿthāʾi al-safari, wakaʾābati al-manẓari, wasūʾi al-munqalabi fī al-māli wa-al-ʾahli.",
       "butuh_terjemahan_id": false,
       "status_verifikasi": "terverifikasi",
       "jenis_materi": "doa",
       "duplicate_of": null,
-      "ditelaah_pada": "2026-10-13T16:55:20.303354+00:00",
+      "ditelaah_pada": "2026-10-16 13:50:39.628964+00",
       "bukti_telaah": [
         {
           "url": "https://sunnah.com/muslim:1342",
           "catatan": "Sahih; Doa ketika memulai perjalanan; riwayat diawali takbir tiga kali setelah naik kendaraan. Petikan Al-Qur’an tentang kendaraan merupakan bagian bacaan dalam hadis ini dan dipertahankan. "
+        },
+        {
+          "url": "https://sunnah.com/muslim:1342",
+          "catatan": "Tahap 8: Muslim 1342: lafaz berangkat dan takbir tiga kali sesuai. Ayat tentang kendaraan tetap bagian bacaan yang diriwayatkan. Tidak digabung dengan susunan lain Abu Dawud 2598. Tag ritual haji/umrah/Safa dihapus tanpa membatasi relevansinya bagi perjalanan haji."
         }
       ]
     },
@@ -66,15 +66,11 @@
         "doa-safar",
         "safar",
         "pulang",
-        "hajj",
         "kembali",
         "syukur",
         "tiba",
-        "safa",
-        "umrah",
         "musafir",
-        "perjalanan",
-        "haji"
+        "perjalanan"
       ],
       "judul": "Tambahan doa saat pulang dari perjalanan",
       "status": "disetujui",
@@ -91,27 +87,31 @@
       },
       "arti_en": "We return, repent, worship, and praise our Lord.",
       "konteks": "Ketika pulang, doa perjalanan dibaca dengan tambahan ini. Entri menampilkan tambahannya agar tidak menggandakan seluruh doa perjalanan.",
-      "situasi": "Tambahan doa saat pulang dari perjalanan",
+      "situasi": "Saat kembali dari perjalanan, sebagai tambahan pada doa perjalanan",
       "judul_en": "Additional prayer on returning from a journey",
       "created_at": "2026-10-13T10:38:31.229805+00:00",
       "konteks_en": "On returning, these words are added to the travel prayer. This entry shows the addition without duplicating the full travel prayer.",
-      "situasi_en": "Additional prayer on returning from a journey",
-      "updated_at": "2026-10-13T14:51:23.044828+00:00",
+      "situasi_en": "When returning from a journey, as an addition to the travel prayer",
+      "updated_at": "2026-10-16 13:51:18.883234+00",
       "sumber_asal": "https://duas.com/dua/361/dua-upon-returning-from-a-journey",
       "diambil_pada": "2026-10-13",
       "ditelaah_oleh": "Codex — telaah berbantuan AI",
       "transliterasi": "āyibūna tā’ibūna ‘ābidūna lirabbinā ḥāmidūna",
-      "catatan_telaah": "Telaah berbantuan AI: sumber, penilaian riwayat, kesesuaian lafaz dan dua bahasa diperiksa; konteks dibatasi sesuai riwayat. ",
+      "catatan_telaah": "Telaah berbantuan AI: sumber, penilaian riwayat, kesesuaian lafaz dan dua bahasa diperiksa; konteks dibatasi sesuai riwayat. Tahap 8: Muslim 1342: lafaz pulang sesuai dan merupakan tambahan atas doa perjalanan, bukan pengganti seluruhnya. Konteks dan situasi diperjelas; tidak menggandakan lafaz lengkap.",
       "transliterasi_en": "āyibūna tāʾibūna ʿābidūna lirabbinā ḥāmidūna",
       "butuh_terjemahan_id": false,
       "status_verifikasi": "terverifikasi",
       "jenis_materi": "dzikir",
       "duplicate_of": null,
-      "ditelaah_pada": "2026-10-13T16:55:20.303354+00:00",
+      "ditelaah_pada": "2026-10-16 13:50:39.628964+00",
       "bukti_telaah": [
         {
           "url": "https://sunnah.com/muslim:1342",
           "catatan": "Sahih; Ketika pulang, doa perjalanan dibaca dengan tambahan ini. Entri menampilkan tambahannya agar tidak menggandakan seluruh doa perjalanan. "
+        },
+        {
+          "url": "https://sunnah.com/muslim:1342",
+          "catatan": "Tahap 8: Muslim 1342: lafaz pulang sesuai dan merupakan tambahan atas doa perjalanan, bukan pengganti seluruhnya. Konteks dan situasi diperjelas; tidak menggandakan lafaz lengkap."
         }
       ]
     },
@@ -120,30 +120,26 @@
       "arab": "اللَّهُمَّ اطْوِ لَهُ الْأَرْضَ، وَهَوِّنْ عَلَيْهِ السَّفَرَ",
       "arti": "Ya Allah, dekatkanlah jarak bumi baginya dan mudahkanlah perjalanannya.",
       "tags": [
-        "hajj",
         "keluarga",
         "keselamatan",
         "kemudahan",
-        "safa",
-        "umrah",
         "perjalanan",
         "musafir",
         "mendoakan-musafir",
-        "haji",
         "safar"
       ],
       "judul": "Mendoakan orang yang akan bepergian",
       "status": "disetujui",
       "sumber": {
-        "kitab": "Jami‘ at-Tirmidzi",
-        "kitab_en": "Jami‘ at-Tirmidhi",
-        "nomor": "3445",
-        "nomor_en": "3445",
-        "derajat": "Hasan (Darussalam)",
-        "derajat_en": "Hasan (Darussalam)",
         "url": "https://sunnah.com/tirmidhi:3445",
+        "kitab": "Jami‘ at-Tirmidzi",
+        "nomor": "3445",
         "catatan": "Lafaz dan konteks dicocokkan dengan rujukan. Transliterasi merupakan bantuan baca, bukan pengganti tajwid.",
-        "catatan_en": "Wording and context checked against the reference. Transliteration is a reading aid, not a substitute for tajwid."
+        "derajat": "Hasan (at-Tirmidzi; Darussalam)",
+        "kitab_en": "Jami‘ at-Tirmidhi",
+        "nomor_en": "3445",
+        "catatan_en": "Wording and context checked against the reference. Transliteration is a reading aid, not a substitute for tajwid.",
+        "derajat_en": "Hasan (al-Tirmidhi; Darussalam)"
       },
       "arti_en": "O Allah, shorten the distance for this person and make the journey easy.",
       "konteks": "Doa untuk orang lain yang akan bepergian, bukan lafaz doa perjalanan untuk diri sendiri. Nabi juga menasihati orang tersebut untuk bertakwa dan bertakbir pada tempat tinggi.",
@@ -152,22 +148,26 @@
       "created_at": "2026-10-13T10:38:31.229805+00:00",
       "konteks_en": "A prayer for another person about to travel, rather than a traveller’s prayer for themselves. The Prophet also advised reverence and takbir when ascending.",
       "situasi_en": "Praying for someone about to travel",
-      "updated_at": "2026-10-13T14:51:23.044828+00:00",
+      "updated_at": "2026-10-16 13:51:18.883234+00",
       "sumber_asal": "https://duas.com/dua/445/dua-of-the-resident-for-the-traveler-3",
       "diambil_pada": "2026-10-13",
       "ditelaah_oleh": "Codex — telaah berbantuan AI",
       "transliterasi": "Allāhumma iṭwi lahu al-’arḍa, wahawwin ‘alaihi al-safara",
-      "catatan_telaah": "Telaah berbantuan AI: sumber, penilaian riwayat, kesesuaian lafaz dan dua bahasa diperiksa; konteks dibatasi sesuai riwayat. ",
+      "catatan_telaah": "Telaah berbantuan AI: sumber, penilaian riwayat, kesesuaian lafaz dan dua bahasa diperiksa; konteks dibatasi sesuai riwayat. Tahap 8: Tirmidzi 3445: lafaz mendoakan musafir orang ketiga sesuai, dengan penilaian hasan at-Tirmidzi dan hasan Darussalam. Bukan doa musafir untuk diri sendiri. Tag Safa dan ritual haji/umrah dihapus.",
       "transliterasi_en": "Allāhumma iṭwi lahu al-ʾarḍa, wahawwin ʿalayhi al-safara",
       "butuh_terjemahan_id": false,
       "status_verifikasi": "terverifikasi",
       "jenis_materi": "doa",
       "duplicate_of": null,
-      "ditelaah_pada": "2026-10-13T16:55:20.303354+00:00",
+      "ditelaah_pada": "2026-10-16 13:50:39.628964+00",
       "bukti_telaah": [
         {
           "url": "https://sunnah.com/tirmidhi:3445",
           "catatan": "Hasan (Darussalam); Doa untuk orang lain yang akan bepergian, bukan lafaz doa perjalanan untuk diri sendiri. Nabi juga menasihati orang tersebut untuk bertakwa dan bertakbir pada tempat tinggi. "
+        },
+        {
+          "url": "https://sunnah.com/tirmidhi:3445",
+          "catatan": "Tahap 8: Tirmidzi 3445: lafaz mendoakan musafir orang ketiga sesuai, dengan penilaian hasan at-Tirmidzi dan hasan Darussalam. Bukan doa musafir untuk diri sendiri. Tag Safa dan ritual haji/umrah dihapus."
         }
       ]
     },
@@ -176,14 +176,11 @@
       "arab": "اللَّهُمَّ إِنَّكَ عَفُوٌّ تُحِبُّ الْعَفْوَ فَاعْفُ عَنِّي",
       "arti": "Ya Allah, Engkau Maha Pemaaf dan menyukai pemaafan; maka maafkanlah aku.",
       "tags": [
-        "hajj",
         "ramadan",
         "ampunan",
         "sepuluh-terakhir",
-        "umrah",
         "malam-kemuliaan",
         "lailatul-qadar",
-        "haji",
         "doa-ramadan",
         "malam-lailatul-qadar"
       ],
@@ -207,22 +204,26 @@
       "created_at": "2026-10-13T10:38:15.925293+00:00",
       "konteks_en": "The Prophet’s answer to Aishah about praying on Laylat al-Qadr. It may be recited while seeking that night in the last ten nights of Ramadan. Karim is not in this Ibn Majah wording.",
       "situasi_en": "Asking for pardon on Laylat al-Qadr",
-      "updated_at": "2026-10-13T14:51:23.044828+00:00",
+      "updated_at": "2026-10-16 13:51:18.883234+00",
       "sumber_asal": "https://duas.com/dua/513/dua-to-say-if-anticipating-laylat-al-qadr",
       "diambil_pada": "2026-10-13",
       "ditelaah_oleh": "Codex — telaah berbantuan AI",
       "transliterasi": "Allāhumma innaka ‘afuwwun tuḥibbu al-‘afwa fa‘fu ‘annī",
-      "catatan_telaah": "Telaah berbantuan AI: sumber, penilaian riwayat, kesesuaian lafaz dan dua bahasa diperiksa; konteks dibatasi sesuai riwayat. ",
+      "catatan_telaah": "Telaah berbantuan AI: sumber, penilaian riwayat, kesesuaian lafaz dan dua bahasa diperiksa; konteks dibatasi sesuai riwayat. Tahap 8: Ibnu Majah 3850: lafaz tanpa karim dan label sahih Darussalam sesuai. Konteks jawaban kepada Aisyah tentang Lailatulqadar dipertahankan; tag haji/umrah yang tidak khusus sumber dibuang.",
       "transliterasi_en": "Allāhumma innaka ʿafuwwun tuḥibbu al-ʿafwa faʿfu ʿannī",
       "butuh_terjemahan_id": false,
       "status_verifikasi": "terverifikasi",
       "jenis_materi": "doa",
       "duplicate_of": null,
-      "ditelaah_pada": "2026-10-13T16:55:20.303354+00:00",
+      "ditelaah_pada": "2026-10-16 13:50:39.628964+00",
       "bukti_telaah": [
         {
           "url": "https://sunnah.com/ibnmajah:3850",
           "catatan": "Sahih (Darussalam); Jawaban Nabi kepada Aisyah tentang doa ketika menjumpai Lailatulqadar. Dapat dibaca dalam pencarian malam tersebut pada sepuluh malam terakhir Ramadan. Kata karim tidak terdapat pada lafaz Ibn Majah ini. "
+        },
+        {
+          "url": "https://sunnah.com/ibnmajah:3850",
+          "catatan": "Tahap 8: Ibnu Majah 3850: lafaz tanpa karim dan label sahih Darussalam sesuai. Konteks jawaban kepada Aisyah tentang Lailatulqadar dipertahankan; tag haji/umrah yang tidak khusus sumber dibuang."
         }
       ]
     },
@@ -231,17 +232,23 @@
       "arab": "اللَّهُمَّ إِنِّي أَسْأَلُكَ فِعْلَ الخَيْرَاتِ، وَتَرْكَ المُنْكَرَاتِ، وَحُبَّ المَسَاكِينِ، وَأَنْ تَغْفِرَ لِي وَتَرْحَمَنِي، وَإِذَا أَرَدْتَ فِتْنَةَ قَوْمٍ فَتَوَفَّنِي غَيْرَ مَفْتُونٍ، أَسْأَلُكَ حُبَّكَ وَحُبَّ مَنْ يُحِبُّكَ، وَحُبَّ عَمَلٍ يُقَرِّبُ إِلَى حُبِّكَ",
       "arti": "Ya Allah, aku memohon kepada-Mu kemampuan berbuat baik, meninggalkan kemungkaran, dan mencintai orang-orang miskin. Ampunilah dan rahmatilah aku. Jika Engkau menghendaki suatu kaum ditimpa fitnah, wafatkanlah aku tanpa terkena fitnah itu. Aku memohon cinta-Mu, cinta orang yang mencintai-Mu, serta cinta kepada amal yang mendekatkanku kepada cinta-Mu.",
       "tags": [
-        "hajj",
         "doa-kebaikan",
         "akhlak",
         "kebaikan",
         "amal-baik",
-        "umrah",
         "fakir-miskin",
-        "tawaf",
-        "haji",
         "cinta",
-        "menjauhi-maksiat"
+        "menjauhi-maksiat",
+        "ampunan",
+        "rahmat",
+        "keteguhan",
+        "fitnah",
+        "forgiveness",
+        "mercy",
+        "steadfastness",
+        "love-for-the-poor",
+        "good-deeds",
+        "avoiding-wrongdoing"
       ],
       "judul": "Memohon amal baik dan cinta Allah",
       "status": "disetujui",
@@ -258,27 +265,31 @@
       },
       "arti_en": "O Allah, I ask You to enable me to do good, leave wrongdoing and love the poor. Forgive me and have mercy on me. If You decree a trial for a people, let me die without being drawn into it. I ask for Your love, the love of those who love You, and love for deeds that bring me closer to Your love.",
       "konteks": "Memohon amal baik, meninggalkan kemungkaran, cinta kepada orang miskin dan cinta Allah. Permohonan wafat sebelum fitnah berarti penyerahan kepada Allah ketika agama terancam, bukan anjuran berharap mati karena kesulitan hidup.",
-      "situasi": "Memohon amal baik dan cinta Allah",
+      "situasi": "Memohon kemampuan berbuat baik, meninggalkan kemungkaran, mencintai orang miskin, ampunan, rahmat, keteguhan menghadapi fitnah, dan cinta Allah",
       "judul_en": "Asking for good deeds and Allah’s love",
       "created_at": "2026-10-13T10:38:15.925293+00:00",
       "konteks_en": "Asking for good deeds, avoidance of wrongdoing, love for the poor and Allah’s love. Death before a trial is entrusted to Allah when faith is threatened, rather than encouraging a wish for death due to hardship.",
-      "situasi_en": "Asking for good deeds and Allah’s love",
-      "updated_at": "2026-10-13T14:51:23.044828+00:00",
+      "situasi_en": "Asking to do good, avoid wrongdoing, love the poor, receive forgiveness and mercy, remain steadfast through trials, and attain Allah’s love",
+      "updated_at": "2026-10-16 13:51:18.883234+00",
       "sumber_asal": "https://duas.com/dua/536/dua-and-remembrance-to-be-said-at-any-time-17",
       "diambil_pada": "2026-10-13",
       "ditelaah_oleh": "Codex — telaah berbantuan AI",
       "transliterasi": "Allāhumma innī as’aluka fi‘la al-khairāti, watarka al-munkarāti, waḥubba al-masākīni, wa’an taghfira lī watarḥamanī, wa’iżā aradta fitnata qaumin fatawaffanī ghaira maftūnin, as’aluka ḥubbaka waḥubba man yuḥibbuka, waḥubba ‘amalin yuqarribu ilā ḥubbika",
-      "catatan_telaah": "Telaah berbantuan AI: sumber, penilaian riwayat, kesesuaian lafaz dan dua bahasa diperiksa; konteks dibatasi sesuai riwayat. ",
+      "catatan_telaah": "Telaah berbantuan AI: sumber, penilaian riwayat, kesesuaian lafaz dan dua bahasa diperiksa; konteks dibatasi sesuai riwayat. Tahap 8: Tirmidzi 3235: petikan permohonan sesuai, termasuk cinta orang yang mencintai Allah dan amal yang mendekatkan kepada cinta-Nya. Hasan sahih at-Tirmidzi dan hasan Darussalam tetap terpisah. Situasi diperluas ke amal, meninggalkan keburukan, kasih kepada orang miskin, ampunan, rahmat dan keteguhan menghadapi fitnah. Tidak dibuat hitungan atau waktu ritual baru.",
       "transliterasi_en": "Allāhumma innī asʾaluka fiʿla al-khayrāti, watarka al-munkarāti, waḥubba al-masākīni, waʾan taghfira lī watarḥamanī, waʾidhā aradta fitnata qawmin fatawaffanī ghayra maftūnin, asʾaluka ḥubbaka waḥubba man yuḥibbuka, waḥubba ʿamalin yuqarribu ilā ḥubbika",
       "butuh_terjemahan_id": false,
       "status_verifikasi": "terverifikasi",
       "jenis_materi": "doa",
       "duplicate_of": null,
-      "ditelaah_pada": "2026-10-13T16:55:20.303354+00:00",
+      "ditelaah_pada": "2026-10-16 13:50:39.628964+00",
       "bukti_telaah": [
         {
           "url": "https://sunnah.com/tirmidhi:3235",
           "catatan": "Hasan sahih (at-Tirmidzi); hasan (Darussalam); Memohon amal baik, meninggalkan kemungkaran, cinta kepada orang miskin dan cinta Allah. Permohonan wafat sebelum fitnah berarti penyerahan kepada Allah ketika agama terancam, bukan anjuran berharap mati karena kesulitan hidup. "
+        },
+        {
+          "url": "https://sunnah.com/tirmidhi:3235",
+          "catatan": "Tahap 8: Tirmidzi 3235: petikan permohonan sesuai, termasuk cinta orang yang mencintai Allah dan amal yang mendekatkan kepada cinta-Nya. Hasan sahih at-Tirmidzi dan hasan Darussalam tetap terpisah. Situasi diperluas ke amal, meninggalkan keburukan, kasih kepada orang miskin, ampunan, rahmat dan keteguhan menghadapi fitnah. Tidak dibuat hitungan atau waktu ritual baru."
         }
       ]
     }

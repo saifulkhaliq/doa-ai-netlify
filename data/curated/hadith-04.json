@@ -9,13 +9,10 @@
         "dzikir-malam",
         "malam",
         "qiyamul-lail",
-        "hajj",
         "terbangun",
         "bangun-malam",
         "shalat-malam",
-        "umrah",
-        "tahajud",
-        "haji"
+        "tahajud"
       ],
       "judul": "Permohonan saat memulai salat malam",
       "status": "disetujui",
@@ -31,28 +28,32 @@
         "catatan_en": "Wording and context checked against the reference. Transliteration is a reading aid, not a substitute for tajwid."
       },
       "arti_en": "O Allah, forgive me, guide me, provide for me, and grant me well-being.",
-      "konteks": "Petikan permohonan saat memulai salat malam. Riwayat menyebut takbir, tahmid, tasbih, tahlil dan istigfar masing-masing sepuluh kali sebelum permohonan ini. Jumlah itu tidak dimasukkan sebagai lafaz Arab doa.",
+      "konteks": "Petikan empat permohonan saat memulai salat malam. Riwayat menyebut takbir, tahmid, tasbih, tahlil dan istigfar masing-masing sepuluh kali sebelum petikan ini. Hitungan itu tidak otomatis menjadi hitungan petikan doa ini. Riwayat juga menyebut permohonan perlindungan dari kesempitan pada hari kiamat setelahnya. Entri ini menampilkan petikan, bukan keseluruhan rangkaian.",
       "situasi": "Permohonan saat memulai salat malam",
       "judul_en": "Supplication when beginning night prayer",
       "created_at": "2026-10-13T10:38:15.925293+00:00",
-      "konteks_en": "An excerpt from the supplication when beginning night prayer. The report mentions takbir, praise, glorification, tahlil and seeking forgiveness ten times each before this prayer. These instructions are not embedded in the Arabic wording.",
+      "konteks_en": "An excerpt of four requests when beginning night prayer. The report mentions takbir, praise, glorification, tahlil and seeking forgiveness ten times each before this excerpt. That count is not automatically assigned to these four requests. The report also mentions seeking protection from hardship on the Day of Resurrection afterwards. This entry presents an excerpt, rather than the complete sequence.",
       "situasi_en": "Supplication when beginning night prayer",
-      "updated_at": "2026-10-13T14:51:23.044828+00:00",
+      "updated_at": "2026-10-16 13:51:18.883234+00",
       "sumber_asal": "https://duas.com/dua/539/dua-when-waking-up-at-night-4",
       "diambil_pada": "2026-10-13",
       "ditelaah_oleh": "Codex — telaah berbantuan AI",
       "transliterasi": "Allāhumma ighfir lī wahdinī warzuqnī wa‘āfinī",
-      "catatan_telaah": "Telaah berbantuan AI: sumber, penilaian riwayat, kesesuaian lafaz dan dua bahasa diperiksa; konteks dibatasi sesuai riwayat. ",
+      "catatan_telaah": "Telaah berbantuan AI: sumber, penilaian riwayat, kesesuaian lafaz dan dua bahasa diperiksa; konteks dibatasi sesuai riwayat. Tahap 8: Abu Dawud 766: empat permohonan sesuai dan merupakan petikan pembukaan salat malam. Sepuluh kali berlaku pada lima dzikir yang disebut sebelumnya, bukan otomatis pada petikan empat permohonan ini. Riwayat juga menyebut permohonan perlindungan sesudahnya, yang tidak ditampilkan sebagai bagian lafaz petikan.",
       "transliterasi_en": "Allāhumma ighfir lī wahdinī warzuqnī waʿāfinī",
       "butuh_terjemahan_id": false,
       "status_verifikasi": "terverifikasi",
       "jenis_materi": "doa",
       "duplicate_of": null,
-      "ditelaah_pada": "2026-10-13T16:55:20.303354+00:00",
+      "ditelaah_pada": "2026-10-16 13:50:39.628964+00",
       "bukti_telaah": [
         {
           "url": "https://sunnah.com/abudawud:766",
           "catatan": "Hasan sahih (al-Albani); Petikan permohonan saat memulai salat malam. Riwayat menyebut takbir, tahmid, tasbih, tahlil dan istigfar masing-masing sepuluh kali sebelum permohonan ini. Jumlah itu tidak dimasukkan sebagai lafaz Arab doa. "
+        },
+        {
+          "url": "https://sunnah.com/abudawud:766",
+          "catatan": "Tahap 8: Abu Dawud 766: empat permohonan sesuai dan merupakan petikan pembukaan salat malam. Sepuluh kali berlaku pada lima dzikir yang disebut sebelumnya, bukan otomatis pada petikan empat permohonan ini. Riwayat juga menyebut permohonan perlindungan sesudahnya, yang tidak ditampilkan sebagai bagian lafaz petikan."
         }
       ]
     },
