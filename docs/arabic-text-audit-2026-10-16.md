@@ -1,5 +1,9 @@
 # Audit aksara Arab — 16 Oktober 2026
 
+> Dikoreksi 17 Oktober: pengabaian tatweel meloloskan dua salinan Ayat Kursi
+> yang tidak identik dengan sumber. Tatweel sudah dipulihkan dan audit kini
+> hanya mengabaikan spasi. Lihat [koreksi](kursi-tatweel-correction-2026-10-17.md).
+
 ## Kebijakan yang ditetapkan pengguna
 
 Al-Qur’an tetap Utsmani; lafaz hadis memakai Imlai. Tentukan jenis teks

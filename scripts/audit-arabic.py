@@ -26,8 +26,8 @@ def seed_entries():
     return list(entries.values())
 
 def tokens(text):
-    # Presentation-only equivalence. Keep every letter, vowel, hamza and Quran sign.
-    return text.replace("\u0640", "").split()
+    # Ignore layout whitespace only. Tatweel can carry a combining hamza; preserve it.
+    return text.split()
 
 def quran_match(text, expected):
     cursor = 0

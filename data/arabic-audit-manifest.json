@@ -1,11 +1,10 @@
 {
-  "review_date": "2026-10-16",
+  "review_date": "2026-10-17",
   "policy": {
     "quran": "Uthmani",
     "hadith": "Imlai",
     "comparison_ignores": [
-      "whitespace",
-      "U+0640 TATWEEL"
+      "whitespace"
     ],
     "hadith_scope": "Character integrity and orthographic screening only; not a new source or grading review."
   },
@@ -316,7 +315,7 @@
       "id": "dzikir-pagi-2",
       "status": "disetujui",
       "kind": "quran",
-      "arab_sha256": "7587f3250736f6cda68322fd18c1c6dae05bdd5bbed04eb29a57529566dbe4f3",
+      "arab_sha256": "b036974542211b4c684147cc80b1943b932229e7d59d8e872035144f4aaaef9c",
       "sections": [
         {
           "sura": 2,
@@ -1126,7 +1125,7 @@
       "id": "quran-dua-2-255",
       "status": "draf",
       "kind": "quran",
-      "arab_sha256": "7587f3250736f6cda68322fd18c1c6dae05bdd5bbed04eb29a57529566dbe4f3",
+      "arab_sha256": "b036974542211b4c684147cc80b1943b932229e7d59d8e872035144f4aaaef9c",
       "sections": [
         {
           "sura": 2,

@@ -56,3 +56,10 @@ The Ayat al-Kursi combining-hamza spelling is intentional Uthmani, not an
 automatic correction target. Review source evidence before updating text
 fingerprints. See docs/arabic-text-audit-2026-10-16.md and run
 python scripts/audit-arabic.py plus python tests/arabic-audit.py for corpus edits.
+
+User correction (2026-10-17): preserve U+0640 TATWEEL in Quran text,
+especially the combining-hamza carrier in Ayat al-Kursi. The exact source
+sequence is ya + fatha + tatweel + hamza-above + damma; never strip tatweel
+as decorative cleanup or ignore it in canonical comparison. The earlier
+audit tolerance missed two copies of this word. See
+docs/kursi-tatweel-correction-2026-10-17.md.
