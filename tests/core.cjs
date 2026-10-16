@@ -18,7 +18,7 @@ delete process.env.SUPABASE_ANON_KEY;
 delete process.env.SUPABASE_SERVICE_ROLE_KEY;
 const { normalizeCorpusEntry, publicationIssues, getCorpusTayang, getDzikirTayang } = require('../lib/korpus-store.ts');
 const { retrieve } = require('../lib/corpus.ts');
-const { rankCandidates, modelParameters } = require('../lib/llm.ts');
+const { rankCandidates, modelParameters, selectionMessages } = require('../lib/llm.ts');
 const { verifyAdminSession, makeAdminSession } = require('../lib/admin-auth.ts');
 const { hmacHex } = require('../lib/crypto.ts');
 const { POST } = require('../app/api/doa/route.ts');
@@ -46,8 +46,8 @@ assert.equal(routeLocale('/tadabur/duas-258'), 'id');
 (async () => {
   const corpus = await getCorpusTayang();
   const reasoning = modelParameters('openai/gpt-5-mini');
-  assert.equal(reasoning.reasoning_effort, 'minimal');
-  assert(reasoning.max_completion_tokens >= 1024);
+  assert.equal(reasoning.reasoning_effort, 'medium');
+  assert(reasoning.max_completion_tokens >= 4096);
   assert(!('max_tokens' in reasoning) && !('temperature' in reasoning));
   assert('max_tokens' in modelParameters('generic-model'));
   assert.equal(corpus.length, 139);
@@ -138,11 +138,46 @@ assert.equal(routeLocale('/tadabur/duas-258'), 'id');
   assert(ranked.ok && ranked.ranked.length === 1);
   assert.equal(ranked.ranked[0].entry.arab, sample.arab);
   const sent = JSON.parse(prompt.messages[1].content).kandidat[0];
-  assert(sent.konteks && !sent.arab && !sent.sumber);
+  assert(sent.konteks && sent.makna === sample.arti && !sent.arab && !sent.sumber);
+  const english = selectionMessages('mixed-language situation', [sample], 'en');
+  assert.equal(JSON.parse(english[1].content).kandidat[0].makna, sample.arti_en);
+  assert.equal(JSON.parse(english[2].content).situasi, 'mixed-language situation');
+  assert.equal(selectionMessages('first', corpus, 'id')[1].content, selectionMessages('second', [...corpus].reverse(), 'id')[1].content);
   global.fetch = async () => Response.json({ choices: [{ message: { content: 'null' } }] });
   assert.equal((await rankCandidates({ providers: [{ name: 'test', baseUrl: 'https://example.invalid/v1', apiKey: 'test', model: 'test' }] }, 'travel', [sample])).ok, false);
   global.fetch = async () => Response.json({ choices: [{ finish_reason: 'length', message: { content: '{' } }] });
   assert.equal((await rankCandidates({ providers: [{ name: 'test', baseUrl: 'https://example.invalid/v1', apiKey: 'test', model: 'openai/gpt-5-mini' }] }, 'travel', [sample])).ok, false);
+  global.fetch = async () => Response.json({ choices: [{ message: { content: JSON.stringify({ tidak_cocok: true, pilihan: [{id:sample.id}] }) } }] });
+  assert.equal((await rankCandidates({ providers: [{ name: 'test', baseUrl: 'https://example.invalid/v1', apiKey: 'test', model: 'test' }] }, 'travel', [sample])).ok, false);
+
+  // A zero-keyword query must still reach semantic selection with every approved entry.
+  // Provider output cannot replace any of the actual prayer/translation/source fields.
+  process.env.OPENAI_API_KEY = 'test-only'; process.env.OPENAI_BASE_URL = 'https://example.invalid/v1';
+  let semanticCalls = 0;
+  global.fetch = async (_url, options) => {
+    semanticCalls++;
+    const request = JSON.parse(options.body);
+    const catalog = JSON.parse(request.messages[1].content).kandidat;
+    assert.equal(catalog.length, 139);
+    assert(!catalog.some(e => e.jenis === 'ayat_renungan' || ['dzikir-pagi-18','dzikir-petang-20'].includes(e.id)));
+    assert(catalog.every(e => e.makna && e.konteks));
+    assert.equal(JSON.parse(request.messages[2].content).situasi, 'zxqvvv');
+    return Response.json({ choices: [{ message: { content: JSON.stringify({ tidak_cocok: false, pilihan: [{id:sample.id, arab:'fabricated', arti:'fabricated', sumber:{url:'https://fake.invalid'}}] }) } }] });
+  };
+  const semantic = await POST(new NextRequest('http://localhost/api/doa', {method:'POST',body:JSON.stringify({situasi:'zxqvvv',locale:'en'})}));
+  const semanticBody = await semantic.json();
+  assert.equal(semanticCalls, 1);
+  assert.equal(semanticBody.mode, 'ai');
+  assert.equal(semanticBody.hasil[0].arab, sample.arab);
+  assert.equal(semanticBody.hasil[0].arti, sample.arti);
+  assert.deepEqual(semanticBody.hasil[0].sumber, sample.sumber);
+  global.fetch = async () => Response.json({choices:[{message:{content:JSON.stringify({tidak_cocok:true,pilihan:[]})}}]});
+  assert.equal((await (await POST(new NextRequest('http://localhost/api/doa',{method:'POST',body:JSON.stringify({situasi:'zxqvvv'})}))).json()).tidak_cocok,true);
+  delete process.env.OPENAI_API_KEY; delete process.env.OPENAI_BASE_URL;
+  global.fetch = realFetch;
+  const directOnly = await (await POST(new NextRequest('http://localhost/api/doa',{method:'POST',body:JSON.stringify({situasi:'zxqvvv'})}))).json();
+  assert.equal(directOnly.mode, 'tanpa_ai');
+  assert.equal(directOnly.tidak_cocok,true);
   global.fetch = realFetch;
   for (const body of [null, [], {}, { situasi: 123 }, { situasi: ['travel'] }, { situasi: {} }, { situasi: 'aa' }, { situasi: 'a'.repeat(501) }]) {
     const response = await POST(new NextRequest('http://localhost/api/doa', { method: 'POST', body: JSON.stringify(body), headers: { 'Content-Type': 'application/json' } }));
@@ -168,4 +203,3 @@ assert.equal(routeLocale('/tadabur/duas-258'), 'id');
   global.fetch = realFetch;delete process.env.SUPABASE_URL;delete process.env.SUPABASE_ANON_KEY;
   console.log('PASS: corpus, publication gate, schedules, bilingual retrieval, aliases, signed sessions, AI ID isolation, invalid input and held collections');
 })().catch(e => { console.error(e); process.exitCode = 1; });
-

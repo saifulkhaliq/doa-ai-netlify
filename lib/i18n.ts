@@ -122,7 +122,7 @@ export const STRINGS: Record<Locale, StringsShape> = {
     form_searching: 'Mencarikan doa…',
     form_searching_note: 'Mencarikan doa yang sesuai dari korpus terverifikasi…',
     samples: ['Lagi cemas soal pekerjaan', 'Mau keluar rumah', 'Mau belajar untuk ujian', 'Sedang sakit'],
-    warn_fallback: 'Pemilihan dengan AI sedang tidak tersedia, menampilkan hasil pencocokan langsung.',
+    warn_fallback: 'Pemilihan dengan AI sedang tidak tersedia. Pencarian sementara memakai kecocokan kata, sehingga konteks ceritamu mungkin belum tercakup sepenuhnya.',
     notfound_title: 'Belum ada doa yang cocok',
     notfound_note: 'DOA-AI tidak mengarang doa baru. Korpus kami terus dilengkapi dengan rujukan.',
     error_title: 'Terjadi kendala',
@@ -137,7 +137,7 @@ export const STRINGS: Record<Locale, StringsShape> = {
     how_title: 'Cara kerja DOA-AI',
     how_steps: [
       { judul: 'Kamu bercerita', isi: 'Tulis situasimu dengan bahasa sehari-hari, seperti bercerita ke teman.' },
-      { judul: 'Kami mencarikan', isi: 'DOA-AI memilih doa yang paling sesuai dari korpus yang sudah ditelaah dengan rujukan sumber.' },
+      { judul: 'Kami mencarikan', isi: 'AI memahami keadaan, kekhawatiran, dan harapan dalam ceritamu, lalu memilih doa yang saling melengkapi dari korpus terverifikasi.' },
       { judul: 'Kamu meninjau', isi: 'Periksa teks, arti, dan sumbernya sebelum disimpan atau diamalkan.' },
     ],
     how_note:
@@ -210,7 +210,7 @@ export const STRINGS: Record<Locale, StringsShape> = {
     form_searching: 'Finding a du‘a…',
     form_searching_note: 'Finding a matching du‘a from the verified corpus…',
     samples: ['Feeling anxious about work', 'Leaving the house', 'Studying for an exam', 'Feeling sick'],
-    warn_fallback: 'AI ranking is currently unavailable; showing direct matches.',
+    warn_fallback: 'AI selection is currently unavailable. Search is using word matches and may not capture the full context of your story.',
     notfound_title: 'No matching du‘a found',
     notfound_note: 'DOA-AI does not invent new du‘a. Our corpus keeps growing through source review.',
     error_title: 'Something went wrong',
@@ -225,7 +225,7 @@ export const STRINGS: Record<Locale, StringsShape> = {
     how_title: 'How DOA-AI works',
     how_steps: [
       { judul: 'You describe', isi: 'Write your situation in everyday language, like telling a friend.' },
-      { judul: 'We find', isi: 'DOA-AI picks the most fitting du‘a from a source-reviewed corpus.' },
+      { judul: 'We find', isi: 'AI considers the circumstances, concerns, and hopes in your story, then selects complementary du‘a from the reviewed corpus.' },
       { judul: 'You review', isi: 'Check the text, meaning, and source before saving or practicing it.' },
     ],
     how_note:

@@ -116,6 +116,11 @@ export interface ScoredEntry {
  */
 export async function retrieve(situasi: string, limit = 5): Promise<ScoredEntry[]> {
   const entries = await getCorpusTayang();
+  return matchKeywords(situasi, entries, limit);
+}
+
+/** Direct-match fallback only; semantic AI selection receives the full published corpus. */
+export function matchKeywords(situasi: string, entries: DoaEntry[], limit = 5): ScoredEntry[] {
   const words = [...new Set(tokenize(expandQuery(situasi)))];
   if (words.length === 0) return [];
 

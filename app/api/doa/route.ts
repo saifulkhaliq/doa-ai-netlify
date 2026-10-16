@@ -1,6 +1,7 @@
 import { NextRequest, NextResponse } from 'next/server';
 import { loadSettings } from '@/lib/settings';
-import { retrieve, type DoaEntry } from '@/lib/corpus';
+import { matchKeywords, type DoaEntry } from '@/lib/corpus';
+import { getCorpusTayang } from '@/lib/korpus-store';
 import { rankCandidates } from '@/lib/llm';
 import { STRINGS, type Locale } from '@/lib/i18n';
 
@@ -23,7 +24,7 @@ interface PublicDoa {
 
 /**
  * Teks Arab & sumber SELALU diambil dari korpus terverifikasi di server.
- * Output model hanya dipakai untuk memilih ID dan menulis alasan singkat.
+ * Output model hanya dipakai untuk memilih ID; seluruh isi bacaan berasal dari korpus.
  */
 function toPublic(entry: DoaEntry, alasan: string): PublicDoa {
   return {
@@ -73,16 +74,17 @@ export async function POST(req: NextRequest) {
       pesan: `${t.api_nomatch} ${t.api_nomatch_hint}`,
     });
 
-  // Ambil 5 kandidat dari entri yang DISETUJUI saja (draf tidak pernah
-  // lolos dari retrieve) agar LLM bisa menilai aspek ganda secara holistik
-  // (mis. bepergian + kebingungan), lalu LLM menyaring yang benar-benar cocok.
-  let scored;
-  try { scored = await retrieve(situasi, 12); }
+  // Do not let a lexical shortlist hide semantic matches from the model.
+  // The publication gate excludes drafts, aliases and reflection/recitation entries.
+  let candidates: DoaEntry[];
+  try { candidates = await getCorpusTayang(); }
   catch { return NextResponse.json({ error: locale === 'en' ? 'Could not load the collection. Please try again.' : 'Koleksi belum berhasil dimuat. Silakan coba lagi.' }, { status: 503 }); }
-  if (scored.length === 0) return nomatch();
-
-  const candidates = scored.map((s) => s.entry);
-  const fallback = () => NextResponse.json({ hasil: candidates.slice(0, 3).map(e => toPublic(e, '')), mode: 'tanpa_ai', peringatan: t.warn_fallback });
+  if (candidates.length === 0) return nomatch();
+  const fallback = () => {
+    const direct = matchKeywords(situasi, candidates, 3);
+    if (!direct.length) return NextResponse.json({ tidak_cocok: true, pesan: `${t.warn_fallback} ${t.api_nomatch_hint}`, mode: 'tanpa_ai' });
+    return NextResponse.json({ hasil: direct.map(({ entry }) => toPublic(entry, '')), mode: 'tanpa_ai', peringatan: t.warn_fallback });
+  };
   let settings;
   try { settings = (await loadSettings()).settings; } catch { return fallback(); }
   if (!settings || settings.providers.length === 0) return fallback();
