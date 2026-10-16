@@ -1,30 +1,31 @@
 # DOA-AI visual system
 
 User direction, 2026-10-16: modern, simple, mobile-first, high readability;
-replace green and use KFGQPC Uthmani Hafs for Arabic.
+use the explicit Portion color reference and KFGQPC Uthmani Hafs for Arabic.
 
 ## Direction and roles
-An everyday reader with bright warm-cream pages, near-white ivory cards,
-terracotta actions and restrained honey-brown labels. Content and the supplied
-hands mark provide identity. No ornamental motifs, gradients or glass.
-`surface` #fffdf8; `control` #9b846d; `selection` #ffe0bc; `scrollbar` #b59b80; `paper` #fff8ed; `line` #ead8bf; `brand` #a45238; `heading` #3f3027; `accent` #805f30; `accent-soft` #ffecd5; `ink` #4b3b30; `muted` #786453.
-Use semantic roles throughout public/admin panels. Reserve white for text on dark
-actions. Error/destructive states retain red; distinguish them with explicit text.
-Logo and favicon use the same terracotta. Keep the existing single focus treatment.
+Use the palette inspected directly at https://portion.my.id/ on 2026-10-16.
+The user's explicit reference replaces the earlier plum/terracotta exploration
+and the earlier request to avoid green. Keep the existing DOA-AI layout and type.
 
-Palette revision, 2026-10-16: user asked for brighter and warmer after the muted
-plum version. Raise surface brightness and replace plum/gray with terracotta,
-honey and warm brown. Exact colors are a project choice informed by UI-UX Pro
-Max's Book & Reading Tracker role guidance. Preserve the reading-first layout.
+`surface` #f5f7f6; `control` #7d9186; `selection` #edf5ef; `scrollbar` #7d9186; `paper` #ffffff; `line` #e1e7e3; `brand` #257457; `heading` #202d27; `accent` #1d5d45; `accent-soft` #edf5ef; `ink` #34443a; `muted` #626f68.
 
-Calculated sRGB contrast against paper / surface:
-- heading: 11.96 / 12.42
-- ink: 10.12 / 10.5
-- muted: 5.31 / 5.51
-- brand: 5.18 / 5.38
-- accent: 5.53 / 5.74
+Observed reference values: #257457 primary actions, #1d5d45 dark green,
+#edf5ef soft green, #626f68 supporting text, #202d27 headings,
+#34443a secondary foreground, #e1e7e3 dividers, white backgrounds and #f5f7f6
+panels. Map these exact colors to the application's semantic roles. The input
+boundary/scrollbar #7d9186 is a derived supporting shade for visible controls.
+Logo and favicon follow the primary green. Keep red for destructive/error states.
+Keep the existing single focus treatment, reading progress and search state.
 
-White action text on brand: 5.47; control boundary against paper: 3.36.
+Calculated sRGB contrast against white / pale panel:
+- heading: 14.32 / 13.31
+- ink: 10.32 / 9.6
+- muted: 5.26 / 4.89
+- brand: 5.65 / 5.25
+- accent: 7.77 / 7.22
+
+White on primary: 5.65; control against white / panel: 3.35 / 3.11
 Checks cover defined solid-color pairs, not whole-site certification.
 
 ## Type and rhythm
@@ -70,3 +71,7 @@ dhikr at phone (including page 2 retained across ID to EN), reading library
 and a Quran passage at tablet, and empty collection at desktop. Phone/tablet
 checks found no horizontal overflow. This pass changes only color roles and
 surface classes; prayer text, fonts, routes and progress logic stay intact.
+
+Portion revision validation: lint and production build passed. Browser review
+of the locally served production home confirmed computed page #ffffff, panel
+#f5f7f6 and primary button #257457, matching the inspected reference.
