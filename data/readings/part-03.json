@@ -1,0 +1,336 @@
+{
+  "_copyright": "# PLEASE DO NOT REMOVE OR CHANGE THIS COPYRIGHT BLOCK\n#====================================================================\n#\n#  Tanzil Quran Text (Uthmani, Version 1.1)\n#  Copyright (C) 2007-2026 Tanzil Project\n#  License: Creative Commons Attribution 3.0\n#\n#  This copy of the Quran text is carefully produced, highly \n#  verified and continuously monitored by a group of specialists \n#  at Tanzil Project.\n#\n#  TERMS OF USE:\n#\n#  - Permission is granted to copy and distribute verbatim copies \n#    of this text, but CHANGING IT IS NOT ALLOWED.\n#\n#  - This Quran text can be used in any website or application, \n#    provided that its source (Tanzil Project) is clearly indicated, \n#    and a link is made to tanzil.net to enable users to keep\n#    track of changes.\n#\n#  - This copyright notice shall be included in all verbatim copies \n#    of the text, and shall be reproduced appropriately in all files \n#    derived from or containing substantial portion of this text.\n#\n#  Please check updates at: http://tanzil.net/updates/\n#\n#====================================================================",
+  "doa": [
+    {
+      "id": "quran-dua-10-57",
+      "judul": "Al-Qur’an sebagai petunjuk dan penyembuh hati",
+      "judul_en": "The Quran as guidance and healing for hearts",
+      "situasi": "Tadabur: Al-Qur’an sebagai petunjuk dan penyembuh hati",
+      "situasi_en": "Reflection: The Quran as guidance and healing for hearts",
+      "tags": [
+        "al-quran",
+        "ayat-renungan"
+      ],
+      "arab": "يَٰٓأَيُّهَا ٱلنَّاسُ قَدْ جَآءَتْكُم مَّوْعِظَةٌ مِّن رَّبِّكُمْ وَشِفَآءٌ لِّمَا فِى ٱلصُّدُورِ وَهُدًى وَرَحْمَةٌ لِّلْمُؤْمِنِينَ",
+      "transliterasi": "yā ayyuhā al-nāsu qad jā’atkum mau‘iẓatun min rabbikum wasyifā’un limā fī al-ṣudūri wahudan waraḥmatun lilmu’minīna",
+      "transliterasi_en": "yā ayyuhā al-nāsu qad jāʾatkum mawʿiẓatun min rabbikum washifāʾun limā fī al-ṣudūri wahudan waraḥmatun lilmuʾminīna",
+      "arti": "Wahai manusia! Sungguh telah datang kepadamu peringatan dari Tuhanmu, penyembuh bagi penyakit yang bersemayam di dada, petunjuk, dan rahmat bagi orang-orang yang beriman.",
+      "arti_en": "O humanity! Indeed, there has come to you a warning from your Lord, a cure for what is in the hearts, a guide, and a mercy for the believers.",
+      "sumber": {
+        "kitab": "Al-Qur’an",
+        "nomor": "QS. Yunus: 57",
+        "catatan": "Teks Arab: Tanzil 1.1, dipertahankan apa adanya. Tanda ... menandai penghilangan teks dan tidak dibaca. Transliterasi merupakan bantuan baca, bukan panduan seluruh hukum tajwid.",
+        "derajat": "Al-Qur’an (bukan penilaian hadis)",
+        "kitab_en": "The Quran",
+        "nomor_en": "Qur'an, Yunus: 57",
+        "catatan_en": "Arabic: Tanzil 1.1, retained unchanged. The ... marks omitted text and is not recited. Transliteration is a reading aid, not a guide to all tajwid rules.",
+        "derajat_en": "Quranic text (not a hadith grading)",
+        "url": "https://quran.com/10/57"
+      },
+      "konteks": "Nasihat kepada manusia tentang petunjuk dan penyembuhan penyakit hati. Materi tadabur, tanpa menetapkan bacaan doa khusus. Ayat yang menerangkan dzikir atau ruqyah tidak otomatis menetapkan pengamalan khusus ayat itu sendiri.",
+      "konteks_en": "An address to humanity about guidance and healing of the heart. Reflection material, without prescribing a dedicated prayer recitation. A verse teaching remembrance or discussing healing does not itself prescribe a special recitation of that verse.",
+      "status": "disetujui",
+      "catatan_telaah": "Tahap 4: layak terbit di ruang tadabur/tilawah setelah teks Arab dibandingkan persis dengan Tanzil 1.1 dan kelengkapan dua bahasa diperiksa. Bukan kandidat AI pencarian doa atau jadwal dzikir. Telaah dan terjemahan tahap sebelumnya dipertahankan; tidak ditambahkan keutamaan, waktu, atau hitungan baru.",
+      "ditelaah_oleh": "Codex — telaah berbantuan AI",
+      "sumber_asal": "https://quran.com/duas/black-magic-protection#10:57",
+      "diambil_pada": "2026-10-13",
+      "butuh_terjemahan_id": false,
+      "created_at": "2026-10-13 10:47:53.854645+00",
+      "updated_at": "2026-10-16 08:36:42.880805+00",
+      "jenis_materi": "ayat_renungan",
+      "status_verifikasi": "terverifikasi",
+      "bukti_telaah": [
+        {
+          "url": "https://quran.com/10/57",
+          "catatan": "Nasihat kepada manusia tentang petunjuk dan penyembuhan penyakit hati. Materi narasi/pengajaran tidak diubah menjadi doa atau ritual khusus."
+        },
+        {
+          "url": "https://tanzil.net/download/",
+          "catatan": "Teks lengkap menggunakan kata kanonik Tanzil 1.1."
+        },
+        {
+          "url": "https://tanzil.net/download/",
+          "catatan": "Tahap 4: cocok persis dengan lafaz kanonik; batas ayat dan nomor tampil dipisahkan dari lafaz. Diterbitkan sebagai materi tadabur/tilawah."
+        }
+      ],
+      "ditelaah_pada": "2026-10-16T08:02:35.120955+00:00",
+      "duplicate_of": null
+    },
+    {
+      "id": "quran-dua-10-67",
+      "judul": "Malam untuk istirahat dan siang yang terang",
+      "judul_en": "Night for rest and daylight",
+      "situasi": "Tadabur: Malam untuk istirahat dan siang yang terang",
+      "situasi_en": "Reflection: Night for rest and daylight",
+      "tags": [
+        "al-quran",
+        "ayat-renungan"
+      ],
+      "arab": "هُوَ ٱلَّذِى جَعَلَ لَكُمُ ٱلَّيْلَ لِتَسْكُنُوا۟ فِيهِ وَٱلنَّهَارَ مُبْصِرًا ۚ إِنَّ فِى ذَٰلِكَ لَـَٔايَٰتٍ لِّقَوْمٍ يَسْمَعُونَ",
+      "transliterasi": "huwa al-lażī ja‘ala lakumu al-laila litaskunū fīhi wa-al-nahāra mubṣiran inna fī żālika la’āyātin liqaumin yasma‘ūna",
+      "transliterasi_en": "huwa al-ladhī jaʿala lakumu al-layla litaskunū fīhi wa-al-nahāra mubṣiran inna fī dhālika laʾāyātin liqawmin yasmaʿūna",
+      "arti": "Dialah yang menjadikan malam untuk kalian beristirahat di dalamnya, dan siang yang terang-benderang. Sungguh, pada yang demikian itu terdapat tanda-tanda (kebesaran Allah) bagi kaum yang mau mendengarkan.",
+      "arti_en": "He is the One Who has made the night for you to rest in and the day bright. Surely in this are signs for people who listen.",
+      "sumber": {
+        "kitab": "Al-Qur’an",
+        "nomor": "QS. Yunus: 67",
+        "catatan": "Teks Arab: Tanzil 1.1, dipertahankan apa adanya. Tanda ... menandai penghilangan teks dan tidak dibaca. Transliterasi merupakan bantuan baca, bukan panduan seluruh hukum tajwid.",
+        "derajat": "Al-Qur’an (bukan penilaian hadis)",
+        "kitab_en": "The Quran",
+        "nomor_en": "Qur'an, Yunus: 67",
+        "catatan_en": "Arabic: Tanzil 1.1, retained unchanged. The ... marks omitted text and is not recited. Transliteration is a reading aid, not a guide to all tajwid rules.",
+        "derajat_en": "Quranic text (not a hadith grading)",
+        "url": "https://quran.com/10/67"
+      },
+      "konteks": "Keterangan tentang pergantian malam dan siang sebagai tanda kekuasaan Allah. Materi tadabur, tanpa menetapkan bacaan doa khusus. Ayat yang menerangkan dzikir atau ruqyah tidak otomatis menetapkan pengamalan khusus ayat itu sendiri.",
+      "konteks_en": "Night and daylight as signs of Allah's authority. Reflection material, without prescribing a dedicated prayer recitation. A verse teaching remembrance or discussing healing does not itself prescribe a special recitation of that verse.",
+      "status": "disetujui",
+      "catatan_telaah": "Tahap 4: layak terbit di ruang tadabur/tilawah setelah teks Arab dibandingkan persis dengan Tanzil 1.1 dan kelengkapan dua bahasa diperiksa. Bukan kandidat AI pencarian doa atau jadwal dzikir. Telaah dan terjemahan tahap sebelumnya dipertahankan; tidak ditambahkan keutamaan, waktu, atau hitungan baru.",
+      "ditelaah_oleh": "Codex — telaah berbantuan AI",
+      "sumber_asal": "https://quran.com/duas/day-night#10:67",
+      "diambil_pada": "2026-10-13",
+      "butuh_terjemahan_id": false,
+      "created_at": "2026-10-13 10:47:53.854645+00",
+      "updated_at": "2026-10-16 08:36:42.880805+00",
+      "jenis_materi": "ayat_renungan",
+      "status_verifikasi": "terverifikasi",
+      "bukti_telaah": [
+        {
+          "url": "https://quran.com/10/67",
+          "catatan": "Keterangan tentang pergantian malam dan siang sebagai tanda kekuasaan Allah. Materi narasi/pengajaran tidak diubah menjadi doa atau ritual khusus."
+        },
+        {
+          "url": "https://tanzil.net/download/",
+          "catatan": "Teks lengkap menggunakan kata kanonik Tanzil 1.1."
+        },
+        {
+          "url": "https://tanzil.net/download/",
+          "catatan": "Tahap 4: cocok persis dengan lafaz kanonik; batas ayat dan nomor tampil dipisahkan dari lafaz. Diterbitkan sebagai materi tadabur/tilawah."
+        }
+      ],
+      "ditelaah_pada": "2026-10-16T08:02:35.120955+00:00",
+      "duplicate_of": null
+    },
+    {
+      "id": "quran-dua-10-81-82",
+      "judul": "Musa menghadapi sihir dan tegaknya kebenaran",
+      "judul_en": "Musa confronts magic and truth prevails",
+      "situasi": "Tadabur: Musa menghadapi sihir dan tegaknya kebenaran",
+      "situasi_en": "Reflection: Musa confronts magic and truth prevails",
+      "tags": [
+        "al-quran",
+        "ayat-renungan"
+      ],
+      "arab": "فَلَمَّآ أَلْقَوْا۟ قَالَ مُوسَىٰ مَا جِئْتُم بِهِ ٱلسِّحْرُ ۖ إِنَّ ٱللَّهَ سَيُبْطِلُهُۥٓ ۖ إِنَّ ٱللَّهَ لَا يُصْلِحُ عَمَلَ ٱلْمُفْسِدِينَ وَيُحِقُّ ٱللَّهُ ٱلْحَقَّ بِكَلِمَٰتِهِۦ وَلَوْ كَرِهَ ٱلْمُجْرِمُونَ",
+      "transliterasi": "falammā alqau qāla mūsā mā ji’tum bihi al-siḥru inna Allāha sayubṭiluhu inna Allāha lā yuṣliḥu ‘amala al-mufsidīna wayuḥiqqu Allāhu al-ḥaqqa bikalimātihi walau kariha al-mujrimūna",
+      "transliterasi_en": "falammā alqaw qāla mūsā mā jiʾtum bihi al-siḥru inna Allāha sayubṭiluhu inna Allāha lā yuṣliḥu ʿamala al-mufsidīna wayuḥiqqu Allāhu al-ḥaqqa bikalimātihi walaw kariha al-mujrimūna",
+      "arti": "Ketika mereka selesai beraksi, Musa berkata, ‘Apa yang kalian perlihatkan tidak lain hanyalah sihir belaka. Allah pasti akan menggagalkannya; sungguh Allah tidak akan membiarkan berhasil perbuatan orang-orang yang berbuat kerusakan. Dan Allah menegakkan kebenaran dengan firman-firman-Nya, meski orang-orang yang durhaka membencinya.’",
+      "arti_en": "When they did, Moses said, “What you have produced is mere magic, Allah will surely make it useless, for Allah certainly does not set right the work of the corruptors. And Allah establishes the truth by His Words—even to the dismay of the wicked.”",
+      "sumber": {
+        "kitab": "Al-Qur’an",
+        "nomor": "QS. Yunus: 81-82",
+        "catatan": "Teks Arab: Tanzil 1.1, dipertahankan apa adanya. Tanda ... menandai penghilangan teks dan tidak dibaca. Transliterasi merupakan bantuan baca, bukan panduan seluruh hukum tajwid.",
+        "derajat": "Al-Qur’an (bukan penilaian hadis)",
+        "kitab_en": "The Quran",
+        "nomor_en": "Qur'an, Yunus: 81-82",
+        "catatan_en": "Arabic: Tanzil 1.1, retained unchanged. The ... marks omitted text and is not recited. Transliteration is a reading aid, not a guide to all tajwid rules.",
+        "derajat_en": "Quranic text (not a hadith grading)",
+        "url": "https://quran.com/10/81"
+      },
+      "konteks": "Pernyataan Nabi Musa ketika menghadapi para pesihir; bukan permohonan langsung. Materi tadabur, tanpa menetapkan bacaan doa khusus. Ayat yang menerangkan dzikir atau ruqyah tidak otomatis menetapkan pengamalan khusus ayat itu sendiri.",
+      "konteks_en": "Musa's statement when confronting the magicians, rather than a direct request. Reflection material, without prescribing a dedicated prayer recitation. A verse teaching remembrance or discussing healing does not itself prescribe a special recitation of that verse.",
+      "status": "disetujui",
+      "catatan_telaah": "Tahap 4: layak terbit di ruang tadabur/tilawah setelah teks Arab dibandingkan persis dengan Tanzil 1.1 dan kelengkapan dua bahasa diperiksa. Bukan kandidat AI pencarian doa atau jadwal dzikir. Telaah dan terjemahan tahap sebelumnya dipertahankan; tidak ditambahkan keutamaan, waktu, atau hitungan baru.",
+      "ditelaah_oleh": "Codex — telaah berbantuan AI",
+      "sumber_asal": "https://quran.com/duas/black-magic-protection#10:81-82",
+      "diambil_pada": "2026-10-13",
+      "butuh_terjemahan_id": false,
+      "created_at": "2026-10-13 10:47:53.854645+00",
+      "updated_at": "2026-10-16 08:36:42.880805+00",
+      "jenis_materi": "ayat_renungan",
+      "status_verifikasi": "terverifikasi",
+      "bukti_telaah": [
+        {
+          "url": "https://quran.com/10/81",
+          "catatan": "Pernyataan Nabi Musa ketika menghadapi para pesihir; bukan permohonan langsung. Materi narasi/pengajaran tidak diubah menjadi doa atau ritual khusus."
+        },
+        {
+          "url": "https://tanzil.net/download/",
+          "catatan": "Teks lengkap menggunakan kata kanonik Tanzil 1.1."
+        },
+        {
+          "url": "https://tanzil.net/download/",
+          "catatan": "Tahap 4: cocok persis dengan lafaz kanonik; batas ayat dan nomor tampil dipisahkan dari lafaz. Diterbitkan sebagai materi tadabur/tilawah."
+        }
+      ],
+      "ditelaah_pada": "2026-10-16T08:02:35.120955+00:00",
+      "duplicate_of": null
+    },
+    {
+      "id": "quran-dua-11-52",
+      "judul": "Seruan Hud untuk bertobat",
+      "judul_en": "Hud's call to repentance",
+      "situasi": "Tadabur: Seruan Hud untuk bertobat",
+      "situasi_en": "Reflection: Hud's call to repentance",
+      "tags": [
+        "al-quran",
+        "ayat-renungan"
+      ],
+      "arab": "وَيَٰقَوْمِ ٱسْتَغْفِرُوا۟ رَبَّكُمْ ثُمَّ تُوبُوٓا۟ إِلَيْهِ يُرْسِلِ ٱلسَّمَآءَ عَلَيْكُم مِّدْرَارًا وَيَزِدْكُمْ قُوَّةً إِلَىٰ قُوَّتِكُمْ وَلَا تَتَوَلَّوْا۟ مُجْرِمِينَ",
+      "transliterasi": "wayā qaumi istaghfirū rabbakum ṡumma tūbū ilaihi yursili al-samā’a ‘alaikum midrāran wayazidkum quwwatan ilā quwwatikum walā tatawallau mujrimīna",
+      "transliterasi_en": "wayā qawmi istaghfirū rabbakum thumma tūbū ilayhi yursili al-samāʾa ʿalaykum midrāran wayazidkum quwwatan ilā quwwatikum walā tatawallaw mujrimīna",
+      "arti": "‘Wahai kaumku! Mohonlah ampunan kepada Tuhanmu dan bertobatlah kepada-Nya. Niscaya Dia akan mencurahkan hujan yang lebat untukmu dan menambah kekuatanmu berlipat ganda. Maka janganlah kalian berpaling dengan terus berbuat durhaka.’",
+      "arti_en": "And O my people! Seek your Lord’s forgiveness and turn to Him in repentance. He will shower you with rain in abundance, and add strength to your strength. So do not turn away, persisting in wickedness.”",
+      "sumber": {
+        "kitab": "Al-Qur’an",
+        "nomor": "QS. Hud: 52",
+        "catatan": "Teks Arab: Tanzil 1.1, dipertahankan apa adanya. Tanda ... menandai penghilangan teks dan tidak dibaca. Transliterasi merupakan bantuan baca, bukan panduan seluruh hukum tajwid.",
+        "derajat": "Al-Qur’an (bukan penilaian hadis)",
+        "kitab_en": "The Quran",
+        "nomor_en": "Qur'an, Hud: 52",
+        "catatan_en": "Arabic: Tanzil 1.1, retained unchanged. The ... marks omitted text and is not recited. Transliteration is a reading aid, not a guide to all tajwid rules.",
+        "derajat_en": "Quranic text (not a hadith grading)",
+        "url": "https://quran.com/11/52"
+      },
+      "konteks": "Seruan Nabi Hud kepada kaumnya untuk memohon ampun dan bertobat. Materi tadabur, tanpa menetapkan bacaan doa khusus. Ayat yang menerangkan dzikir atau ruqyah tidak otomatis menetapkan pengamalan khusus ayat itu sendiri.",
+      "konteks_en": "Hud's call to his people to seek forgiveness and repent. Reflection material, without prescribing a dedicated prayer recitation. A verse teaching remembrance or discussing healing does not itself prescribe a special recitation of that verse.",
+      "status": "disetujui",
+      "catatan_telaah": "Tahap 4: layak terbit di ruang tadabur/tilawah setelah teks Arab dibandingkan persis dengan Tanzil 1.1 dan kelengkapan dua bahasa diperiksa. Bukan kandidat AI pencarian doa atau jadwal dzikir. Telaah dan terjemahan tahap sebelumnya dipertahankan; tidak ditambahkan keutamaan, waktu, atau hitungan baru.",
+      "ditelaah_oleh": "Codex — telaah berbantuan AI",
+      "sumber_asal": "https://quran.com/duas/rain#11:52",
+      "diambil_pada": "2026-10-13",
+      "butuh_terjemahan_id": false,
+      "created_at": "2026-10-13 10:47:53.854645+00",
+      "updated_at": "2026-10-16 08:36:42.880805+00",
+      "jenis_materi": "ayat_renungan",
+      "status_verifikasi": "terverifikasi",
+      "bukti_telaah": [
+        {
+          "url": "https://quran.com/11/52",
+          "catatan": "Seruan Nabi Hud kepada kaumnya untuk memohon ampun dan bertobat. Materi narasi/pengajaran tidak diubah menjadi doa atau ritual khusus."
+        },
+        {
+          "url": "https://tanzil.net/download/",
+          "catatan": "Teks lengkap menggunakan kata kanonik Tanzil 1.1."
+        },
+        {
+          "url": "https://tanzil.net/download/",
+          "catatan": "Tahap 4: cocok persis dengan lafaz kanonik; batas ayat dan nomor tampil dipisahkan dari lafaz. Diterbitkan sebagai materi tadabur/tilawah."
+        }
+      ],
+      "ditelaah_pada": "2026-10-16T08:02:35.120955+00:00",
+      "duplicate_of": null
+    },
+    {
+      "id": "quran-dua-11-61",
+      "judul": "Seruan Saleh kepada kaum Tsamud",
+      "judul_en": "Salih's call to Thamud",
+      "situasi": "Tadabur: Seruan Saleh kepada kaum Tsamud",
+      "situasi_en": "Reflection: Salih's call to Thamud",
+      "tags": [
+        "al-quran",
+        "ayat-renungan"
+      ],
+      "arab": "وَإِلَىٰ ثَمُودَ أَخَاهُمْ صَٰلِحًا ۚ قَالَ يَٰقَوْمِ ٱعْبُدُوا۟ ٱللَّهَ مَا لَكُم مِّنْ إِلَٰهٍ غَيْرُهُۥ ۖ هُوَ أَنشَأَكُم مِّنَ ٱلْأَرْضِ وَٱسْتَعْمَرَكُمْ فِيهَا فَٱسْتَغْفِرُوهُ ثُمَّ تُوبُوٓا۟ إِلَيْهِ ۚ إِنَّ رَبِّى قَرِيبٌ مُّجِيبٌ",
+      "transliterasi": "wa’ilā ṡamūda akhāhum ṣāliḥan qāla yā qaumi u‘budū Allāha mā lakum min ilāhin ghairuhu huwa ansya’akum mina al-’arḍi wasta‘marakum fīhā fastaghfirūhu ṡumma tūbū ilaihi inna rabbī qarībun mujībun",
+      "transliterasi_en": "waʾilā thamūda akhāhum ṣāliḥan qāla yā qawmi uʿbudū Allāha mā lakum min ilāhin ghayruhu huwa anshaʾakum mina al-ʾarḍi wastaʿmarakum fīhā fastaghfirūhu thumma tūbū ilayhi inna rabbī qarībun mujībun",
+      "arti": "Dan kepada kaum Tsamud Kami utus saudara mereka, Saleh. Ia berkata, 'Wahai kaumku! Sembahlah Allah; tidak ada tuhan bagimu selain Dia. Dialah yang menciptakanmu dari bumi dan menempatkanmu di atasnya. Maka mohonlah ampun kepada-Nya dan bertaubatlah kepada-Nya. Sesungguhnya Tuhanku Maha Dekat lagi Maha Mengabulkan doa.'",
+      "arti_en": "And to the people of Thamûd We sent their brother Ṣâliḥ. He said, “O my people! Worship Allah. You have no god other than Him. He (is the One Who) produced you from the earth and settled you on it. So seek His forgiveness and turn to Him in repentance. Surely my Lord is Ever Near, All-Responsive (to prayers).”",
+      "sumber": {
+        "kitab": "Al-Qur’an",
+        "nomor": "QS. Hud: 61",
+        "catatan": "Teks Arab: Tanzil 1.1, dipertahankan apa adanya. Tanda ... menandai penghilangan teks dan tidak dibaca. Transliterasi merupakan bantuan baca, bukan panduan seluruh hukum tajwid.",
+        "derajat": "Al-Qur’an (bukan penilaian hadis)",
+        "kitab_en": "The Quran",
+        "nomor_en": "Qur'an, Hud: 61",
+        "catatan_en": "Arabic: Tanzil 1.1, retained unchanged. The ... marks omitted text and is not recited. Transliteration is a reading aid, not a guide to all tajwid rules.",
+        "derajat_en": "Quranic text (not a hadith grading)",
+        "url": "https://quran.com/11/61"
+      },
+      "konteks": "Dakwah Nabi Saleh agar kaumnya menyembah Allah dan bertobat. Materi tadabur, tanpa menetapkan bacaan doa khusus. Ayat yang menerangkan dzikir atau ruqyah tidak otomatis menetapkan pengamalan khusus ayat itu sendiri.",
+      "konteks_en": "Salih's call for his people to worship Allah and repent. Reflection material, without prescribing a dedicated prayer recitation. A verse teaching remembrance or discussing healing does not itself prescribe a special recitation of that verse.",
+      "status": "disetujui",
+      "catatan_telaah": "Tahap 4: layak terbit di ruang tadabur/tilawah setelah teks Arab dibandingkan persis dengan Tanzil 1.1 dan kelengkapan dua bahasa diperiksa. Bukan kandidat AI pencarian doa atau jadwal dzikir. Telaah dan terjemahan tahap sebelumnya dipertahankan; tidak ditambahkan keutamaan, waktu, atau hitungan baru.",
+      "ditelaah_oleh": "Codex — telaah berbantuan AI",
+      "sumber_asal": "https://quran.com/duas/prophet-salih#11:61",
+      "diambil_pada": "2026-10-13",
+      "butuh_terjemahan_id": false,
+      "created_at": "2026-10-13 10:47:24.982756+00",
+      "updated_at": "2026-10-16 08:36:42.880805+00",
+      "jenis_materi": "ayat_renungan",
+      "status_verifikasi": "terverifikasi",
+      "bukti_telaah": [
+        {
+          "url": "https://quran.com/11/61",
+          "catatan": "Dakwah Nabi Saleh agar kaumnya menyembah Allah dan bertobat. Materi narasi/pengajaran tidak diubah menjadi doa atau ritual khusus."
+        },
+        {
+          "url": "https://tanzil.net/download/",
+          "catatan": "Teks lengkap menggunakan kata kanonik Tanzil 1.1."
+        },
+        {
+          "url": "https://tanzil.net/download/",
+          "catatan": "Tahap 4: cocok persis dengan lafaz kanonik; batas ayat dan nomor tampil dipisahkan dari lafaz. Diterbitkan sebagai materi tadabur/tilawah."
+        }
+      ],
+      "ditelaah_pada": "2026-10-16T08:02:35.120955+00:00",
+      "duplicate_of": null
+    },
+    {
+      "id": "quran-dua-11-71-73",
+      "judul": "Kabar kelahiran Ishaq dan Yaqub",
+      "judul_en": "The announcement of Ishaq and Yaqub's births",
+      "situasi": "Tadabur: Kabar kelahiran Ishaq dan Yaqub",
+      "situasi_en": "Reflection: The announcement of Ishaq and Yaqub's births",
+      "tags": [
+        "al-quran",
+        "ayat-renungan"
+      ],
+      "arab": "وَٱمْرَأَتُهُۥ قَآئِمَةٌ فَضَحِكَتْ فَبَشَّرْنَٰهَا بِإِسْحَٰقَ وَمِن وَرَآءِ إِسْحَٰقَ يَعْقُوبَ قَالَتْ يَٰوَيْلَتَىٰٓ ءَأَلِدُ وَأَنَا۠ عَجُوزٌ وَهَٰذَا بَعْلِى شَيْخًا ۖ إِنَّ هَٰذَا لَشَىْءٌ عَجِيبٌ قَالُوٓا۟ أَتَعْجَبِينَ مِنْ أَمْرِ ٱللَّهِ ۖ رَحْمَتُ ٱللَّهِ وَبَرَكَٰتُهُۥ عَلَيْكُمْ أَهْلَ ٱلْبَيْتِ ۚ إِنَّهُۥ حَمِيدٌ مَّجِيدٌ",
+      "transliterasi": "wamra’atuhu qā’imatun faḍaḥikat fabasysyarnāhā bi’isḥāqa wamin warā’i isḥāqa ya‘qūba qālat yā wailatā a’alidu wa’anā ‘ajūzun wahāżā ba‘lī syaikhan inna hāżā lasyai’un ‘ajībun qālū ata‘jabīna min amri Allāhi raḥmatu Allāhi wabarakātuhu ‘alaikum ahla al-baiti innahu ḥamīdun majīdun",
+      "transliterasi_en": "wamraʾatuhu qāʾimatun faḍaḥikat fabashsharnāhā biʾisḥāqa wamin warāʾi isḥāqa yaʿqūba qālat yā waylatā aʾalidu waʾanā ʿajūzun wahādhā baʿlī shaykhan inna hādhā lashayʾun ʿajībun qālū ataʿjabīna min amri Allāhi raḥmatu Allāhi wabarakātuhu ʿalaykum ahla al-bayti innahu ḥamīdun majīdun",
+      "arti": "Dan istrinya (Sarah) berdiri di dekatnya, lalu ia tersenyum (tercengang). Maka Kami beri ia kabar gembira dengan (kelahiran) Ishaq, dan setelah Ishaq, Ya'qub. Ia berkata, 'Aduhai! Mungkinkah aku melahirkan anak di usiaku yang telah renta ini, sedangkan suamiku pun sudah sangat tua? Sungguh, ini benar-benar sesuatu yang mengherankan!' Mereka menjawab, 'Apakah engkau heran terhadap ketetapan Allah? Rahmat Allah dan berkah-Nya (tercurah) atas kalian, wahai penghuni rumah ini. Sesungguhnya Dia Maha Terpuji lagi Maha Mulia.'",
+      "arti_en": "And his wife was standing by, so she laughed, then We gave her good news of (the birth of) Isaac, and, after him, Jacob. She wondered, “Oh, my! How can I have a child in this old age, and my husband here is an old man? This is truly an astonishing thing!” They responded, “Are you astonished by Allah’s decree? May Allah’s mercy and blessings be upon you, O people of this house. Indeed, He is Praiseworthy, All-Glorious.”",
+      "sumber": {
+        "kitab": "Al-Qur’an",
+        "nomor": "QS. Hud: 71-73",
+        "catatan": "Teks Arab: Tanzil 1.1, dipertahankan apa adanya. Tanda ... menandai penghilangan teks dan tidak dibaca. Transliterasi merupakan bantuan baca, bukan panduan seluruh hukum tajwid.",
+        "derajat": "Al-Qur’an (bukan penilaian hadis)",
+        "kitab_en": "The Quran",
+        "nomor_en": "Qur'an, Hud: 71-73",
+        "catatan_en": "Arabic: Tanzil 1.1, retained unchanged. The ... marks omitted text and is not recited. Transliteration is a reading aid, not a guide to all tajwid rules.",
+        "derajat_en": "Quranic text (not a hadith grading)",
+        "url": "https://quran.com/11/71"
+      },
+      "konteks": "Percakapan tentang kabar kelahiran Ishaq dan Yaqub serta rahmat Allah bagi keluarga Ibrahim. Materi tadabur, tanpa menetapkan bacaan doa khusus. Ayat yang menerangkan dzikir atau ruqyah tidak otomatis menetapkan pengamalan khusus ayat itu sendiri.",
+      "konteks_en": "The announcement of Ishaq and Yaqub's births and Allah's mercy upon Ibrahim's household. Reflection material, without prescribing a dedicated prayer recitation. A verse teaching remembrance or discussing healing does not itself prescribe a special recitation of that verse.",
+      "status": "disetujui",
+      "catatan_telaah": "Tahap 4: layak terbit di ruang tadabur/tilawah setelah teks Arab dibandingkan persis dengan Tanzil 1.1 dan kelengkapan dua bahasa diperiksa. Bukan kandidat AI pencarian doa atau jadwal dzikir. Telaah dan terjemahan tahap sebelumnya dipertahankan; tidak ditambahkan keutamaan, waktu, atau hitungan baru.",
+      "ditelaah_oleh": "Codex — telaah berbantuan AI",
+      "sumber_asal": "https://quran.com/duas/prophet-ishaq#11:71-73",
+      "diambil_pada": "2026-10-13",
+      "butuh_terjemahan_id": false,
+      "created_at": "2026-10-13 10:47:24.982756+00",
+      "updated_at": "2026-10-16 08:36:42.880805+00",
+      "jenis_materi": "ayat_renungan",
+      "status_verifikasi": "terverifikasi",
+      "bukti_telaah": [
+        {
+          "url": "https://quran.com/11/71",
+          "catatan": "Percakapan tentang kabar kelahiran Ishaq dan Yaqub serta rahmat Allah bagi keluarga Ibrahim. Materi narasi/pengajaran tidak diubah menjadi doa atau ritual khusus."
+        },
+        {
+          "url": "https://tanzil.net/download/",
+          "catatan": "Teks lengkap menggunakan kata kanonik Tanzil 1.1."
+        },
+        {
+          "url": "https://tanzil.net/download/",
+          "catatan": "Tahap 4: cocok persis dengan lafaz kanonik; batas ayat dan nomor tampil dipisahkan dari lafaz. Diterbitkan sebagai materi tadabur/tilawah."
+        }
+      ],
+      "ditelaah_pada": "2026-10-16T08:02:35.120955+00:00",
+      "duplicate_of": null
+    }
+  ]
+}
+

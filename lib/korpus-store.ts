@@ -23,12 +23,13 @@ import seedSchedule from '../data/dzikir-schedule.json';
 export type KorpusOrigin = 'supabase' | 'seed';
 
 export const MAX_CORPUS_ENTRIES = 2000;
-export function publicationIssues(e: DoaEntry): string[] {
+export function publicationIssues(e: DoaEntry, destination: 'prayer' | 'reading' = 'prayer'): string[] {
   const fields = ['judul', 'judul_en', 'situasi', 'situasi_en', 'arab', 'transliterasi', 'transliterasi_en', 'arti', 'arti_en', 'konteks', 'konteks_en'] as const;
   const issues = fields.filter(f => !e[f]?.trim()).map(f => `Lengkapi ${f}`);
   if (e.status_verifikasi !== 'terverifikasi') issues.push('Telaah belum terverifikasi');
   if (e.duplicate_of) issues.push('Entri alias tidak diterbitkan terpisah');
-  if (e.jenis_materi === 'ayat_renungan') issues.push('Ayat renungan tidak diterbitkan sebagai doa');
+  if (destination === 'prayer' && e.jenis_materi === 'ayat_renungan') issues.push('Ayat renungan tidak diterbitkan sebagai doa');
+  if (destination === 'reading' && e.jenis_materi !== 'ayat_renungan') issues.push('Ruang tadabur hanya untuk materi ayat dan tilawah');
   if (!e.sumber.kitab || !e.sumber.derajat || !e.sumber.derajat_en || !e.sumber.url) issues.push('Lengkapi sumber, tautan dan derajat kedua bahasa');
   if (!e.bukti_telaah?.length || !e.ditelaah_oleh || !e.ditelaah_pada || !e.catatan_telaah) issues.push('Lengkapi bukti, tanggal dan penelaah');
   if (e.ditelaah_pada && !Number.isFinite(Date.parse(e.ditelaah_pada))) issues.push('Tanggal telaah tidak valid');
@@ -174,8 +175,8 @@ export function normalizeCorpusEntry(raw: unknown): DoaEntry {
       ? (o.tags as unknown[]).map((t) => String(t ?? '').trim().toLowerCase()).filter(Boolean).slice(0, 40)
       : [],
     arab,
-    transliterasi: str(o.transliterasi, 4000),
-    transliterasi_en: str(o.transliterasi_en, 4000),
+    transliterasi: str(o.transliterasi, o.jenis_materi === 'ayat_renungan' ? 16000 : 4000),
+    transliterasi_en: str(o.transliterasi_en, o.jenis_materi === 'ayat_renungan' ? 16000 : 4000),
     arti: str(o.arti, 8000),
     arti_en: str(o.arti_en, 8000),
     sumber: {
@@ -205,7 +206,7 @@ export function normalizeCorpusEntry(raw: unknown): DoaEntry {
   };
 
   if (entry.status === 'disetujui') {
-    const kurang = publicationIssues(entry);
+    const kurang = publicationIssues(entry, entry.jenis_materi === 'ayat_renungan' ? 'reading' : 'prayer');
     if (kurang.length > 0) {
       entry.status = 'draf';
       const note = `Otomatis dikembalikan ke draf saat validasi: field belum lengkap (${kurang.join(', ')}).`;
@@ -257,7 +258,8 @@ async function dariSeed(): Promise<DoaEntry[]> {
  */
 export async function getCorpusSemua(): Promise<{ entries: DoaEntry[]; origin: KorpusOrigin }> {
   if (!supabaseAdminConfigured()) {
-    return { entries: await dariSeed(), origin: 'seed' };
+    const { default: readingSeed } = await import('../data/reading-corpus');
+    return { entries: normalizeCorpus([...curatedSeed, ...readingSeed.doa]), origin: 'seed' };
   }
   const rows = await readAllRows({ select: '*', order: 'created_at.desc,id.asc' }, 'service');
   return { entries: rows.map(dariBaris), origin: 'supabase' };
@@ -269,9 +271,9 @@ export async function getCorpusSemua(): Promise<{ entries: DoaEntry[]; origin: K
  */
 export async function getCorpusTayang(): Promise<DoaEntry[]> {
   if (!supabasePublicConfigured()) {
-    return (await dariSeed()).filter((e) => e.status === 'disetujui');
+    return (await dariSeed()).filter((e) => e.status === 'disetujui' && e.jenis_materi !== 'ayat_renungan' && publicationIssues(e).length === 0);
   }
-  const rows = await readAllRows({ select: '*', status: 'eq.disetujui', order: 'created_at.asc,id.asc' }, 'anon');
+  const rows = await readAllRows({ select: '*', status: 'eq.disetujui', jenis_materi: 'in.(doa,dzikir)', order: 'created_at.asc,id.asc' }, 'anon');
   return rows.map(dariBaris).filter((e) => e.status === 'disetujui' && publicationIssues(e).length === 0);
 }
 
@@ -297,7 +299,7 @@ export async function getDzikirTayang(jenis: 'pagi' | 'petang'): Promise<Schedul
   }
   return schedules.filter(s => s.waktu === jenis).flatMap(s => {
     const entry = byId.get(s.entry_id);
-    if (!entry || entry.status !== 'disetujui' || entry.duplicate_of) return [];
+    if (!entry || entry.status !== 'disetujui' || publicationIssues(entry).length) return [];
     return [{ ...entry, urutan: s.urutan, pengulangan: s.pengulangan,
       bersama: schedules.some(other => other.entry_id === s.entry_id && other.waktu !== jenis) }];
   }).sort((a, b) => a.urutan - b.urutan);
@@ -357,7 +359,7 @@ export async function updateEntri(id: string, patch: Record<string, unknown>): P
   if (contentChanged && !requestedPublication) merged.status_verifikasi = 'belum';
 
   if (requestedPublication) {
-    const kurang = publicationIssues(merged);
+    const kurang = publicationIssues(merged, merged.jenis_materi === 'ayat_renungan' ? 'reading' : 'prayer');
     if (kurang.length > 0) {
       throw new Error(
         `Tidak dapat disetujui: field Indonesia wajib belum lengkap (${kurang.join(', ')}). ` +
@@ -389,4 +391,5 @@ export async function hapusEntri(id: string): Promise<void> {
   if (!lama) throw new Error(`Entri "${idStr}" tidak ditemukan.`);
   await sbFetch('DELETE', TABEL, { query: { id: `eq.${idStr}` } }, 'service');
 }
+
 

@@ -1,0 +1,336 @@
+{
+  "_copyright": "# PLEASE DO NOT REMOVE OR CHANGE THIS COPYRIGHT BLOCK\n#====================================================================\n#\n#  Tanzil Quran Text (Uthmani, Version 1.1)\n#  Copyright (C) 2007-2026 Tanzil Project\n#  License: Creative Commons Attribution 3.0\n#\n#  This copy of the Quran text is carefully produced, highly \n#  verified and continuously monitored by a group of specialists \n#  at Tanzil Project.\n#\n#  TERMS OF USE:\n#\n#  - Permission is granted to copy and distribute verbatim copies \n#    of this text, but CHANGING IT IS NOT ALLOWED.\n#\n#  - This Quran text can be used in any website or application, \n#    provided that its source (Tanzil Project) is clearly indicated, \n#    and a link is made to tanzil.net to enable users to keep\n#    track of changes.\n#\n#  - This copyright notice shall be included in all verbatim copies \n#    of the text, and shall be reproduced appropriately in all files \n#    derived from or containing substantial portion of this text.\n#\n#  Please check updates at: http://tanzil.net/updates/\n#\n#====================================================================",
+  "doa": [
+    {
+      "id": "quran-dua-2-102",
+      "judul": "Peringatan tentang sihir dan bahayanya",
+      "judul_en": "A warning about magic and its harm",
+      "situasi": "Tadabur: Peringatan tentang sihir dan bahayanya",
+      "situasi_en": "Reflection: A warning about magic and its harm",
+      "tags": [
+        "al-quran",
+        "ayat-renungan"
+      ],
+      "arab": "وَٱتَّبَعُوا۟ مَا تَتْلُوا۟ ٱلشَّيَٰطِينُ عَلَىٰ مُلْكِ سُلَيْمَٰنَ ۖ وَمَا كَفَرَ سُلَيْمَٰنُ وَلَٰكِنَّ ٱلشَّيَٰطِينَ كَفَرُوا۟ يُعَلِّمُونَ ٱلنَّاسَ ٱلسِّحْرَ وَمَآ أُنزِلَ عَلَى ٱلْمَلَكَيْنِ بِبَابِلَ هَٰرُوتَ وَمَٰرُوتَ ۚ وَمَا يُعَلِّمَانِ مِنْ أَحَدٍ حَتَّىٰ يَقُولَآ إِنَّمَا نَحْنُ فِتْنَةٌ فَلَا تَكْفُرْ ۖ فَيَتَعَلَّمُونَ مِنْهُمَا مَا يُفَرِّقُونَ بِهِۦ بَيْنَ ٱلْمَرْءِ وَزَوْجِهِۦ ۚ وَمَا هُم بِضَآرِّينَ بِهِۦ مِنْ أَحَدٍ إِلَّا بِإِذْنِ ٱللَّهِ ۚ وَيَتَعَلَّمُونَ مَا يَضُرُّهُمْ وَلَا يَنفَعُهُمْ ۚ وَلَقَدْ عَلِمُوا۟ لَمَنِ ٱشْتَرَىٰهُ مَا لَهُۥ فِى ٱلْـَٔاخِرَةِ مِنْ خَلَٰقٍ ۚ وَلَبِئْسَ مَا شَرَوْا۟ بِهِۦٓ أَنفُسَهُمْ ۚ لَوْ كَانُوا۟ يَعْلَمُونَ",
+      "transliterasi": "wattaba‘ū mā tatlū al-syayāṭīnu ‘alā mulki sulaimāna wamā kafara sulaimānu walākinna al-syayāṭīna kafarū yu‘allimūna al-nāsa al-siḥra wamā unzila ‘alā al-malakaini bibābila hārūta wamārūta wamā yu‘allimāni min aḥadin ḥattā yaqūlā innamā naḥnu fitnatun falā takfur fayata‘allamūna minhumā mā yufarriqūna bihi baina al-mar’i wazaujihi wamā hum biḍārrīna bihi min aḥadin illā bi’iżni Allāhi wayata‘allamūna mā yaḍurruhum walā yanfa‘uhum walaqad ‘alimū lamani asytarāhu mā lahu fī al-’ākhirati min khalāqin walabi’sa mā syarau bihi anfusahum lau kānū ya‘lamūna",
+      "transliterasi_en": "wattabaʿū mā tatlū al-shayāṭīnu ʿalā mulki sulaymāna wamā kafara sulaymānu walākinna al-shayāṭīna kafarū yuʿallimūna al-nāsa al-siḥra wamā unzila ʿalā al-malakayni bibābila hārūta wamārūta wamā yuʿallimāni min aḥadin ḥattā yaqūlā innamā naḥnu fitnatun falā takfur fayataʿallamūna minhumā mā yufarriqūna bihi bayna al-marʾi wazawjihi wamā hum biḍārrīna bihi min aḥadin illā biʾidhni Allāhi wayataʿallamūna mā yaḍurruhum walā yanfaʿuhum walaqad ʿalimū lamani ashtarāhu mā lahu fī al-ʾākhirati min khalāqin walabiʾsa mā sharaw bihi anfusahum law kānū yaʿlamūna",
+      "arti": "Mereka justru mengikuti (ajaran) sihir yang dibacakan oleh setan-setan pada masa kerajaan Sulaiman. Sulaiman tidaklah kafir, tetapi setan-setan itulah yang kafir. Mereka mengajarkan sihir kepada manusia, beserta apa yang diturunkan kepada dua malaikat, Harut dan Marut, di negeri Babilonia. Kedua (malaikat) itu tidak mengajarkan (sesuatu) kepada siapa pun sebelum berkata, 'Sesungguhnya kami hanyalah cobaan (bagimu), maka janganlah engkau kafir.' Namun mereka mempelajari (sihir) yang dapat memisahkan (bahkan) antara suami dan istri; padahal sihir mereka tidak dapat mencelakakan siapa pun kecuali dengan izin Allah. Mereka mempelajari sesuatu yang mencelakakan mereka dan tidak memberi manfaat—padahal mereka sungguh telah mengetahui bahwa barangsiapa membeli (sihir) itu, ia tidak akan mendapat bagian (kebaikan) di akhirat. Sungguh amat buruk harga yang mereka pergunakan untuk menjual diri mereka, sekiranya mereka mengetahui!",
+      "arti_en": "They (instead) followed the magic promoted by the devils during the reign of Solomon. Never did Solomon disbelieve, rather the devils disbelieved. They taught magic to the people, along with what had been revealed to the two angels, Hârût and Mârût, in Babylon. The two angels never taught anyone without saying, “We are only a test (for you), so do not abandon (your) faith.” Yet people learned (magic) that caused a rift (even) between husband and wife; although their magic could not harm anyone except by Allah’s Will. They learned what harmed them and did not benefit them—although they already knew that whoever buys into magic would have no share in the Hereafter. Miserable indeed was the price for which they sold their souls, if only they knew!",
+      "sumber": {
+        "kitab": "Al-Qur’an",
+        "nomor": "QS. Al-Baqarah: 102",
+        "catatan": "Teks Arab: Tanzil 1.1, dipertahankan apa adanya. Tanda ... menandai penghilangan teks dan tidak dibaca. Transliterasi merupakan bantuan baca, bukan panduan seluruh hukum tajwid.",
+        "derajat": "Al-Qur’an (bukan penilaian hadis)",
+        "kitab_en": "The Quran",
+        "nomor_en": "Qur'an, Al-Baqarah: 102",
+        "catatan_en": "Arabic: Tanzil 1.1, retained unchanged. The ... marks omitted text and is not recited. Transliteration is a reading aid, not a guide to all tajwid rules.",
+        "derajat_en": "Quranic text (not a hadith grading)",
+        "url": "https://quran.com/2/102"
+      },
+      "konteks": "Peringatan mengenai sihir, ujian, dan kerusakan yang ditimbulkannya; bukan petunjuk melakukan sihir. Materi tadabur, tanpa menetapkan bacaan doa khusus. Ayat yang menerangkan dzikir atau ruqyah tidak otomatis menetapkan pengamalan khusus ayat itu sendiri.",
+      "konteks_en": "A warning about magic, testing, and resulting harm, rather than instructions to practise magic. Reflection material, without prescribing a dedicated prayer recitation. A verse teaching remembrance or discussing healing does not itself prescribe a special recitation of that verse.",
+      "status": "disetujui",
+      "catatan_telaah": "Tahap 4: layak terbit di ruang tadabur/tilawah setelah teks Arab dibandingkan persis dengan Tanzil 1.1 dan kelengkapan dua bahasa diperiksa. Bukan kandidat AI pencarian doa atau jadwal dzikir. Telaah dan terjemahan tahap sebelumnya dipertahankan; tidak ditambahkan keutamaan, waktu, atau hitungan baru.",
+      "ditelaah_oleh": "Codex — telaah berbantuan AI",
+      "sumber_asal": "https://quran.com/duas/black-magic-protection#2:102",
+      "diambil_pada": "2026-10-13",
+      "butuh_terjemahan_id": false,
+      "created_at": "2026-10-13 10:47:53.854645+00",
+      "updated_at": "2026-10-16 08:36:53.131791+00",
+      "jenis_materi": "ayat_renungan",
+      "status_verifikasi": "terverifikasi",
+      "bukti_telaah": [
+        {
+          "url": "https://quran.com/2/102",
+          "catatan": "Peringatan mengenai sihir, ujian, dan kerusakan yang ditimbulkannya; bukan petunjuk melakukan sihir. Materi narasi/pengajaran tidak diubah menjadi doa atau ritual khusus."
+        },
+        {
+          "url": "https://tanzil.net/download/",
+          "catatan": "Teks lengkap menggunakan kata kanonik Tanzil 1.1."
+        },
+        {
+          "url": "https://tanzil.net/download/",
+          "catatan": "Tahap 4: cocok persis dengan lafaz kanonik; batas ayat dan nomor tampil dipisahkan dari lafaz. Diterbitkan sebagai materi tadabur/tilawah."
+        }
+      ],
+      "ditelaah_pada": "2026-10-16T08:02:35.120955+00:00",
+      "duplicate_of": null
+    },
+    {
+      "id": "quran-dua-2-152",
+      "judul": "Perintah mengingat Allah dan bersyukur",
+      "judul_en": "The command to remember Allah and give thanks",
+      "situasi": "Tadabur: Perintah mengingat Allah dan bersyukur",
+      "situasi_en": "Reflection: The command to remember Allah and give thanks",
+      "tags": [
+        "al-quran",
+        "ayat-renungan"
+      ],
+      "arab": "فَٱذْكُرُونِىٓ أَذْكُرْكُمْ وَٱشْكُرُوا۟ لِى وَلَا تَكْفُرُونِ",
+      "transliterasi": "fażkurūnī ażkurkum wasykurū lī walā takfurūni",
+      "transliterasi_en": "fadhkurūnī adhkurkum washkurū lī walā takfurūni",
+      "arti": "Maka ingatlah Aku; niscaya Aku akan mengingat kalian. Dan bersyukurlah kepada-Ku, dan janganlah kalian kufur (ingkar).",
+      "arti_en": "remember Me; I will remember you. And thank Me, and never be ungrateful.",
+      "sumber": {
+        "kitab": "Al-Qur’an",
+        "nomor": "QS. Al-Baqarah: 152",
+        "catatan": "Teks Arab: Tanzil 1.1, dipertahankan apa adanya. Tanda ... menandai penghilangan teks dan tidak dibaca. Transliterasi merupakan bantuan baca, bukan panduan seluruh hukum tajwid.",
+        "derajat": "Al-Qur’an (bukan penilaian hadis)",
+        "kitab_en": "The Quran",
+        "nomor_en": "Qur'an, Al-Baqarah: 152",
+        "catatan_en": "Arabic: Tanzil 1.1, retained unchanged. The ... marks omitted text and is not recited. Transliteration is a reading aid, not a guide to all tajwid rules.",
+        "derajat_en": "Quranic text (not a hadith grading)",
+        "url": "https://quran.com/2/152"
+      },
+      "konteks": "Perintah Allah untuk mengingat-Nya, bersyukur, dan tidak mengingkari nikmat-Nya. Materi tadabur, tanpa menetapkan bacaan doa khusus. Ayat yang menerangkan dzikir atau ruqyah tidak otomatis menetapkan pengamalan khusus ayat itu sendiri.",
+      "konteks_en": "Allah's command to remember Him, give thanks, and avoid ingratitude. Reflection material, without prescribing a dedicated prayer recitation. A verse teaching remembrance or discussing healing does not itself prescribe a special recitation of that verse.",
+      "status": "disetujui",
+      "catatan_telaah": "Tahap 4: layak terbit di ruang tadabur/tilawah setelah teks Arab dibandingkan persis dengan Tanzil 1.1 dan kelengkapan dua bahasa diperiksa. Bukan kandidat AI pencarian doa atau jadwal dzikir. Telaah dan terjemahan tahap sebelumnya dipertahankan; tidak ditambahkan keutamaan, waktu, atau hitungan baru.",
+      "ditelaah_oleh": "Codex — telaah berbantuan AI",
+      "sumber_asal": "https://quran.com/duas/remembrance-reflection#2:152",
+      "diambil_pada": "2026-10-13",
+      "butuh_terjemahan_id": false,
+      "created_at": "2026-10-13 10:47:43.940962+00",
+      "updated_at": "2026-10-16 08:36:53.131791+00",
+      "jenis_materi": "ayat_renungan",
+      "status_verifikasi": "terverifikasi",
+      "bukti_telaah": [
+        {
+          "url": "https://quran.com/2/152",
+          "catatan": "Perintah Allah untuk mengingat-Nya, bersyukur, dan tidak mengingkari nikmat-Nya. Materi narasi/pengajaran tidak diubah menjadi doa atau ritual khusus."
+        },
+        {
+          "url": "https://tanzil.net/download/",
+          "catatan": "Teks lengkap menggunakan kata kanonik Tanzil 1.1."
+        },
+        {
+          "url": "https://tanzil.net/download/",
+          "catatan": "Tahap 4: cocok persis dengan lafaz kanonik; batas ayat dan nomor tampil dipisahkan dari lafaz. Diterbitkan sebagai materi tadabur/tilawah."
+        }
+      ],
+      "ditelaah_pada": "2026-10-16T08:02:35.120955+00:00",
+      "duplicate_of": null
+    },
+    {
+      "id": "quran-dua-2-183-184",
+      "judul": "Kewajiban puasa dan keringanannya",
+      "judul_en": "The obligation of fasting and its concessions",
+      "situasi": "Tadabur: Kewajiban puasa dan keringanannya",
+      "situasi_en": "Reflection: The obligation of fasting and its concessions",
+      "tags": [
+        "al-quran",
+        "ayat-renungan"
+      ],
+      "arab": "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ كُتِبَ عَلَيْكُمُ ٱلصِّيَامُ كَمَا كُتِبَ عَلَى ٱلَّذِينَ مِن قَبْلِكُمْ لَعَلَّكُمْ تَتَّقُونَ أَيَّامًا مَّعْدُودَٰتٍ ۚ فَمَن كَانَ مِنكُم مَّرِيضًا أَوْ عَلَىٰ سَفَرٍ فَعِدَّةٌ مِّنْ أَيَّامٍ أُخَرَ ۚ وَعَلَى ٱلَّذِينَ يُطِيقُونَهُۥ فِدْيَةٌ طَعَامُ مِسْكِينٍ ۖ فَمَن تَطَوَّعَ خَيْرًا فَهُوَ خَيْرٌ لَّهُۥ ۚ وَأَن تَصُومُوا۟ خَيْرٌ لَّكُمْ ۖ إِن كُنتُمْ تَعْلَمُونَ",
+      "transliterasi": "yā ayyuhā al-lażīna āmanū kutiba ‘alaikumu al-ṣiyāmu kamā kutiba ‘alā al-lażīna min qablikum la‘allakum tattaqūna ayyāman ma‘dūdātin faman kāna minkum marīḍan au ‘alā safarin fa‘iddatun min ayyāmin ukhara wa‘alā al-lażīna yuṭīqūnahu fidyatun ṭa‘āmu miskīnin faman taṭawwa‘a khairan fahuwa khairun lahu wa’an taṣūmū khairun lakum in kuntum ta‘lamūna",
+      "transliterasi_en": "yā ayyuhā al-ladhīna āmanū kutiba ʿalaykumu al-ṣiyāmu kamā kutiba ʿalā al-ladhīna min qablikum laʿallakum tattaqūna ayyāman maʿdūdātin faman kāna minkum marīḍan aw ʿalā safarin faʿiddatun min ayyāmin ukhara waʿalā al-ladhīna yuṭīqūnahu fidyatun ṭaʿāmu miskīnin faman taṭawwaʿa khayran fahuwa khayrun lahu waʾan taṣūmū khayrun lakum in kuntum taʿlamūna",
+      "arti": "Wahai orang-orang yang beriman! Diwajibkan atasmu berpuasa sebagaimana diwajibkan atas orang-orang sebelummu, agar kamu bertakwa. (Yaitu) pada hari-hari yang telah ditentukan. Maka siapa di antara kamu yang sakit atau dalam perjalanan, (wajiblah baginya berpuasa) sebanyak hari yang ditinggalkannya pada hari-hari lain (setelah Ramadan). Bagi orang yang berat menjalankannya, wajib membayar fidyah, yaitu memberi makan seorang miskin (untuk setiap hari yang ditinggalkan). Siapa yang dengan kerelaan mengerjakan kebajikan (melebihi fidyah), itu lebih baik baginya. Dan berpuasa itu lebih baik bagimu, jika kamu mengetahui.",
+      "arti_en": "O believers! Fasting is prescribed for you—as it was for those before you—so perhaps you will become mindful (of Allah). (Fast a) prescribed number of days. But whoever of you is ill or on a journey, then (let them fast) an equal number of days (after Ramaḍân). For those who can only fast with extreme difficulty, compensation can be made by feeding a needy person (for every day not fasted). But whoever volunteers to give more, it is better for them. And to fast is better for you, if only you knew.",
+      "sumber": {
+        "kitab": "Al-Qur’an",
+        "nomor": "QS. Al-Baqarah: 183-184",
+        "catatan": "Teks Arab: Tanzil 1.1, dipertahankan apa adanya. Tanda ... menandai penghilangan teks dan tidak dibaca. Transliterasi merupakan bantuan baca, bukan panduan seluruh hukum tajwid.",
+        "derajat": "Al-Qur’an (bukan penilaian hadis)",
+        "kitab_en": "The Quran",
+        "nomor_en": "Qur'an, Al-Baqarah: 183-184",
+        "catatan_en": "Arabic: Tanzil 1.1, retained unchanged. The ... marks omitted text and is not recited. Transliteration is a reading aid, not a guide to all tajwid rules.",
+        "derajat_en": "Quranic text (not a hadith grading)",
+        "url": "https://quran.com/2/183"
+      },
+      "konteks": "Pengajaran tentang kewajiban puasa, perjalanan, keadaan sakit, dan fidyah. Materi tadabur, tanpa menetapkan bacaan doa khusus. Ayat yang menerangkan dzikir atau ruqyah tidak otomatis menetapkan pengamalan khusus ayat itu sendiri.",
+      "konteks_en": "Teaching about fasting, travel, illness, and compensatory feeding. Reflection material, without prescribing a dedicated prayer recitation. A verse teaching remembrance or discussing healing does not itself prescribe a special recitation of that verse.",
+      "status": "disetujui",
+      "catatan_telaah": "Tahap 4: layak terbit di ruang tadabur/tilawah setelah teks Arab dibandingkan persis dengan Tanzil 1.1 dan kelengkapan dua bahasa diperiksa. Bukan kandidat AI pencarian doa atau jadwal dzikir. Telaah dan terjemahan tahap sebelumnya dipertahankan; tidak ditambahkan keutamaan, waktu, atau hitungan baru.",
+      "ditelaah_oleh": "Codex — telaah berbantuan AI",
+      "sumber_asal": "https://quran.com/duas/fasting#2:183-184",
+      "diambil_pada": "2026-10-13",
+      "butuh_terjemahan_id": false,
+      "created_at": "2026-10-13 10:47:43.940962+00",
+      "updated_at": "2026-10-16 08:36:53.131791+00",
+      "jenis_materi": "ayat_renungan",
+      "status_verifikasi": "terverifikasi",
+      "bukti_telaah": [
+        {
+          "url": "https://quran.com/2/183",
+          "catatan": "Pengajaran tentang kewajiban puasa, perjalanan, keadaan sakit, dan fidyah. Materi narasi/pengajaran tidak diubah menjadi doa atau ritual khusus."
+        },
+        {
+          "url": "https://tanzil.net/download/",
+          "catatan": "Teks lengkap menggunakan kata kanonik Tanzil 1.1."
+        },
+        {
+          "url": "https://tanzil.net/download/",
+          "catatan": "Tahap 4: cocok persis dengan lafaz kanonik; batas ayat dan nomor tampil dipisahkan dari lafaz. Diterbitkan sebagai materi tadabur/tilawah."
+        }
+      ],
+      "ditelaah_pada": "2026-10-16T08:02:35.120955+00:00",
+      "duplicate_of": null
+    },
+    {
+      "id": "quran-dua-2-185",
+      "judul": "Ramadan dan kemudahan dalam puasa",
+      "judul_en": "Ramadan and ease in fasting",
+      "situasi": "Tadabur: Ramadan dan kemudahan dalam puasa",
+      "situasi_en": "Reflection: Ramadan and ease in fasting",
+      "tags": [
+        "al-quran",
+        "ayat-renungan"
+      ],
+      "arab": "شَهْرُ رَمَضَانَ ٱلَّذِىٓ أُنزِلَ فِيهِ ٱلْقُرْءَانُ هُدًى لِّلنَّاسِ وَبَيِّنَٰتٍ مِّنَ ٱلْهُدَىٰ وَٱلْفُرْقَانِ ۚ فَمَن شَهِدَ مِنكُمُ ٱلشَّهْرَ فَلْيَصُمْهُ ۖ وَمَن كَانَ مَرِيضًا أَوْ عَلَىٰ سَفَرٍ فَعِدَّةٌ مِّنْ أَيَّامٍ أُخَرَ ۗ يُرِيدُ ٱللَّهُ بِكُمُ ٱلْيُسْرَ وَلَا يُرِيدُ بِكُمُ ٱلْعُسْرَ وَلِتُكْمِلُوا۟ ٱلْعِدَّةَ وَلِتُكَبِّرُوا۟ ٱللَّهَ عَلَىٰ مَا هَدَىٰكُمْ وَلَعَلَّكُمْ تَشْكُرُونَ",
+      "transliterasi": "syahru ramaḍāna al-lażī unzila fīhi al-qur’ānu hudan lil-nāsi wabayyinātin mina al-hudā wa-al-furqāni faman syahida minkumu al-syahra falyaṣumhu waman kāna marīḍan au ‘alā safarin fa‘iddatun min ayyāmin ukhara yurīdu Allāhu bikumu al-yusra walā yurīdu bikumu al-‘usra walitukmilū al-‘iddata walitukabbirū Allāha ‘alā mā hadākum wala‘allakum tasykurūna",
+      "transliterasi_en": "shahru ramaḍāna al-ladhī unzila fīhi al-qurʾānu hudan lil-nāsi wabayyinātin mina al-hudā wa-al-furqāni faman shahida minkumu al-shahra falyaṣumhu waman kāna marīḍan aw ʿalā safarin faʿiddatun min ayyāmin ukhara yurīdu Allāhu bikumu al-yusra walā yurīdu bikumu al-ʿusra walitukmilū al-ʿiddata walitukabbirū Allāha ʿalā mā hadākum walaʿallakum tashkurūna",
+      "arti": "Bulan Ramadhan adalah (bulan) yang di dalamnya diturunkan Al-Qur'an sebagai petunjuk bagi manusia, (berisi) penjelasan-penjelasan mengenai petunjuk itu dan pembeda (antara yang benar dan yang batil). Maka barangsiapa di antara kalian hadir (di negeri tempat tinggalnya) pada bulan itu, hendaklah ia berpuasa. Dan barangsiapa sakit atau dalam perjalanan, maka (wajib mengganti) sebanyak hari yang ditinggalkannya itu pada hari-hari yang lain. Allah menghendaki kemudahan bagi kalian, dan tidak menghendaki kesukaran bagi kalian, agar kalian menyempurnakan bilangan (puasa) dan mengagungkan Allah atas petunjuk-Nya yang diberikan kepada kalian, dan agar kalian bersyukur.",
+      "arti_en": "Ramaḍân is the month in which the Quran was revealed as a guide for humanity with clear proofs of guidance and the decisive authority. So whoever is present this month, let them fast. But whoever is ill or on a journey, then (let them fast) an equal number of days (after Ramaḍân). Allah intends ease for you, not hardship, so that you may complete the prescribed period and proclaim the greatness of Allah for guiding you, and perhaps you will be grateful.",
+      "sumber": {
+        "kitab": "Al-Qur’an",
+        "nomor": "QS. Al-Baqarah: 185",
+        "catatan": "Teks Arab: Tanzil 1.1, dipertahankan apa adanya. Tanda ... menandai penghilangan teks dan tidak dibaca. Transliterasi merupakan bantuan baca, bukan panduan seluruh hukum tajwid.",
+        "derajat": "Al-Qur’an (bukan penilaian hadis)",
+        "kitab_en": "The Quran",
+        "nomor_en": "Qur'an, Al-Baqarah: 185",
+        "catatan_en": "Arabic: Tanzil 1.1, retained unchanged. The ... marks omitted text and is not recited. Transliteration is a reading aid, not a guide to all tajwid rules.",
+        "derajat_en": "Quranic text (not a hadith grading)",
+        "url": "https://quran.com/2/185"
+      },
+      "konteks": "Keterangan tentang turunnya Al-Qur’an pada Ramadan serta kewajiban dan kemudahan puasa. Materi tadabur, tanpa menetapkan bacaan doa khusus. Ayat yang menerangkan dzikir atau ruqyah tidak otomatis menetapkan pengamalan khusus ayat itu sendiri.",
+      "konteks_en": "The Quran's revelation in Ramadan and the obligation and concessions of fasting. Reflection material, without prescribing a dedicated prayer recitation. A verse teaching remembrance or discussing healing does not itself prescribe a special recitation of that verse.",
+      "status": "disetujui",
+      "catatan_telaah": "Tahap 4: layak terbit di ruang tadabur/tilawah setelah teks Arab dibandingkan persis dengan Tanzil 1.1 dan kelengkapan dua bahasa diperiksa. Bukan kandidat AI pencarian doa atau jadwal dzikir. Telaah dan terjemahan tahap sebelumnya dipertahankan; tidak ditambahkan keutamaan, waktu, atau hitungan baru.",
+      "ditelaah_oleh": "Codex — telaah berbantuan AI",
+      "sumber_asal": "https://quran.com/duas/fasting#2:185",
+      "diambil_pada": "2026-10-13",
+      "butuh_terjemahan_id": false,
+      "created_at": "2026-10-13 10:47:43.940962+00",
+      "updated_at": "2026-10-16 08:36:53.131791+00",
+      "jenis_materi": "ayat_renungan",
+      "status_verifikasi": "terverifikasi",
+      "bukti_telaah": [
+        {
+          "url": "https://quran.com/2/185",
+          "catatan": "Keterangan tentang turunnya Al-Qur’an pada Ramadan serta kewajiban dan kemudahan puasa. Materi narasi/pengajaran tidak diubah menjadi doa atau ritual khusus."
+        },
+        {
+          "url": "https://tanzil.net/download/",
+          "catatan": "Teks lengkap menggunakan kata kanonik Tanzil 1.1."
+        },
+        {
+          "url": "https://tanzil.net/download/",
+          "catatan": "Tahap 4: cocok persis dengan lafaz kanonik; batas ayat dan nomor tampil dipisahkan dari lafaz. Diterbitkan sebagai materi tadabur/tilawah."
+        }
+      ],
+      "ditelaah_pada": "2026-10-16T08:02:35.120955+00:00",
+      "duplicate_of": null
+    },
+    {
+      "id": "quran-dua-2-186",
+      "judul": "Kedekatan Allah dan pengabulan doa",
+      "judul_en": "Allah's nearness and response to prayer",
+      "situasi": "Tadabur: Kedekatan Allah dan pengabulan doa",
+      "situasi_en": "Reflection: Allah's nearness and response to prayer",
+      "tags": [
+        "al-quran",
+        "ayat-renungan"
+      ],
+      "arab": "وَإِذَا سَأَلَكَ عِبَادِى عَنِّى فَإِنِّى قَرِيبٌ ۖ أُجِيبُ دَعْوَةَ ٱلدَّاعِ إِذَا دَعَانِ ۖ فَلْيَسْتَجِيبُوا۟ لِى وَلْيُؤْمِنُوا۟ بِى لَعَلَّهُمْ يَرْشُدُونَ",
+      "transliterasi": "wa’iżā sa’alaka ‘ibādī ‘annī fa’innī qarībun ujību da‘wata al-dā‘i iżā da‘āni falyastajībū lī walyu’minū bī la‘allahum yarsyudūna",
+      "transliterasi_en": "waʾidhā saʾalaka ʿibādī ʿannī faʾinnī qarībun ujību daʿwata al-dāʿi idhā daʿāni falyastajībū lī walyuʾminū bī laʿallahum yarshudūna",
+      "arti": "Apabila hamba-hamba-Ku bertanya kepadamu (wahai Nabi) tentang Aku, maka sesungguhnya Aku dekat. Aku mengabulkan permohonan orang yang berdoa apabila dia berdoa kepada-Ku. Maka hendaklah mereka memenuhi perintah-Ku dan beriman kepada-Ku, agar mereka senantiasa berada dalam kebenaran.",
+      "arti_en": "When My servants ask you (O Prophet) about Me: I am truly near. I respond to one’s prayer when they call upon Me. So let them respond (with obedience) to Me and believe in Me, perhaps they will be guided (to the Right Way).",
+      "sumber": {
+        "kitab": "Al-Qur’an",
+        "nomor": "QS. Al-Baqarah: 186",
+        "catatan": "Teks Arab: Tanzil 1.1, dipertahankan apa adanya. Tanda ... menandai penghilangan teks dan tidak dibaca. Transliterasi merupakan bantuan baca, bukan panduan seluruh hukum tajwid.",
+        "derajat": "Al-Qur’an (bukan penilaian hadis)",
+        "kitab_en": "The Quran",
+        "nomor_en": "Qur'an, Al-Baqarah: 186",
+        "catatan_en": "Arabic: Tanzil 1.1, retained unchanged. The ... marks omitted text and is not recited. Transliteration is a reading aid, not a guide to all tajwid rules.",
+        "derajat_en": "Quranic text (not a hadith grading)",
+        "url": "https://quran.com/2/186"
+      },
+      "konteks": "Firman Allah tentang kedekatan-Nya dan pengabulan doa, disertai perintah taat dan beriman. Materi tadabur, tanpa menetapkan bacaan doa khusus. Ayat yang menerangkan dzikir atau ruqyah tidak otomatis menetapkan pengamalan khusus ayat itu sendiri.",
+      "konteks_en": "Allah's statement about His nearness and response to prayer, with a call to obedience and faith. Reflection material, without prescribing a dedicated prayer recitation. A verse teaching remembrance or discussing healing does not itself prescribe a special recitation of that verse.",
+      "status": "disetujui",
+      "catatan_telaah": "Tahap 4: layak terbit di ruang tadabur/tilawah setelah teks Arab dibandingkan persis dengan Tanzil 1.1 dan kelengkapan dua bahasa diperiksa. Bukan kandidat AI pencarian doa atau jadwal dzikir. Telaah dan terjemahan tahap sebelumnya dipertahankan; tidak ditambahkan keutamaan, waktu, atau hitungan baru.",
+      "ditelaah_oleh": "Codex — telaah berbantuan AI",
+      "sumber_asal": "https://quran.com/duas/fasting#2:186",
+      "diambil_pada": "2026-10-13",
+      "butuh_terjemahan_id": false,
+      "created_at": "2026-10-13 10:47:43.940962+00",
+      "updated_at": "2026-10-16 08:36:53.131791+00",
+      "jenis_materi": "ayat_renungan",
+      "status_verifikasi": "terverifikasi",
+      "bukti_telaah": [
+        {
+          "url": "https://quran.com/2/186",
+          "catatan": "Firman Allah tentang kedekatan-Nya dan pengabulan doa, disertai perintah taat dan beriman. Materi narasi/pengajaran tidak diubah menjadi doa atau ritual khusus."
+        },
+        {
+          "url": "https://tanzil.net/download/",
+          "catatan": "Teks lengkap menggunakan kata kanonik Tanzil 1.1."
+        },
+        {
+          "url": "https://tanzil.net/download/",
+          "catatan": "Tahap 4: cocok persis dengan lafaz kanonik; batas ayat dan nomor tampil dipisahkan dari lafaz. Diterbitkan sebagai materi tadabur/tilawah."
+        }
+      ],
+      "ditelaah_pada": "2026-10-16T08:02:35.120955+00:00",
+      "duplicate_of": null
+    },
+    {
+      "id": "quran-dua-2-187",
+      "judul": "Batas waktu puasa dan ketentuan iktikaf",
+      "judul_en": "The limits of fasting and rules of retreat",
+      "situasi": "Tadabur: Batas waktu puasa dan ketentuan iktikaf",
+      "situasi_en": "Reflection: The limits of fasting and rules of retreat",
+      "tags": [
+        "al-quran",
+        "ayat-renungan"
+      ],
+      "arab": "أُحِلَّ لَكُمْ لَيْلَةَ ٱلصِّيَامِ ٱلرَّفَثُ إِلَىٰ نِسَآئِكُمْ ۚ هُنَّ لِبَاسٌ لَّكُمْ وَأَنتُمْ لِبَاسٌ لَّهُنَّ ۗ عَلِمَ ٱللَّهُ أَنَّكُمْ كُنتُمْ تَخْتَانُونَ أَنفُسَكُمْ فَتَابَ عَلَيْكُمْ وَعَفَا عَنكُمْ ۖ فَٱلْـَٰٔنَ بَٰشِرُوهُنَّ وَٱبْتَغُوا۟ مَا كَتَبَ ٱللَّهُ لَكُمْ ۚ وَكُلُوا۟ وَٱشْرَبُوا۟ حَتَّىٰ يَتَبَيَّنَ لَكُمُ ٱلْخَيْطُ ٱلْأَبْيَضُ مِنَ ٱلْخَيْطِ ٱلْأَسْوَدِ مِنَ ٱلْفَجْرِ ۖ ثُمَّ أَتِمُّوا۟ ٱلصِّيَامَ إِلَى ٱلَّيْلِ ۚ وَلَا تُبَٰشِرُوهُنَّ وَأَنتُمْ عَٰكِفُونَ فِى ٱلْمَسَٰجِدِ ۗ تِلْكَ حُدُودُ ٱللَّهِ فَلَا تَقْرَبُوهَا ۗ كَذَٰلِكَ يُبَيِّنُ ٱللَّهُ ءَايَٰتِهِۦ لِلنَّاسِ لَعَلَّهُمْ يَتَّقُونَ",
+      "transliterasi": "uḥilla lakum lailata al-ṣiyāmi al-rafaṡu ilā nisā’ikum hunna libāsun lakum wa’antum libāsun lahunna ‘alima Allāhu annakum kuntum takhtānūna anfusakum fatāba ‘alaikum wa‘afā ‘ankum fa-al-’āna bāsyirūhunna wabtaghū mā kataba Allāhu lakum wakulū wasyrabū ḥattā yatabayyana lakumu al-khaiṭu al-’abyaḍu mina al-khaiṭi al-’aswadi mina al-fajri ṡumma atimmū al-ṣiyāma ilā al-laili walā tubāsyirūhunna wa’antum ‘ākifūna fī al-masājidi tilka ḥudūdu Allāhi falā taqrabūhā każālika yubayyinu Allāhu āyātihi lil-nāsi la‘allahum yattaqūna",
+      "transliterasi_en": "uḥilla lakum laylata al-ṣiyāmi al-rafathu ilā nisāʾikum hunna libāsun lakum waʾantum libāsun lahunna ʿalima Allāhu annakum kuntum takhtānūna anfusakum fatāba ʿalaykum waʿafā ʿankum fa-al-ʾāna bāshirūhunna wabtaghū mā kataba Allāhu lakum wakulū washrabū ḥattā yatabayyana lakumu al-khayṭu al-ʾabyaḍu mina al-khayṭi al-ʾaswadi mina al-fajri thumma atimmū al-ṣiyāma ilā al-layli walā tubāshirūhunna waʾantum ʿākifūna fī al-masājidi tilka ḥudūdu Allāhi falā taqrabūhā kadhālika yubayyinu Allāhu āyātihi lil-nāsi laʿallahum yattaqūna",
+      "arti": "Dihalalkan bagimu pada malam hari puasa bercampur dengan istrimu. Mereka adalah pakaian bagimu dan kamu adalah pakaian bagi mereka. Allah mengetahui bahwa kamu tidak dapat menahan dirimu, maka Dia menerima tobatmu dan memaafkanmu. Kini campurilah mereka dan carilah apa yang telah ditetapkan Allah bagimu. Makan dan minumlah hingga jelas bagimu (perbedaan) antara benang putih dan benang hitam, yaitu fajar. Kemudian sempurnakanlah puasa sampai (datang) malam. Jangan campuri mereka ketika kamu sedang beriktikaf di masjid. Itulah batas-batas (ketentuan) Allah, maka janganlah kamu mendekatinya. Demikianlah Allah menerangkan ayat-ayat-Nya kepada manusia agar mereka bertakwa.",
+      "arti_en": "It has been made permissible for you to be intimate with your wives during the nights preceding the fast. Your spouses are a garment for you as you are for them. Allah knows that you were deceiving yourselves. So He has accepted your repentance and pardoned you. So now you may be intimate with them and seek what Allah has prescribed for you. (You may) eat and drink until you see the light of dawn breaking the darkness of night, then complete the fast until nightfall. Do not be intimate with your spouses while you are meditating in the mosques. These are the limits set by Allah, so do not exceed them. This is how Allah makes His revelations clear to people, so they may become mindful (of Him).",
+      "sumber": {
+        "kitab": "Al-Qur’an",
+        "nomor": "QS. Al-Baqarah: 187",
+        "catatan": "Teks Arab: Tanzil 1.1, dipertahankan apa adanya. Tanda ... menandai penghilangan teks dan tidak dibaca. Transliterasi merupakan bantuan baca, bukan panduan seluruh hukum tajwid.",
+        "derajat": "Al-Qur’an (bukan penilaian hadis)",
+        "kitab_en": "The Quran",
+        "nomor_en": "Qur'an, Al-Baqarah: 187",
+        "catatan_en": "Arabic: Tanzil 1.1, retained unchanged. The ... marks omitted text and is not recited. Transliteration is a reading aid, not a guide to all tajwid rules.",
+        "derajat_en": "Quranic text (not a hadith grading)",
+        "url": "https://quran.com/2/187"
+      },
+      "konteks": "Pengajaran tentang malam Ramadan, fajar, penyempurnaan puasa, dan iktikaf. Materi tadabur, tanpa menetapkan bacaan doa khusus. Ayat yang menerangkan dzikir atau ruqyah tidak otomatis menetapkan pengamalan khusus ayat itu sendiri.",
+      "konteks_en": "Teaching about Ramadan nights, dawn, completing the fast, and retreat in the mosque. Reflection material, without prescribing a dedicated prayer recitation. A verse teaching remembrance or discussing healing does not itself prescribe a special recitation of that verse.",
+      "status": "disetujui",
+      "catatan_telaah": "Tahap 4: layak terbit di ruang tadabur/tilawah setelah teks Arab dibandingkan persis dengan Tanzil 1.1 dan kelengkapan dua bahasa diperiksa. Bukan kandidat AI pencarian doa atau jadwal dzikir. Telaah dan terjemahan tahap sebelumnya dipertahankan; tidak ditambahkan keutamaan, waktu, atau hitungan baru.",
+      "ditelaah_oleh": "Codex — telaah berbantuan AI",
+      "sumber_asal": "https://quran.com/duas/fasting#2:187",
+      "diambil_pada": "2026-10-13",
+      "butuh_terjemahan_id": false,
+      "created_at": "2026-10-13 10:47:43.940962+00",
+      "updated_at": "2026-10-16 08:36:53.131791+00",
+      "jenis_materi": "ayat_renungan",
+      "status_verifikasi": "terverifikasi",
+      "bukti_telaah": [
+        {
+          "url": "https://quran.com/2/187",
+          "catatan": "Pengajaran tentang malam Ramadan, fajar, penyempurnaan puasa, dan iktikaf. Materi narasi/pengajaran tidak diubah menjadi doa atau ritual khusus."
+        },
+        {
+          "url": "https://tanzil.net/download/",
+          "catatan": "Teks lengkap menggunakan kata kanonik Tanzil 1.1."
+        },
+        {
+          "url": "https://tanzil.net/download/",
+          "catatan": "Tahap 4: cocok persis dengan lafaz kanonik; batas ayat dan nomor tampil dipisahkan dari lafaz. Diterbitkan sebagai materi tadabur/tilawah."
+        }
+      ],
+      "ditelaah_pada": "2026-10-16T08:02:35.120955+00:00",
+      "duplicate_of": null
+    }
+  ]
+}
+

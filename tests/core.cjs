@@ -26,6 +26,9 @@ const { GET: collection } = require('../app/api/koleksi/route.ts');
 const { GET: dhikr } = require('../app/api/dzikir/route.ts');
 const { NextRequest } = require('next/server');
 const { ROUTES, routeLocale, localizedPath } = require('../lib/routes.ts');
+const { getReadingSummaries, getReading } = require('../lib/reading-store.ts');
+const { readingManifest, readingPath, READING_ALIAS, readingAlias } = require('../lib/readings.ts');
+const { createHash } = require('node:crypto');
 for (const route of Object.values(ROUTES)) {
   assert.equal(localizedPath(route.id, 'en'), route.en);
   assert.equal(localizedPath(route.en, 'id'), route.id);
@@ -35,6 +38,10 @@ for (const route of Object.values(ROUTES)) {
 assert.equal(localizedPath('/en/dhikr/', 'id'), '/dzikir');
 assert.equal(localizedPath('/admin', 'en'), '/admin');
 assert.equal(routeLocale('/not-a-page'), undefined);
+assert.equal(localizedPath('/tadabur/quran-dua-13-28', 'en'), '/en/readings/quran-dua-13-28');
+assert.equal(localizedPath('/en/readings/duas-258', 'id'), '/tadabur/duas-258');
+assert.equal(routeLocale('/en/readings/duas-258'), 'en');
+assert.equal(routeLocale('/tadabur/duas-258'), 'id');
 
 (async () => {
   const corpus = await getCorpusTayang();
@@ -44,6 +51,32 @@ assert.equal(routeLocale('/not-a-page'), undefined);
   assert(!('max_tokens' in reasoning) && !('temperature' in reasoning));
   assert('max_tokens' in modelParameters('generic-model'));
   assert.equal(corpus.length, 139);
+  const readings = await getReadingSummaries();
+  assert.equal(readings.length, 49);
+  assert.equal(readings.filter(e => e.category === 'tilawah').length, 2);
+  assert(!readings.some(e => e.id === 'quran-dua-21-85'));
+  assert.equal(READING_ALIAS['quran-dua-21-85'], 'quran-dua-21-85-86');
+  assert.equal(readingAlias('constructor'), undefined);
+  assert.equal(readingAlias('__proto__'), undefined);
+  for (const m of readingManifest) {
+    const e = await getReading(m.id);
+    assert(e && e.status === 'disetujui');
+    assert.deepEqual(publicationIssues(e, 'reading'), []);
+    assert(publicationIssues(e).length > 0, 'Reading must never pass the prayer publication gate');
+    assert(!corpus.some(p => p.id === e.id));
+    assert.equal(createHash('md5').update(e.arab).digest('hex'), m.arab_md5);
+    for (const s of m.sections) {
+      assert.equal(s.verses.filter(v => v.verse > 0).length, s.last - s.first + 1);
+      for (const v of s.verses) assert(v.end > v.start && e.arab.slice(v.start, v.end).trim());
+    }
+  }
+  const longReading = await getReading('duas-258');
+  assert(longReading.transliterasi.length > 4000);
+  assert.equal(normalizeCorpusEntry(longReading).status, 'disetujui');
+  assert.equal(normalizeCorpusEntry({...longReading, arti_en:''}).status, 'draf');
+  assert.equal(await getReading('duas-158'), null);
+  assert.equal(await getReading('unknown'), null);
+  assert.equal(readingPath('duas-258','en'), '/en/readings/duas-258');
   assert(corpus.find(e => e.id === 'dzikir-pagi-5').transliterasi.includes('ilāhi al-nāsi'));
   assert(corpus.find(e => e.id === 'quran-dua-14-37-38').transliterasi.includes('liyuqīmū al-ṣalāta'));
   for (const e of corpus) assert.deepEqual(publicationIssues(e), [], e.id);
@@ -119,7 +152,20 @@ assert.equal(routeLocale('/not-a-page'), undefined);
   assert.equal((await collection(new NextRequest('http://localhost/api/koleksi?ids=bad%22id'))).status, 400);
   const unavailable = await collection(new NextRequest('http://localhost/api/koleksi?ids=dzikir-pagi-18,duas-375'));
   assert.deepEqual((await unavailable.json()).hasil, []);
+  const readingCollection = await collection(new NextRequest('http://localhost/api/koleksi?ids=duas-258,quran-dua-13-28'));
+  assert.deepEqual((await readingCollection.json()).hasil, []);
   const restored = await collection(new NextRequest('http://localhost/api/koleksi?ids=dzikir-pagi-19'));
   assert.equal((await restored.json()).hasil[0].sumber.url, 'https://quran.com/9/129');
+  // Even if an upstream query returns the wrong kind, the prayer gate must reject it.
+  process.env.SUPABASE_URL = 'https://example.invalid'; process.env.SUPABASE_ANON_KEY = 'test';
+  let prayerQuery;
+  global.fetch = async (url) => { prayerQuery = new URL(url); return Response.json([longReading]); };
+  assert.deepEqual(await getCorpusTayang(), []);
+  assert.equal(prayerQuery.searchParams.get('jenis_materi'), 'in.(doa,dzikir)');
+  const changedArabic = {...longReading, arab:longReading.arab.replace('ٱللَّهِ','ٱللَّهُ')};
+  global.fetch = async () => Response.json([changedArabic]);
+  assert.equal(await getReading('duas-258'), null, 'Changed Arabic must not use stale verse positions');
+  global.fetch = realFetch;delete process.env.SUPABASE_URL;delete process.env.SUPABASE_ANON_KEY;
   console.log('PASS: corpus, publication gate, schedules, bilingual retrieval, aliases, signed sessions, AI ID isolation, invalid input and held collections');
 })().catch(e => { console.error(e); process.exitCode = 1; });
+
