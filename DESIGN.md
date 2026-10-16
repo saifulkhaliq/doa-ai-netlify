@@ -4,25 +4,28 @@ User direction, 2026-10-16: modern, simple, mobile-first, high readability;
 replace green and use KFGQPC Uthmani Hafs for Arabic.
 
 ## Direction and roles
-An everyday reader with editorial restraint: paper background, dark ink,
-muted plum actions and small warm-earth labels. Content and the supplied hands mark
-provide identity. No ornamental motifs, promotional stats, gradients or glass.
-`paper` #f2eee8; `surface` #fcfaf6; `line` #d9d0c7; `brand` #62516b;
-`heading` #302b32; `ink` #3e3740; `muted` #6b626b; `accent` #875c45;
-`accent-soft` #eee2d8; `control` #91828e; `selection` #e3d9e8;
-`scrollbar` #a99ca8. Use `surface` for cards, fields' enclosing panels, menus,
-and dialogs; reserve white for text on dark action backgrounds. Red/amber remain
-reserved for actual warning/error states. Logo and favicon use the same plum.
+An everyday reader with bright warm-cream pages, near-white ivory cards,
+terracotta actions and restrained honey-brown labels. Content and the supplied
+hands mark provide identity. No ornamental motifs, gradients or glass.
+`surface` #fffdf8; `control` #9b846d; `selection` #ffe0bc; `scrollbar` #b59b80; `paper` #fff8ed; `line` #ead8bf; `brand` #a45238; `heading` #3f3027; `accent` #805f30; `accent-soft` #ffecd5; `ink` #4b3b30; `muted` #786453.
+Use semantic roles throughout public/admin panels. Reserve white for text on dark
+actions. Error/destructive states retain red; distinguish them with explicit text.
+Logo and favicon use the same terracotta. Keep the existing single focus treatment.
 
-Palette revision, 2026-10-16: warmer cream/ivory surfaces reduce the visual jump
-between page and cards. Exact colors are a project choice informed by UI-UX Pro
-Max's Book & Reading Tracker role guidance; its amber and the generic generated
-neumorphism/testimonial template were not applied to this reading application.
-Calculated sRGB contrast against paper / surface: heading 11.98 / 13.28, body
-9.95 / 11.04, muted 5.07 / 5.62, brand 6.25 / 6.93, accent 4.98 / 5.52.
-White action text on brand: 7.22; control boundary against paper: 3.14.
-These checks cover the defined solid-color pairs, not a claim of whole-site
-accessibility certification. Keep the existing single focus treatment.
+Palette revision, 2026-10-16: user asked for brighter and warmer after the muted
+plum version. Raise surface brightness and replace plum/gray with terracotta,
+honey and warm brown. Exact colors are a project choice informed by UI-UX Pro
+Max's Book & Reading Tracker role guidance. Preserve the reading-first layout.
+
+Calculated sRGB contrast against paper / surface:
+- heading: 11.96 / 12.42
+- ink: 10.12 / 10.5
+- muted: 5.31 / 5.51
+- brand: 5.18 / 5.38
+- accent: 5.53 / 5.74
+
+White action text on brand: 5.47; control boundary against paper: 3.36.
+Checks cover defined solid-color pairs, not whole-site certification.
 
 ## Type and rhythm
 Arabic: original KFGQPC HAFS Uthmanic Script Regular 0.18, self-hosted unchanged;
