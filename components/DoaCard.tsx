@@ -1,6 +1,7 @@
 import type { Locale } from '@/lib/i18n';
 import { STRINGS } from '@/lib/i18n';
 import SourceGrade from './SourceGrade';
+import QuranArabicText from './QuranArabicText';
 
 export interface Sumber {
   kitab: string;
@@ -50,7 +51,7 @@ export default function DoaCard({ doa, locale, onSave, saved, embedded = false }
       {!embedded && <h2 className="mt-1 text-xl font-bold text-heading">{title}</h2>}
 
       <p lang="ar" dir="rtl" className="arab text-[1.7rem] sm:text-4xl text-heading text-right mt-6">
-        {doa.arab}
+        <QuranArabicText id={doa.id} text={doa.arab} en={en} />
       </p>
 
       <div className="mt-6 space-y-4 text-base leading-relaxed">

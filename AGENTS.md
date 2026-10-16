@@ -63,3 +63,13 @@ sequence is ya + fatha + tatweel + hamza-above + damma; never strip tatweel
 as decorative cleanup or ignore it in canonical comparison. The earlier
 audit tolerance missed two copies of this word. See
 docs/kursi-tatweel-correction-2026-10-17.md.
+
+## Quran verse boundaries and Indonesian terminology
+
+User requirement (2026-10-17): full Quran surat readings must show reviewed
+verse boundaries and mushaf-style numbered markers. Keep markers out of
+stored Arabic, and keep the unnumbered basmala separate for surat 112–114.
+Hafs 0.18 shapes Arabic-Indic digits into numbered ornaments: do not prepend
+U+06DD or manually overlay another frame. Preserve the font and Arabic bytes.
+Use Surat/surat in Indonesian titles and copy; keep English fields separate.
+See docs/quran-verse-markers.md for verification and progress-state requirements.

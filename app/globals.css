@@ -61,3 +61,8 @@ details[open] > .disclosure-summary .disclosure-chevron { transform: rotate(180d
 main > div, main > section, main > article { padding-bottom: 1rem; }
 @media (min-width: 640px) { .home-intro h1 { font-size: clamp(2.25rem, 4vw, 2.75rem); } }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, *::before, *::after { animation: none !important; transition: none !important; } }
+
+/* Verse ornaments are presentation, never inserted into stored Quran text. */
+.quran-basmala { display: block; margin-block-end: .45em; }
+.quran-verse-ending { white-space: nowrap; }
+.ayah-marker { display: inline-block; margin-inline: .12em; font-family: var(--font-hafs), var(--font-quran-fallback), serif; font-size: 1em; font-weight: 400; line-height: 1; direction: rtl; unicode-bidi: isolate; white-space: nowrap; vertical-align: baseline; }
