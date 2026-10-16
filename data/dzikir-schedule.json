@@ -1,28 +1,49 @@
 [
   {
+    "entry_id": "dzikir-pagi-2",
+    "waktu": "pagi",
+    "urutan": 1,
+    "pengulangan": 1,
+    "rujukan_waktu": "Hisn 75 — Al-Qur’an; rujukan amalan dalam Hisn"
+  },
+  {
+    "entry_id": "dzikir-pagi-3",
+    "waktu": "pagi",
+    "urutan": 2,
+    "pengulangan": 3,
+    "rujukan_waktu": "Hisn 76 — Al-Qur’an; hasan (al-Albani, Abu Dawud 5082)"
+  },
+  {
+    "entry_id": "dzikir-pagi-4",
+    "waktu": "pagi",
+    "urutan": 3,
+    "pengulangan": 3,
+    "rujukan_waktu": "Hisn 76 — Al-Qur’an; hasan (al-Albani, Abu Dawud 5082)"
+  },
+  {
+    "entry_id": "dzikir-pagi-5",
+    "waktu": "pagi",
+    "urutan": 4,
+    "pengulangan": 3,
+    "rujukan_waktu": "Hisn 76 — Al-Qur’an; hasan (al-Albani, Abu Dawud 5082)"
+  },
+  {
     "entry_id": "dzikir-pagi-6",
     "waktu": "pagi",
     "urutan": 5,
     "pengulangan": 1,
-    "rujukan_waktu": "hisn:78 — Sahih (Muslim 2723a)"
+    "rujukan_waktu": "Hisn 77 — Sahih (Muslim 2723a)"
   },
   {
     "entry_id": "dzikir-pagi-7",
     "waktu": "pagi",
     "urutan": 6,
     "pengulangan": 1,
-    "rujukan_waktu": "hisn:79 — Sahih (al-Albani, dalam rujukan Hisn)"
+    "rujukan_waktu": "Hisn 78 — Sahih (al-Albani, dalam rujukan Hisn)"
   },
   {
     "entry_id": "dzikir-pagi-8",
     "waktu": "pagi",
-    "urutan": 7,
-    "pengulangan": 1,
-    "rujukan_waktu": "bukhari:6306 — Sahih"
-  },
-  {
-    "entry_id": "dzikir-pagi-8",
-    "waktu": "petang",
     "urutan": 7,
     "pengulangan": 1,
     "rujukan_waktu": "bukhari:6306 — Sahih"
@@ -35,22 +56,8 @@
     "rujukan_waktu": "abudawud:5090 — Hasan sanadnya (al-Albani)"
   },
   {
-    "entry_id": "dzikir-pagi-9",
-    "waktu": "petang",
-    "urutan": 8,
-    "pengulangan": 3,
-    "rujukan_waktu": "abudawud:5090 — Hasan sanadnya (al-Albani)"
-  },
-  {
     "entry_id": "dzikir-pagi-10",
     "waktu": "pagi",
-    "urutan": 9,
-    "pengulangan": 1,
-    "rujukan_waktu": "abudawud:5074 — Sahih (al-Albani)"
-  },
-  {
-    "entry_id": "dzikir-pagi-10",
-    "waktu": "petang",
     "urutan": 9,
     "pengulangan": 1,
     "rujukan_waktu": "abudawud:5074 — Sahih (al-Albani)"
@@ -63,22 +70,8 @@
     "rujukan_waktu": "tirmidhi:3392 — Hasan sahih (at-Tirmidzi)"
   },
   {
-    "entry_id": "dzikir-pagi-11",
-    "waktu": "petang",
-    "urutan": 10,
-    "pengulangan": 1,
-    "rujukan_waktu": "tirmidhi:3392 — Hasan sahih (at-Tirmidzi)"
-  },
-  {
     "entry_id": "dzikir-pagi-12",
     "waktu": "pagi",
-    "urutan": 11,
-    "pengulangan": 3,
-    "rujukan_waktu": "abudawud:5088 — Sahih (al-Albani)"
-  },
-  {
-    "entry_id": "dzikir-pagi-12",
-    "waktu": "petang",
     "urutan": 11,
     "pengulangan": 3,
     "rujukan_waktu": "abudawud:5088 — Sahih (al-Albani)"
@@ -88,47 +81,26 @@
     "waktu": "pagi",
     "urutan": 12,
     "pengulangan": 3,
-    "rujukan_waktu": "hisn:88 — Hasan (Ibnu Baz, rujukan Hisn)"
-  },
-  {
-    "entry_id": "dzikir-pagi-13",
-    "waktu": "petang",
-    "urutan": 12,
-    "pengulangan": 3,
-    "rujukan_waktu": "hisn:88 — Hasan (Ibnu Baz, rujukan Hisn)"
+    "rujukan_waktu": "Hisn 87 — Hasan (Ibnu Baz, rujukan Hisn)"
   },
   {
     "entry_id": "dzikir-pagi-14",
     "waktu": "pagi",
     "urutan": 13,
     "pengulangan": 1,
-    "rujukan_waktu": "hisn:89 — Sahih (al-Hakim dan al-Albani, rujukan Hisn)"
-  },
-  {
-    "entry_id": "dzikir-pagi-14",
-    "waktu": "petang",
-    "urutan": 13,
-    "pengulangan": 1,
-    "rujukan_waktu": "hisn:89 — Sahih (al-Hakim dan al-Albani, rujukan Hisn)"
+    "rujukan_waktu": "Hisn 88 — Sahih (al-Hakim dan al-Albani, rujukan Hisn)"
   },
   {
     "entry_id": "dzikir-pagi-15",
     "waktu": "pagi",
     "urutan": 14,
     "pengulangan": 1,
-    "rujukan_waktu": "hisn:91 — Sanad sahih (an-Nawawi, Al-Adzkar 113)"
+    "rujukan_waktu": "Hisn 90 — Sanad sahih (an-Nawawi, Al-Adzkar 113)"
   },
   {
     "entry_id": "dzikir-pagi-20",
     "waktu": "pagi",
     "urutan": 15,
-    "pengulangan": 1,
-    "rujukan_waktu": "abudawud:5077 — Sahih (al-Albani)"
-  },
-  {
-    "entry_id": "dzikir-pagi-20",
-    "waktu": "petang",
-    "urutan": 14,
     "pengulangan": 1,
     "rujukan_waktu": "abudawud:5077 — Sahih (al-Albani)"
   },
@@ -140,18 +112,130 @@
     "rujukan_waktu": "muslim:2726a — Sahih"
   },
   {
-    "entry_id": "dzikir-pagi-22",
-    "waktu": "petang",
-    "urutan": 15,
-    "pengulangan": 3,
-    "rujukan_waktu": "hisn:98 — Sahih (al-Albani, rujukan Hisn)"
-  },
-  {
     "entry_id": "dzikir-pagi-23",
     "waktu": "pagi",
     "urutan": 17,
     "pengulangan": 100,
     "rujukan_waktu": "muslim:2692 — Sahih"
+  },
+  {
+    "entry_id": "dzikir-pagi-16",
+    "waktu": "pagi",
+    "urutan": 18,
+    "pengulangan": 4,
+    "rujukan_waktu": "Hisn 80; hasan menurut Ibnu Baz, daif menurut al-Albani — lihat konteks dan bukti per entri"
+  },
+  {
+    "entry_id": "dzikir-pagi-17",
+    "waktu": "pagi",
+    "urutan": 19,
+    "pengulangan": 1,
+    "rujukan_waktu": "Hisn 81; hasan menurut Ibnu Baz, daif menurut al-Albani — lihat konteks dan bukti per entri"
+  },
+  {
+    "entry_id": "dzikir-pagi-2",
+    "waktu": "petang",
+    "urutan": 1,
+    "pengulangan": 1,
+    "rujukan_waktu": "Hisn 75 — Al-Qur’an; rujukan amalan dalam Hisn"
+  },
+  {
+    "entry_id": "dzikir-pagi-3",
+    "waktu": "petang",
+    "urutan": 2,
+    "pengulangan": 3,
+    "rujukan_waktu": "Hisn 76 — Al-Qur’an; hasan (al-Albani, Abu Dawud 5082)"
+  },
+  {
+    "entry_id": "dzikir-pagi-4",
+    "waktu": "petang",
+    "urutan": 3,
+    "pengulangan": 3,
+    "rujukan_waktu": "Hisn 76 — Al-Qur’an; hasan (al-Albani, Abu Dawud 5082)"
+  },
+  {
+    "entry_id": "dzikir-pagi-5",
+    "waktu": "petang",
+    "urutan": 4,
+    "pengulangan": 3,
+    "rujukan_waktu": "Hisn 76 — Al-Qur’an; hasan (al-Albani, Abu Dawud 5082)"
+  },
+  {
+    "entry_id": "dzikir-petang-6",
+    "waktu": "petang",
+    "urutan": 5,
+    "pengulangan": 1,
+    "rujukan_waktu": "Hisn 77 — Sahih (rujukan Hisn)"
+  },
+  {
+    "entry_id": "dzikir-petang-7",
+    "waktu": "petang",
+    "urutan": 6,
+    "pengulangan": 1,
+    "rujukan_waktu": "Hisn 78 — Sahih (rujukan Hisn)"
+  },
+  {
+    "entry_id": "dzikir-pagi-8",
+    "waktu": "petang",
+    "urutan": 7,
+    "pengulangan": 1,
+    "rujukan_waktu": "bukhari:6306 — Sahih"
+  },
+  {
+    "entry_id": "dzikir-pagi-9",
+    "waktu": "petang",
+    "urutan": 8,
+    "pengulangan": 3,
+    "rujukan_waktu": "abudawud:5090 — Hasan sanadnya (al-Albani)"
+  },
+  {
+    "entry_id": "dzikir-pagi-10",
+    "waktu": "petang",
+    "urutan": 9,
+    "pengulangan": 1,
+    "rujukan_waktu": "abudawud:5074 — Sahih (al-Albani)"
+  },
+  {
+    "entry_id": "dzikir-pagi-11",
+    "waktu": "petang",
+    "urutan": 10,
+    "pengulangan": 1,
+    "rujukan_waktu": "tirmidhi:3392 — Hasan sahih (at-Tirmidzi)"
+  },
+  {
+    "entry_id": "dzikir-pagi-12",
+    "waktu": "petang",
+    "urutan": 11,
+    "pengulangan": 3,
+    "rujukan_waktu": "abudawud:5088 — Sahih (al-Albani)"
+  },
+  {
+    "entry_id": "dzikir-pagi-13",
+    "waktu": "petang",
+    "urutan": 12,
+    "pengulangan": 3,
+    "rujukan_waktu": "Hisn 87 — Hasan (Ibnu Baz, rujukan Hisn)"
+  },
+  {
+    "entry_id": "dzikir-pagi-14",
+    "waktu": "petang",
+    "urutan": 13,
+    "pengulangan": 1,
+    "rujukan_waktu": "Hisn 88 — Sahih (al-Hakim dan al-Albani, rujukan Hisn)"
+  },
+  {
+    "entry_id": "dzikir-pagi-20",
+    "waktu": "petang",
+    "urutan": 14,
+    "pengulangan": 1,
+    "rujukan_waktu": "abudawud:5077 — Sahih (al-Albani)"
+  },
+  {
+    "entry_id": "dzikir-pagi-22",
+    "waktu": "petang",
+    "urutan": 15,
+    "pengulangan": 3,
+    "rujukan_waktu": "Hisn 97 — Sahih (al-Albani, rujukan Hisn)"
   },
   {
     "entry_id": "dzikir-pagi-23",
@@ -161,80 +245,24 @@
     "rujukan_waktu": "muslim:2692 — Sahih"
   },
   {
-    "entry_id": "dzikir-petang-6",
-    "waktu": "petang",
-    "urutan": 5,
-    "pengulangan": 1,
-    "rujukan_waktu": "hisn:78 — Sahih (rujukan Hisn)"
-  },
-  {
-    "entry_id": "dzikir-petang-7",
-    "waktu": "petang",
-    "urutan": 6,
-    "pengulangan": 1,
-    "rujukan_waktu": "hisn:79 — Sahih (rujukan Hisn)"
-  },
-  {
-    "entry_id": "dzikir-pagi-2",
-    "waktu": "pagi",
-    "urutan": 1,
-    "pengulangan": 1,
-    "rujukan_waktu": "hisn:76 — Al-Qur’an; rujukan amalan dalam Hisn"
-  },
-  {
-    "entry_id": "dzikir-pagi-2",
-    "waktu": "petang",
-    "urutan": 1,
-    "pengulangan": 1,
-    "rujukan_waktu": "hisn:76 — Al-Qur’an; rujukan amalan dalam Hisn"
-  },
-  {
-    "entry_id": "dzikir-pagi-3",
-    "waktu": "pagi",
-    "urutan": 2,
-    "pengulangan": 3,
-    "rujukan_waktu": "hisn:77 — Al-Qur’an; hasan (al-Albani, Abu Dawud 5082)"
-  },
-  {
-    "entry_id": "dzikir-pagi-3",
-    "waktu": "petang",
-    "urutan": 2,
-    "pengulangan": 3,
-    "rujukan_waktu": "hisn:77 — Al-Qur’an; hasan (al-Albani, Abu Dawud 5082)"
-  },
-  {
-    "entry_id": "dzikir-pagi-4",
-    "waktu": "pagi",
-    "urutan": 3,
-    "pengulangan": 3,
-    "rujukan_waktu": "hisn:77 — Al-Qur’an; hasan (al-Albani, Abu Dawud 5082)"
-  },
-  {
-    "entry_id": "dzikir-pagi-4",
-    "waktu": "petang",
-    "urutan": 3,
-    "pengulangan": 3,
-    "rujukan_waktu": "hisn:77 — Al-Qur’an; hasan (al-Albani, Abu Dawud 5082)"
-  },
-  {
-    "entry_id": "dzikir-pagi-5",
-    "waktu": "pagi",
-    "urutan": 4,
-    "pengulangan": 3,
-    "rujukan_waktu": "hisn:77 — Al-Qur’an; hasan (al-Albani, Abu Dawud 5082)"
-  },
-  {
-    "entry_id": "dzikir-pagi-5",
-    "waktu": "petang",
-    "urutan": 4,
-    "pengulangan": 3,
-    "rujukan_waktu": "hisn:77 — Al-Qur’an; hasan (al-Albani, Abu Dawud 5082)"
-  },
-  {
     "entry_id": "dzikir-petang-16",
     "waktu": "petang",
     "urutan": 17,
     "pengulangan": 1,
     "rujukan_waktu": "Hisn 90 (varian petang); Ahmad 15363 — sanad sahih menurut Ibnu Baz (Majmu Fatawa 26/32)"
+  },
+  {
+    "entry_id": "dzikir-petang-17",
+    "waktu": "petang",
+    "urutan": 18,
+    "pengulangan": 4,
+    "rujukan_waktu": "Hisn 80; hasan menurut Ibnu Baz, daif menurut al-Albani — lihat konteks dan bukti per entri"
+  },
+  {
+    "entry_id": "dzikir-petang-18",
+    "waktu": "petang",
+    "urutan": 19,
+    "pengulangan": 1,
+    "rujukan_waktu": "Hisn 81; hasan menurut Ibnu Baz, daif menurut al-Albani — lihat konteks dan bukti per entri"
   }
 ]

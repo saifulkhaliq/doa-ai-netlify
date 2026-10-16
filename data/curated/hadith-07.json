@@ -3,8 +3,10 @@
   "doa": [
     {
       "id": "dzikir-pagi-20",
-      "arab": "لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ",
-      "arti": "Tidak ada Ilah yang berhak diibadahi dengan benar selain Allah semata, tidak ada sekutu bagi-Nya. Bagi-Nya kerajaan dan segala pujian. Dia-lah yang berkuasa atas segala sesuatu.",
+      "judul": "Tahlil dan pujian kepada Allah",
+      "judul_en": "Tahlil and praise of Allah",
+      "situasi": "Tahlil pagi dan petang",
+      "situasi_en": "Morning and evening tahlil",
       "tags": [
         "pahala",
         "dzikir-pagi",
@@ -17,46 +19,57 @@
         "hisn-al-muslim",
         "lailahaillallah",
         "pagi",
-        "petang"
+        "petang",
+        "arafah",
+        "hari-arafah",
+        "wukuf",
+        "hajj",
+        "praise"
       ],
-      "judul": "Tahlil pagi dan petang",
-      "status": "disetujui",
-      "sumber": {
-        "kitab": "Sunan Abu Dawud",
-        "kitab_en": "Sunan Abi Dawud",
-        "nomor": "5077",
-        "nomor_en": "5077",
-        "derajat": "Sahih (al-Albani)",
-        "derajat_en": "Sahih (al-Albani)",
-        "url": "https://sunnah.com/abudawud:5077",
-        "catatan": "Jadwal menggunakan satu kali pagi dan petang menurut Abu Dawud 5077. Pilihan sepuluh kali dalam kompilasi lain memerlukan rujukan tersendiri.",
-        "catatan_en": "The schedule uses once each morning and evening according to Abu Dawud 5077. The tenfold option in other compilations needs its own reference."
-      },
+      "arab": "لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ",
+      "transliterasi": "lā ilāha illā Allāhu waḥdahu lā syarīka lahu, lahu al-mulku walahu al-ḥamdu wahuwa ‘alā kulli syai’in qadīrun",
+      "transliterasi_en": "lā ilāha illā Allāhu waḥdahu lā sharīka lahu, lahu al-mulku walahu al-ḥamdu wahuwa ʿalā kulli shayʾin qadīrun",
+      "arti": "Tidak ada Ilah yang berhak diibadahi dengan benar selain Allah semata, tidak ada sekutu bagi-Nya. Bagi-Nya kerajaan dan segala pujian. Dia-lah yang berkuasa atas segala sesuatu.",
       "arti_en": "None has the right to be worshipped but Allah alone, with no partner. To Him belongs sovereignty and all praise, and He has power over all things.",
-      "konteks": "Dibaca pada pagi dan petang. Jumlah pada jadwal mengikuti rujukan yang disebutkan, tanpa menjanjikan hasil duniawi di luar riwayat.",
-      "situasi": "Tahlil pagi dan petang",
-      "judul_en": "Morning and evening tahlil",
-      "created_at": "2026-10-13T10:57:35.746312+00:00",
-      "konteks_en": "Recited in the morning and evening. The scheduled repetition follows the cited reference; no worldly outcomes beyond the report are promised.",
-      "situasi_en": "Morning and evening tahlil",
-      "updated_at": "2026-10-13T14:51:23.044828+00:00",
+      "sumber": {
+        "url": "https://sunnah.com/abudawud:5077",
+        "kitab": "Sunan Abu Dawud",
+        "nomor": "5077",
+        "catatan": "Jadwal menggunakan satu kali pagi dan petang menurut Abu Dawud 5077. Pilihan sepuluh kali dalam kompilasi lain memerlukan rujukan tersendiri.",
+        "derajat": "Sahih (al-Albani)",
+        "kitab_en": "Sunan Abi Dawud",
+        "nomor_en": "5077",
+        "catatan_en": "The schedule uses once each morning and evening according to Abu Dawud 5077. The tenfold option in other compilations needs its own reference.",
+        "derajat_en": "Sahih (al-Albani)"
+      },
+      "konteks": "Dibaca pada pagi dan petang. Jumlah pada jadwal mengikuti rujukan yang disebutkan, tanpa menjanjikan hasil duniawi di luar riwayat. Bacaan yang sama juga terdapat dalam riwayat hari Arafah, at-Tirmidzi 3585: hasan gharib menurut at-Tirmidzi, hasan li-ghairihi menurut al-Albani dalam Hidayat al-Ruwat 2531, dan daif menurut edisi Darussalam. Konteks Arafah ditautkan pada satu teks kanonik; hitungan pagi–petang tidak dipindahkan menjadi hitungan khusus Arafah.",
+      "konteks_en": "Recited in the morning and evening. The scheduled repetition follows the cited reference; no worldly outcomes beyond the report are promised. The same wording also appears in the Arafah report, al-Tirmidhi 3585: hasan gharib according to al-Tirmidhi, hasan li-ghairihi according to al-Albani in Hidayat al-Ruwat 2531, and weak in the Darussalam edition. The Arafah context is linked to one canonical text; the morning-evening count is not assigned as a special Arafah count.",
+      "status": "disetujui",
+      "catatan_telaah": "Tahap 3: lafaz kanonik tidak berubah. Konteks Arafah dan bukti penilaian ditambahkan; tidak menerbitkan teks kedua yang identik atau menerapkan hitungan khusus Arafah.",
+      "ditelaah_oleh": "Codex — telaah berbantuan AI",
       "sumber_asal": "https://github.com/kanglerian/api-dzikir-pagi-petang (dzikr.json, MIT)",
       "diambil_pada": "2026-10-13",
-      "ditelaah_oleh": "Codex — telaah berbantuan AI",
-      "transliterasi": "lā ilāha illā Allāhu waḥdahu lā syarīka lahu, lahu al-mulku walahu al-ḥamdu wahuwa ‘alā kulli syai’in qadīrun",
-      "catatan_telaah": "Telaah berbantuan AI: sumber, penilaian riwayat, kesesuaian lafaz dan dua bahasa diperiksa; konteks dibatasi sesuai riwayat. ",
-      "transliterasi_en": "lā ilāha illā Allāhu waḥdahu lā sharīka lahu, lahu al-mulku walahu al-ḥamdu wahuwa ʿalā kulli shayʾin qadīrun",
       "butuh_terjemahan_id": false,
-      "status_verifikasi": "terverifikasi",
+      "created_at": "2026-10-13 10:57:35.746312+00",
+      "updated_at": "2026-10-16 07:50:39.928109+00",
       "jenis_materi": "dzikir",
-      "duplicate_of": null,
-      "ditelaah_pada": "2026-10-13T16:55:20.303354+00:00",
+      "status_verifikasi": "terverifikasi",
       "bukti_telaah": [
         {
           "url": "https://sunnah.com/abudawud:5077",
           "catatan": "Sahih (al-Albani); Dibaca pada pagi dan petang. Jumlah pada jadwal mengikuti rujukan yang disebutkan, tanpa menjanjikan hasil duniawi di luar riwayat. "
+        },
+        {
+          "url": "https://sunnah.com/tirmidhi:3585",
+          "catatan": "Riwayat Arafah: matan sama; hasan gharib dalam komentar at-Tirmidzi, label daif Darussalam."
+        },
+        {
+          "url": "https://dorar.net/h/kC5Kkeav",
+          "catatan": "Penilaian hasan li-ghairihi al-Albani, Hidayat al-Ruwat 2531; tidak disederhanakan menjadi sahih tanpa keterangan."
         }
-      ]
+      ],
+      "ditelaah_pada": "2026-10-16 07:46:52.729682+00",
+      "duplicate_of": null
     },
     {
       "id": "dzikir-pagi-21",
