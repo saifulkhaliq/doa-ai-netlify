@@ -8,14 +8,19 @@ audit = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(audit)
 
 class QuranTextComparison(unittest.TestCase):
-    def test_tatweel_and_spacing_are_presentation_only(self):
-        self.assertTrue(audit.quran_match("وَلَا  ئَُودُهُۥ\nحِفْظُهُمَا", audit.tokens("وَلَا يَـُٔودُهُۥ حِفْظُهُمَا")))
+    def test_only_spacing_is_presentation_only(self):
+        self.assertTrue(audit.quran_match("وَلَا  يَـُٔودُهُۥ\nحِفْظُهُمَا", audit.tokens("وَلَا يَـُٔودُهُۥ حِفْظُهُمَا")))
+
+    def test_missing_tatweel_or_ya_and_doubled_small_waw_fail(self):
+        reference = audit.tokens("يَـُٔودُهُۥ")
+        for changed in ("ئَُودُهُۥ", "ـُٔودُهُۥ", "يَـُٔودُهُۥۥ"):
+            self.assertFalse(audit.quran_match(changed, reference))
 
     def test_imlai_hamza_is_not_silently_equated(self):
         self.assertFalse(audit.quran_match("يَؤُودُهُ", audit.tokens("يَـُٔودُهُۥ")))
 
     def test_missing_vowel_and_quran_sign_fail(self):
-        for changed in ("ئَودهُۥ", "ئَُودُهُ"):
+        for changed in ("يَـٔودهُۥ", "يَـُٔودُهُ"):
             self.assertFalse(audit.quran_match(changed, audit.tokens("يَـُٔودُهُۥ")))
 
     def test_editorial_omissions_preserve_word_order(self):
