@@ -16,6 +16,15 @@ Module._resolveFilename = function(request, parent, ...rest) {
 delete process.env.SUPABASE_URL;
 delete process.env.SUPABASE_ANON_KEY;
 delete process.env.SUPABASE_SERVICE_ROLE_KEY;
+const { corpusSearchText, corpusSearchTerms, matchesCorpusSearch } = require('../lib/admin-corpus-search.ts');
+const searchFixture = { id:'doa-ilmu', judul:'Ilmu bermanfaat', judul_en:'Beneficial knowledge', arab:'اللَّهُمَّ اهْدِنِي وَارْزُقْنِي', arti:'Bimbinglah aku dan berilah aku rezeki.', arti_en:'Guide me and grant me provision.' };
+const searchIndex = corpusSearchText(searchFixture);
+for (const query of ['اللهم اهدني', 'اللَّهُمَّ', 'ٱللّٰهُمَّ', 'Guide PROVISION', 'bimbinglah rezeki', 'اَهْدِنِي rezeki', 'doa-ilmu', '   ']) {
+  assert.equal(matchesCorpusSearch(searchIndex, corpusSearchTerms(query)), true, query);
+}
+assert.equal(matchesCorpusSearch(searchIndex, corpusSearchTerms('rezeki penyakit')), false);
+assert.equal(matchesCorpusSearch(searchIndex, corpusSearchTerms('لا توجد')), false);
+assert.equal(searchFixture.arab, 'اللَّهُمَّ اهْدِنِي وَارْزُقْنِي');
 const { normalizeCorpusEntry, publicationIssues, getCorpusTayang, getDzikirTayang } = require('../lib/korpus-store.ts');
 const { retrieve } = require('../lib/corpus.ts');
 const { rankCandidates, modelParameters, selectionMessages } = require('../lib/llm.ts');
