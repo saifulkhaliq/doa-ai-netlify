@@ -45,3 +45,14 @@ A language change must not repeat the search or cancel an in-flight request.
 HomeSearchProvider in the shared root layout owns this state in memory only.
 Do not move it back into route-specific pages or persist personal situations in
 URLs, localStorage or sessionStorage. See docs/home-search-state.md.
+
+## Arabic orthography and audit policy
+
+User requirement (2026-10-16): preserve Uthmani for Quran and use Imlai for
+hadith wording. Classify by the quoted text: Quran recitations linked to a
+hadith practice reference still remain Uthmani. Never replace hamza seats,
+strip Quran signs, or use search normalization on stored/displayed Arabic.
+The Ayat al-Kursi combining-hamza spelling is intentional Uthmani, not an
+automatic correction target. Review source evidence before updating text
+fingerprints. See docs/arabic-text-audit-2026-10-16.md and run
+python scripts/audit-arabic.py plus python tests/arabic-audit.py for corpus edits.

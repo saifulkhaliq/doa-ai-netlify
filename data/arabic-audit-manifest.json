@@ -1,0 +1,2406 @@
+{
+  "review_date": "2026-10-16",
+  "policy": {
+    "quran": "Uthmani",
+    "hadith": "Imlai",
+    "comparison_ignores": [
+      "whitespace",
+      "U+0640 TATWEEL"
+    ],
+    "hadith_scope": "Character integrity and orthographic screening only; not a new source or grading review."
+  },
+  "quran_source": "https://tanzil.net/download/",
+  "quran_xml_sha256": "5de285595d804d05319568582fee5bebbe884f8ef79f1ae13051f6b03159bf20",
+  "entries": [
+    {
+      "id": "doa-bangun-tidur",
+      "status": "disetujui",
+      "kind": "hadith",
+      "arab_sha256": "262aba633c62b235e35e3d99b7efa5fa22a0b56f22e708e8aade5d20fa3a0bb4"
+    },
+    {
+      "id": "doa-kecemasan",
+      "status": "disetujui",
+      "kind": "hadith",
+      "arab_sha256": "1c1250d440751ce835e6c40ed3f6c1dc1accd3b2f10486d94f8a3f9fa2903c3c"
+    },
+    {
+      "id": "doa-keluar-rumah",
+      "status": "disetujui",
+      "kind": "hadith",
+      "arab_sha256": "3f468e127137532c296a98d70218bfb220763b7f263189d4324331d7c8ecbede"
+    },
+    {
+      "id": "doa-kesembuhan",
+      "status": "disetujui",
+      "kind": "hadith",
+      "arab_sha256": "7813b737961c85997c2659e151e2281f81525d5cbde5bb6606dedd0086ddb6ac"
+    },
+    {
+      "id": "doa-menuntut-ilmu",
+      "status": "disetujui",
+      "kind": "hadith",
+      "arab_sha256": "2015c47fbb7634290050b9827d3199ce8f7fb30d37ad1408d6a137a2f7046fba"
+    },
+    {
+      "id": "doa-sebelum-tidur",
+      "status": "disetujui",
+      "kind": "hadith",
+      "arab_sha256": "b77f665e4459f3af0053e62ce1381ac121209f3a0645edc70438c7bc46b25527"
+    },
+    {
+      "id": "duas-154",
+      "status": "disetujui",
+      "kind": "hadith",
+      "arab_sha256": "d48f12e3f89a0710fa50a2132b7999adb53244aef6ca809608cef0348d91a28c"
+    },
+    {
+      "id": "duas-158",
+      "status": "disetujui",
+      "kind": "hadith",
+      "arab_sha256": "f7d1c7fa244e79b5477c03278cc87ecd3c19aafc0fb74e06f5af9742b22d7376"
+    },
+    {
+      "id": "duas-164",
+      "status": "disetujui",
+      "kind": "hadith",
+      "arab_sha256": "b28921686e7be8324b8ea771390a08f1acc310383b3ba3128cbbad7e1acba8a8"
+    },
+    {
+      "id": "duas-166",
+      "status": "disetujui",
+      "kind": "hadith",
+      "arab_sha256": "78ee61b18a99a9f7577d611d2a04eb36973bc627aa203478939426ff71731acb"
+    },
+    {
+      "id": "duas-170",
+      "status": "disetujui",
+      "kind": "hadith",
+      "arab_sha256": "1cf57f52e727ba1d3ab251057d6f84f8ca750b436efaf5a263fc33a5e79f7810"
+    },
+    {
+      "id": "duas-172",
+      "status": "disetujui",
+      "kind": "hadith",
+      "arab_sha256": "f82188f92053a75af4b02ab9795659a61d0da210a94f64184c90803572eec266"
+    },
+    {
+      "id": "duas-174",
+      "status": "disetujui",
+      "kind": "hadith",
+      "arab_sha256": "9c0651794d256490920a98a2228d134b9127629f3702e5397419b2b0d16147d3"
+    },
+    {
+      "id": "duas-206",
+      "status": "disetujui",
+      "kind": "hadith",
+      "arab_sha256": "eadf7a8d08f78808e74862f07efc63a0ba46ea9fab07cf80dea9b21a59df2905"
+    },
+    {
+      "id": "duas-251",
+      "status": "disetujui",
+      "kind": "hadith",
+      "arab_sha256": "8355dd081661c5013f4a26c0bda18fb2278a5fbb491cde2e63ac578aaa5e3619"
+    },
+    {
+      "id": "duas-258",
+      "status": "disetujui",
+      "kind": "quran",
+      "arab_sha256": "5ed398c1589ffff21ac8a4601150ab152650c70967aa48e302ebe69132df2247",
+      "sections": [
+        {
+          "sura": 32,
+          "first": 1,
+          "last": 30,
+          "basmala": true
+        },
+        {
+          "sura": 67,
+          "first": 1,
+          "last": 30,
+          "basmala": true
+        }
+      ]
+    },
+    {
+      "id": "duas-297",
+      "status": "disetujui",
+      "kind": "hadith",
+      "arab_sha256": "a3007b5d7af6c7d1a87576680a29cfbebfa88a22a434c7a3666086aecf0764e1"
+    },
+    {
+      "id": "duas-340",
+      "status": "disetujui",
+      "kind": "quran",
+      "arab_sha256": "0c3150e251bde57e0a4dde966b39f732ac7b0253ef8206ec9ca4c513f92a2200",
+      "sections": [
+        {
+          "sura": 18,
+          "first": 1,
+          "last": 10,
+          "basmala": true
+        }
+      ]
+    },
+    {
+      "id": "duas-349",
+      "status": "disetujui",
+      "kind": "hadith",
+      "arab_sha256": "601a67f0d0799a77dafda6682b9d1e47d6cbf7abfa890ac03ea6c34956a99900"
+    },
+    {
+      "id": "duas-361",
+      "status": "disetujui",
+      "kind": "hadith",
+      "arab_sha256": "fca2322ec5bceab2256f9af8d74d36d5c8130cfa85a4733abbb5c9f489320866"
+    },
+    {
+      "id": "duas-375",
+      "status": "draf",
+      "kind": "hadith",
+      "arab_sha256": "743a0e56fc487b11a67a1235da8777b8bb952145a66f50457d68fbda7355f47b"
+    },
+    {
+      "id": "duas-378",
+      "status": "disetujui",
+      "kind": "hadith",
+      "arab_sha256": "993aecd2a9747dae70da48e369743361050c28c24187b1b07258992634136877"
+    },
+    {
+      "id": "duas-422",
+      "status": "draf",
+      "kind": "quran",
+      "arab_sha256": "efd136d093e5c3d5818e228d77f3fbaca804cd371c6a5bee3fd63bc0170bdff9",
+      "sections": [
+        {
+          "sura": 3,
+          "first": 191,
+          "last": 194,
+          "basmala": false
+        }
+      ]
+    },
+    {
+      "id": "duas-445",
+      "status": "disetujui",
+      "kind": "hadith",
+      "arab_sha256": "735eb86634bf905926430ad045fd6cb52e3046fce2b78cb971f9081c4bb41b15"
+    },
+    {
+      "id": "duas-467",
+      "status": "disetujui",
+      "kind": "quran",
+      "arab_sha256": "e9c621d407d667fb26727e4222073af903088542f214111d67ad1680009c309c",
+      "sections": [
+        {
+          "sura": 3,
+          "first": 193,
+          "last": 193,
+          "basmala": false
+        }
+      ]
+    },
+    {
+      "id": "duas-473",
+      "status": "draf",
+      "kind": "hadith",
+      "arab_sha256": "8eb27a39a67a3d4070176944c189ca94a147b0f4d7a83b659b07c6d2e548c0c9"
+    },
+    {
+      "id": "duas-513",
+      "status": "disetujui",
+      "kind": "hadith",
+      "arab_sha256": "2f120a3d11c64d14aede54fe348e66343141f652a164add5a705bd1b100b464e"
+    },
+    {
+      "id": "duas-536",
+      "status": "disetujui",
+      "kind": "hadith",
+      "arab_sha256": "fa5f0efc9a53018a3f8a1be2664861373f6cee63add0a404cb5dcf0a3d844d55"
+    },
+    {
+      "id": "duas-539",
+      "status": "disetujui",
+      "kind": "hadith",
+      "arab_sha256": "ee2c6ac4e9a9ff2b884ca278e88db587cdaa7a2b39dd0870a5d93715ece428d5"
+    },
+    {
+      "id": "duas-562",
+      "status": "disetujui",
+      "kind": "hadith",
+      "arab_sha256": "ca6e1d19247c3309013bc335a8738dd850e596c1040e5484fead97b7455a4c33"
+    },
+    {
+      "id": "duas-585",
+      "status": "disetujui",
+      "kind": "hadith",
+      "arab_sha256": "244df0d956715a74d1f9206aed458c0dc0e80c1a7098c1a20dbcbbbac18b0560"
+    },
+    {
+      "id": "dzikir-pagi-10",
+      "status": "disetujui",
+      "kind": "hadith",
+      "arab_sha256": "20c6ad39fe7202cca28e678f1018c623b756e1835840c45f932f5aebb779f725"
+    },
+    {
+      "id": "dzikir-pagi-11",
+      "status": "disetujui",
+      "kind": "hadith",
+      "arab_sha256": "dc2b12b783caefdd3d8526b13077e97748686ecabe1724fea9b4d6c8ce36932e"
+    },
+    {
+      "id": "dzikir-pagi-12",
+      "status": "disetujui",
+      "kind": "hadith",
+      "arab_sha256": "1cc5b5d84c163c7d9e6b778041834e3029962f333993ec6e6f10ce7b141bd3ed"
+    },
+    {
+      "id": "dzikir-pagi-13",
+      "status": "disetujui",
+      "kind": "hadith",
+      "arab_sha256": "6aca57e967aefb1b1c344a7f1d81d045b07f7dd3033f582450c5530feba3333d"
+    },
+    {
+      "id": "dzikir-pagi-14",
+      "status": "disetujui",
+      "kind": "hadith",
+      "arab_sha256": "a81f7d65e205fb5abe1d175569a163f28fb504cbdefb8507c2b4a8d39712a338"
+    },
+    {
+      "id": "dzikir-pagi-15",
+      "status": "disetujui",
+      "kind": "hadith",
+      "arab_sha256": "8acb2b915483d309406cd551d7363bb65fbe3ee5f1a5b8bd2117094bb125b84c"
+    },
+    {
+      "id": "dzikir-pagi-16",
+      "status": "disetujui",
+      "kind": "hadith",
+      "arab_sha256": "33368dc444e5ad11dd754d8a9cc1b1caea35ad2fe8d57831c22a88b62f7a6c08"
+    },
+    {
+      "id": "dzikir-pagi-17",
+      "status": "disetujui",
+      "kind": "hadith",
+      "arab_sha256": "4eab62dd7ddc3859409d1c50c2cdba96b391760ea0aba424c8a40348d78eac63"
+    },
+    {
+      "id": "dzikir-pagi-18",
+      "status": "draf",
+      "kind": "hadith",
+      "arab_sha256": "06a10fefacd2cc9646ace578264a59b0a220c711bc0f35bbb327f9d146629bb5"
+    },
+    {
+      "id": "dzikir-pagi-19",
+      "status": "disetujui",
+      "kind": "quran",
+      "arab_sha256": "5dfdac39e04d05be8168e977c03447c5ff102f6ca858af2c855551acff481985",
+      "sections": [
+        {
+          "sura": 9,
+          "first": 129,
+          "last": 129,
+          "basmala": false
+        }
+      ]
+    },
+    {
+      "id": "dzikir-pagi-2",
+      "status": "disetujui",
+      "kind": "quran",
+      "arab_sha256": "7587f3250736f6cda68322fd18c1c6dae05bdd5bbed04eb29a57529566dbe4f3",
+      "sections": [
+        {
+          "sura": 2,
+          "first": 255,
+          "last": 255,
+          "basmala": false
+        }
+      ]
+    },
+    {
+      "id": "dzikir-pagi-20",
+      "status": "disetujui",
+      "kind": "hadith",
+      "arab_sha256": "743a0e56fc487b11a67a1235da8777b8bb952145a66f50457d68fbda7355f47b"
+    },
+    {
+      "id": "dzikir-pagi-21",
+      "status": "disetujui",
+      "kind": "hadith",
+      "arab_sha256": "1d97fa3ae26ee7e0923662d8df00e26e7691895c31a5771e3d1ea857ff89d2b8"
+    },
+    {
+      "id": "dzikir-pagi-22",
+      "status": "disetujui",
+      "kind": "hadith",
+      "arab_sha256": "39bc09969e681187bdbcf4838e2a43c1ad23ed786565f7cc7a9a530c2877e7d7"
+    },
+    {
+      "id": "dzikir-pagi-23",
+      "status": "disetujui",
+      "kind": "hadith",
+      "arab_sha256": "592f5e0e55489d1563fc1a9004a8b0842e9c67eddcbf194f88e2c091a144f037"
+    },
+    {
+      "id": "dzikir-pagi-24",
+      "status": "disetujui",
+      "kind": "hadith",
+      "arab_sha256": "a16cbe7624b9481e614aac559e0128fe0e0cb44a90ea4b9960311b67fbe3d701"
+    },
+    {
+      "id": "dzikir-pagi-26",
+      "status": "disetujui",
+      "kind": "hadith",
+      "arab_sha256": "b7cb45d8633a8b9b53b367e890da349a893679308d638cbbbfa0c775f7c00aa7"
+    },
+    {
+      "id": "dzikir-pagi-3",
+      "status": "disetujui",
+      "kind": "quran",
+      "arab_sha256": "7e621180af7fe2ee5baba781ef2243bde595742bf1599b7aaa2aaa66f39077c9",
+      "sections": [
+        {
+          "sura": 112,
+          "first": 1,
+          "last": 4,
+          "basmala": true
+        }
+      ]
+    },
+    {
+      "id": "dzikir-pagi-4",
+      "status": "disetujui",
+      "kind": "quran",
+      "arab_sha256": "a24e430232a7b7a52e4d029669be11039939e544925ed5342ce9f2349097dea6",
+      "sections": [
+        {
+          "sura": 113,
+          "first": 1,
+          "last": 5,
+          "basmala": true
+        }
+      ]
+    },
+    {
+      "id": "dzikir-pagi-5",
+      "status": "disetujui",
+      "kind": "quran",
+      "arab_sha256": "49e980340beab3fea3f3fc2dda3975d08ec7cc5c4cbde6157170ee8cade34c6a",
+      "sections": [
+        {
+          "sura": 114,
+          "first": 1,
+          "last": 6,
+          "basmala": true
+        }
+      ]
+    },
+    {
+      "id": "dzikir-pagi-6",
+      "status": "disetujui",
+      "kind": "hadith",
+      "arab_sha256": "12a4171a190dc953d3cf620051b2e75e7423c38f013e73c5a83bde08b51dee5f"
+    },
+    {
+      "id": "dzikir-pagi-7",
+      "status": "disetujui",
+      "kind": "hadith",
+      "arab_sha256": "daf41574641f71e4ce433402595de736741317f0c85b51cb44a388cd0fddbbb2"
+    },
+    {
+      "id": "dzikir-pagi-8",
+      "status": "disetujui",
+      "kind": "hadith",
+      "arab_sha256": "0d625ab089ff055993a040efef1165d2d9d193100ff80a5b74617e1eaea45e15"
+    },
+    {
+      "id": "dzikir-pagi-9",
+      "status": "disetujui",
+      "kind": "hadith",
+      "arab_sha256": "b62227e61a4b573192796a20a9f72c8fc6e250780fadc9080f15a9af6b6a5b7f"
+    },
+    {
+      "id": "dzikir-petang-16",
+      "status": "disetujui",
+      "kind": "hadith",
+      "arab_sha256": "5b55fe1fc4be35628ef45b95b5719460d9990c2ae1e05d8883c1a0ca61752c7d"
+    },
+    {
+      "id": "dzikir-petang-17",
+      "status": "disetujui",
+      "kind": "hadith",
+      "arab_sha256": "84a0eb35d256a2ae7deb204ef1cfd54a3994c6f25d7364f285aea0d19fb5cf67"
+    },
+    {
+      "id": "dzikir-petang-18",
+      "status": "disetujui",
+      "kind": "hadith",
+      "arab_sha256": "a7916ba98e6f6a7f230aff6541f9eeb775fd73be5efdf5a5a47fc38692a0d62a"
+    },
+    {
+      "id": "dzikir-petang-20",
+      "status": "draf",
+      "kind": "hadith",
+      "arab_sha256": "726a611227cc314011d7628cf3cf516cae8c4304167ce9b91283b33c3b0bb333"
+    },
+    {
+      "id": "dzikir-petang-6",
+      "status": "disetujui",
+      "kind": "hadith",
+      "arab_sha256": "c8b82d05ef57640c34c17b306283c06474c5401d093da5cb94050b91fa381028"
+    },
+    {
+      "id": "dzikir-petang-7",
+      "status": "disetujui",
+      "kind": "hadith",
+      "arab_sha256": "ab571e5baa7ae72a24799fb88faf678d4242928880486409d37bd37424f1fc9f"
+    },
+    {
+      "id": "quran-dua-1-1-7",
+      "status": "disetujui",
+      "kind": "quran",
+      "arab_sha256": "da8f0b39bd545e8ba538ff0cf504eadda09dcc9a0d06a7c95b77789825f85b57",
+      "sections": [
+        {
+          "sura": 1,
+          "first": 1,
+          "last": 7,
+          "basmala": false
+        }
+      ]
+    },
+    {
+      "id": "quran-dua-10-57",
+      "status": "disetujui",
+      "kind": "quran",
+      "arab_sha256": "7f89f97d03637d2d8462de2de60916bffe5f47be01ad15fea928e4c89cf17988",
+      "sections": [
+        {
+          "sura": 10,
+          "first": 57,
+          "last": 57,
+          "basmala": false
+        }
+      ]
+    },
+    {
+      "id": "quran-dua-10-67",
+      "status": "disetujui",
+      "kind": "quran",
+      "arab_sha256": "de214c2f9b2c796f12c58db90fd090c001b4f9a29d3ac6a500050f2db9d4c469",
+      "sections": [
+        {
+          "sura": 10,
+          "first": 67,
+          "last": 67,
+          "basmala": false
+        }
+      ]
+    },
+    {
+      "id": "quran-dua-10-81-82",
+      "status": "disetujui",
+      "kind": "quran",
+      "arab_sha256": "458aacfe921ab48bdf0f6d8b47f827599275bf9b74ed1f87096538713e251d01",
+      "sections": [
+        {
+          "sura": 10,
+          "first": 81,
+          "last": 82,
+          "basmala": false
+        }
+      ]
+    },
+    {
+      "id": "quran-dua-10-85-86",
+      "status": "disetujui",
+      "kind": "quran",
+      "arab_sha256": "872cc2755a2720385719d4c02c0ccac563cf29a7de025af92ce00e3d82008d5f",
+      "sections": [
+        {
+          "sura": 10,
+          "first": 85,
+          "last": 86,
+          "basmala": false
+        }
+      ]
+    },
+    {
+      "id": "quran-dua-11-41",
+      "status": "disetujui",
+      "kind": "quran",
+      "arab_sha256": "5e54522b11c57e84a12bebf1584d3a18a1bf4ed409ecd5ba071766ec865f18fc",
+      "sections": [
+        {
+          "sura": 11,
+          "first": 41,
+          "last": 41,
+          "basmala": false
+        }
+      ]
+    },
+    {
+      "id": "quran-dua-11-47",
+      "status": "disetujui",
+      "kind": "quran",
+      "arab_sha256": "821e2f661df9e2107db5fb1684c8d85be89974d019f350cb28e22985fed366aa",
+      "sections": [
+        {
+          "sura": 11,
+          "first": 47,
+          "last": 47,
+          "basmala": false
+        }
+      ]
+    },
+    {
+      "id": "quran-dua-11-52",
+      "status": "disetujui",
+      "kind": "quran",
+      "arab_sha256": "5fb8f6f3fd502a211381d909fb6fda663b8a8e7cf049bbf3c2b53d4e63631293",
+      "sections": [
+        {
+          "sura": 11,
+          "first": 52,
+          "last": 52,
+          "basmala": false
+        }
+      ]
+    },
+    {
+      "id": "quran-dua-11-56",
+      "status": "disetujui",
+      "kind": "quran",
+      "arab_sha256": "ba8cc88d417aeb6e1b8c1f7757873e4c89ef1a16d2dc29b4d1c50680ed510124",
+      "sections": [
+        {
+          "sura": 11,
+          "first": 56,
+          "last": 56,
+          "basmala": false
+        }
+      ]
+    },
+    {
+      "id": "quran-dua-11-61",
+      "status": "disetujui",
+      "kind": "quran",
+      "arab_sha256": "bc6dc6b48e1d2f7f28f1dc085b5ad1b60f3c5aff50470f73b620b3bf797c7d60",
+      "sections": [
+        {
+          "sura": 11,
+          "first": 61,
+          "last": 61,
+          "basmala": false
+        }
+      ]
+    },
+    {
+      "id": "quran-dua-11-71-73",
+      "status": "disetujui",
+      "kind": "quran",
+      "arab_sha256": "e7f1db5765ce4ba5316699dfe3ed74df0efca3cf8a1b54ad99eaca7b85bb7ed1",
+      "sections": [
+        {
+          "sura": 11,
+          "first": 71,
+          "last": 73,
+          "basmala": false
+        }
+      ]
+    },
+    {
+      "id": "quran-dua-11-88",
+      "status": "disetujui",
+      "kind": "quran",
+      "arab_sha256": "68c567918957e04288fb9ea51131bb5bce7d0c8ee225f586928aeb783482d170",
+      "sections": [
+        {
+          "sura": 11,
+          "first": 88,
+          "last": 88,
+          "basmala": false
+        }
+      ]
+    },
+    {
+      "id": "quran-dua-112-1-4",
+      "status": "draf",
+      "kind": "quran",
+      "arab_sha256": "7e621180af7fe2ee5baba781ef2243bde595742bf1599b7aaa2aaa66f39077c9",
+      "sections": [
+        {
+          "sura": 112,
+          "first": 1,
+          "last": 4,
+          "basmala": true
+        }
+      ]
+    },
+    {
+      "id": "quran-dua-113-1-5",
+      "status": "draf",
+      "kind": "quran",
+      "arab_sha256": "a24e430232a7b7a52e4d029669be11039939e544925ed5342ce9f2349097dea6",
+      "sections": [
+        {
+          "sura": 113,
+          "first": 1,
+          "last": 5,
+          "basmala": true
+        }
+      ]
+    },
+    {
+      "id": "quran-dua-114-1-6",
+      "status": "draf",
+      "kind": "quran",
+      "arab_sha256": "49e980340beab3fea3f3fc2dda3975d08ec7cc5c4cbde6157170ee8cade34c6a",
+      "sections": [
+        {
+          "sura": 114,
+          "first": 1,
+          "last": 6,
+          "basmala": true
+        }
+      ]
+    },
+    {
+      "id": "quran-dua-12-101",
+      "status": "disetujui",
+      "kind": "quran",
+      "arab_sha256": "d743fc554a680652634c344a6a560295727d00c00664ded0a5d2c2119fe090fb",
+      "sections": [
+        {
+          "sura": 12,
+          "first": 101,
+          "last": 101,
+          "basmala": false
+        }
+      ]
+    },
+    {
+      "id": "quran-dua-12-18",
+      "status": "disetujui",
+      "kind": "quran",
+      "arab_sha256": "ae45e420505180aa15096ccd97f27b4437b680bcd5599f5d237ab44a4e579fec",
+      "sections": [
+        {
+          "sura": 12,
+          "first": 18,
+          "last": 18,
+          "basmala": false
+        }
+      ]
+    },
+    {
+      "id": "quran-dua-12-67",
+      "status": "disetujui",
+      "kind": "quran",
+      "arab_sha256": "f4ba8a2689e567c0e0a34651bee54dabf4102e01b6473a3c099b0ae24d43fdd6",
+      "sections": [
+        {
+          "sura": 12,
+          "first": 67,
+          "last": 67,
+          "basmala": false
+        }
+      ]
+    },
+    {
+      "id": "quran-dua-12-83",
+      "status": "disetujui",
+      "kind": "quran",
+      "arab_sha256": "478f7b2d5687aa4a1b64ed8c35bdbc251f00504545dce493abcbd49ac87e9fc0",
+      "sections": [
+        {
+          "sura": 12,
+          "first": 83,
+          "last": 83,
+          "basmala": false
+        }
+      ]
+    },
+    {
+      "id": "quran-dua-12-86",
+      "status": "disetujui",
+      "kind": "quran",
+      "arab_sha256": "2f9d2c342b2383a9cf284465f9d5853912f668581a6d0d95701da8ad5b123057",
+      "sections": [
+        {
+          "sura": 12,
+          "first": 86,
+          "last": 86,
+          "basmala": false
+        }
+      ]
+    },
+    {
+      "id": "quran-dua-13-28",
+      "status": "disetujui",
+      "kind": "quran",
+      "arab_sha256": "20aacc0eaaf3ca321a74f0e8fb28f18d32c351281e0f89af711a6807fa825906",
+      "sections": [
+        {
+          "sura": 13,
+          "first": 28,
+          "last": 28,
+          "basmala": false
+        }
+      ]
+    },
+    {
+      "id": "quran-dua-13-3",
+      "status": "disetujui",
+      "kind": "quran",
+      "arab_sha256": "3f060b03f1a819c3a17b9bebc6ea0aba20e5cb5a36261c71464419b1e766839b",
+      "sections": [
+        {
+          "sura": 13,
+          "first": 3,
+          "last": 3,
+          "basmala": false
+        }
+      ]
+    },
+    {
+      "id": "quran-dua-14-35-38",
+      "status": "disetujui",
+      "kind": "quran",
+      "arab_sha256": "5c926a985c4bc3ca85f4ae76c2c75849bbed6154b0e9d61dbe1d092afed6f48f",
+      "sections": [
+        {
+          "sura": 14,
+          "first": 35,
+          "last": 38,
+          "basmala": false
+        }
+      ]
+    },
+    {
+      "id": "quran-dua-14-37-38",
+      "status": "disetujui",
+      "kind": "quran",
+      "arab_sha256": "734782e8304bb709d75933f1ce83c328f513c7c3fae3be645876993bdacf23e3",
+      "sections": [
+        {
+          "sura": 14,
+          "first": 37,
+          "last": 38,
+          "basmala": false
+        }
+      ]
+    },
+    {
+      "id": "quran-dua-14-40-41",
+      "status": "disetujui",
+      "kind": "quran",
+      "arab_sha256": "b628b920365ff0130b560f44f3f1f74fcf51f3fc3edd34e74c5279cf0ae5e1ce",
+      "sections": [
+        {
+          "sura": 14,
+          "first": 40,
+          "last": 41,
+          "basmala": false
+        }
+      ]
+    },
+    {
+      "id": "quran-dua-17-12",
+      "status": "disetujui",
+      "kind": "quran",
+      "arab_sha256": "824f7e25562f330d8f8919f810c24df35528e4c85e78284e2cf5cce3e8bc03bf",
+      "sections": [
+        {
+          "sura": 17,
+          "first": 12,
+          "last": 12,
+          "basmala": false
+        }
+      ]
+    },
+    {
+      "id": "quran-dua-17-24",
+      "status": "disetujui",
+      "kind": "quran",
+      "arab_sha256": "b23efb138d0de4d0f76e65af9c6498d3d15addf94c1cf187e34731435cde78ea",
+      "sections": [
+        {
+          "sura": 17,
+          "first": 24,
+          "last": 24,
+          "basmala": false
+        }
+      ]
+    },
+    {
+      "id": "quran-dua-17-80",
+      "status": "disetujui",
+      "kind": "quran",
+      "arab_sha256": "db4070dd657ebc5f8f9089f3497a21457712750d85386c88175515540f1654c2",
+      "sections": [
+        {
+          "sura": 17,
+          "first": 80,
+          "last": 80,
+          "basmala": false
+        }
+      ]
+    },
+    {
+      "id": "quran-dua-17-82",
+      "status": "disetujui",
+      "kind": "quran",
+      "arab_sha256": "6dc10ddf8ac8a210ee80dd1ff79a3ae6bb8730f8cba1afe50629f82f4ff22882",
+      "sections": [
+        {
+          "sura": 17,
+          "first": 82,
+          "last": 82,
+          "basmala": false
+        }
+      ]
+    },
+    {
+      "id": "quran-dua-18-10",
+      "status": "disetujui",
+      "kind": "quran",
+      "arab_sha256": "f808f2df6f14e3076fb6a6c318647931de9a122c3071da38deaaea7dd831a028",
+      "sections": [
+        {
+          "sura": 18,
+          "first": 10,
+          "last": 10,
+          "basmala": false
+        }
+      ]
+    },
+    {
+      "id": "quran-dua-18-24",
+      "status": "disetujui",
+      "kind": "quran",
+      "arab_sha256": "db9b6aa47d0ad1c9af51d5a5f3a17326f5b4a901e83d7399065070d4c6d6d672",
+      "sections": [
+        {
+          "sura": 18,
+          "first": 24,
+          "last": 24,
+          "basmala": false
+        }
+      ]
+    },
+    {
+      "id": "quran-dua-19-4-5",
+      "status": "disetujui",
+      "kind": "quran",
+      "arab_sha256": "bf90f8fd2f83c112b8212f75bae78386785a3fe743eb0eb987a0f3f55af41d46",
+      "sections": [
+        {
+          "sura": 19,
+          "first": 4,
+          "last": 5,
+          "basmala": false
+        }
+      ]
+    },
+    {
+      "id": "quran-dua-19-56-57",
+      "status": "disetujui",
+      "kind": "quran",
+      "arab_sha256": "474bf22f0f842fa5fe98397af9ef7d9959019cb88b4e70421a75f11cc1b56820",
+      "sections": [
+        {
+          "sura": 19,
+          "first": 56,
+          "last": 57,
+          "basmala": false
+        }
+      ]
+    },
+    {
+      "id": "quran-dua-19-7-15",
+      "status": "disetujui",
+      "kind": "quran",
+      "arab_sha256": "2309658e8c0c49f484d75da19f1357da95df4b6b7723b281e82916cf99c659c7",
+      "sections": [
+        {
+          "sura": 19,
+          "first": 7,
+          "last": 15,
+          "basmala": false
+        }
+      ]
+    },
+    {
+      "id": "quran-dua-2-102",
+      "status": "disetujui",
+      "kind": "quran",
+      "arab_sha256": "753c3e6f680d1ea3421331431e0fd94d0ffa23e4defe2a05970495c7bc0bb72c",
+      "sections": [
+        {
+          "sura": 2,
+          "first": 102,
+          "last": 102,
+          "basmala": false
+        }
+      ]
+    },
+    {
+      "id": "quran-dua-2-126",
+      "status": "disetujui",
+      "kind": "quran",
+      "arab_sha256": "663ab0d013ba5ec5a1fa9e08549e6341166b65075d4675116e363793b6851b4d",
+      "sections": [
+        {
+          "sura": 2,
+          "first": 126,
+          "last": 126,
+          "basmala": false
+        }
+      ]
+    },
+    {
+      "id": "quran-dua-2-127-128",
+      "status": "disetujui",
+      "kind": "quran",
+      "arab_sha256": "77ad8edd1212d1322869ab00e6b6563bd80e24f6affcab86056d9d78e68126ae",
+      "sections": [
+        {
+          "sura": 2,
+          "first": 127,
+          "last": 128,
+          "basmala": false
+        }
+      ]
+    },
+    {
+      "id": "quran-dua-2-127-129",
+      "status": "disetujui",
+      "kind": "quran",
+      "arab_sha256": "d76bdc1fd94a0decfc11a71b8de1829a4ca0da82ed567c2a442842d58b7eb790",
+      "sections": [
+        {
+          "sura": 2,
+          "first": 127,
+          "last": 129,
+          "basmala": false
+        }
+      ]
+    },
+    {
+      "id": "quran-dua-2-152",
+      "status": "disetujui",
+      "kind": "quran",
+      "arab_sha256": "990be2a1d255dd0bd01b215464074654fe8550ea3ffb97e161d88d420b9db809",
+      "sections": [
+        {
+          "sura": 2,
+          "first": 152,
+          "last": 152,
+          "basmala": false
+        }
+      ]
+    },
+    {
+      "id": "quran-dua-2-155-156",
+      "status": "disetujui",
+      "kind": "quran",
+      "arab_sha256": "6edf87ec980fdf675713c922a560ff990d523ae7013726b2f42e5e4b43d7dcab",
+      "sections": [
+        {
+          "sura": 2,
+          "first": 155,
+          "last": 156,
+          "basmala": false
+        }
+      ]
+    },
+    {
+      "id": "quran-dua-2-156",
+      "status": "draf",
+      "kind": "quran",
+      "arab_sha256": "6edf87ec980fdf675713c922a560ff990d523ae7013726b2f42e5e4b43d7dcab",
+      "sections": [
+        {
+          "sura": 2,
+          "first": 156,
+          "last": 156,
+          "basmala": false
+        }
+      ]
+    },
+    {
+      "id": "quran-dua-2-183-184",
+      "status": "disetujui",
+      "kind": "quran",
+      "arab_sha256": "dad48a1716f5dd2559e84413a2f772a5f22cb8f5cc1e84f58578bd90f11207c6",
+      "sections": [
+        {
+          "sura": 2,
+          "first": 183,
+          "last": 184,
+          "basmala": false
+        }
+      ]
+    },
+    {
+      "id": "quran-dua-2-185",
+      "status": "disetujui",
+      "kind": "quran",
+      "arab_sha256": "4fdbbf5ee28bf3ab70eb387c736029a975018b16d1b641584e1f49652726571b",
+      "sections": [
+        {
+          "sura": 2,
+          "first": 185,
+          "last": 185,
+          "basmala": false
+        }
+      ]
+    },
+    {
+      "id": "quran-dua-2-186",
+      "status": "disetujui",
+      "kind": "quran",
+      "arab_sha256": "08f48bf5d734289af7929d5541ad745e7c2e457b306f26557a53ed5fdff8d3fb",
+      "sections": [
+        {
+          "sura": 2,
+          "first": 186,
+          "last": 186,
+          "basmala": false
+        }
+      ]
+    },
+    {
+      "id": "quran-dua-2-187",
+      "status": "disetujui",
+      "kind": "quran",
+      "arab_sha256": "f16fc767ecb7fb1740208e35202f12bef6124900c090afe29f23876bc6f5068b",
+      "sections": [
+        {
+          "sura": 2,
+          "first": 187,
+          "last": 187,
+          "basmala": false
+        }
+      ]
+    },
+    {
+      "id": "quran-dua-2-201",
+      "status": "disetujui",
+      "kind": "quran",
+      "arab_sha256": "111fe4474b66d45acebcd7e2140221976c037ad9078a5f7daf2714fe67766ff4",
+      "sections": [
+        {
+          "sura": 2,
+          "first": 201,
+          "last": 201,
+          "basmala": false
+        }
+      ]
+    },
+    {
+      "id": "quran-dua-2-250",
+      "status": "disetujui",
+      "kind": "quran",
+      "arab_sha256": "d34268d4af3ae87357784274b80e66bf3acae977b214b5111a57bf4ff438b8c8",
+      "sections": [
+        {
+          "sura": 2,
+          "first": 250,
+          "last": 250,
+          "basmala": false
+        }
+      ]
+    },
+    {
+      "id": "quran-dua-2-255",
+      "status": "draf",
+      "kind": "quran",
+      "arab_sha256": "7587f3250736f6cda68322fd18c1c6dae05bdd5bbed04eb29a57529566dbe4f3",
+      "sections": [
+        {
+          "sura": 2,
+          "first": 255,
+          "last": 255,
+          "basmala": false
+        }
+      ]
+    },
+    {
+      "id": "quran-dua-2-285",
+      "status": "disetujui",
+      "kind": "quran",
+      "arab_sha256": "a1d9cfd625f3e2f697382323d3aff572fb0fcebe3e840d8ac760382d6c838cbc",
+      "sections": [
+        {
+          "sura": 2,
+          "first": 285,
+          "last": 285,
+          "basmala": false
+        }
+      ]
+    },
+    {
+      "id": "quran-dua-2-285-286",
+      "status": "disetujui",
+      "kind": "quran",
+      "arab_sha256": "a37704aa747198e9d5d6a60ba610d97bdf5270f39006ede9666cf9c4f016db83",
+      "sections": [
+        {
+          "sura": 2,
+          "first": 285,
+          "last": 286,
+          "basmala": false
+        }
+      ]
+    },
+    {
+      "id": "quran-dua-2-286",
+      "status": "disetujui",
+      "kind": "quran",
+      "arab_sha256": "c2966d1745551dd64b312bfff854b03ba27346a5fd4cee69ac53afee7cc9abfc",
+      "sections": [
+        {
+          "sura": 2,
+          "first": 286,
+          "last": 286,
+          "basmala": false
+        }
+      ]
+    },
+    {
+      "id": "quran-dua-2-32",
+      "status": "disetujui",
+      "kind": "quran",
+      "arab_sha256": "1df2d4b19888bd5875bee2a91a69922fa4a24684d5eb25954c640be4f6217f96",
+      "sections": [
+        {
+          "sura": 2,
+          "first": 32,
+          "last": 32,
+          "basmala": false
+        }
+      ]
+    },
+    {
+      "id": "quran-dua-20-114",
+      "status": "disetujui",
+      "kind": "quran",
+      "arab_sha256": "a619bd4bebcf361235d00839f0db5a311c323d1c188fb95b8bf02286d976b3d0",
+      "sections": [
+        {
+          "sura": 20,
+          "first": 114,
+          "last": 114,
+          "basmala": false
+        }
+      ]
+    },
+    {
+      "id": "quran-dua-20-124",
+      "status": "disetujui",
+      "kind": "quran",
+      "arab_sha256": "f7385f11a67c2f5f5c0563c197c65cf2f3d877b0925a8fc7bde6df4bfc392ab3",
+      "sections": [
+        {
+          "sura": 20,
+          "first": 124,
+          "last": 124,
+          "basmala": false
+        }
+      ]
+    },
+    {
+      "id": "quran-dua-20-25-28",
+      "status": "disetujui",
+      "kind": "quran",
+      "arab_sha256": "26c01ab41cd8b6f5c39df1fca03666a19319f3faef49cf72dda1908b74929a92",
+      "sections": [
+        {
+          "sura": 20,
+          "first": 25,
+          "last": 28,
+          "basmala": false
+        }
+      ]
+    },
+    {
+      "id": "quran-dua-20-29-32",
+      "status": "disetujui",
+      "kind": "quran",
+      "arab_sha256": "532e3d74c57f458b942c0d773202c410efca5351096e799e49fcceb72e616940",
+      "sections": [
+        {
+          "sura": 20,
+          "first": 29,
+          "last": 32,
+          "basmala": false
+        }
+      ]
+    },
+    {
+      "id": "quran-dua-20-69",
+      "status": "disetujui",
+      "kind": "quran",
+      "arab_sha256": "140698bd90f9017511eff054f16d980ab9054d95bacb3790d7c0a768f5543bc5",
+      "sections": [
+        {
+          "sura": 20,
+          "first": 69,
+          "last": 69,
+          "basmala": false
+        }
+      ]
+    },
+    {
+      "id": "quran-dua-21-112",
+      "status": "disetujui",
+      "kind": "quran",
+      "arab_sha256": "5ac32656d5eca0cd620dc3c2dba05dcc9bd9f65a5c5f128335f18e10904ac5d8",
+      "sections": [
+        {
+          "sura": 21,
+          "first": 112,
+          "last": 112,
+          "basmala": false
+        }
+      ]
+    },
+    {
+      "id": "quran-dua-21-33",
+      "status": "disetujui",
+      "kind": "quran",
+      "arab_sha256": "02cd4b509ab85d6905561921cf281d347960fc91d5e10175c5cd1d5c39e8901c",
+      "sections": [
+        {
+          "sura": 21,
+          "first": 33,
+          "last": 33,
+          "basmala": false
+        }
+      ]
+    },
+    {
+      "id": "quran-dua-21-83",
+      "status": "disetujui",
+      "kind": "quran",
+      "arab_sha256": "525ea9a5747b39d9375b527b1d4a2cb24282e9902fea0ce8331f0429aa61966d",
+      "sections": [
+        {
+          "sura": 21,
+          "first": 83,
+          "last": 83,
+          "basmala": false
+        }
+      ]
+    },
+    {
+      "id": "quran-dua-21-83-84",
+      "status": "draf",
+      "kind": "quran",
+      "arab_sha256": "525ea9a5747b39d9375b527b1d4a2cb24282e9902fea0ce8331f0429aa61966d",
+      "sections": [
+        {
+          "sura": 21,
+          "first": 83,
+          "last": 84,
+          "basmala": false
+        }
+      ]
+    },
+    {
+      "id": "quran-dua-21-85",
+      "status": "draf",
+      "kind": "quran",
+      "arab_sha256": "3d9241a568f78721364136680d43a8a857543baeecfbb964345796a9a5febc5a",
+      "sections": [
+        {
+          "sura": 21,
+          "first": 85,
+          "last": 86,
+          "basmala": false
+        }
+      ]
+    },
+    {
+      "id": "quran-dua-21-85-86",
+      "status": "disetujui",
+      "kind": "quran",
+      "arab_sha256": "3d9241a568f78721364136680d43a8a857543baeecfbb964345796a9a5febc5a",
+      "sections": [
+        {
+          "sura": 21,
+          "first": 85,
+          "last": 86,
+          "basmala": false
+        }
+      ]
+    },
+    {
+      "id": "quran-dua-21-87",
+      "status": "disetujui",
+      "kind": "quran",
+      "arab_sha256": "d343e202f20626bfae5df9132cb407f4f57bacb99976c3dc8d733486cc58610c",
+      "sections": [
+        {
+          "sura": 21,
+          "first": 87,
+          "last": 87,
+          "basmala": false
+        }
+      ]
+    },
+    {
+      "id": "quran-dua-21-89",
+      "status": "disetujui",
+      "kind": "quran",
+      "arab_sha256": "0d1ba96d92feadbf7269e99a6b5481cea2daa13868c59c536cd9c3c99c12463c",
+      "sections": [
+        {
+          "sura": 21,
+          "first": 89,
+          "last": 89,
+          "basmala": false
+        }
+      ]
+    },
+    {
+      "id": "quran-dua-23-118",
+      "status": "disetujui",
+      "kind": "quran",
+      "arab_sha256": "e4d5fa2cfdf242765e2676fdd4e5268dda0a0ae6f217c54990b37f14234c108e",
+      "sections": [
+        {
+          "sura": 23,
+          "first": 118,
+          "last": 118,
+          "basmala": false
+        }
+      ]
+    },
+    {
+      "id": "quran-dua-23-28-29",
+      "status": "disetujui",
+      "kind": "quran",
+      "arab_sha256": "20452b0ce0fe234e87fa9cc449e9fc2d5575872166e3cc037996a2df32f70ae1",
+      "sections": [
+        {
+          "sura": 23,
+          "first": 28,
+          "last": 29,
+          "basmala": false
+        }
+      ]
+    },
+    {
+      "id": "quran-dua-23-68",
+      "status": "disetujui",
+      "kind": "quran",
+      "arab_sha256": "8243f88eee0073067eb98b76dfd002defe807544e1afd46bda4d9a040710e5da",
+      "sections": [
+        {
+          "sura": 23,
+          "first": 68,
+          "last": 68,
+          "basmala": false
+        }
+      ]
+    },
+    {
+      "id": "quran-dua-23-93-94",
+      "status": "disetujui",
+      "kind": "quran",
+      "arab_sha256": "7466d8fd3fd51752e3f73f705255d21dcc9cdd4c66a5ae4e031b0604dddfb009",
+      "sections": [
+        {
+          "sura": 23,
+          "first": 93,
+          "last": 94,
+          "basmala": false
+        }
+      ]
+    },
+    {
+      "id": "quran-dua-23-97-98",
+      "status": "disetujui",
+      "kind": "quran",
+      "arab_sha256": "b07ff9878c49e3d74fbfbef3a0210a4c2942f415c824bdbe02cc28cd765a132c",
+      "sections": [
+        {
+          "sura": 23,
+          "first": 97,
+          "last": 98,
+          "basmala": false
+        }
+      ]
+    },
+    {
+      "id": "quran-dua-25-47",
+      "status": "disetujui",
+      "kind": "quran",
+      "arab_sha256": "a5a964b91f8614e214a5aa14ee2dfe12626f3c94989448a48abee25a5f409be5",
+      "sections": [
+        {
+          "sura": 25,
+          "first": 47,
+          "last": 47,
+          "basmala": false
+        }
+      ]
+    },
+    {
+      "id": "quran-dua-25-65-66",
+      "status": "disetujui",
+      "kind": "quran",
+      "arab_sha256": "4324ed9c8083b234cc13d703b42a27a5595388eee3de2cbb24c46866caaaf26f",
+      "sections": [
+        {
+          "sura": 25,
+          "first": 65,
+          "last": 66,
+          "basmala": false
+        }
+      ]
+    },
+    {
+      "id": "quran-dua-25-74",
+      "status": "disetujui",
+      "kind": "quran",
+      "arab_sha256": "81c903898223519d0aa4af2f656ae726ac158383a3946d2a5d49e1ea92668802",
+      "sections": [
+        {
+          "sura": 25,
+          "first": 74,
+          "last": 74,
+          "basmala": false
+        }
+      ]
+    },
+    {
+      "id": "quran-dua-26-142-159",
+      "status": "disetujui",
+      "kind": "quran",
+      "arab_sha256": "be33b1101b896f5e588b27d63a068d1dca01067d0e54ff8ead433cac18981ac5",
+      "sections": [
+        {
+          "sura": 26,
+          "first": 142,
+          "last": 159,
+          "basmala": false
+        }
+      ]
+    },
+    {
+      "id": "quran-dua-26-169",
+      "status": "disetujui",
+      "kind": "quran",
+      "arab_sha256": "2b73075bc4ffc624598f6b99aa3ffd25d77f5e687aed23e927442f19bb43113a",
+      "sections": [
+        {
+          "sura": 26,
+          "first": 169,
+          "last": 169,
+          "basmala": false
+        }
+      ]
+    },
+    {
+      "id": "quran-dua-26-78-85",
+      "status": "disetujui",
+      "kind": "quran",
+      "arab_sha256": "9a1fa42c2139c6dfa13b531d883740521a5e333efcf1dac7bd452d01b2793442",
+      "sections": [
+        {
+          "sura": 26,
+          "first": 78,
+          "last": 85,
+          "basmala": false
+        }
+      ]
+    },
+    {
+      "id": "quran-dua-26-80",
+      "status": "disetujui",
+      "kind": "quran",
+      "arab_sha256": "3922b82cb07e619d4f3837c03c5c64cc342ffebaa03f4d7da322e04628a7d7d0",
+      "sections": [
+        {
+          "sura": 26,
+          "first": 80,
+          "last": 80,
+          "basmala": false
+        }
+      ]
+    },
+    {
+      "id": "quran-dua-26-87-89",
+      "status": "disetujui",
+      "kind": "quran",
+      "arab_sha256": "f9d10b0c3670d22cba42a9bd2e93ac8c631f440548827ebd1926caf48f782bac",
+      "sections": [
+        {
+          "sura": 26,
+          "first": 87,
+          "last": 89,
+          "basmala": false
+        }
+      ]
+    },
+    {
+      "id": "quran-dua-27-15",
+      "status": "disetujui",
+      "kind": "quran",
+      "arab_sha256": "9c2fca790cd51631152211eb338c37c4350c712e8dad5daec3889b83a6b6acee",
+      "sections": [
+        {
+          "sura": 27,
+          "first": 15,
+          "last": 15,
+          "basmala": false
+        }
+      ]
+    },
+    {
+      "id": "quran-dua-27-19",
+      "status": "disetujui",
+      "kind": "quran",
+      "arab_sha256": "08e5d634d74bb0e3ae1b72a585c3e008ce4f3b12b35215b1381a450f09f89204",
+      "sections": [
+        {
+          "sura": 27,
+          "first": 19,
+          "last": 19,
+          "basmala": false
+        }
+      ]
+    },
+    {
+      "id": "quran-dua-27-40",
+      "status": "disetujui",
+      "kind": "quran",
+      "arab_sha256": "688802f4f23cd56fd7340c2f3417f4befdc72fd152183015b52a794e6d7fd67d",
+      "sections": [
+        {
+          "sura": 27,
+          "first": 40,
+          "last": 40,
+          "basmala": false
+        }
+      ]
+    },
+    {
+      "id": "quran-dua-27-86",
+      "status": "disetujui",
+      "kind": "quran",
+      "arab_sha256": "eed16699c9892026418bc80a8c823f43c72b1e0892a574900832a0648a853332",
+      "sections": [
+        {
+          "sura": 27,
+          "first": 86,
+          "last": 86,
+          "basmala": false
+        }
+      ]
+    },
+    {
+      "id": "quran-dua-28-16",
+      "status": "disetujui",
+      "kind": "quran",
+      "arab_sha256": "5b42365b54db087600218967e1cfa2339f300201feb33868414308de7a0303e8",
+      "sections": [
+        {
+          "sura": 28,
+          "first": 16,
+          "last": 16,
+          "basmala": false
+        }
+      ]
+    },
+    {
+      "id": "quran-dua-28-17",
+      "status": "disetujui",
+      "kind": "quran",
+      "arab_sha256": "ec3186504df7882ed84d9c9f6a2109f2cb9092d75d910f4367a10a4e83ebf869",
+      "sections": [
+        {
+          "sura": 28,
+          "first": 17,
+          "last": 17,
+          "basmala": false
+        }
+      ]
+    },
+    {
+      "id": "quran-dua-28-21",
+      "status": "disetujui",
+      "kind": "quran",
+      "arab_sha256": "ec66d3bd15302a9767b2f7c83ac02f59846b254a5fe6a381fc832b922344f250",
+      "sections": [
+        {
+          "sura": 28,
+          "first": 21,
+          "last": 21,
+          "basmala": false
+        }
+      ]
+    },
+    {
+      "id": "quran-dua-28-22",
+      "status": "disetujui",
+      "kind": "quran",
+      "arab_sha256": "98f1d9d892ca9168aed80c3bba569b68e93dd0117176357af4a3c89a81d39a10",
+      "sections": [
+        {
+          "sura": 28,
+          "first": 22,
+          "last": 22,
+          "basmala": false
+        }
+      ]
+    },
+    {
+      "id": "quran-dua-28-24",
+      "status": "disetujui",
+      "kind": "quran",
+      "arab_sha256": "bc05c8c722dff323425e8e0c7177ac3e502e6874d6cae017b714f901ced6fa40",
+      "sections": [
+        {
+          "sura": 28,
+          "first": 24,
+          "last": 24,
+          "basmala": false
+        }
+      ]
+    },
+    {
+      "id": "quran-dua-29-30",
+      "status": "disetujui",
+      "kind": "quran",
+      "arab_sha256": "5980d059ed05b0be4152d1f758c347bad5d2a1c66ea1c6dea62d50e725e5ec76",
+      "sections": [
+        {
+          "sura": 29,
+          "first": 30,
+          "last": 30,
+          "basmala": false
+        }
+      ]
+    },
+    {
+      "id": "quran-dua-29-45",
+      "status": "disetujui",
+      "kind": "quran",
+      "arab_sha256": "9b57c0fb089c85a87462b53d71c3d7a5da84219e144ea1fce0c4fb5f626eea15",
+      "sections": [
+        {
+          "sura": 29,
+          "first": 45,
+          "last": 45,
+          "basmala": false
+        }
+      ]
+    },
+    {
+      "id": "quran-dua-3-16",
+      "status": "disetujui",
+      "kind": "quran",
+      "arab_sha256": "923428ba5c4b693b149ba6ce44f780f54195dd238e2935473aa8b5b59eb635f3",
+      "sections": [
+        {
+          "sura": 3,
+          "first": 16,
+          "last": 16,
+          "basmala": false
+        }
+      ]
+    },
+    {
+      "id": "quran-dua-3-191-194",
+      "status": "disetujui",
+      "kind": "quran",
+      "arab_sha256": "efd136d093e5c3d5818e228d77f3fbaca804cd371c6a5bee3fd63bc0170bdff9",
+      "sections": [
+        {
+          "sura": 3,
+          "first": 191,
+          "last": 194,
+          "basmala": false
+        }
+      ]
+    },
+    {
+      "id": "quran-dua-3-26-27",
+      "status": "disetujui",
+      "kind": "quran",
+      "arab_sha256": "4b58bd38ef16b24c963af9d37dd1e0f76cc3efed0196588a57e0ea5c5734de19",
+      "sections": [
+        {
+          "sura": 3,
+          "first": 26,
+          "last": 27,
+          "basmala": false
+        }
+      ]
+    },
+    {
+      "id": "quran-dua-3-38",
+      "status": "disetujui",
+      "kind": "quran",
+      "arab_sha256": "27db8b681270918d784e18fe8dfd090ddb30f93a6a211738fb6a73998ddfc6fd",
+      "sections": [
+        {
+          "sura": 3,
+          "first": 38,
+          "last": 38,
+          "basmala": false
+        }
+      ]
+    },
+    {
+      "id": "quran-dua-3-52-53",
+      "status": "disetujui",
+      "kind": "quran",
+      "arab_sha256": "5f8a386cad97e666bdbffeccab9feddeb4089184c7fb71a13351abf44a7edf0d",
+      "sections": [
+        {
+          "sura": 3,
+          "first": 52,
+          "last": 53,
+          "basmala": false
+        }
+      ]
+    },
+    {
+      "id": "quran-dua-3-8-9",
+      "status": "disetujui",
+      "kind": "quran",
+      "arab_sha256": "292b2faa2857a5e3f7ba5d20186a29354627652b010a172bd21b7c2e7974d188",
+      "sections": [
+        {
+          "sura": 3,
+          "first": 8,
+          "last": 9,
+          "basmala": false
+        }
+      ]
+    },
+    {
+      "id": "quran-dua-30-23",
+      "status": "disetujui",
+      "kind": "quran",
+      "arab_sha256": "b082cb6bb55cd7edb4acbaab26c558f284a3c5913675b801be06c72fe0d81e5a",
+      "sections": [
+        {
+          "sura": 30,
+          "first": 23,
+          "last": 23,
+          "basmala": false
+        }
+      ]
+    },
+    {
+      "id": "quran-dua-33-41-42",
+      "status": "disetujui",
+      "kind": "quran",
+      "arab_sha256": "bda3d07f995bf206b231ad098ba13dd835f0c0ae417971c42cd5913608759437",
+      "sections": [
+        {
+          "sura": 33,
+          "first": 41,
+          "last": 42,
+          "basmala": false
+        }
+      ]
+    },
+    {
+      "id": "quran-dua-36-37-40",
+      "status": "disetujui",
+      "kind": "quran",
+      "arab_sha256": "5140f80d3cd9b1665bef263cd8e280439152a3630c11111dc64bde0c8b9dc923",
+      "sections": [
+        {
+          "sura": 36,
+          "first": 37,
+          "last": 40,
+          "basmala": false
+        }
+      ]
+    },
+    {
+      "id": "quran-dua-37-100",
+      "status": "disetujui",
+      "kind": "quran",
+      "arab_sha256": "4196043348102ddd673a6f5a7927aa5526ff6bd87094a74dab301eefe16487be",
+      "sections": [
+        {
+          "sura": 37,
+          "first": 100,
+          "last": 100,
+          "basmala": false
+        }
+      ]
+    },
+    {
+      "id": "quran-dua-37-112-113",
+      "status": "disetujui",
+      "kind": "quran",
+      "arab_sha256": "5162530e002ca0a19ec95659362483a398554ab87211f5accf32617d1f5c3094",
+      "sections": [
+        {
+          "sura": 37,
+          "first": 112,
+          "last": 113,
+          "basmala": false
+        }
+      ]
+    },
+    {
+      "id": "quran-dua-37-123-132",
+      "status": "disetujui",
+      "kind": "quran",
+      "arab_sha256": "2454fe5b7026dd9879d62ea4dfac05bd121ebe1904e0dc7a6299e4cd41dbe836",
+      "sections": [
+        {
+          "sura": 37,
+          "first": 123,
+          "last": 132,
+          "basmala": false
+        }
+      ]
+    },
+    {
+      "id": "quran-dua-38-41-44",
+      "status": "disetujui",
+      "kind": "quran",
+      "arab_sha256": "406764b510cb043a1327bbc23afe3a8f6ab4b87fb299c8bc5531a84946fd6b00",
+      "sections": [
+        {
+          "sura": 38,
+          "first": 41,
+          "last": 44,
+          "basmala": false
+        }
+      ]
+    },
+    {
+      "id": "quran-dua-38-48",
+      "status": "disetujui",
+      "kind": "quran",
+      "arab_sha256": "61e4c386009c84082346968d9f22b7b5978c8e08513d5ff925d392dd55e26ac7",
+      "sections": [
+        {
+          "sura": 38,
+          "first": 48,
+          "last": 48,
+          "basmala": false
+        }
+      ]
+    },
+    {
+      "id": "quran-dua-39-42",
+      "status": "disetujui",
+      "kind": "quran",
+      "arab_sha256": "99d6fb37d67a3de1047a6239a95dc22e5834362379323e8d9bc302627fb5713e",
+      "sections": [
+        {
+          "sura": 39,
+          "first": 42,
+          "last": 42,
+          "basmala": false
+        }
+      ]
+    },
+    {
+      "id": "quran-dua-4-82",
+      "status": "disetujui",
+      "kind": "quran",
+      "arab_sha256": "b5b5787a2d46ea29f8bf0d729d43d323228c7ed4bb66c05bb3296b83cc885890",
+      "sections": [
+        {
+          "sura": 4,
+          "first": 82,
+          "last": 82,
+          "basmala": false
+        }
+      ]
+    },
+    {
+      "id": "quran-dua-40-61",
+      "status": "disetujui",
+      "kind": "quran",
+      "arab_sha256": "3dd8de5226b3dbd4e7e4cab0a773384cab45adb8edef907a528f493c6617d71a",
+      "sections": [
+        {
+          "sura": 40,
+          "first": 61,
+          "last": 61,
+          "basmala": false
+        }
+      ]
+    },
+    {
+      "id": "quran-dua-40-7-9",
+      "status": "disetujui",
+      "kind": "quran",
+      "arab_sha256": "abc3910ea09198616bd6df3fc7073311d17361fdc6ad7f6acb956f3b2a99010d",
+      "sections": [
+        {
+          "sura": 40,
+          "first": 7,
+          "last": 9,
+          "basmala": false
+        }
+      ]
+    },
+    {
+      "id": "quran-dua-43-13-14",
+      "status": "disetujui",
+      "kind": "quran",
+      "arab_sha256": "5c1601fab4ed3945569a78fd6b358afe1204a8d47f8c33ef1fa1f1662611a172",
+      "sections": [
+        {
+          "sura": 43,
+          "first": 13,
+          "last": 14,
+          "basmala": false
+        }
+      ]
+    },
+    {
+      "id": "quran-dua-44-3-6",
+      "status": "disetujui",
+      "kind": "quran",
+      "arab_sha256": "b964b65ecee27125d3855a45b0f55e5fc1811e33c35b6f36024cef2b926d68c4",
+      "sections": [
+        {
+          "sura": 44,
+          "first": 3,
+          "last": 6,
+          "basmala": false
+        }
+      ]
+    },
+    {
+      "id": "quran-dua-46-15",
+      "status": "disetujui",
+      "kind": "quran",
+      "arab_sha256": "39d621637dedec109fb0ae068be0f54ca75c3c78a60ca12b90e0ee73ef11a558",
+      "sections": [
+        {
+          "sura": 46,
+          "first": 15,
+          "last": 15,
+          "basmala": false
+        }
+      ]
+    },
+    {
+      "id": "quran-dua-47-24",
+      "status": "disetujui",
+      "kind": "quran",
+      "arab_sha256": "0d81fbb33547427bbedfbfab76efbbaf5af53f3b5f796bd921b7e38268181691",
+      "sections": [
+        {
+          "sura": 47,
+          "first": 24,
+          "last": 24,
+          "basmala": false
+        }
+      ]
+    },
+    {
+      "id": "quran-dua-5-114",
+      "status": "disetujui",
+      "kind": "quran",
+      "arab_sha256": "9135bd942ea4f5de1aa3befa5bef2de6426cfd212b5dfe03cc1dc5ff22e9904c",
+      "sections": [
+        {
+          "sura": 5,
+          "first": 114,
+          "last": 114,
+          "basmala": false
+        }
+      ]
+    },
+    {
+      "id": "quran-dua-5-118",
+      "status": "disetujui",
+      "kind": "quran",
+      "arab_sha256": "c9c0c933977a9961d1e6abb2755d11bc3c0a63d916503a45714e7b17cef969b7",
+      "sections": [
+        {
+          "sura": 5,
+          "first": 118,
+          "last": 118,
+          "basmala": false
+        }
+      ]
+    },
+    {
+      "id": "quran-dua-5-25",
+      "status": "disetujui",
+      "kind": "quran",
+      "arab_sha256": "b58bc7a4e5b0752b120830b5349cdd6d8f89c1a1f75f61b50d11e52e77d325c8",
+      "sections": [
+        {
+          "sura": 5,
+          "first": 25,
+          "last": 25,
+          "basmala": false
+        }
+      ]
+    },
+    {
+      "id": "quran-dua-5-83-84",
+      "status": "disetujui",
+      "kind": "quran",
+      "arab_sha256": "00192a3530e6d2c037defbdeb734a813192195c3e8db5ad26184c226e35e806f",
+      "sections": [
+        {
+          "sura": 5,
+          "first": 83,
+          "last": 84,
+          "basmala": false
+        }
+      ]
+    },
+    {
+      "id": "quran-dua-54-10",
+      "status": "disetujui",
+      "kind": "quran",
+      "arab_sha256": "a1a3732128643f24a3bbaf476e39d97a26d823ffebf14d2e3ee656c5a18f820f",
+      "sections": [
+        {
+          "sura": 54,
+          "first": 10,
+          "last": 10,
+          "basmala": false
+        }
+      ]
+    },
+    {
+      "id": "quran-dua-59-10",
+      "status": "disetujui",
+      "kind": "quran",
+      "arab_sha256": "b9b9c82647e8a314d0d20ca21016beef50f24a2e871a6fe1d11ebe82e9493b5b",
+      "sections": [
+        {
+          "sura": 59,
+          "first": 10,
+          "last": 10,
+          "basmala": false
+        }
+      ]
+    },
+    {
+      "id": "quran-dua-6-162",
+      "status": "disetujui",
+      "kind": "quran",
+      "arab_sha256": "b47cc97f999ff9f97ef11029e51fbe4b18933ef8e3f73151512dec1646da0096",
+      "sections": [
+        {
+          "sura": 6,
+          "first": 162,
+          "last": 162,
+          "basmala": false
+        }
+      ]
+    },
+    {
+      "id": "quran-dua-6-79",
+      "status": "disetujui",
+      "kind": "quran",
+      "arab_sha256": "40ce428b86e7bd66ed167b2e83f87db322a060c1251f4e1c76b7b41e2a4028f1",
+      "sections": [
+        {
+          "sura": 6,
+          "first": 79,
+          "last": 79,
+          "basmala": false
+        }
+      ]
+    },
+    {
+      "id": "quran-dua-6-86",
+      "status": "disetujui",
+      "kind": "quran",
+      "arab_sha256": "a38d821244f97d5b49eda843979fb4afbee2ff9ba8765ca8afb9085a2f1937ef",
+      "sections": [
+        {
+          "sura": 6,
+          "first": 86,
+          "last": 86,
+          "basmala": false
+        }
+      ]
+    },
+    {
+      "id": "quran-dua-60-4-5",
+      "status": "disetujui",
+      "kind": "quran",
+      "arab_sha256": "bd12ca5653fce9075e92f9e995e7bcedaaace2b4ba8514e02bc0e6a9f77d9245",
+      "sections": [
+        {
+          "sura": 60,
+          "first": 4,
+          "last": 5,
+          "basmala": false
+        }
+      ]
+    },
+    {
+      "id": "quran-dua-65-3",
+      "status": "disetujui",
+      "kind": "quran",
+      "arab_sha256": "5848ef1986b99d081de878208aedfc7da3e062c35f984b07ace057bc5143e5a8",
+      "sections": [
+        {
+          "sura": 65,
+          "first": 3,
+          "last": 3,
+          "basmala": false
+        }
+      ]
+    },
+    {
+      "id": "quran-dua-66-11",
+      "status": "disetujui",
+      "kind": "quran",
+      "arab_sha256": "f2364b6519eee49bd8d88df90dcbccfc9a1bff23b8b8ba6f3843908770db4863",
+      "sections": [
+        {
+          "sura": 66,
+          "first": 11,
+          "last": 11,
+          "basmala": false
+        }
+      ]
+    },
+    {
+      "id": "quran-dua-66-8",
+      "status": "disetujui",
+      "kind": "quran",
+      "arab_sha256": "cca96f4e9842bd305af261b8ce5eaf2fc88608c72f901314dcbc32734ba7a2cf",
+      "sections": [
+        {
+          "sura": 66,
+          "first": 8,
+          "last": 8,
+          "basmala": false
+        }
+      ]
+    },
+    {
+      "id": "quran-dua-68-51-52",
+      "status": "disetujui",
+      "kind": "quran",
+      "arab_sha256": "07a6c2828c5edefdea5f84459df6cd97e743da679a0a7c6468dc1b0f56d0ef51",
+      "sections": [
+        {
+          "sura": 68,
+          "first": 51,
+          "last": 52,
+          "basmala": false
+        }
+      ]
+    },
+    {
+      "id": "quran-dua-7-117-122",
+      "status": "disetujui",
+      "kind": "quran",
+      "arab_sha256": "2354be82a45426f7be8ee86289fadc6dc212cb4ebc4cb4864ce554088f331204",
+      "sections": [
+        {
+          "sura": 7,
+          "first": 117,
+          "last": 122,
+          "basmala": false
+        }
+      ]
+    },
+    {
+      "id": "quran-dua-7-126",
+      "status": "disetujui",
+      "kind": "quran",
+      "arab_sha256": "8eb27a39a67a3d4070176944c189ca94a147b0f4d7a83b659b07c6d2e548c0c9",
+      "sections": [
+        {
+          "sura": 7,
+          "first": 126,
+          "last": 126,
+          "basmala": false
+        }
+      ]
+    },
+    {
+      "id": "quran-dua-7-151",
+      "status": "disetujui",
+      "kind": "quran",
+      "arab_sha256": "596282bd903421ae81ee012877ba20b92566abebf93008212f50718418dc60a9",
+      "sections": [
+        {
+          "sura": 7,
+          "first": 151,
+          "last": 151,
+          "basmala": false
+        }
+      ]
+    },
+    {
+      "id": "quran-dua-7-155-156",
+      "status": "disetujui",
+      "kind": "quran",
+      "arab_sha256": "358510422f565694d4c3a74fcd6873d97f877f7592349fb16e409de804550148",
+      "sections": [
+        {
+          "sura": 7,
+          "first": 155,
+          "last": 156,
+          "basmala": false
+        }
+      ]
+    },
+    {
+      "id": "quran-dua-7-205",
+      "status": "disetujui",
+      "kind": "quran",
+      "arab_sha256": "b3abdd301fba20da5d98c79735f58a6abee668bb5c6848573c008d88c8006283",
+      "sections": [
+        {
+          "sura": 7,
+          "first": 205,
+          "last": 205,
+          "basmala": false
+        }
+      ]
+    },
+    {
+      "id": "quran-dua-7-23",
+      "status": "disetujui",
+      "kind": "quran",
+      "arab_sha256": "8f82576dfd78aca600828856ebb0b28fbaed933373cecb5fd5174c3dd24e3157",
+      "sections": [
+        {
+          "sura": 7,
+          "first": 23,
+          "last": 23,
+          "basmala": false
+        }
+      ]
+    },
+    {
+      "id": "quran-dua-7-43",
+      "status": "disetujui",
+      "kind": "quran",
+      "arab_sha256": "b43e40bad8fbb37884513e7b8f6bc18c097a7b7650c32fe6fcf882d492782806",
+      "sections": [
+        {
+          "sura": 7,
+          "first": 43,
+          "last": 43,
+          "basmala": false
+        }
+      ]
+    },
+    {
+      "id": "quran-dua-7-54",
+      "status": "disetujui",
+      "kind": "quran",
+      "arab_sha256": "3e8ecfa5fc98dd1d6ff9088d01b4d99cfed80949b066dc5dd1803f774730a63d",
+      "sections": [
+        {
+          "sura": 7,
+          "first": 54,
+          "last": 54,
+          "basmala": false
+        }
+      ]
+    },
+    {
+      "id": "quran-dua-7-89",
+      "status": "disetujui",
+      "kind": "quran",
+      "arab_sha256": "eb89372927ebde59a5794f1bfc50a3f616ba368ab185156f1a77dd985b6b6815",
+      "sections": [
+        {
+          "sura": 7,
+          "first": 89,
+          "last": 89,
+          "basmala": false
+        }
+      ]
+    },
+    {
+      "id": "quran-dua-71-10-12",
+      "status": "disetujui",
+      "kind": "quran",
+      "arab_sha256": "4acb1f2f99b5dabda3b80639ac5a1d0bd7c85f7cd06943cfea6a17aca225fa09",
+      "sections": [
+        {
+          "sura": 71,
+          "first": 10,
+          "last": 12,
+          "basmala": false
+        }
+      ]
+    },
+    {
+      "id": "quran-dua-71-28",
+      "status": "disetujui",
+      "kind": "quran",
+      "arab_sha256": "9c7f1f2d14d67fede275795d4ead89d6e37849ac1731278b98d4b186d4daa7a1",
+      "sections": [
+        {
+          "sura": 71,
+          "first": 28,
+          "last": 28,
+          "basmala": false
+        }
+      ]
+    },
+    {
+      "id": "quran-dua-78-9-11",
+      "status": "disetujui",
+      "kind": "quran",
+      "arab_sha256": "8e11dcfee124e91ba9df45ad1aac66e59db70f9acd5e8accbb848e2174990820",
+      "sections": [
+        {
+          "sura": 78,
+          "first": 9,
+          "last": 11,
+          "basmala": false
+        }
+      ]
+    },
+    {
+      "id": "quran-dua-8-11",
+      "status": "disetujui",
+      "kind": "quran",
+      "arab_sha256": "a0ec7671f6378f1ba4a502bb13b2deb2e309b95d73a7d2fea46ac21f660c225a",
+      "sections": [
+        {
+          "sura": 8,
+          "first": 11,
+          "last": 11,
+          "basmala": false
+        }
+      ]
+    },
+    {
+      "id": "quran-dua-97-1-5",
+      "status": "disetujui",
+      "kind": "quran",
+      "arab_sha256": "5f80f2908f9c0264ca9a1b0da2269f5b3e3ba5fd284988eb62938375ed299fce",
+      "sections": [
+        {
+          "sura": 97,
+          "first": 1,
+          "last": 5,
+          "basmala": true
+        }
+      ]
+    }
+  ]
+}
