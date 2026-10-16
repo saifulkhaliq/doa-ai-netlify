@@ -1,22 +1,22 @@
 # Telaah korpus dan pembaca DOA-AI
 
-Supabase `ecqhqzrvplublsxuemuo` memuat 200 entri: 134 tayang dan 66 tetap draf. Sebanyak 126 draf baru diterbitkan setelah telaah berbantuan AI; delapan entri yang sebelumnya tayang dipertahankan setelah diperiksa ulang. Nama penelaah dicatat sebagai **Codex — telaah berbantuan AI**, beserta tanggal dan bukti. Status terverifikasi bukan klaim bahwa semua penilaian hadis disepakati ulama.
+Supabase `ecqhqzrvplublsxuemuo` memuat 200 entri: 139 tayang dan 61 tetap draf. Sebanyak 131 draf baru diterbitkan setelah telaah berbantuan AI; delapan entri yang sebelumnya tayang dipertahankan setelah diperiksa ulang. Nama penelaah dicatat sebagai **Codex — telaah berbantuan AI**, beserta tanggal dan bukti. Status terverifikasi bukan klaim bahwa semua penilaian hadis disepakati ulama.
 
 ## Keputusan konten
 
 - 139 entri Quran asal dibandingkan dengan kata kanonik Tanzil 1.1. Petikan doa dipisahkan dari narasi dengan `...`; arti dan transliterasi mengikuti petikan tersebut. Bacaan surah lengkap yang memiliki konteks dzikir dipertahankan lengkap.
 - Delapan alias dipertahankan sebagai draf dengan `duplicate_of`. Entri yang memuat narasi atau tilawah panjang mempunyai jenis `ayat_renungan` dan tidak masuk pencarian doa.
-- Riwayat yang berbeda penilaian tetap draf untuk pengkhususan amalan yang tidak diterapkan pada korpus publik. Kesahihan teks ayat dibedakan dari kekuatan riwayat pengkhususan waktu/jumlahnya.
+- Riwayat yang berbeda penilaian diputuskan per entri menurut penilai dan bukti yang jelas; koreksi keputusan sebelumnya dijelaskan pada telaah tahap 3. Kesahihan teks ayat dibedakan dari kekuatan riwayat pengkhususan waktu/jumlahnya.
 - Transliterasi dibedakan menurut bahasa, misalnya `sy/ṡ/ż` dan `sh/th/dh`, dengan artikel `al-` ditulis ortografis. Ini bantuan baca, bukan panduan semua hukum tajwid.
 - Arti hanya menerjemahkan lafaz. Petunjuk pembacaan dan komentar berada dalam konteks atau catatan sumber.
 
 ## Jadwal dan publikasi
 
-`dzikir_schedule` menghubungkan 21 teks kanonik dengan 34 jadwal: 17 pagi, 17 petang, dan 13 teks bersama. Waktu, urutan dan pengulangan terstruktur; tidak ditebak dari judul/catatan. Menyembunyikan bacaan bersama hanya mengubah tampilan, bukan anjuran melewatkan pembacaan pada sesi lainnya.
+`dzikir_schedule` menghubungkan 25 teks kanonik dengan 38 jadwal: 19 pagi, 19 petang, dan 13 teks bersama. Waktu, urutan dan pengulangan terstruktur; tidak ditebak dari judul/catatan. Menyembunyikan bacaan bersama hanya mengubah tampilan, bukan anjuran melewatkan pembacaan pada sesi lainnya.
 
 Database dan validasi aplikasi menolak publikasi tanpa teks serta konteks dua bahasa, sumber beralamat HTTPS, penilaian riwayat dua bahasa, bukti, penelaah, tanggal, dan hasil terverifikasi. Entri alias dan ayat renungan tidak diterbitkan sebagai doa. Perubahan isi pada entri tayang harus ditelaah kembali dan bukti diperbarui; gerbang teknis tidak bisa membuktikan kebenaran materi sendiri.
 
-Seed aplikasi memuat hanya 134 entri tayang, dipisah ke berkas Quran dan hadis agar pembaruan per bagian mudah diperiksa. Metadata hak cipta Tanzil disertakan pada bagian yang memuat teksnya. Cadangan sebelum audit dan laporan per entri diserahkan kepada pemilik proyek; draf tetap berada di Supabase.
+Seed aplikasi memuat hanya 139 entri tayang, dipisah ke berkas Quran dan hadis agar pembaruan per bagian mudah diperiksa. Metadata hak cipta Tanzil disertakan pada bagian yang memuat teksnya. Cadangan sebelum audit dan laporan per entri diserahkan kepada pemilik proyek; draf tetap berada di Supabase.
 
 ## AI dan koleksi
 
@@ -54,3 +54,7 @@ Tilawah As-Sajdah, Al-Mulk, dan sepuluh ayat awal Al-Kahf memakai teks kanonik T
 Pembaruan database dibatasi pada 84 ID yang ditelaah, dengan pemeriksaan updated_at untuk menghindari menimpa perubahan bersamaan. Tidak ada entri dihapus; riwayat impor tetap dipertahankan.
 
 Pemeriksaan silang juga memperbaiki makna dzikir fitrah pagi yang sudah tayang: klausa terakhir merujuk kepada Ibrahim, dan ungkapan salawat yang tertulis dalam Arab dijelaskan pada kedua arti. Koreksi ini tidak mengubah status, lafaz Arab atau jadwal.
+
+## Pembaruan tahap 3
+
+Hasil 16 Oktober 2026 menggantikan keputusan penahanan yang terlalu menyamaratakan perbedaan derajat: lima entri diterbitkan dengan atribusi sahih/hasan serta penilaian pembanding, satu tahlil dijadikan alias, dan dua riwayat tetap ditahan dengan catatan perubahan penilaian. Lihat [telaah tahap 3](content-review-2026-10-16.md) untuk alasan dan bukti lengkap. Bagian telaah 84 draf di atas mencatat hasil historis tahap sebelumnya.
