@@ -33,22 +33,26 @@
     "created_at": "2026-10-13T08:48:15.512224+00:00",
     "konteks_en": "Recited on waking. Sleep is likened to a lesser death; the ending also recalls resurrection.",
     "situasi_en": "Du'a upon waking up",
-    "updated_at": "2026-10-13T13:42:09.461869+00:00",
+    "updated_at": "2026-10-16 13:41:07.327809+00",
     "sumber_asal": null,
     "diambil_pada": null,
     "ditelaah_oleh": "Codex — telaah berbantuan AI",
     "transliterasi": "al-ḥamdu lillāhi al-lażī aḥyānā ba‘da mā amātanā wa’ilaihi al-nusyūru",
-    "catatan_telaah": "Telaah berbantuan AI: sumber, penilaian riwayat, kesesuaian lafaz dan dua bahasa diperiksa; konteks dibatasi sesuai riwayat. ",
+    "catatan_telaah": "Telaah berbantuan AI: sumber, penilaian riwayat, kesesuaian lafaz dan dua bahasa diperiksa; konteks dibatasi sesuai riwayat. Tahap 6: Bukhari 6312: lafaz bangun tidur sesuai, arti dua bahasa mencakup kebangkitan; tidak dipindah menjadi jadwal dzikir pagi khusus. Arab dan dua transliterasi dipertahankan.",
     "transliterasi_en": "al-ḥamdu lillāhi al-ladhī aḥyānā baʿda mā amātanā waʾilayhi al-nushūru",
     "butuh_terjemahan_id": false,
     "status_verifikasi": "terverifikasi",
     "jenis_materi": "dzikir",
     "duplicate_of": null,
-    "ditelaah_pada": "2026-10-13T16:55:20.303354+00:00",
+    "ditelaah_pada": "2026-10-16 13:37:05.073555+00",
     "bukti_telaah": [
       {
         "url": "https://sunnah.com/bukhari:6312",
         "catatan": "Sahih; Dibaca setelah bangun tidur. Tidur diibaratkan sebagai kematian kecil; kebangkitan akhirat tetap makna penutupnya. "
+      },
+      {
+        "url": "https://sunnah.com/bukhari:6312",
+        "catatan": "Tahap 6: Bukhari 6312: lafaz bangun tidur sesuai, arti dua bahasa mencakup kebangkitan; tidak dipindah menjadi jadwal dzikir pagi khusus. Arab dan dua transliterasi dipertahankan."
       }
     ]
   },
@@ -90,22 +94,26 @@
     "created_at": "2026-10-13T08:48:15.512224+00:00",
     "konteks_en": "Recited at bedtime, entrusting life and death to Allah.",
     "situasi_en": "Du'a before sleeping",
-    "updated_at": "2026-10-13T13:42:09.461869+00:00",
+    "updated_at": "2026-10-16 13:41:07.327809+00",
     "sumber_asal": null,
     "diambil_pada": null,
     "ditelaah_oleh": "Codex — telaah berbantuan AI",
     "transliterasi": "bismika Allāhumma amūtu wa’aḥyā",
-    "catatan_telaah": "Telaah berbantuan AI: sumber, penilaian riwayat, kesesuaian lafaz dan dua bahasa diperiksa; konteks dibatasi sesuai riwayat. ",
+    "catatan_telaah": "Telaah berbantuan AI: sumber, penilaian riwayat, kesesuaian lafaz dan dua bahasa diperiksa; konteks dibatasi sesuai riwayat. Tahap 6: Bukhari 6324: bentuk bismika Allahumma amutu wa ahya sesuai dengan nomor ini. Tidak dicampur dengan varian 6312 yang tidak memuat Allahumma pada bagian sebelum tidur. Arab, transliterasi dan arti dipertahankan.",
     "transliterasi_en": "bismika Allāhumma amūtu waʾaḥyā",
     "butuh_terjemahan_id": false,
     "status_verifikasi": "terverifikasi",
     "jenis_materi": "dzikir",
     "duplicate_of": null,
-    "ditelaah_pada": "2026-10-13T16:55:20.303354+00:00",
+    "ditelaah_pada": "2026-10-16 13:37:05.073555+00",
     "bukti_telaah": [
       {
         "url": "https://sunnah.com/bukhari:6324",
         "catatan": "Sahih; Dibaca menjelang tidur sebagai penyerahan hidup dan mati kepada Allah. "
+      },
+      {
+        "url": "https://sunnah.com/bukhari:6324",
+        "catatan": "Tahap 6: Bukhari 6324: bentuk bismika Allahumma amutu wa ahya sesuai dengan nomor ini. Tidak dicampur dengan varian 6312 yang tidak memuat Allahumma pada bagian sebelum tidur. Arab, transliterasi dan arti dipertahankan."
       }
     ]
   },
@@ -154,22 +162,26 @@
     "created_at": "2026-10-13T08:48:15.512224+00:00",
     "konteks_en": "Recited when leaving home. Trust in Allah accompanies practical care.",
     "situasi_en": "Du'a when leaving the house",
-    "updated_at": "2026-10-13T13:42:09.461869+00:00",
+    "updated_at": "2026-10-16 13:41:07.327809+00",
     "sumber_asal": null,
     "diambil_pada": null,
     "ditelaah_oleh": "Codex — telaah berbantuan AI",
     "transliterasi": "bismi Allāhi tawakkaltu ‘alā Allāhi, lā ḥaula walā quwwata illā billāhi",
-    "catatan_telaah": "Telaah berbantuan AI: sumber, penilaian riwayat, kesesuaian lafaz dan dua bahasa diperiksa; konteks dibatasi sesuai riwayat. ",
+    "catatan_telaah": "Telaah berbantuan AI: sumber, penilaian riwayat, kesesuaian lafaz dan dua bahasa diperiksa; konteks dibatasi sesuai riwayat. Tahap 6: Abu Dawud 5095: lafaz keluar rumah dan label sahih al-Albani sesuai. Terjemahan dan dua transliterasi dipertahankan; tidak dianggap doa khusus haji atau jaminan bebas risiko perjalanan.",
     "transliterasi_en": "bismi Allāhi tawakkaltu ʿalā Allāhi, lā ḥawla walā quwwata illā billāhi",
     "butuh_terjemahan_id": false,
     "status_verifikasi": "terverifikasi",
     "jenis_materi": "doa",
     "duplicate_of": null,
-    "ditelaah_pada": "2026-10-13T16:55:20.303354+00:00",
+    "ditelaah_pada": "2026-10-16 13:37:05.073555+00",
     "bukti_telaah": [
       {
         "url": "https://sunnah.com/abudawud:5095",
         "catatan": "Sahih (al-Albani); Dibaca ketika keluar rumah. Tawakal berjalan bersama ikhtiar dan kehati-hatian. "
+      },
+      {
+        "url": "https://sunnah.com/abudawud:5095",
+        "catatan": "Tahap 6: Abu Dawud 5095: lafaz keluar rumah dan label sahih al-Albani sesuai. Terjemahan dan dua transliterasi dipertahankan; tidak dianggap doa khusus haji atau jaminan bebas risiko perjalanan."
       }
     ]
   },
@@ -200,7 +212,18 @@
       "restless",
       "sorrow",
       "grief",
-      "work"
+      "work",
+      "utang",
+      "terlilit-utang",
+      "ketidakberdayaan",
+      "kemalasan",
+      "kekikiran",
+      "tekanan-orang-lain",
+      "debt",
+      "helplessness",
+      "laziness",
+      "miserliness",
+      "oppression"
     ],
     "judul": "Doa memohon perlindungan dari kecemasan dan kesedihan",
     "status": "disetujui",
@@ -217,27 +240,31 @@
     },
     "arti_en": "O Allah, I seek refuge in You from anxiety and sorrow, helplessness and laziness, cowardice and miserliness, crushing debt and being overpowered by others.",
     "konteks": "Permohonan perlindungan dari kesedihan, kecemasan, kelemahan, utang dan tekanan orang lain. Tidak ditetapkan jumlah bacaan khusus dalam riwayat ini.",
-    "situasi": "Doa memohon perlindungan dari kecemasan dan kesedihan",
+    "situasi": "Saat cemas atau sedih, merasa tidak berdaya, terbebani utang, atau berada di bawah tekanan orang lain",
     "judul_en": "Du'a for protection from anxiety and sorrow",
     "created_at": "2026-10-13T08:48:15.512224+00:00",
     "konteks_en": "A prayer for protection from sorrow, anxiety, weakness, debt and oppression. This report assigns no special repetition.",
-    "situasi_en": "Du'a for protection from anxiety and sorrow",
-    "updated_at": "2026-10-13T13:42:09.461869+00:00",
+    "situasi_en": "When anxious or grieving, feeling helpless, burdened by debt, or overpowered by others",
+    "updated_at": "2026-10-16 13:41:07.327809+00",
     "sumber_asal": null,
     "diambil_pada": null,
     "ditelaah_oleh": "Codex — telaah berbantuan AI",
     "transliterasi": "Allāhumma innī a‘ūżu bika mina al-hammi wa-al-ḥazani, wa-al-‘ajzi wa-al-kasali, wa-al-jubni wa-al-bukhli, waḍala‘i al-daini, waghalabati al-rijāli",
-    "catatan_telaah": "Telaah berbantuan AI: sumber, penilaian riwayat, kesesuaian lafaz dan dua bahasa diperiksa; konteks dibatasi sesuai riwayat. ",
+    "catatan_telaah": "Telaah berbantuan AI: sumber, penilaian riwayat, kesesuaian lafaz dan dua bahasa diperiksa; konteks dibatasi sesuai riwayat. Tahap 6: Bukhari 6369: lafaz, urutan pasangan permohonan dan arti sesuai. Situasi/tag diperluas ke utang, ketidakberdayaan dan tekanan orang lain yang disebut matan, bukan hanya emosi cemas. Tidak ditambahkan hitungan atau keutamaan baru.",
     "transliterasi_en": "Allāhumma innī aʿūdhu bika mina al-hammi wa-al-ḥazani, wa-al-ʿajzi wa-al-kasali, wa-al-jubni wa-al-bukhli, waḍalaʿi al-dayni, waghalabati al-rijāli",
     "butuh_terjemahan_id": false,
     "status_verifikasi": "terverifikasi",
     "jenis_materi": "doa",
     "duplicate_of": null,
-    "ditelaah_pada": "2026-10-13T16:55:20.303354+00:00",
+    "ditelaah_pada": "2026-10-16 13:37:05.073555+00",
     "bukti_telaah": [
       {
         "url": "https://sunnah.com/bukhari:6369",
         "catatan": "Sahih; Permohonan perlindungan dari kesedihan, kecemasan, kelemahan, utang dan tekanan orang lain. Tidak ditetapkan jumlah bacaan khusus dalam riwayat ini. "
+      },
+      {
+        "url": "https://sunnah.com/bukhari:6369",
+        "catatan": "Tahap 6: Bukhari 6369: lafaz, urutan pasangan permohonan dan arti sesuai. Situasi/tag diperluas ke utang, ketidakberdayaan dan tekanan orang lain yang disebut matan, bukan hanya emosi cemas. Tidak ditambahkan hitungan atau keutamaan baru."
       }
     ]
   },
@@ -286,22 +313,26 @@
     "created_at": "2026-10-13T08:48:15.512224+00:00",
     "konteks_en": "The Prophet’s prayer for an ill family member. The wording prays for the patient; it accompanies appropriate care.",
     "situasi_en": "Du'a for healing",
-    "updated_at": "2026-10-13T13:42:09.461869+00:00",
+    "updated_at": "2026-10-16 13:41:07.327809+00",
     "sumber_asal": null,
     "diambil_pada": null,
     "ditelaah_oleh": "Codex — telaah berbantuan AI",
     "transliterasi": "Allāhumma rabba al-nāsi ażhibi al-bāsa, isyfihi wa’anta al-syāfī, lā syifā’a illā syifā’uka, syifā’an lā yughādiru saqaman",
-    "catatan_telaah": "Telaah berbantuan AI: sumber, penilaian riwayat, kesesuaian lafaz dan dua bahasa diperiksa; konteks dibatasi sesuai riwayat. ",
-    "transliterasi_en": "Allāhumma rabba al-nāsi adhhibi al-bāsa, isyfihi waʾanta al-shāfī, lā shifāʾa illā shifāʾuka, shifāʾan lā yughādiru saqaman",
+    "catatan_telaah": "Telaah berbantuan AI: sumber, penilaian riwayat, kesesuaian lafaz dan dua bahasa diperiksa; konteks dibatasi sesuai riwayat. Tahap 6: Bukhari 5743: lafaz ishfihi mendoakan pasien orang ketiga. Ejaan Inggris isyfihi diperbaiki menjadi ishfihi; ejaan Indonesia isyfihi tetap. Konteks tetap mendoakan pasien, tanpa mengganti kata ganti atau menjanjikan hasil.",
+    "transliterasi_en": "Allāhumma rabba al-nāsi adhhibi al-bāsa, ishfihi waʾanta al-shāfī, lā shifāʾa illā shifāʾuka, shifāʾan lā yughādiru saqaman",
     "butuh_terjemahan_id": false,
     "status_verifikasi": "terverifikasi",
     "jenis_materi": "doa",
     "duplicate_of": null,
-    "ditelaah_pada": "2026-10-13T16:55:20.303354+00:00",
+    "ditelaah_pada": "2026-10-16 13:37:05.073555+00",
     "bukti_telaah": [
       {
         "url": "https://sunnah.com/bukhari:5743",
         "catatan": "Sahih; Doa Nabi untuk anggota keluarga yang sakit. Bentuk kata ganti dalam lafaz ini mendoakan orang sakit; doa menyertai perawatan yang diperlukan. "
+      },
+      {
+        "url": "https://sunnah.com/bukhari:5743",
+        "catatan": "Tahap 6: Bukhari 5743: lafaz ishfihi mendoakan pasien orang ketiga. Ejaan Inggris isyfihi diperbaiki menjadi ishfihi; ejaan Indonesia isyfihi tetap. Konteks tetap mendoakan pasien, tanpa mengganti kata ganti atau menjanjikan hasil."
       }
     ]
   },
@@ -330,7 +361,14 @@
       "school",
       "college",
       "university",
-      "memorize"
+      "memorize",
+      "rezeki",
+      "amal",
+      "subuh",
+      "setelah-subuh",
+      "provision",
+      "accepted-deeds",
+      "fajr"
     ],
     "judul": "Doa memohon ilmu yang bermanfaat",
     "status": "disetujui",
@@ -347,27 +385,31 @@
     },
     "arti_en": "O Allah, I ask You for beneficial knowledge, wholesome provision, and accepted deeds.",
     "konteks": "Dalam riwayat Ummu Salamah, Nabi membacanya setelah salam salat Subuh. Isinya dapat dimohonkan sebagai doa umum; bukan bacaan khusus ujian atau jaminan nilai.",
-    "situasi": "Doa memohon ilmu yang bermanfaat",
+    "situasi": "Memohon ilmu bermanfaat, rezeki yang baik, dan amal yang diterima; diriwayatkan setelah salam salat Subuh",
     "judul_en": "Du'a for beneficial knowledge",
     "created_at": "2026-10-13T08:48:15.512224+00:00",
     "konteks_en": "In Umm Salamah’s report, the Prophet recited this after completing Fajr. Its meaning can be used as a general prayer; no exam ritual or guaranteed result is claimed.",
-    "situasi_en": "Du'a for beneficial knowledge",
-    "updated_at": "2026-10-13T13:42:09.461869+00:00",
+    "situasi_en": "Asking for beneficial knowledge, wholesome provision, and accepted deeds; reported after completing Fajr",
+    "updated_at": "2026-10-16 13:41:07.327809+00",
     "sumber_asal": null,
     "diambil_pada": null,
     "ditelaah_oleh": "Codex — telaah berbantuan AI",
     "transliterasi": "Allāhumma innī as’aluka ‘ilman nāfi‘an, warizqan ṭayyiban, wa‘amalan mutaqabbalan",
-    "catatan_telaah": "Telaah berbantuan AI: sumber, penilaian riwayat, kesesuaian lafaz dan dua bahasa diperiksa; konteks dibatasi sesuai riwayat. ",
+    "catatan_telaah": "Telaah berbantuan AI: sumber, penilaian riwayat, kesesuaian lafaz dan dua bahasa diperiksa; konteks dibatasi sesuai riwayat. Tahap 6: Ibnu Majah 925: lafaz dan arti sesuai; label sahih Darussalam dipertahankan. Tiga permohonan ilmu, rezeki dan amal serta konteks setelah Subuh diperjelas dalam situasi/tag. Bukan ritual khusus ujian.",
     "transliterasi_en": "Allāhumma innī asʾaluka ʿilman nāfiʿan, warizqan ṭayyiban, waʿamalan mutaqabbalan",
     "butuh_terjemahan_id": false,
     "status_verifikasi": "terverifikasi",
     "jenis_materi": "doa",
     "duplicate_of": null,
-    "ditelaah_pada": "2026-10-13T16:55:20.303354+00:00",
+    "ditelaah_pada": "2026-10-16 13:37:05.073555+00",
     "bukti_telaah": [
       {
         "url": "https://sunnah.com/ibnmajah:925",
         "catatan": "Sahih (Darussalam); Dalam riwayat Ummu Salamah, Nabi membacanya setelah salam salat Subuh. Isinya dapat dimohonkan sebagai doa umum; bukan bacaan khusus ujian atau jaminan nilai. "
+      },
+      {
+        "url": "https://sunnah.com/ibnmajah:925",
+        "catatan": "Tahap 6: Ibnu Majah 925: lafaz dan arti sesuai; label sahih Darussalam dipertahankan. Tiga permohonan ilmu, rezeki dan amal serta konteks setelah Subuh diperjelas dalam situasi/tag. Bukan ritual khusus ujian."
       }
     ]
   }

@@ -59,9 +59,8 @@
     {
       "id": "duas-562",
       "arab": "اللَّهُمَّ أَحْيِنِي مَا كَانَتِ الحَيَاةُ خَيْرًا لِي، وَتَوَفَّنِي إِذَا كَانَتِ الوَفَاةُ خَيْرًا لِي",
-      "arti": "Ya Allah, hidupkanlah aku selama Engkau mengetahui kehidupan itu baik bagiku, dan wafatkanlah aku apabila Engkau mengetahui kematian itu lebih baik bagiku.",
+      "arti": "Ya Allah, peliharalah hidupku selama kehidupan lebih baik bagiku, dan wafatkanlah aku apabila wafat lebih baik bagiku.",
       "tags": [
-        "hajj",
         "hidup",
         "cobaan",
         "kesabaran",
@@ -69,10 +68,7 @@
         "penghiburan",
         "sedih",
         "putus-asa",
-        "umrah",
         "depresi",
-        "tawaf",
-        "haji",
         "harapan"
       ],
       "judul": "Menyerahkan hidup dan wafat kepada Allah",
@@ -88,47 +84,47 @@
         "catatan": "Lafaz dan konteks dicocokkan dengan rujukan. Transliterasi merupakan bantuan baca, bukan pengganti tajwid.",
         "catatan_en": "Wording and context checked against the reference. Transliteration is a reading aid, not a substitute for tajwid."
       },
-      "arti_en": "O Allah, keep me alive so long as You know such life to be good for me and take me if You know death to be better for me.",
+      "arti_en": "O Allah, keep me alive as long as life is better for me, and let me die if death is better for me.",
       "konteks": "Nabi melarang berharap mati karena musibah. Jika merasa harus mengucapkannya, riwayat mengarahkan kepada doa bersyarat ini: pilihan hidup dan wafat diserahkan kepada Allah. Kesulitan juga perlu dihadapi dengan dukungan orang tepercaya dan ikhtiar.",
       "situasi": "Menyerahkan hidup dan wafat kepada Allah",
       "judul_en": "Entrusting life and death to Allah",
       "created_at": "2026-10-13T10:38:15.925293+00:00",
       "konteks_en": "The Prophet forbade wishing for death because of calamity. If a person feels compelled to speak, this conditional prayer entrusts life and death to Allah. Hardship should also be met with trusted support and practical help.",
       "situasi_en": "Entrusting life and death to Allah",
-      "updated_at": "2026-10-13T14:51:23.044828+00:00",
+      "updated_at": "2026-10-16 13:41:07.327809+00",
       "sumber_asal": "https://duas.com/dua/562/dua-for-one-who-is-in-despair-and-loathes-life",
       "diambil_pada": "2026-10-13",
       "ditelaah_oleh": "Codex — telaah berbantuan AI",
       "transliterasi": "Allāhumma aḥyinī mā kānati al-ḥayātu khairan lī, watawaffanī iżā kānati al-wafātu khairan lī",
-      "catatan_telaah": "Telaah berbantuan AI: sumber, penilaian riwayat, kesesuaian lafaz dan dua bahasa diperiksa; konteks dibatasi sesuai riwayat. ",
+      "catatan_telaah": "Telaah berbantuan AI: sumber, penilaian riwayat, kesesuaian lafaz dan dua bahasa diperiksa; konteks dibatasi sesuai riwayat. Tahap 6: Bukhari 5671: syarat hidup dan wafat sesuai matan. Frasa Engkau mengetahui/You know dikeluarkan dari arti karena tidak tertulis dalam lafaz ini, tanpa menyangkal pengetahuan Allah; penyerahan pilihan tetap dijelaskan dalam konteks. Tag ritual haji/umrah/tawaf yang tidak khusus dalam riwayat dihapus.",
       "transliterasi_en": "Allāhumma aḥyinī mā kānati al-ḥayātu khayran lī, watawaffanī idhā kānati al-wafātu khayran lī",
       "butuh_terjemahan_id": false,
       "status_verifikasi": "terverifikasi",
       "jenis_materi": "doa",
       "duplicate_of": null,
-      "ditelaah_pada": "2026-10-13T16:55:20.303354+00:00",
+      "ditelaah_pada": "2026-10-16 13:37:05.073555+00",
       "bukti_telaah": [
         {
           "url": "https://sunnah.com/bukhari:5671",
           "catatan": "Sahih; Nabi melarang berharap mati karena musibah. Jika merasa harus mengucapkannya, riwayat mengarahkan kepada doa bersyarat ini: pilihan hidup dan wafat diserahkan kepada Allah. Kesulitan juga perlu dihadapi dengan dukungan orang tepercaya dan ikhtiar. "
+        },
+        {
+          "url": "https://sunnah.com/bukhari:5671",
+          "catatan": "Tahap 6: Bukhari 5671: syarat hidup dan wafat sesuai matan. Frasa Engkau mengetahui/You know dikeluarkan dari arti karena tidak tertulis dalam lafaz ini, tanpa menyangkal pengetahuan Allah; penyerahan pilihan tetap dijelaskan dalam konteks. Tag ritual haji/umrah/tawaf yang tidak khusus dalam riwayat dihapus."
         }
       ]
     },
     {
       "id": "duas-585",
       "arab": "اللَّهُمَّ أَنْتَ الصَّاحِبُ فِي السَّفَرِ، وَالْخَلِيفَةُ فِي الْأَهْلِ، اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ وَعْثَاءِ السَّفَرِ، وَكَآبَةِ الْمُنْقَلَبِ، وَسُوءِ الْمَنْظَرِ فِي الْأَهْلِ وَالْمَالِ، اللَّهُمَّ اطْوِ لَنَا الْأَرْضَ، وَهَوِّنْ عَلَيْنَا السَّفَرَ.",
-      "arti": "Ya Allah, Engkaulah Sahabat dalam perjalanan dan Penjaga keluarga (yang kami tinggalkan). Ya Allah, aku berlindung kepada-Mu dari beratnya perjalanan, dari kepulangan yang menyedihkan, dan dari pemandangan buruk menimpa keluarga dan harta. Ya Allah, lipatlah bumi bagi kami dan mudahkanlah perjalanan kami.",
+      "arti": "Ya Allah, Engkaulah Pendamping dalam perjalanan dan Penjaga keluarga yang kami tinggalkan. Ya Allah, aku berlindung kepada-Mu dari beratnya perjalanan, kepulangan yang menyedihkan, serta keadaan buruk pada keluarga dan harta. Ya Allah, dekatkanlah jarak tempuh bagi kami dan mudahkanlah perjalanan kami.",
       "tags": [
-        "hajj",
         "perlindungan",
         "keluarga",
         "tawakal",
         "keselamatan",
-        "safa",
-        "umrah",
         "musafir",
         "perjalanan",
-        "haji",
         "doa-safar",
         "safar"
       ],
@@ -145,29 +141,33 @@
         "catatan": "Lafaz dan konteks dicocokkan dengan rujukan. Transliterasi merupakan bantuan baca, bukan pengganti tajwid.",
         "catatan_en": "Wording and context checked against the reference. Transliteration is a reading aid, not a substitute for tajwid."
       },
-      "arti_en": "O Allah, You are The Companion on the journey and The Successor over the family, O Allah, I seek refuge with You from the difficulties of travel, and sad return and against a bad spectacle with family and wealth, O Allah fold the earth for us, and facilitate our journey.",
+      "arti_en": "O Allah, You are our Companion on the journey and the One who looks after the family we leave behind. O Allah, I seek refuge in You from the hardships of travel, a distressing return, and finding my family and wealth in a harmful state. O Allah, shorten the distance for us and make our journey easy.",
       "konteks": "Doa ketika bepergian dalam riwayat yang berbeda dari Muslim 1342. Variasi lafaz tidak perlu dirangkai menjadi satu matan.",
       "situasi": "Perjalanan: perlindungan bagi diri dan keluarga",
       "judul_en": "Travel: protection for oneself and family",
       "created_at": "2026-10-13T10:38:31.229805+00:00",
       "konteks_en": "A travel prayer from a report distinct from Muslim 1342. Wording variants need not be joined into one text.",
       "situasi_en": "Travel: protection for oneself and family",
-      "updated_at": "2026-10-13T14:51:23.044828+00:00",
+      "updated_at": "2026-10-16 13:41:07.327809+00",
       "sumber_asal": "https://duas.com/dua/585/dua-when-undertaking-a-journey-2",
       "diambil_pada": "2026-10-13",
       "ditelaah_oleh": "Codex — telaah berbantuan AI",
       "transliterasi": "Allāhumma anta al-ṣāḥibu fī al-safari, wa-al-khalīfatu fī al-’ahli, Allāhumma innī a‘ūżu bika min wa‘ṡā’i al-safari, waka’ābati al-munqalabi, wasū’i al-manẓari fī al-’ahli wa-al-māli, Allāhumma iṭwi lanā al-’arḍa, wahawwin ‘alainā al-safara.",
-      "catatan_telaah": "Telaah berbantuan AI: sumber, penilaian riwayat, kesesuaian lafaz dan dua bahasa diperiksa; konteks dibatasi sesuai riwayat. ",
+      "catatan_telaah": "Telaah berbantuan AI: sumber, penilaian riwayat, kesesuaian lafaz dan dua bahasa diperiksa; konteks dibatasi sesuai riwayat. Tahap 6: Abu Dawud 2598: lafaz perjalanan dan label hasan sahih al-Albani sesuai. Dua arti diperhalus; khalifah dijelaskan sebagai penjagaan keluarga yang ditinggal, dan melipat bumi diungkapkan sebagai memendekkan jarak perjalanan secara maknawi. Tag Safa dan ritual haji/umrah dihapus; doa tetap dapat dibaca saat perjalanan untuk haji tanpa menjadi ritual khusus.",
       "transliterasi_en": "Allāhumma anta al-ṣāḥibu fī al-safari, wa-al-khalīfatu fī al-ʾahli, Allāhumma innī aʿūdhu bika min waʿthāʾi al-safari, wakaʾābati al-munqalabi, wasūʾi al-manẓari fī al-ʾahli wa-al-māli, Allāhumma iṭwi lanā al-ʾarḍa, wahawwin ʿalaynā al-safara.",
       "butuh_terjemahan_id": false,
       "status_verifikasi": "terverifikasi",
       "jenis_materi": "doa",
       "duplicate_of": null,
-      "ditelaah_pada": "2026-10-13T16:55:20.303354+00:00",
+      "ditelaah_pada": "2026-10-16 13:37:05.073555+00",
       "bukti_telaah": [
         {
           "url": "https://sunnah.com/abudawud:2598",
           "catatan": "Hasan sahih (al-Albani); Doa ketika bepergian dalam riwayat yang berbeda dari Muslim 1342. Variasi lafaz tidak perlu dirangkai menjadi satu matan. "
+        },
+        {
+          "url": "https://sunnah.com/abudawud:2598",
+          "catatan": "Tahap 6: Abu Dawud 2598: lafaz perjalanan dan label hasan sahih al-Albani sesuai. Dua arti diperhalus; khalifah dijelaskan sebagai penjagaan keluarga yang ditinggal, dan melipat bumi diungkapkan sebagai memendekkan jarak perjalanan secara maknawi. Tag Safa dan ritual haji/umrah dihapus; doa tetap dapat dibaca saat perjalanan untuk haji tanpa menjadi ritual khusus."
         }
       ]
     },
