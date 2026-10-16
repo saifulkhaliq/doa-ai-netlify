@@ -58,16 +58,16 @@ export default function UsageDashboard() {
 
   if (memuat) {
     return (
-      <div className="mt-6 bg-white rounded-2xl border border-sand p-6">
-        <p className="text-sm text-muted-ink">Memuat data penggunaan AI…</p>
+      <div className="mt-6 bg-white rounded-2xl border border-line p-6">
+        <p className="text-sm text-muted">Memuat data penggunaan AI…</p>
       </div>
     );
   }
 
   if (error || !stats) {
     return (
-      <div className="mt-6 bg-white rounded-2xl border border-sand p-6">
-        <p className="text-sm text-muted-ink">
+      <div className="mt-6 bg-white rounded-2xl border border-line p-6">
+        <p className="text-sm text-muted">
           {error || 'Belum ada data.'} Data tercatat otomatis setiap ada permintaan ke AI.
         </p>
       </div>
@@ -78,60 +78,60 @@ export default function UsageDashboard() {
   const maxHarian = Math.max(...stats.perHari.map((h) => h.permintaan), 1);
 
   return (
-    <div className="mt-6 bg-white rounded-2xl border border-sand p-6">
-      <h2 className="text-lg font-bold text-emerald-ink mb-1">Konsumsi AI</h2>
-      <p className="text-xs text-muted-ink mb-4">
+    <div className="mt-6 bg-white rounded-2xl border border-line p-6">
+      <h2 className="text-lg font-bold text-heading mb-1">Konsumsi AI</h2>
+      <p className="text-xs text-muted mb-4">
         Tercatat otomatis setiap permintaan ke provider AI. 1000 permintaan terakhir.
       </p>
 
       {/* Kartu ringkasan */}
       <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 mb-5">
-        <div className="rounded-xl bg-ivory border border-sand p-4">
-          <p className="text-xs text-muted-ink font-semibold uppercase tracking-wide">Permintaan</p>
-          <p className="text-2xl font-bold text-emerald-ink mt-1">{formatAngka(stats.total)}</p>
-          <p className="text-xs text-muted-ink mt-0.5">
+        <div className="rounded-xl bg-paper border border-line p-4">
+          <p className="text-xs text-muted font-semibold uppercase tracking-wide">Permintaan</p>
+          <p className="text-2xl font-bold text-heading mt-1">{formatAngka(stats.total)}</p>
+          <p className="text-xs text-muted mt-0.5">
             {formatAngka(stats.sukses)} sukses · {formatAngka(stats.gagal)} gagal
           </p>
         </div>
-        <div className="rounded-xl bg-ivory border border-sand p-4">
-          <p className="text-xs text-muted-ink font-semibold uppercase tracking-wide">Total token</p>
-          <p className="text-2xl font-bold text-emerald-ink mt-1">{formatAngka(stats.totalTokens)}</p>
-          <p className="text-xs text-muted-ink mt-0.5">
+        <div className="rounded-xl bg-paper border border-line p-4">
+          <p className="text-xs text-muted font-semibold uppercase tracking-wide">Total token</p>
+          <p className="text-2xl font-bold text-heading mt-1">{formatAngka(stats.totalTokens)}</p>
+          <p className="text-xs text-muted mt-0.5">
             {formatAngka(stats.promptTokens)} in · {formatAngka(stats.completionTokens)} out
           </p>
         </div>
-        <div className="rounded-xl bg-ivory border border-sand p-4">
-          <p className="text-xs text-muted-ink font-semibold uppercase tracking-wide">Tingkat sukses</p>
-          <p className="text-2xl font-bold text-emerald-ink mt-1">{tingkatSukses}%</p>
-          <p className="text-xs text-muted-ink mt-0.5">dari {formatAngka(stats.total)} permintaan</p>
+        <div className="rounded-xl bg-paper border border-line p-4">
+          <p className="text-xs text-muted font-semibold uppercase tracking-wide">Tingkat sukses</p>
+          <p className="text-2xl font-bold text-heading mt-1">{tingkatSukses}%</p>
+          <p className="text-xs text-muted mt-0.5">dari {formatAngka(stats.total)} permintaan</p>
         </div>
-        <div className="rounded-xl bg-ivory border border-sand p-4">
-          <p className="text-xs text-muted-ink font-semibold uppercase tracking-wide">Rata latensi</p>
-          <p className="text-2xl font-bold text-emerald-ink mt-1">
+        <div className="rounded-xl bg-paper border border-line p-4">
+          <p className="text-xs text-muted font-semibold uppercase tracking-wide">Rata latensi</p>
+          <p className="text-2xl font-bold text-heading mt-1">
             {stats.rataLatensi > 0 ? `${(stats.rataLatensi / 1000).toFixed(1)}s` : '—'}
           </p>
-          <p className="text-xs text-muted-ink mt-0.5">per permintaan sukses</p>
+          <p className="text-xs text-muted mt-0.5">per permintaan sukses</p>
         </div>
       </div>
 
       {/* Per provider */}
       {Object.keys(stats.perProvider).length > 0 && (
         <div className="mb-5">
-          <h3 className="text-sm font-bold text-emerald-ink mb-2">Per provider</h3>
-          <div className="overflow-x-auto rounded-xl border border-sand">
+          <h3 className="text-sm font-bold text-heading mb-2">Per provider</h3>
+          <div className="overflow-x-auto rounded-xl border border-line">
             <table className="w-full text-sm">
               <thead>
-                <tr className="bg-ivory text-left">
-                  <th className="px-4 py-2.5 font-semibold text-emerald-ink">Provider</th>
-                  <th className="px-4 py-2.5 font-semibold text-emerald-ink text-right">Permintaan</th>
-                  <th className="px-4 py-2.5 font-semibold text-emerald-ink text-right">Sukses</th>
-                  <th className="px-4 py-2.5 font-semibold text-emerald-ink text-right">Token</th>
-                  <th className="px-4 py-2.5 font-semibold text-emerald-ink text-right">Rata latensi</th>
+                <tr className="bg-paper text-left">
+                  <th className="px-4 py-2.5 font-semibold text-heading">Provider</th>
+                  <th className="px-4 py-2.5 font-semibold text-heading text-right">Permintaan</th>
+                  <th className="px-4 py-2.5 font-semibold text-heading text-right">Sukses</th>
+                  <th className="px-4 py-2.5 font-semibold text-heading text-right">Token</th>
+                  <th className="px-4 py-2.5 font-semibold text-heading text-right">Rata latensi</th>
                 </tr>
               </thead>
               <tbody>
                 {Object.entries(stats.perProvider).map(([nama, p]) => (
-                  <tr key={nama} className="border-t border-sand">
+                  <tr key={nama} className="border-t border-line">
                     <td className="px-4 py-2.5 font-medium">{nama}</td>
                     <td className="px-4 py-2.5 text-right">{formatAngka(p.permintaan)}</td>
                     <td className="px-4 py-2.5 text-right">
@@ -152,15 +152,15 @@ export default function UsageDashboard() {
       {/* Grafik harian */}
       {stats.perHari.length > 0 && (
         <div className="mb-5">
-          <h3 className="text-sm font-bold text-emerald-ink mb-2">14 hari terakhir</h3>
-          <div className="flex items-end gap-1.5 h-24 rounded-xl bg-ivory border border-sand p-3">
+          <h3 className="text-sm font-bold text-heading mb-2">14 hari terakhir</h3>
+          <div className="flex items-end gap-1.5 h-24 rounded-xl bg-paper border border-line p-3">
             {stats.perHari.map((h) => (
               <div key={h.tanggal} className="flex-1 flex flex-col items-center justify-end h-full" title={`${h.tanggal}: ${h.permintaan} permintaan, ${formatAngka(h.token)} token`}>
                 <div
-                  className="w-full rounded-t bg-emerald-deep/80 min-h-[4px]"
+                  className="w-full rounded-t bg-brand/80 min-h-[4px]"
                   style={{ height: `${Math.max(4, (h.permintaan / maxHarian) * 100)}%` }}
                 />
-                <span className="text-[9px] text-muted-ink mt-1 hidden sm:block">
+                <span className="text-[9px] text-muted mt-1 hidden sm:block">
                   {h.tanggal.slice(8)}
                 </span>
               </div>
@@ -172,7 +172,7 @@ export default function UsageDashboard() {
       {/* Error */}
       {Object.keys(stats.perError).length > 0 && (
         <div className="mb-5">
-          <h3 className="text-sm font-bold text-emerald-ink mb-2">Jenis kegagalan</h3>
+          <h3 className="text-sm font-bold text-heading mb-2">Jenis kegagalan</h3>
           <div className="flex flex-wrap gap-2">
             {Object.entries(stats.perError)
               .sort((a, b) => b[1] - a[1])
@@ -188,22 +188,22 @@ export default function UsageDashboard() {
       {/* Terbaru */}
       {stats.terbaru.length > 0 && (
         <div>
-          <h3 className="text-sm font-bold text-emerald-ink mb-2">20 permintaan terakhir</h3>
-          <div className="overflow-x-auto rounded-xl border border-sand">
+          <h3 className="text-sm font-bold text-heading mb-2">20 permintaan terakhir</h3>
+          <div className="overflow-x-auto rounded-xl border border-line">
             <table className="w-full text-sm">
               <thead>
-                <tr className="bg-ivory text-left">
-                  <th className="px-4 py-2.5 font-semibold text-emerald-ink">Waktu</th>
-                  <th className="px-4 py-2.5 font-semibold text-emerald-ink">Provider</th>
-                  <th className="px-4 py-2.5 font-semibold text-emerald-ink text-right">Token</th>
-                  <th className="px-4 py-2.5 font-semibold text-emerald-ink text-right">Latensi</th>
-                  <th className="px-4 py-2.5 font-semibold text-emerald-ink">Status</th>
+                <tr className="bg-paper text-left">
+                  <th className="px-4 py-2.5 font-semibold text-heading">Waktu</th>
+                  <th className="px-4 py-2.5 font-semibold text-heading">Provider</th>
+                  <th className="px-4 py-2.5 font-semibold text-heading text-right">Token</th>
+                  <th className="px-4 py-2.5 font-semibold text-heading text-right">Latensi</th>
+                  <th className="px-4 py-2.5 font-semibold text-heading">Status</th>
                 </tr>
               </thead>
               <tbody>
                 {stats.terbaru.map((r, i) => (
-                  <tr key={i} className="border-t border-sand">
-                    <td className="px-4 py-2 text-xs text-muted-ink">{formatTanggal(r.waktu)}</td>
+                  <tr key={i} className="border-t border-line">
+                    <td className="px-4 py-2 text-xs text-muted">{formatTanggal(r.waktu)}</td>
                     <td className="px-4 py-2">{r.provider}</td>
                     <td className="px-4 py-2 text-right">{formatAngka(r.token)}</td>
                     <td className="px-4 py-2 text-right">
@@ -211,7 +211,7 @@ export default function UsageDashboard() {
                     </td>
                     <td className="px-4 py-2">
                       {r.sukses ? (
-                        <span className="text-emerald-deep font-medium">Sukses</span>
+                        <span className="text-brand font-medium">Sukses</span>
                       ) : (
                         <span className="text-red-700 font-medium" title={r.error ?? ''}>
                           Gagal{r.error ? `: ${r.error}` : ''}
@@ -228,3 +228,4 @@ export default function UsageDashboard() {
     </div>
   );
 }
+

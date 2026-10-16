@@ -7,7 +7,7 @@ import type { Locale } from '@/lib/i18n';
 import ReadingLibrary from './ReadingLibrary';
 import QuranReading from './QuranReading';
 
-function Loading({ locale }: { locale: Locale }) { return <p role="status" className="py-12 text-muted-ink">{locale === 'en' ? 'Loading passages…' : 'Memuat bacaan…'}</p>; }
+function Loading({ locale }: { locale: Locale }) { return <p role="status" className="py-12 text-muted">{locale === 'en' ? 'Loading passages…' : 'Memuat bacaan…'}</p>; }
 async function LibraryData() { return <ReadingLibrary entries={await getReadingSummaries()}/>; }
 export function LibraryPage({ locale }: { locale: Locale }) { return <Suspense fallback={<Loading locale={locale}/>}><LibraryData/></Suspense>; }
 async function ReadingData({ params, locale }: { params: Promise<{id:string}>; locale:Locale }) {
@@ -27,4 +27,3 @@ export async function readerMetadata(params:Promise<{id:string}>,locale:Locale):
   const path=readingPath(item.id,locale);
   return {title,description:`${title} · ${item.references}`,alternates:{canonical:path,languages:{id:readingPath(item.id,'id'),en:readingPath(item.id,'en'),'x-default':readingPath(item.id,'id')}},openGraph:{title:`${title} · DOA-AI`,url:path,locale:locale==='en'?'en_US':'id_ID',type:'article'}};
 }
-

@@ -5,8 +5,8 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import type { DoaEntry } from '@/lib/corpus';
 
 const inputCls =
-  "w-full rounded-xl border border-sand bg-ivory px-4 py-3 focus:outline-none focus:ring-2 focus:ring-emerald-deep text-sm";
-const labelCls = "block text-sm font-semibold mb-1.5 text-emerald-ink";
+  "w-full rounded-xl border border-line bg-paper px-4 py-3 focus:outline-none focus:ring-2 focus:ring-brand text-sm";
+const labelCls = "block text-sm font-semibold mb-1.5 text-heading";
 const areaCls = inputCls + " min-h-[90px]";
 
 type Tab = "tayang" | "draf";
@@ -132,7 +132,7 @@ function Field({ id, title, children, wajib }: { id: string; title: string; chil
   return (
     <div>
       <label htmlFor={id} className={labelCls}>
-        {title} {wajib ? <span className="text-red-700">*</span> : <span className="font-normal text-muted-ink">(opsional)</span>}
+        {title} {wajib ? <span className="text-red-700">*</span> : <span className="font-normal text-muted">(opsional)</span>}
       </label>
       {children}
     </div>
@@ -304,7 +304,7 @@ export default function CorpusManager() {
 
   if (memuat) {
     return (
-      <div className="mt-8 bg-white rounded-2xl border border-sand p-6 text-sm text-muted-ink">
+      <div className="mt-8 bg-white rounded-2xl border border-line p-6 text-sm text-muted">
         Memuat korpus…
       </div>
     );
@@ -312,8 +312,8 @@ export default function CorpusManager() {
 
   return (
     <section className="mt-8">
-      <h2 className="text-xl font-bold text-emerald-ink">Korpus doa</h2>
-      <p className="mt-1.5 text-sm text-muted-ink leading-relaxed">
+      <h2 className="text-xl font-bold text-heading">Korpus doa</h2>
+      <p className="mt-1.5 text-sm text-muted leading-relaxed">
         Kelola entri korpus doa. Hanya entri berstatus <strong>disetujui</strong> yang disajikan
         ke publik; <strong>draf</strong> tidak pernah tayang sebelum disetujui dengan bukti telaah di sini.
         {origin && (
@@ -367,8 +367,8 @@ export default function CorpusManager() {
                 onClick={() => gantiTab(t)}
                 className={`px-5 py-2.5 rounded-xl text-sm font-semibold min-h-[44px] cursor-pointer transition-colors ${
                   tab === t
-                    ? "bg-emerald-deep text-white"
-                    : "border border-sand bg-white text-emerald-ink hover:bg-ivory"
+                    ? "bg-brand text-white"
+                    : "border border-line bg-white text-heading hover:bg-paper"
                 }`}
               >
                 {t === "draf" ? `Draf perlu telaah (${draf.length})` : `Tayang (${tayang.length})`}
@@ -377,7 +377,7 @@ export default function CorpusManager() {
             <button
               type="button"
               onClick={bukaTambah}
-              className="ml-auto px-5 py-2.5 rounded-xl border border-emerald-deep text-emerald-deep text-sm font-semibold hover:bg-emerald-deep hover:text-white transition-colors min-h-[44px] cursor-pointer"
+              className="ml-auto px-5 py-2.5 rounded-xl border border-brand text-brand text-sm font-semibold hover:bg-brand hover:text-white transition-colors min-h-[44px] cursor-pointer"
             >
               + Tambah draf
             </button>
@@ -385,24 +385,24 @@ export default function CorpusManager() {
 
           <div className="mt-4 space-y-3">
             {tampil.length === 0 && (
-              <p className="text-sm text-muted-ink bg-white rounded-2xl border border-sand p-5">
+              <p className="text-sm text-muted bg-white rounded-2xl border border-line p-5">
                 {tab === "draf" ? "Tidak ada draf menunggu telaah." : "Belum ada entri yang tayang."}
               </p>
             )}
             {tampilHalaman.map((e) => (
-              <div key={e.id} className="bg-white rounded-2xl border border-sand p-4">
+              <div key={e.id} className="bg-white rounded-2xl border border-line p-4">
                 <div className="flex items-start gap-3">
                   <div className="flex-1 min-w-0">
-                    <p className="font-semibold text-emerald-ink text-sm">
-                      {e.judul || e.judul_en || <span className="text-muted-ink italic">(belum ada judul)</span>}
+                    <p className="font-semibold text-heading text-sm">
+                      {e.judul || e.judul_en || <span className="text-muted italic">(belum ada judul)</span>}
                     </p>
                     {e.arab && (
-                      <p dir="rtl" className="arab mt-2 text-right text-emerald-ink text-[17px] leading-[2.2] bg-ivory rounded-xl border border-sand px-3 py-2">
+                      <p dir="rtl" className="arab mt-2 text-right text-heading text-[17px] leading-[2.2] bg-paper rounded-xl border border-line px-3 py-2">
                         {e.arab}
                       </p>
                     )}
-                    <p className="text-xs text-muted-ink mt-0.5">
-                      <code className="bg-ivory px-1 py-0.5 rounded">{e.id}</code>
+                    <p className="text-xs text-muted mt-0.5">
+                      <code className="bg-paper px-1 py-0.5 rounded">{e.id}</code>
                       {e.sumber?.kitab && <> · {e.sumber.kitab}{e.sumber.nomor ? ` no. ${e.sumber.nomor}` : ""}</>}
                       {e.sumber?.derajat && <> · {e.sumber.derajat}</>}
                     </p>
@@ -410,7 +410,7 @@ export default function CorpusManager() {
                       <span
                         className={`text-xs font-semibold px-2.5 py-1 rounded-full ${
                           e.status === "disetujui"
-                            ? "bg-emerald-100 text-emerald-900"
+                            ? "bg-brand/10 text-brand"
                             : "bg-amber-100 text-amber-900"
                         }`}
                       >
@@ -428,15 +428,15 @@ export default function CorpusManager() {
                           href={e.sumber_asal}
                           target="_blank"
                           rel="noopener noreferrer"
-                          className="text-emerald-deep underline break-all"
+                          className="text-brand underline break-all"
                         >
                           Sumber asal â†—
                         </a>
-                        {e.diambil_pada && <span className="text-muted-ink"> · diambil {e.diambil_pada}</span>}
+                        {e.diambil_pada && <span className="text-muted"> · diambil {e.diambil_pada}</span>}
                       </p>
                     )}
                     {e.catatan_telaah && (
-                      <p className="mt-1.5 text-xs text-muted-ink italic leading-relaxed">
+                      <p className="mt-1.5 text-xs text-muted italic leading-relaxed">
                         Telaah: {e.catatan_telaah}
                         {e.ditelaah_oleh && <> â€” {e.ditelaah_oleh}</>}
                       </p>
@@ -446,7 +446,7 @@ export default function CorpusManager() {
                     <button
                       type="button"
                       onClick={() => bukaUbah(e)}
-                      className="text-sm font-medium text-emerald-deep hover:text-emerald-ink px-3 py-2 cursor-pointer"
+                      className="text-sm font-medium text-brand hover:text-heading px-3 py-2 cursor-pointer"
                     >
                       Ubah
                     </button>
@@ -455,7 +455,7 @@ export default function CorpusManager() {
                         type="button"
                         onClick={() => setujui(e)}
                         disabled={menyimpan}
-                        className="text-sm font-semibold text-white bg-emerald-deep hover:bg-emerald-ink px-3 py-2 rounded-xl disabled:opacity-50 cursor-pointer"
+                        className="text-sm font-semibold text-white bg-brand hover:bg-heading px-3 py-2 rounded-xl disabled:opacity-50 cursor-pointer"
                       >
                         Setujui &amp; tayangkan
                       </button>
@@ -475,7 +475,7 @@ export default function CorpusManager() {
 
           {totalHalaman > 1 && (
             <div className="mt-4 flex flex-wrap items-center justify-between gap-3">
-              <p className="text-xs text-muted-ink">
+              <p className="text-xs text-muted">
                 Menampilkan {(halamanAktif - 1) * PER_HALAMAN + 1}â€“
                 {Math.min(halamanAktif * PER_HALAMAN, tampil.length)} dari {tampil.length} entri
               </p>
@@ -484,7 +484,7 @@ export default function CorpusManager() {
                   type="button"
                   onClick={() => setHalaman((h) => Math.max(1, h - 1))}
                   disabled={halamanAktif <= 1}
-                  className="px-3.5 py-2 rounded-xl border border-sand bg-white text-sm font-semibold text-emerald-ink hover:bg-ivory disabled:opacity-40 disabled:cursor-default min-h-[40px] cursor-pointer"
+                  className="px-3.5 py-2 rounded-xl border border-line bg-white text-sm font-semibold text-heading hover:bg-paper disabled:opacity-40 disabled:cursor-default min-h-[40px] cursor-pointer"
                 >
                   ‹ Sebelumnya
                 </button>
@@ -498,7 +498,7 @@ export default function CorpusManager() {
                   }, [])
                   .map((p, i) =>
                     p === "…" ? (
-                      <span key={`e${i}`} className="px-1 text-sm text-muted-ink">…</span>
+                      <span key={`e${i}`} className="px-1 text-sm text-muted">…</span>
                     ) : (
                       <button
                         key={p}
@@ -507,8 +507,8 @@ export default function CorpusManager() {
                         aria-current={p === halamanAktif ? "page" : undefined}
                         className={`w-10 h-10 rounded-xl text-sm font-semibold transition-colors cursor-pointer ${
                           p === halamanAktif
-                            ? "bg-emerald-deep text-white"
-                            : "border border-sand bg-white text-emerald-ink hover:bg-ivory"
+                            ? "bg-brand text-white"
+                            : "border border-line bg-white text-heading hover:bg-paper"
                         }`}
                       >
                         {p}
@@ -519,7 +519,7 @@ export default function CorpusManager() {
                   type="button"
                   onClick={() => setHalaman((h) => Math.min(totalHalaman, h + 1))}
                   disabled={halamanAktif >= totalHalaman}
-                  className="px-3.5 py-2 rounded-xl border border-sand bg-white text-sm font-semibold text-emerald-ink hover:bg-ivory disabled:opacity-40 disabled:cursor-default min-h-[40px] cursor-pointer"
+                  className="px-3.5 py-2 rounded-xl border border-line bg-white text-sm font-semibold text-heading hover:bg-paper disabled:opacity-40 disabled:cursor-default min-h-[40px] cursor-pointer"
                 >
                   Berikutnya ›
                 </button>
@@ -528,21 +528,21 @@ export default function CorpusManager() {
           )}
 
           {error && <p className="mt-3 text-sm text-red-700">{error}</p>}
-          {ok && <p className="mt-3 text-sm text-emerald-deep font-medium">{ok}</p>}
+          {ok && <p className="mt-3 text-sm text-brand font-medium">{ok}</p>}
         </>
       )}
 
       {modalBuka && (
-        <dialog ref={dialog} onCancel={() => setModalBuka(false)} aria-labelledby="corpus-dialog-title" className="my-6 max-h-[calc(100dvh-3rem)] w-[calc(100%-2rem)] max-w-2xl overflow-y-auto rounded-2xl border border-sand p-0 backdrop:bg-black/40">
+        <dialog ref={dialog} onCancel={() => setModalBuka(false)} aria-labelledby="corpus-dialog-title" className="my-6 max-h-[calc(100dvh-3rem)] w-[calc(100%-2rem)] max-w-2xl overflow-y-auto rounded-2xl border border-line p-0 backdrop:bg-black/40">
           <form
             onSubmit={simpanForm}
             className="w-full bg-white p-6 space-y-4"
           >
-            <h2 id="corpus-dialog-title" className="text-lg font-bold text-emerald-ink">
+            <h2 id="corpus-dialog-title" className="text-lg font-bold text-heading">
               {modeEdit ? "Ubah entri korpus" : "Tambah draf baru"}
             </h2>
             {!modeEdit && (
-              <p className="text-sm text-muted-ink leading-relaxed">
+              <p className="text-sm text-muted leading-relaxed">
                 Entri baru selalu tersimpan sebagai <strong>draf</strong> dan tidak tayang
                 sebelum bukti telaah dicatat.
               </p>
@@ -620,8 +620,8 @@ export default function CorpusManager() {
               <input id="cm-tags" value={form.tags} onChange={(e) => setForm({ ...form, tags: e.target.value })} placeholder="tawaf, umrah, haji" autoComplete="off" className={inputCls} />
             </Field>
 
-            <div className="rounded-xl border border-sand p-4 space-y-4">
-              <p className="text-sm font-bold text-emerald-ink">Sumber hadits</p>
+            <div className="rounded-xl border border-line p-4 space-y-4">
+              <p className="text-sm font-bold text-heading">Sumber hadits</p>
               <div className="grid sm:grid-cols-2 gap-4">
                 <Field id="cm-kitab" title="Kitab (Indonesia)">
                   <input id="cm-kitab" value={form.kitab} onChange={(e) => setForm({ ...form, kitab: e.target.value })} autoComplete="off" className={inputCls} />
@@ -669,7 +669,7 @@ export default function CorpusManager() {
             </div>
 
             <div className="grid sm:grid-cols-2 gap-4">
-              <Field id="cm-jenis" title="Jenis materi" wajib><select id="cm-jenis" className={inputCls} value={form.jenis_materi} onChange={e => setForm({ ...form, jenis_materi: e.target.value })}><option value="doa">Doa</option><option value="dzikir">Dzikir</option><option value="ayat_renungan">Ayat tadabur / tilawah</option></select><p className="text-xs text-muted-ink mt-2">{form.jenis_materi === 'ayat_renungan' ? 'Materi ini terbit di ruang Tadabur & Tilawah, bukan pada pencarian doa atau jadwal dzikir.' : 'Materi doa dan dzikir dapat dipakai pada pencarian doa setelah disetujui.'}</p></Field>
+              <Field id="cm-jenis" title="Jenis materi" wajib><select id="cm-jenis" className={inputCls} value={form.jenis_materi} onChange={e => setForm({ ...form, jenis_materi: e.target.value })}><option value="doa">Doa</option><option value="dzikir">Dzikir</option><option value="ayat_renungan">Ayat tadabur / tilawah</option></select><p className="text-xs text-muted mt-2">{form.jenis_materi === 'ayat_renungan' ? 'Materi ini terbit di ruang Tadabur & Tilawah, bukan pada pencarian doa atau jadwal dzikir.' : 'Materi doa dan dzikir dapat dipakai pada pencarian doa setelah disetujui.'}</p></Field>
               <Field id="cm-verifikasi" title="Hasil telaah" wajib><select id="cm-verifikasi" className={inputCls} value={form.status_verifikasi} onChange={e => setForm({ ...form, status_verifikasi: e.target.value })}><option value="belum">Belum ditelaah</option><option value="terverifikasi">Terverifikasi</option><option value="ditahan">Ditahan</option></select></Field>
               <Field id="cm-url" title="Tautan rujukan" wajib><input id="cm-url" type="url" className={inputCls} value={form.url} onChange={e => setForm({ ...form, url: e.target.value })}/></Field>
               <Field id="cm-tanggal-telaah" title="Tanggal telaah (ISO)" wajib><input id="cm-tanggal-telaah" className={inputCls} value={form.ditelaah_pada} onChange={e => setForm({ ...form, ditelaah_pada: e.target.value })} placeholder="2026-10-13T00:00:00Z"/></Field>
@@ -701,14 +701,14 @@ export default function CorpusManager() {
               <button
                 type="submit"
                 disabled={menyimpan}
-                className="flex-1 px-5 py-3.5 rounded-xl bg-emerald-deep text-white font-semibold hover:bg-emerald-ink transition-colors disabled:opacity-50 min-h-[48px] cursor-pointer"
+                className="flex-1 px-5 py-3.5 rounded-xl bg-brand text-white font-semibold hover:bg-heading transition-colors disabled:opacity-50 min-h-[48px] cursor-pointer"
               >
                 {menyimpan ? "Menyimpan…" : modeEdit ? "Simpan perubahan" : "Simpan sebagai draf"}
               </button>
               <button
                 type="button"
                 onClick={() => setModalBuka(false)}
-                className="px-5 py-3.5 rounded-xl border border-sand text-emerald-ink font-semibold hover:bg-ivory min-h-[48px] cursor-pointer"
+                className="px-5 py-3.5 rounded-xl border border-line text-heading font-semibold hover:bg-paper min-h-[48px] cursor-pointer"
               >
                 Batal
               </button>
@@ -719,5 +719,4 @@ export default function CorpusManager() {
     </section>
   );
 }
-
 

@@ -17,7 +17,7 @@ function LocaleToggle() {
       onClick={() => setLocale(l)}
       aria-pressed={locale === l}
       className={`px-2.5 py-1.5 text-xs font-semibold rounded-md transition-colors min-h-[44px] min-w-[44px] cursor-pointer ${
-        locale === l ? 'bg-emerald-deep text-white' : 'text-muted-ink hover:text-emerald-ink'
+        locale === l ? 'bg-brand text-white' : 'text-muted hover:text-heading'
       }`}
     >
       {label}
@@ -25,7 +25,7 @@ function LocaleToggle() {
   );
   return (
     <div
-      className="flex items-center gap-0.5 rounded-lg border border-sand bg-white p-0.5"
+      className="flex items-center gap-0.5 rounded-lg border border-line bg-white p-0.5"
       role="group"
       aria-label="Language / Bahasa"
     >
@@ -83,7 +83,7 @@ export default function Header() {
   const tutup = () => setMenuBuka(false);
 
   return (
-    <header className="w-full border-b border-sand bg-ivory/90 backdrop-blur sticky top-0 z-40">
+    <header className="w-full border-b border-line bg-paper sticky top-0 z-40">
       <div className="max-w-4xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-2">
         <Link
           href={ROUTES.home[locale]}
@@ -91,10 +91,10 @@ export default function Header() {
           aria-label={locale === 'en' ? 'DOA-AI home' : 'Beranda DOA-AI'}
           onClick={tutup}
         >
-          <BrandMark className="text-emerald-deep" />
+          <BrandMark className="text-brand" />
           <span className="flex flex-col items-start gap-1 sm:flex-row sm:items-center sm:gap-2">
-            <span className="font-bold text-lg tracking-tight text-emerald-ink leading-none">DOA-AI</span>
-            <span className="text-[8px] sm:text-[10px] font-bold uppercase tracking-wider text-amber-800 bg-amber-100 border border-amber-200 rounded-full px-1.5 sm:px-2 py-px sm:py-0.5 leading-tight">
+            <span className="font-bold text-lg tracking-tight text-heading leading-none">DOA-AI</span>
+            <span className="text-[10px] font-bold uppercase tracking-wider text-muted bg-white border border-line rounded-full px-1.5 sm:px-2 py-px sm:py-0.5 leading-tight">
               {t.beta_badge}
             </span>
           </span>
@@ -111,8 +111,8 @@ export default function Header() {
                 aria-current={sedangAktif ? 'page' : undefined}
                 className={`inline-flex items-center min-h-11 px-2.5 sm:px-3 py-2 rounded-lg transition-colors ${
                   sedangAktif
-                    ? 'text-emerald-ink bg-sand'
-                    : 'text-muted-ink hover:text-emerald-ink hover:bg-sand'
+                    ? 'text-heading bg-line'
+                    : 'text-muted hover:text-heading hover:bg-line'
                 }`}
               >
                 {l.label}
@@ -130,7 +130,7 @@ export default function Header() {
             onClick={() => setMenuBuka((b) => !b)}
             aria-expanded={menuBuka}
             aria-label={menuBuka ? t.nav_close : t.nav_menu}
-            className="w-11 h-11 flex items-center justify-center rounded-lg text-emerald-ink hover:bg-sand active:bg-sand transition-colors cursor-pointer"
+            className="w-11 h-11 flex items-center justify-center rounded-lg text-heading hover:bg-line active:bg-line transition-colors cursor-pointer"
           >
             <HamburgerIcon buka={menuBuka} />
           </button>
@@ -139,7 +139,7 @@ export default function Header() {
 
       {/* Panel menu mobile */}
       {menuBuka && (
-        <nav className="lg:hidden border-t border-sand bg-ivory px-4 py-2" aria-label="Menu">
+        <nav className="lg:hidden border-t border-line bg-paper px-4 py-2" aria-label="Menu">
           {tautan.map((l) => {
             const sedangAktif = pathname === l.href || (l.href === ROUTES.readings[locale] && pathname.startsWith(l.href + '/'));
             return (
@@ -150,8 +150,8 @@ export default function Header() {
                 onClick={tutup}
                 className={`flex items-center min-h-[48px] px-3 rounded-xl text-[15px] font-medium transition-colors ${
                   sedangAktif
-                    ? 'text-emerald-ink bg-sand'
-                    : 'text-muted-ink hover:text-emerald-ink hover:bg-sand/60 active:bg-sand'
+                    ? 'text-heading bg-line'
+                    : 'text-muted hover:text-heading hover:bg-line/60 active:bg-line'
                 }`}
               >
                 {l.label}
@@ -163,5 +163,4 @@ export default function Header() {
     </header>
   );
 }
-
 
