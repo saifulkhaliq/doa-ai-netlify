@@ -1,63 +1,15 @@
 'use client';
 
-import { useState, useRef, useEffect } from 'react';
+import { useHomeSearch } from './HomeSearchContext';
 import { useCollectionIds } from './useCollectionIds';
 import DoaCard, { type PublicDoa } from '@/components/DoaCard';
 import { useLocale } from '@/components/LocaleContext';
 
-type Status = 'idle' | 'loading' | 'hasil' | 'tidak_cocok' | 'error';
-
 export default function HomeClient() {
   const { locale, t } = useLocale();
-  const [situasi, setSituasi] = useState('');
-  const [status, setStatus] = useState<Status>('idle');
-  const [hasil, setHasil] = useState<PublicDoa[]>([]);
-  const [pesan, setPesan] = useState('');
-  const [peringatan, setPeringatan] = useState('');
+  const { situasi, setSituasi, status, hasil, pesan, peringatan, carikan } = useHomeSearch();
   const [collection, saveIds] = useCollectionIds();
   const tersimpan = new Set(collection);
-  const request = useRef<AbortController | null>(null);
-  useEffect(() => () => request.current?.abort(), []);
-
-  async function carikan(teks?: string) {
-    const query = (teks ?? situasi).trim();
-    if (query.length < 3 || query.length > 500) return;
-    request.current?.abort();
-    const controller = new AbortController();
-    request.current = controller;
-    setSituasi(query);
-    setStatus('loading');
-    setPeringatan('');
-    try {
-      const res = await fetch('/api/doa', {
-        method: 'POST',
-        signal: controller.signal,
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ situasi: query, locale }),
-      });
-      const data = await res.json();
-      if (controller.signal.aborted) return;
-      if (!res.ok) {
-        setStatus('error');
-        setPesan(data?.error ?? t.error_title);
-        return;
-      }
-      if (data.tidak_cocok) {
-        setStatus('tidak_cocok');
-        setPesan(data.pesan ?? '');
-        return;
-      }
-      const daftar: PublicDoa[] = data.hasil ?? [];
-      setHasil(daftar);
-      if (data.peringatan) setPeringatan(data.peringatan);
-
-      setStatus('hasil');
-    } catch {
-      if (controller.signal.aborted) return;
-      setStatus('error');
-      setPesan(t.error_offline);
-    }
-  }
 
   function simpan(doa: PublicDoa) {
     saveIds([...new Set([...collection, doa.id])]);

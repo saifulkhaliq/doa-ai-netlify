@@ -3,6 +3,7 @@ import localFont from "next/font/local";
 import "./globals.css";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
+import { HomeSearchProvider } from "@/components/HomeSearchContext";
 import { LocaleProvider } from "@/components/LocaleContext";
 
 const hafs = localFont({
@@ -88,9 +89,11 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       <body className="min-h-screen flex flex-col">
         <a href="#main-content" className="skip-link">Lewati ke isi / Skip to content</a>
         <LocaleProvider>
-          <Header />
-          <main id="main-content" className="flex-1 w-full max-w-3xl mx-auto px-4 sm:px-6 pb-16">{children}</main>
-          <Footer />
+          <HomeSearchProvider>
+            <Header />
+            <main id="main-content" className="flex-1 w-full max-w-3xl mx-auto px-4 sm:px-6 pb-16">{children}</main>
+            <Footer />
+          </HomeSearchProvider>
         </LocaleProvider>
       </body>
     </html>

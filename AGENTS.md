@@ -35,3 +35,12 @@ review notes transparent, identify AI-assisted review accurately, and never
 imply an infallible or scholar-certified process. Apply in both ID and EN.
 See docs/content-review-stage5-2026-10-16.md for the latest targeted review.
 
+
+## Preserve home search when changing language
+
+User requirement (2026-10-16): switching between `/` and `/en` must preserve
+the exact situation field and the selected prayer results, including their order.
+A language change must not repeat the search or cancel an in-flight request.
+HomeSearchProvider in the shared root layout owns this state in memory only.
+Do not move it back into route-specific pages or persist personal situations in
+URLs, localStorage or sessionStorage. See docs/home-search-state.md.
