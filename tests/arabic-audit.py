@@ -23,6 +23,12 @@ class QuranTextComparison(unittest.TestCase):
         self.assertTrue(audit.quran_match("... رَبِّ ٱشْرَحْ ... صَدْرِى", reference))
         self.assertFalse(audit.quran_match("صَدْرِى ... رَبِّ", reference))
 
+    def test_quran_alias_with_non_quran_id_is_not_misclassified(self):
+        row = {"id": "duas-473", "arab": "رَبَّنَا", "sumber": {"url": "https://quran.com/7/126"}}
+        manifest = {"entries": [{"id": row["id"], "kind": "hadith", "arab_sha256": audit.digest(row["arab"])}]}
+        _, errors = audit.audit([row], manifest)
+        self.assertTrue(any("misclassified" in error for error in errors))
+
     def test_substrings_are_not_complete_words(self):
         self.assertFalse(audit.quran_match("رَبِّ", audit.tokens("بِرَبِّ")))
 

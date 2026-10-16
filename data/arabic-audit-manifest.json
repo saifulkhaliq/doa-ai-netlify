@@ -203,8 +203,16 @@
     {
       "id": "duas-473",
       "status": "draf",
-      "kind": "hadith",
-      "arab_sha256": "8eb27a39a67a3d4070176944c189ca94a147b0f4d7a83b659b07c6d2e548c0c9"
+      "kind": "quran",
+      "arab_sha256": "8eb27a39a67a3d4070176944c189ca94a147b0f4d7a83b659b07c6d2e548c0c9",
+      "sections": [
+        {
+          "sura": 7,
+          "first": 126,
+          "last": 126,
+          "basmala": false
+        }
+      ]
     },
     {
       "id": "duas-513",
