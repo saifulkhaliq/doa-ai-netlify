@@ -27,6 +27,7 @@ assert.equal(matchesCorpusSearch(searchIndex, corpusSearchTerms('لا توجد')
 assert.equal(searchFixture.arab, 'اللَّهُمَّ اهْدِنِي وَارْزُقْنِي');
 const { normalizeCorpusEntry, publicationIssues, getCorpusTayang, getDzikirTayang } = require('../lib/korpus-store.ts');
 const { retrieve } = require('../lib/corpus.ts');
+const { searchPrayers, SearchFailure } = require('../lib/prayer-search-client.ts');
 const { rankCandidates, modelParameters, selectionMessages } = require('../lib/llm.ts');
 const { verifyAdminSession, makeAdminSession } = require('../lib/admin-auth.ts');
 const { hmacHex } = require('../lib/crypto.ts');
@@ -199,6 +200,58 @@ assert.equal(routeLocale('/tadabur/duas-258'), 'id');
   global.fetch = async () => Response.json({choices:[{message:{content:JSON.stringify({tidak_cocok:true,pilihan:[]})}}]});
   assert.equal((await (await POST(new NextRequest('http://localhost/api/doa',{method:'POST',body:JSON.stringify({situasi:'zxqvvv'})}))).json()).tidak_cocok,true);
   delete process.env.OPENAI_API_KEY; delete process.env.OPENAI_BASE_URL;
+  process.env.OPENAI_API_KEY = 'test-only'; process.env.OPENAI_BASE_URL = 'https://example.invalid/v1';
+  // Recovery bypasses AI, even when a provider is configured.
+  let bypassCalls = 0;
+  global.fetch = async () => { bypassCalls++; throw new Error('AI must not be called'); };
+  const bypass = await (await POST(new NextRequest('http://localhost/api/doa', {method:'POST',body:JSON.stringify({situasi:'memohon ilmu bermanfaat',mode:'langsung'})}))).json();
+  assert.equal(bypass.mode, 'tanpa_ai');
+  assert(bypass.hasil.length > 0);
+  assert.equal(bypassCalls, 0);
+
+  const clientPrayer = {...sample, alasan:''};
+  for (const broken of [() => new Response('<html>gateway timeout</html>',{status:504}), () => new Response('bad gateway',{status:502}), () => new Response('<html>not json</html>',{status:200}), () => Response.json({}), () => Response.json({hasil:[{}]}), () => Response.json({hasil:[]})]) {
+    const calls = [];
+    const result = await searchPrayers('memohon ilmu', 'id', new AbortController().signal, {online:()=>true,fetcher:async (_url,opts)=>{
+      calls.push(JSON.parse(opts.body));
+      return calls.length === 1 ? broken() : Response.json({mode:'tanpa_ai',hasil:[clientPrayer]});
+    }});
+    assert.equal(result.kind,'results'); assert.equal(result.fallback,true);
+    assert.equal(calls.length,2); assert.equal(calls[1].mode,'langsung');
+    assert.equal(calls[1].situasi,'memohon ilmu');
+  }
+  for (const [online, kind, expectedCalls] of [[false,'offline',1],[true,'network',2]]) {
+    let calls = 0;
+    await assert.rejects(searchPrayers('abc','en',new AbortController().signal,{online:()=>online,fetcher:async()=>{calls++;throw new TypeError('Failed to fetch');}}),e=>e instanceof SearchFailure && e.kind===kind);
+    assert.equal(calls,expectedCalls);
+  }
+  let badInputCalls=0;
+  await assert.rejects(searchPrayers('abc','id',new AbortController().signal,{fetcher:async()=>{badInputCalls++;return Response.json({error:'bad input'},{status:400});}}),e=>e.kind==='input');
+  assert.equal(badInputCalls,1);
+  await assert.rejects(searchPrayers('abc','id',new AbortController().signal,{online:()=>true,fetcher:async()=>new Response('gateway error',{status:503})}),e=>e.kind==='server');
+  const noMatch=await searchPrayers('xyz','id',new AbortController().signal,{fetcher:async()=>Response.json({tidak_cocok:true,pesan:'No match'})});
+  assert.equal(noMatch.kind,'no_match');
+  let timeoutCalls=0;
+  const timed=await searchPrayers('abc','id',new AbortController().signal,{timeoutMs:20,recoveryTimeoutMs:100,fetcher:async(_url,opts)=>{
+    timeoutCalls++;
+    if(timeoutCalls===1)return new Promise((_,reject)=>opts.signal.addEventListener('abort',()=>reject(new DOMException('Aborted','AbortError')),{once:true}));
+    return Response.json({mode:'tanpa_ai',hasil:[clientPrayer]});
+  }});
+  assert.equal(timed.kind,'results');assert.equal(timeoutCalls,2);
+  let cancelledCalls=0;
+  const cancelled=new AbortController();
+  const pending=searchPrayers('abc','id',cancelled.signal,{fetcher:async(_url,opts)=>{cancelledCalls++;return new Promise((_,reject)=>opts.signal.addEventListener('abort',()=>reject(new DOMException('Aborted','AbortError')),{once:true}));}});
+  cancelled.abort();await assert.rejects(pending,e=>e.name==='AbortError');assert.equal(cancelledCalls,1);
+
+  // A slow primary must leave time for the configured secondary provider.
+  const failoverProviders=[{name:'slow',baseUrl:'https://slow.invalid/v1',model:'test',apiKey:'test'},{name:'backup',baseUrl:'https://backup.invalid/v1',model:'test',apiKey:'test'}];
+  global.fetch=async(url,opts)=>url.includes('slow.invalid')?new Promise((_,reject)=>opts.signal.addEventListener('abort',()=>reject(new DOMException('Aborted','AbortError')),{once:true})):Response.json({choices:[{message:{content:JSON.stringify({tidak_cocok:false,pilihan:[{id:sample.id}]})}}]});
+  const recovered=await rankCandidates({providers:failoverProviders},'abc',[sample],'id',250);
+  assert.equal(recovered.ok,true);assert.equal(recovered.providerName,'backup');
+  global.fetch=async(url)=>url.includes('slow.invalid')?Response.json({error:'unsupported model'},{status:400}):Response.json({choices:[{message:{content:JSON.stringify({tidak_cocok:false,pilihan:[{id:sample.id}]})}}]});
+  assert.equal((await rankCandidates({providers:failoverProviders},'abc',[sample],'id',250)).providerName,'backup');
+  await assert.rejects(searchPrayers('abc','en',new AbortController().signal,{timeoutMs:15,recoveryTimeoutMs:15,fetcher:async(_url,opts)=>new Promise((_,reject)=>opts.signal.addEventListener('abort',()=>reject(new DOMException('Aborted','AbortError')),{once:true}))}),e=>e.kind==='timeout');
+  delete process.env.OPENAI_API_KEY;delete process.env.OPENAI_BASE_URL;
   global.fetch = realFetch;
   const directOnly = await (await POST(new NextRequest('http://localhost/api/doa',{method:'POST',body:JSON.stringify({situasi:'zxqvvv'})}))).json();
   assert.equal(directOnly.mode, 'tanpa_ai');

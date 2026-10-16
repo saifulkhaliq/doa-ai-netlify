@@ -29,6 +29,10 @@ export interface StringsShape {
   notfound_note: string;
   error_title: string;
   error_offline: string;
+  error_network: string;
+  error_timeout: string;
+  error_service: string;
+  error_retry: string;
   error_short: string;
   card_transliteration: string;
   card_meaning: string;
@@ -126,7 +130,11 @@ export const STRINGS: Record<Locale, StringsShape> = {
     notfound_title: 'Belum ada doa yang cocok',
     notfound_note: 'DOA-AI tidak mengarang doa baru. Korpus kami terus dilengkapi dengan rujukan.',
     error_title: 'Terjadi kendala',
-    error_offline: 'Tidak dapat terhubung ke layanan. Periksa koneksimu lalu coba lagi.',
+    error_offline: 'Perangkatmu sedang offline. Sambungkan kembali untuk mencari doa; teks situasimu tetap tersimpan di halaman ini.',
+    error_network: 'Layanan belum dapat dijangkau. Ini bisa disebabkan jaringan atau layanan yang sedang terganggu. Silakan coba lagi.',
+    error_timeout: 'Pencarian membutuhkan waktu terlalu lama. Teks situasimu tetap ada; silakan coba lagi.',
+    error_service: 'Layanan pencarian sedang mengalami kendala. Teks situasimu tetap ada; silakan coba lagi.',
+    error_retry: 'Coba lagi',
     error_short: 'Ceritakan situasimu dalam 3 sampai 500 karakter.',
     card_transliteration: 'Transliterasi',
     card_meaning: 'Arti',
@@ -214,7 +222,11 @@ export const STRINGS: Record<Locale, StringsShape> = {
     notfound_title: 'No matching du‘a found',
     notfound_note: 'DOA-AI does not invent new du‘a. Our corpus keeps growing through source review.',
     error_title: 'Something went wrong',
-    error_offline: 'Could not reach the service. Check your connection and try again.',
+    error_offline: 'Your device is offline. Reconnect to search; your situation text is kept on this page.',
+    error_network: 'The service could not be reached. There may be a network or service disruption. Please try again.',
+    error_timeout: 'The search took too long. Your situation text is still here; please try again.',
+    error_service: 'The search service is having trouble. Your situation text is still here; please try again.',
+    error_retry: 'Try again',
     error_short: 'Describe your situation in 3 to 500 characters.',
     card_transliteration: 'Transliteration',
     card_meaning: 'Meaning',

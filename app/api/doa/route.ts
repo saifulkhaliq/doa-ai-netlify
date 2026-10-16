@@ -50,6 +50,7 @@ function parseLocale(v: unknown): Locale {
 }
 
 export async function POST(req: NextRequest) {
+  const started = Date.now();
   let body: unknown;
   try {
     body = await req.json();
@@ -58,7 +59,7 @@ export async function POST(req: NextRequest) {
   }
 
   if (!body || typeof body !== 'object' || Array.isArray(body)) return NextResponse.json({ error: STRINGS.id.api_invalid }, { status: 400 });
-  const b = body as { situasi?: unknown; locale?: unknown };
+  const b = body as { situasi?: unknown; locale?: unknown; mode?: unknown };
   const locale = parseLocale(b.locale);
   const t = STRINGS[locale];
   if (typeof b.situasi !== 'string') return NextResponse.json({ error: t.api_invalid }, { status: 400 });
@@ -85,10 +86,16 @@ export async function POST(req: NextRequest) {
     if (!direct.length) return NextResponse.json({ tidak_cocok: true, pesan: `${t.warn_fallback} ${t.api_nomatch_hint}`, mode: 'tanpa_ai' });
     return NextResponse.json({ hasil: direct.map(({ entry }) => toPublic(entry, '')), mode: 'tanpa_ai', peringatan: t.warn_fallback });
   };
+  if (b.mode === 'langsung') return fallback();
   let settings;
   try { settings = (await loadSettings()).settings; } catch { return fallback(); }
   if (!settings || settings.providers.length === 0) return fallback();
-  const ranked = await rankCandidates(settings, situasi, candidates, locale);
+  // Leave headroom for the corpus lookup and JSON response before gateway limits.
+  const remaining = 28000 - (Date.now() - started);
+  if (remaining < 250) return fallback();
+  let ranked;
+  try { ranked = await rankCandidates(settings, situasi, candidates, locale, remaining); }
+  catch { return fallback(); }
 
   if (!ranked.ok) {
     // Fallback jujur: tampilkan hasil pencocokan langsung tanpa AI.

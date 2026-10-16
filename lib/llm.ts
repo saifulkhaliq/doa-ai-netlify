@@ -92,7 +92,7 @@ type AttemptResult =
 
 /** Status HTTP yang membuat percobaan pindah ke provider berikutnya. */
 function isFailoverStatus(status: number): boolean {
-  return status === 401 || status === 403 || status === 429 || status === 408 || status >= 500;
+  return [400, 401, 403, 404, 408, 422, 429].includes(status) || status >= 500;
 }
 
 /**
@@ -156,7 +156,8 @@ async function attemptProvider(
     let data: unknown;
     try {
       data = await res.json();
-    } catch {
+    } catch (error) {
+      if (ctrl.signal.aborted) throw error;
       catatGagal('json_invalid');
       return { kind: 'failover', error: 'jawaban bukan JSON valid' };
     }
@@ -231,7 +232,7 @@ async function attemptProvider(
  * Meminta LLM memilih dan mengurutkan kandidat, dengan failover berurutan
  * antar provider bila provider utama gagal (timeout, 429, 5xx, 401/403, dsb).
  *
- * Seluruh provider berbagi LLM_TIMEOUT_MS (default/maksimum 45 dtk).
+ * Seluruh provider berbagi LLM_TIMEOUT_MS (default/maksimum 28 dtk).
  * Kegagalan yang cepat (koneksi ditolak, 429, 5xx, auth) langsung dialihkan
  * ke provider berikutnya dalam hitungan milidetik.
  */
@@ -239,7 +240,8 @@ export async function rankCandidates(
   settings: AiSettings,
   situasi: string,
   candidates: DoaEntry[],
-  locale: Locale = 'id'
+  locale: Locale = 'id',
+  requestBudgetMs = 28000
 ): Promise<
   | { ok: true; ranked: RankedDoa[]; tidakCocok: boolean; providerName: string }
   | { ok: false; error: string }
@@ -247,15 +249,16 @@ export async function rankCandidates(
   let timeoutMs = Number(process.env.LLM_TIMEOUT_MS || 0);
   if (!timeoutMs || timeoutMs <= 0) {
     // Model reasoning memerlukan ruang waktu untuk menghasilkan pilihan lengkap.
-    timeoutMs = 45000;
+    timeoutMs = 28000;
   }
   const errors: string[] = [];
 
-  const deadline = Date.now() + Math.min(timeoutMs, 45000);
-  for (const provider of settings.providers) {
+  const deadline = Date.now() + Math.min(timeoutMs, 28000, requestBudgetMs);
+  for (const [index, provider] of settings.providers.entries()) {
     const remaining = deadline - Date.now();
-    if (remaining < 250) break;
-    const attempt = await attemptProvider(provider, situasi, candidates, locale, remaining);
+    if (remaining < 10) break;
+    const attemptBudget = index < settings.providers.length - 1 ? Math.floor(remaining * 0.7) : remaining;
+    const attempt = await attemptProvider(provider, situasi, candidates, locale, attemptBudget);
     if (attempt.kind === 'ok') {
       return { ok: true, ranked: attempt.ranked, tidakCocok: attempt.tidakCocok, providerName: provider.name };
     }

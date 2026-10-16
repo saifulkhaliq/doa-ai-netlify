@@ -13,8 +13,9 @@
 # Catatan:
 # - Runtime Next.js Netlify otomatis dipakai (App Router + Route Handlers
 #   berjalan sebagai Functions).
-# - Timeout default Function Netlify 10 detik; naikkan di dashboard
-#   (Site settings → Functions, maks 26 dtk) bila panggilan LLM sering lambat.
-#   Bila LLM gagal/lambat, aplikasi otomatis memakai mode fallback tanpa AI.
+# - Batas waktu pencarian aplikasi dihitung bersama lookup korpus: 28 detik.
+#   AI yang gagal/lambat mengembalikan fallback tanpa mengulang panggilan AI.
+#   Batas platform: https://docs.netlify.com/build/functions/configuration/
 # - Filesystem Function bersifat ephemeral: gunakan Environment Variables
 #   untuk OPENAI_API_KEY dkk di produksi (panel /admin hanya untuk non-prod).
+
