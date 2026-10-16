@@ -16,8 +16,10 @@ Arabic: original KFGQPC HAFS Uthmanic Script Regular 0.18, self-hosted unchanged
 regular weight, no synthetic styles, line-height 2.1. Its cmap covers all 62
 Arabic code points in the 188 published entries. Keep corpus text exact.
 Visual testing found that this font maps the Arabic comma to a dotted placeholder.
-A CSS unicode-range excludes comma, semicolon and question mark so normal font
-fallback supplies those punctuation glyphs. It does not modify font bytes or text.
+A CSS unicode-range excludes comma, semicolon, question mark and the Quran zero
+marks U+06DF/U+06E0. A self-hosted, unchanged Amiri Quran fallback renders affected
+mark clusters faithfully; Hafs remains the primary face. Neither font bytes nor
+corpus strings are modified. Test comma (leaving home) and U+06DF (13:28).
 Headlines: local Noto Serif Regular. Body/controls: system sans for familiar app
 affordances. Fonts use swap without global preload; no external font request.
 Reading cards: 16px radius, one border, no shadow. Body at least 16px; supporting

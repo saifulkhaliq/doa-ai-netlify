@@ -41,3 +41,11 @@ Source: pre-existing installed original font; preserved byte for byte.
 SHA-256: 19e72cd8d595fae5bd74a5206f5d938512e1183d4fed7abb1ec1be1d7efa5f88
 
 Full SIL Open Font License: /NOTO-OFL.txt
+
+
+====================
+Amiri Quran (fallback for unsupported punctuation/Quran mark clusters)
+Copyright 2010-2022 The Amiri Project Authors (https://github.com/aliftype/amiri).
+This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://scripts.sil.org/OFL
+SHA-256: a406aa685f307d96327deecaae6d69322d28e30cd7ec8929badbee19a7e6c585
+Full license: /AMIRI-OFL.txt
