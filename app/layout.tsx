@@ -9,6 +9,9 @@ const hafs = localFont({
   src: './fonts/kfgqpc-hafs-v018.ttf',
   weight: '400', style: 'normal', display: 'swap', preload: false,
   variable: '--font-hafs', adjustFontFallback: false,
+  // Hafs 0.18 uses a placeholder for general Arabic punctuation such as comma.
+  // CSS font fallback renders punctuation while corpus strings stay untouched.
+  declarations: [{ prop: 'unicode-range', value: 'U+0600-060B, U+060D-061A, U+061C-061E, U+0620-08FF, U+FB50-FDFF, U+FE70-FEFF' }],
 });
 const editorial = localFont({
   src: './fonts/noto-serif-regular.ttf',
