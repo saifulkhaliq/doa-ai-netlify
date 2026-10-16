@@ -138,10 +138,10 @@ export const STRINGS: Record<Locale, StringsShape> = {
     how_steps: [
       { judul: 'Kamu bercerita', isi: 'Tulis situasimu dengan bahasa sehari-hari, seperti bercerita ke teman.' },
       { judul: 'Kami mencarikan', isi: 'AI memahami keadaan, kekhawatiran, dan harapan dalam ceritamu, lalu memilih doa yang saling melengkapi dari korpus terverifikasi.' },
-      { judul: 'Kamu meninjau', isi: 'Periksa teks, arti, dan sumbernya sebelum disimpan atau diamalkan.' },
+      { judul: 'Kamu membaca dan memahami', isi: 'Baca doa beserta artinya, lalu simpan yang ingin kamu baca kembali. Keterangan singkat membantu memahami kapan doa dibaca.' },
     ],
     how_note:
-      'Teks Arab dan rujukan hadits selalu diambil apa adanya dari korpus terverifikasi. AI hanya membantu memilih sesuai situasi, bukan menyusun redaksi doa.',
+      'Kami menelaah teks, makna, konteks, dan rujukan sebelum doa diterbitkan. Sumber dan catatan telaah disertakan agar prosesnya terbuka. AI membantu memilih doa sesuai situasi, bukan menyusun redaksi doa.',
     koleksi_title: 'Koleksi doamu',
     koleksi_sub:
       'Doa yang kamu simpan tersimpan di perangkat ini saja, tanpa akun dan tanpa dikirim ke mana pun.',
@@ -226,10 +226,10 @@ export const STRINGS: Record<Locale, StringsShape> = {
     how_steps: [
       { judul: 'You describe', isi: 'Write your situation in everyday language, like telling a friend.' },
       { judul: 'We find', isi: 'AI considers the circumstances, concerns, and hopes in your story, then selects complementary du‘a from the reviewed corpus.' },
-      { judul: 'You review', isi: 'Check the text, meaning, and source before saving or practicing it.' },
+      { judul: 'You read and understand', isi: 'Read the du‘a with its meaning, then save the ones you want to return to. Brief guidance helps you understand when to recite each one.' },
     ],
     how_note:
-      'Arabic text and hadith references are always taken verbatim from the verified corpus. AI only helps select according to the situation, never composes du‘a wording.',
+      'We review the wording, meaning, context, and references before publishing a du‘a. Sources and review notes are included for transparency. AI helps select du‘a for your situation; it does not compose their wording.',
     koleksi_title: 'Your du‘a collection',
     koleksi_sub:
       'Saved du‘a are stored only on this device — no account, nothing sent anywhere.',

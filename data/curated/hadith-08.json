@@ -145,25 +145,25 @@
         "catatan": "Teks Arab kanonik: Tanzil Project (tanzil.net), dipertahankan apa adanya. Hisn menukil al-Hakim dan Sahih at-Targhib al-Albani untuk bacaan pagi–petang.",
         "catatan_en": "Canonical Arabic: Tanzil Project (tanzil.net), retained unchanged. Hisn cites al-Hakim and al-Albani’s Sahih al-Targhib for morning-evening recitation."
       },
-      "arti_en": "Allah — none has the right to be worshipped but Him, the Ever-Living, the Sustainer of all existence. Neither drowsiness nor sleep overtakes Him. To Him belongs all that is in the heavens and all that is on the earth. Who can intercede with Him except by His permission? He knows what lies before them and what lies behind them, and they grasp nothing of His knowledge except what He wills. His Throne extends over the heavens and the earth, and guarding them does not weary Him. He is the Most High, the Most Great.",
+      "arti_en": "Allah — none has the right to be worshipped but Him, the Ever-Living, the Sustainer of all existence. Neither drowsiness nor sleep overtakes Him. To Him belongs all that is in the heavens and all that is on the earth. Who can intercede with Him except by His permission? He knows what lies before them and what lies behind them, and they grasp nothing of His knowledge except what He wills. His Kursi (Seat) extends over the heavens and the earth, and guarding them does not weary Him. He is the Most High, the Most Great.",
       "konteks": "Bacaan dzikir pagi dan petang berupa ayat/surah lengkap. Tidak dipotong hanya menjadi permohonan karena dalil pengamalannya berkaitan dengan bacaan lengkap.",
       "situasi": "Ayat Kursi",
       "judul_en": "Ayat al-Kursi",
       "created_at": "2026-10-13T10:57:35.746312+00:00",
       "konteks_en": "Morning and evening dhikr consisting of the complete verse/surah. It is not reduced to a prayer excerpt because its practice evidence concerns the full recitation.",
       "situasi_en": "Ayat al-Kursi",
-      "updated_at": "2026-10-13T14:51:23.044828+00:00",
+      "updated_at": "2026-10-16 13:31:59.164818+00",
       "sumber_asal": "https://github.com/kanglerian/api-dzikir-pagi-petang (dzikr.json, MIT)",
       "diambil_pada": "2026-10-13",
       "ditelaah_oleh": "Codex — telaah berbantuan AI",
       "transliterasi": "Allāhu lā ilāha illā huwa al-ḥayyu al-qayyūmu lā ta’khużuhu sinatun walā naumun lahu mā fī al-samāwāti wamā fī al-’arḍi man żā al-lażī yasyfa‘u ‘indahu illā bi’iżnihi ya‘lamu mā baina aidīhim wamā khalfahum walā yuḥīṭūna bisyai’in min ‘ilmihi illā bimā syā’a wasi‘a kursiyyuhu al-samāwāti wa-al-’arḍa walā ya’ūduhu ḥifẓuhumā wahuwa al-‘aliyyu al-‘aẓīmu",
-      "catatan_telaah": "Telaah berbantuan AI: sumber, penilaian riwayat, kesesuaian lafaz dan dua bahasa diperiksa; konteks dibatasi sesuai riwayat. ",
+      "catatan_telaah": "Telaah berbantuan AI: sumber, penilaian riwayat, kesesuaian lafaz dan dua bahasa diperiksa; konteks dibatasi sesuai riwayat.  Tahap 5: istilah Inggris untuk kursiyyuhu diperjelas menjadi Kursi (Seat), selaras dengan Kursi-Nya dalam bahasa Indonesia. Throne pada terjemahan arsy di entri lain tidak diubah. Arab dan transliterasi tetap.",
       "transliterasi_en": "Allāhu lā ilāha illā huwa al-ḥayyu al-qayyūmu lā taʾkhudhuhu sinatun walā nawmun lahu mā fī al-samāwāti wamā fī al-ʾarḍi man dhā al-ladhī yashfaʿu ʿindahu illā biʾidhnihi yaʿlamu mā bayna aydīhim wamā khalfahum walā yuḥīṭūna bishayʾin min ʿilmihi illā bimā shāʾa wasiʿa kursiyyuhu al-samāwāti wa-al-ʾarḍa walā yaʾūduhu ḥifẓuhumā wahuwa al-ʿaliyyu al-ʿaẓīmu",
       "butuh_terjemahan_id": false,
       "status_verifikasi": "terverifikasi",
       "jenis_materi": "dzikir",
       "duplicate_of": null,
-      "ditelaah_pada": "2026-10-13T16:55:20.303354+00:00",
+      "ditelaah_pada": "2026-10-16 12:29:29.314072+00",
       "bukti_telaah": [
         {
           "url": "https://sunnah.com/hisn/76",
@@ -176,6 +176,10 @@
         {
           "url": "https://tanzil.net/download/",
           "catatan": "Sumber teks Arab kanonik; kutipan dipertahankan apa adanya."
+        },
+        {
+          "url": "https://quran.com/2/255",
+          "catatan": "Tahap 5: istilah Inggris untuk kursiyyuhu diperjelas menjadi Kursi (Seat), selaras dengan Kursi-Nya dalam bahasa Indonesia. Throne pada terjemahan arsy di entri lain tidak diubah. Arab dan transliterasi tetap."
         }
       ]
     },

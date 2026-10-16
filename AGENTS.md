@@ -26,3 +26,12 @@ restore the previous green identity or bypass semantic color roles. Arabic uses
 the original KFGQPC HAFS Uthmanic Script 0.18; retain its license and original
 font bytes. Visual work must preserve exact corpus text and all reader progress.
 
+## Editorial responsibility and beginner-friendly copy
+
+User requirement (2026-10-16): public instructions must not assign source,
+wording, translation or hadith verification to users. DOA-AI reviews before
+publication; users are helped to read, understand and save. Keep sources and
+review notes transparent, identify AI-assisted review accurately, and never
+imply an infallible or scholar-certified process. Apply in both ID and EN.
+See docs/content-review-stage5-2026-10-16.md for the latest targeted review.
+
