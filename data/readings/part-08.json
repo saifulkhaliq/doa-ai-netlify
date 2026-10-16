@@ -1,0 +1,336 @@
+{
+  "_copyright": "# PLEASE DO NOT REMOVE OR CHANGE THIS COPYRIGHT BLOCK\n#====================================================================\n#\n#  Tanzil Quran Text (Uthmani, Version 1.1)\n#  Copyright (C) 2007-2026 Tanzil Project\n#  License: Creative Commons Attribution 3.0\n#\n#  This copy of the Quran text is carefully produced, highly \n#  verified and continuously monitored by a group of specialists \n#  at Tanzil Project.\n#\n#  TERMS OF USE:\n#\n#  - Permission is granted to copy and distribute verbatim copies \n#    of this text, but CHANGING IT IS NOT ALLOWED.\n#\n#  - This Quran text can be used in any website or application, \n#    provided that its source (Tanzil Project) is clearly indicated, \n#    and a link is made to tanzil.net to enable users to keep\n#    track of changes.\n#\n#  - This copyright notice shall be included in all verbatim copies \n#    of the text, and shall be reproduced appropriately in all files \n#    derived from or containing substantial portion of this text.\n#\n#  Please check updates at: http://tanzil.net/updates/\n#\n#====================================================================",
+  "doa": [
+    {
+      "id": "quran-dua-37-112-113",
+      "judul": "Kabar kenabian Ishaq dan keberkahan keturunan",
+      "judul_en": "Ishaq's prophethood and blessings upon descendants",
+      "situasi": "Tadabur: Kabar kenabian Ishaq dan keberkahan keturunan",
+      "situasi_en": "Reflection: Ishaq's prophethood and blessings upon descendants",
+      "tags": [
+        "al-quran",
+        "ayat-renungan"
+      ],
+      "arab": "وَبَشَّرْنَٰهُ بِإِسْحَٰقَ نَبِيًّا مِّنَ ٱلصَّٰلِحِينَ وَبَٰرَكْنَا عَلَيْهِ وَعَلَىٰٓ إِسْحَٰقَ ۚ وَمِن ذُرِّيَّتِهِمَا مُحْسِنٌ وَظَالِمٌ لِّنَفْسِهِۦ مُبِينٌ",
+      "transliterasi": "wabasysyarnāhu bi’isḥāqa nabiyyan mina al-ṣāliḥīna wabāraknā ‘alaihi wa‘alā isḥāqa wamin żurriyyatihimā muḥsinun waẓālimun linafsihi mubīnun",
+      "transliterasi_en": "wabashsharnāhu biʾisḥāqa nabiyyan mina al-ṣāliḥīna wabāraknā ʿalayhi waʿalā isḥāqa wamin dhurriyyatihimā muḥsinun waẓālimun linafsihi mubīnun",
+      "arti": "Kemudian Kami memberinya kabar gembira tentang Ishaq, seorang nabi yang termasuk orang-orang saleh. Kami memberkahinya dan juga Ishaq. Di antara keturunan keduanya ada yang berbuat baik dan ada pula yang jelas-jelas menzalimi dirinya sendiri.",
+      "arti_en": "We (later) gave him good news of Isaac—a prophet, and one of the righteous. We blessed him and Isaac as well. Some of their descendants did good, while others clearly wronged themselves.",
+      "sumber": {
+        "kitab": "Al-Qur’an",
+        "nomor": "QS. As-Saffat: 112-113",
+        "catatan": "Teks Arab: Tanzil 1.1, dipertahankan apa adanya. Tanda ... menandai penghilangan teks dan tidak dibaca. Transliterasi merupakan bantuan baca, bukan panduan seluruh hukum tajwid.",
+        "derajat": "Al-Qur’an (bukan penilaian hadis)",
+        "kitab_en": "The Quran",
+        "nomor_en": "Qur'an, As-Saffat: 112-113",
+        "catatan_en": "Arabic: Tanzil 1.1, retained unchanged. The ... marks omitted text and is not recited. Transliteration is a reading aid, not a guide to all tajwid rules.",
+        "derajat_en": "Quranic text (not a hadith grading)",
+        "url": "https://quran.com/37/112"
+      },
+      "konteks": "Kabar tentang Nabi Ishaq dan keberkahan bagi Ibrahim dan Ishaq, disertai perbedaan perilaku keturunan mereka. Materi tadabur, tanpa menetapkan bacaan doa khusus. Ayat yang menerangkan dzikir atau ruqyah tidak otomatis menetapkan pengamalan khusus ayat itu sendiri.",
+      "konteks_en": "The announcement of Ishaq and blessings upon Ibrahim and Ishaq, alongside the differing conduct of their descendants. Reflection material, without prescribing a dedicated prayer recitation. A verse teaching remembrance or discussing healing does not itself prescribe a special recitation of that verse.",
+      "status": "disetujui",
+      "catatan_telaah": "Tahap 4: layak terbit di ruang tadabur/tilawah setelah teks Arab dibandingkan persis dengan Tanzil 1.1 dan kelengkapan dua bahasa diperiksa. Bukan kandidat AI pencarian doa atau jadwal dzikir. Telaah dan terjemahan tahap sebelumnya dipertahankan; tidak ditambahkan keutamaan, waktu, atau hitungan baru.",
+      "ditelaah_oleh": "Codex — telaah berbantuan AI",
+      "sumber_asal": "https://quran.com/duas/prophet-ishaq#37:112-113",
+      "diambil_pada": "2026-10-13",
+      "butuh_terjemahan_id": false,
+      "created_at": "2026-10-13 10:47:24.982756+00",
+      "updated_at": "2026-10-16 08:36:55.363364+00",
+      "jenis_materi": "ayat_renungan",
+      "status_verifikasi": "terverifikasi",
+      "bukti_telaah": [
+        {
+          "url": "https://quran.com/37/112",
+          "catatan": "Kabar tentang Nabi Ishaq dan keberkahan bagi Ibrahim dan Ishaq, disertai perbedaan perilaku keturunan mereka. Materi narasi/pengajaran tidak diubah menjadi doa atau ritual khusus."
+        },
+        {
+          "url": "https://tanzil.net/download/",
+          "catatan": "Teks lengkap menggunakan kata kanonik Tanzil 1.1."
+        },
+        {
+          "url": "https://tanzil.net/download/",
+          "catatan": "Tahap 4: cocok persis dengan lafaz kanonik; batas ayat dan nomor tampil dipisahkan dari lafaz. Diterbitkan sebagai materi tadabur/tilawah."
+        }
+      ],
+      "ditelaah_pada": "2026-10-16T08:02:35.120955+00:00",
+      "duplicate_of": null
+    },
+    {
+      "id": "quran-dua-37-123-132",
+      "judul": "Dakwah Ilyas dan penolakan penyembahan Baal",
+      "judul_en": "Ilyas's call against worship of Baal",
+      "situasi": "Tadabur: Dakwah Ilyas dan penolakan penyembahan Baal",
+      "situasi_en": "Reflection: Ilyas's call against worship of Baal",
+      "tags": [
+        "al-quran",
+        "ayat-renungan"
+      ],
+      "arab": "وَإِنَّ إِلْيَاسَ لَمِنَ ٱلْمُرْسَلِينَ إِذْ قَالَ لِقَوْمِهِۦٓ أَلَا تَتَّقُونَ أَتَدْعُونَ بَعْلًا وَتَذَرُونَ أَحْسَنَ ٱلْخَٰلِقِينَ ٱللَّهَ رَبَّكُمْ وَرَبَّ ءَابَآئِكُمُ ٱلْأَوَّلِينَ فَكَذَّبُوهُ فَإِنَّهُمْ لَمُحْضَرُونَ إِلَّا عِبَادَ ٱللَّهِ ٱلْمُخْلَصِينَ وَتَرَكْنَا عَلَيْهِ فِى ٱلْـَٔاخِرِينَ سَلَٰمٌ عَلَىٰٓ إِلْ يَاسِينَ إِنَّا كَذَٰلِكَ نَجْزِى ٱلْمُحْسِنِينَ إِنَّهُۥ مِنْ عِبَادِنَا ٱلْمُؤْمِنِينَ",
+      "transliterasi": "wa’inna ilyāsa lamina al-mursalīna iż qāla liqaumihi alā tattaqūna atad‘ūna ba‘lan watażarūna aḥsana al-khāliqīna Allāha rabbakum warabba ābā’ikumu al-’awwalīna fakażżabūhu fa’innahum lamuḥḍarūna illā ‘ibāda Allāhi al-mukhlaṣīna wataraknā ‘alaihi fī al-’ākhirīna salāmun ‘alā il yāsīna innā każālika najzī al-muḥsinīna innahu min ‘ibādinā al-mu’minīna",
+      "transliterasi_en": "waʾinna ilyāsa lamina al-mursalīna idh qāla liqawmihi alā tattaqūna atadʿūna baʿlan watadharūna aḥsana al-khāliqīna Allāha rabbakum warabba ābāʾikumu al-ʾawwalīna fakadhdhabūhu faʾinnahum lamuḥḍarūna illā ʿibāda Allāhi al-mukhlaṣīna wataraknā ʿalayhi fī al-ʾākhirīna salāmun ʿalā il yāsīna innā kadhālika najzī al-muḥsinīna innahu min ʿibādinā al-muʾminīna",
+      "arti": "Sungguh, Ilyas termasuk salah seorang rasul. (Ingatlah) ketika dia berkata kepada kaumnya, 'Tidakkah kamu bertakwa? Apakah kamu menyembah Ba'l dan meninggalkan (Allah) sebaik-baik Pencipta, (yaitu) Allah Tuhanmu dan Tuhan nenek moyangmu?' Tetapi mereka mendustakannya, maka sungguh mereka akan diseret (ke neraka), kecuali hamba-hamba Allah yang disucikan (dari dosa). Kami abadikan (nama baiknya) bagi orang-orang yang datang kemudian: 'Keselamatan atas Ilyas.' Demikianlah Kami memberi balasan kepada orang-orang yang berbuat baik. Sungguh, dia termasuk hamba-hamba Kami yang beriman.",
+      "arti_en": "And Elias was indeed one of the messengers. (Remember) when he said to his people, “Will you not fear (Allah)? Do you call upon (the idol of) Ba’l and abandon the Best of Creators— Allah, your Lord and the Lord of your forefathers?” But they rejected him, so they will certainly be brought (for punishment). But not the chosen servants of Allah. We blessed him (with honourable mention) among later generations: “Peace be upon Elias.” Indeed, this is how We reward the good-doers. He was truly one of Our faithful servants.",
+      "sumber": {
+        "kitab": "Al-Qur’an",
+        "nomor": "QS. As-Saffat: 123-132",
+        "catatan": "Teks Arab: Tanzil 1.1, dipertahankan apa adanya. Tanda ... menandai penghilangan teks dan tidak dibaca. Transliterasi merupakan bantuan baca, bukan panduan seluruh hukum tajwid.",
+        "derajat": "Al-Qur’an (bukan penilaian hadis)",
+        "kitab_en": "The Quran",
+        "nomor_en": "Qur'an, As-Saffat: 123-132",
+        "catatan_en": "Arabic: Tanzil 1.1, retained unchanged. The ... marks omitted text and is not recited. Transliteration is a reading aid, not a guide to all tajwid rules.",
+        "derajat_en": "Quranic text (not a hadith grading)",
+        "url": "https://quran.com/37/123"
+      },
+      "konteks": "Kisah Nabi Ilyas yang menyeru kaumnya meninggalkan penyembahan Baal. Materi tadabur, tanpa menetapkan bacaan doa khusus. Ayat yang menerangkan dzikir atau ruqyah tidak otomatis menetapkan pengamalan khusus ayat itu sendiri.",
+      "konteks_en": "Ilyas's call for his people to abandon worship of Baal. Reflection material, without prescribing a dedicated prayer recitation. A verse teaching remembrance or discussing healing does not itself prescribe a special recitation of that verse.",
+      "status": "disetujui",
+      "catatan_telaah": "Tahap 4: layak terbit di ruang tadabur/tilawah setelah teks Arab dibandingkan persis dengan Tanzil 1.1 dan kelengkapan dua bahasa diperiksa. Bukan kandidat AI pencarian doa atau jadwal dzikir. Telaah dan terjemahan tahap sebelumnya dipertahankan; tidak ditambahkan keutamaan, waktu, atau hitungan baru.",
+      "ditelaah_oleh": "Codex — telaah berbantuan AI",
+      "sumber_asal": "https://quran.com/duas/prophet-ilyas#37:123-132",
+      "diambil_pada": "2026-10-13",
+      "butuh_terjemahan_id": false,
+      "created_at": "2026-10-13 10:47:24.982756+00",
+      "updated_at": "2026-10-16 08:36:55.363364+00",
+      "jenis_materi": "ayat_renungan",
+      "status_verifikasi": "terverifikasi",
+      "bukti_telaah": [
+        {
+          "url": "https://quran.com/37/123",
+          "catatan": "Kisah Nabi Ilyas yang menyeru kaumnya meninggalkan penyembahan Baal. Materi narasi/pengajaran tidak diubah menjadi doa atau ritual khusus."
+        },
+        {
+          "url": "https://tanzil.net/download/",
+          "catatan": "Teks lengkap menggunakan kata kanonik Tanzil 1.1."
+        },
+        {
+          "url": "https://tanzil.net/download/",
+          "catatan": "Tahap 4: cocok persis dengan lafaz kanonik; batas ayat dan nomor tampil dipisahkan dari lafaz. Diterbitkan sebagai materi tadabur/tilawah."
+        }
+      ],
+      "ditelaah_pada": "2026-10-16T08:02:35.120955+00:00",
+      "duplicate_of": null
+    },
+    {
+      "id": "quran-dua-38-48",
+      "judul": "Penyebutan Ismail, Ilyasa, dan Zulkifli",
+      "judul_en": "The mention of Ismail, Ilyasa, and Dhul-Kifl",
+      "situasi": "Tadabur: Penyebutan Ismail, Ilyasa, dan Zulkifli",
+      "situasi_en": "Reflection: The mention of Ismail, Ilyasa, and Dhul-Kifl",
+      "tags": [
+        "al-quran",
+        "ayat-renungan"
+      ],
+      "arab": "وَٱذْكُرْ إِسْمَٰعِيلَ وَٱلْيَسَعَ وَذَا ٱلْكِفْلِ ۖ وَكُلٌّ مِّنَ ٱلْأَخْيَارِ",
+      "transliterasi": "ważkur ismā‘īla wa-al-yasa‘a ważā al-kifli wakullun mina al-’akhyāri",
+      "transliterasi_en": "wadhkur ismāʿīla wa-al-yasaʿa wadhā al-kifli wakullun mina al-ʾakhyāri",
+      "arti": "Dan ingatlah (pula) Ismail, Ilyasa', dan Dzulkifli. Mereka semua termasuk orang-orang yang terbaik.",
+      "arti_en": "Also remember Ishmael, Elisha, and Ⱬul-Kifl. All are among the best.",
+      "sumber": {
+        "kitab": "Al-Qur’an",
+        "nomor": "QS. Sad: 48",
+        "catatan": "Teks Arab: Tanzil 1.1, dipertahankan apa adanya. Tanda ... menandai penghilangan teks dan tidak dibaca. Transliterasi merupakan bantuan baca, bukan panduan seluruh hukum tajwid.",
+        "derajat": "Al-Qur’an (bukan penilaian hadis)",
+        "kitab_en": "The Quran",
+        "nomor_en": "Qur'an, Sad: 48",
+        "catatan_en": "Arabic: Tanzil 1.1, retained unchanged. The ... marks omitted text and is not recited. Transliteration is a reading aid, not a guide to all tajwid rules.",
+        "derajat_en": "Quranic text (not a hadith grading)",
+        "url": "https://quran.com/38/48"
+      },
+      "konteks": "Penyebutan Ismail, Ilyasa, dan Zulkifli sebagai orang-orang pilihan. Materi tadabur, tanpa menetapkan bacaan doa khusus. Ayat yang menerangkan dzikir atau ruqyah tidak otomatis menetapkan pengamalan khusus ayat itu sendiri.",
+      "konteks_en": "The mention of Ismail, Ilyasa, and Dhul-Kifl among the chosen. Reflection material, without prescribing a dedicated prayer recitation. A verse teaching remembrance or discussing healing does not itself prescribe a special recitation of that verse.",
+      "status": "disetujui",
+      "catatan_telaah": "Tahap 4: layak terbit di ruang tadabur/tilawah setelah teks Arab dibandingkan persis dengan Tanzil 1.1 dan kelengkapan dua bahasa diperiksa. Bukan kandidat AI pencarian doa atau jadwal dzikir. Telaah dan terjemahan tahap sebelumnya dipertahankan; tidak ditambahkan keutamaan, waktu, atau hitungan baru.",
+      "ditelaah_oleh": "Codex — telaah berbantuan AI",
+      "sumber_asal": "https://quran.com/duas/prophet-al-yasa#38:48",
+      "diambil_pada": "2026-10-13",
+      "butuh_terjemahan_id": false,
+      "created_at": "2026-10-13 10:47:24.982756+00",
+      "updated_at": "2026-10-16 08:36:55.363364+00",
+      "jenis_materi": "ayat_renungan",
+      "status_verifikasi": "terverifikasi",
+      "bukti_telaah": [
+        {
+          "url": "https://quran.com/38/48",
+          "catatan": "Penyebutan Ismail, Ilyasa, dan Zulkifli sebagai orang-orang pilihan. Materi narasi/pengajaran tidak diubah menjadi doa atau ritual khusus."
+        },
+        {
+          "url": "https://tanzil.net/download/",
+          "catatan": "Teks lengkap menggunakan kata kanonik Tanzil 1.1."
+        },
+        {
+          "url": "https://tanzil.net/download/",
+          "catatan": "Tahap 4: cocok persis dengan lafaz kanonik; batas ayat dan nomor tampil dipisahkan dari lafaz. Diterbitkan sebagai materi tadabur/tilawah."
+        }
+      ],
+      "ditelaah_pada": "2026-10-16T08:02:35.120955+00:00",
+      "duplicate_of": null
+    },
+    {
+      "id": "quran-dua-39-42",
+      "judul": "Nyawa manusia dalam kematian dan tidur",
+      "judul_en": "Human souls in death and sleep",
+      "situasi": "Tadabur: Nyawa manusia dalam kematian dan tidur",
+      "situasi_en": "Reflection: Human souls in death and sleep",
+      "tags": [
+        "al-quran",
+        "ayat-renungan"
+      ],
+      "arab": "ٱللَّهُ يَتَوَفَّى ٱلْأَنفُسَ حِينَ مَوْتِهَا وَٱلَّتِى لَمْ تَمُتْ فِى مَنَامِهَا ۖ فَيُمْسِكُ ٱلَّتِى قَضَىٰ عَلَيْهَا ٱلْمَوْتَ وَيُرْسِلُ ٱلْأُخْرَىٰٓ إِلَىٰٓ أَجَلٍ مُّسَمًّى ۚ إِنَّ فِى ذَٰلِكَ لَـَٔايَٰتٍ لِّقَوْمٍ يَتَفَكَّرُونَ",
+      "transliterasi": "Allāhu yatawaffā al-’anfusa ḥīna mautihā wallatī lam tamut fī manāmihā fayumsiku al-latī qaḍā ‘alaihā al-mauta wayursilu al-’ukhrā ilā ajalin musamman inna fī żālika la’āyātin liqaumin yatafakkarūna",
+      "transliterasi_en": "Allāhu yatawaffā al-ʾanfusa ḥīna mawtihā wallatī lam tamut fī manāmihā fayumsiku al-latī qaḍā ʿalayhā al-mawta wayursilu al-ʾukhrā ilā ajalin musamman inna fī dhālika laʾāyātin liqawmin yatafakkarūna",
+      "arti": "Allah memegang nyawa seseorang ketika ajalnya tiba, dan memegang nyawa orang yang belum tiba ajalnya ketika dia tidur. Lalu Dia menahan nyawa orang yang telah Dia tetapkan kematiannya, dan Dia melepaskan nyawa yang lain sampai waktu yang ditentukan. Sungguh, pada yang demikian itu benar-benar terdapat tanda-tanda bagi kaum yang berpikir.",
+      "arti_en": "(It is) Allah (Who) calls back the souls (of people) upon their death as well as (the souls) of the living during their sleep. Then He keeps those for whom He has ordained death, and releases the others until (their) appointed time. Surely in this are signs for people who reflect.",
+      "sumber": {
+        "kitab": "Al-Qur’an",
+        "nomor": "QS. Az-Zumar: 42",
+        "catatan": "Teks Arab: Tanzil 1.1, dipertahankan apa adanya. Tanda ... menandai penghilangan teks dan tidak dibaca. Transliterasi merupakan bantuan baca, bukan panduan seluruh hukum tajwid.",
+        "derajat": "Al-Qur’an (bukan penilaian hadis)",
+        "kitab_en": "The Quran",
+        "nomor_en": "Qur'an, Az-Zumar: 42",
+        "catatan_en": "Arabic: Tanzil 1.1, retained unchanged. The ... marks omitted text and is not recited. Transliteration is a reading aid, not a guide to all tajwid rules.",
+        "derajat_en": "Quranic text (not a hadith grading)",
+        "url": "https://quran.com/39/42"
+      },
+      "konteks": "Keterangan mengenai nyawa ketika mati dan tidur, serta ajakan untuk berpikir. Materi tadabur, tanpa menetapkan bacaan doa khusus. Ayat yang menerangkan dzikir atau ruqyah tidak otomatis menetapkan pengamalan khusus ayat itu sendiri.",
+      "konteks_en": "A statement about souls in death and sleep, inviting reflection. Reflection material, without prescribing a dedicated prayer recitation. A verse teaching remembrance or discussing healing does not itself prescribe a special recitation of that verse.",
+      "status": "disetujui",
+      "catatan_telaah": "Tahap 4: layak terbit di ruang tadabur/tilawah setelah teks Arab dibandingkan persis dengan Tanzil 1.1 dan kelengkapan dua bahasa diperiksa. Bukan kandidat AI pencarian doa atau jadwal dzikir. Telaah dan terjemahan tahap sebelumnya dipertahankan; tidak ditambahkan keutamaan, waktu, atau hitungan baru.",
+      "ditelaah_oleh": "Codex — telaah berbantuan AI",
+      "sumber_asal": "https://quran.com/duas/day-night#39:42",
+      "diambil_pada": "2026-10-13",
+      "butuh_terjemahan_id": false,
+      "created_at": "2026-10-13 10:47:53.854645+00",
+      "updated_at": "2026-10-16 08:36:55.363364+00",
+      "jenis_materi": "ayat_renungan",
+      "status_verifikasi": "terverifikasi",
+      "bukti_telaah": [
+        {
+          "url": "https://quran.com/39/42",
+          "catatan": "Keterangan mengenai nyawa ketika mati dan tidur, serta ajakan untuk berpikir. Materi narasi/pengajaran tidak diubah menjadi doa atau ritual khusus."
+        },
+        {
+          "url": "https://tanzil.net/download/",
+          "catatan": "Teks lengkap menggunakan kata kanonik Tanzil 1.1."
+        },
+        {
+          "url": "https://tanzil.net/download/",
+          "catatan": "Tahap 4: cocok persis dengan lafaz kanonik; batas ayat dan nomor tampil dipisahkan dari lafaz. Diterbitkan sebagai materi tadabur/tilawah."
+        }
+      ],
+      "ditelaah_pada": "2026-10-16T08:02:35.120955+00:00",
+      "duplicate_of": null
+    },
+    {
+      "id": "quran-dua-4-82",
+      "judul": "Ajakan merenungkan keselarasan Al-Qur’an",
+      "judul_en": "Reflecting on the Quran's consistency",
+      "situasi": "Tadabur: Ajakan merenungkan keselarasan Al-Qur’an",
+      "situasi_en": "Reflection: Reflecting on the Quran's consistency",
+      "tags": [
+        "al-quran",
+        "ayat-renungan"
+      ],
+      "arab": "أَفَلَا يَتَدَبَّرُونَ ٱلْقُرْءَانَ ۚ وَلَوْ كَانَ مِنْ عِندِ غَيْرِ ٱللَّهِ لَوَجَدُوا۟ فِيهِ ٱخْتِلَٰفًا كَثِيرًا",
+      "transliterasi": "afalā yatadabbarūna al-qur’āna walau kāna min ‘indi ghairi Allāhi lawajadū fīhi akhtilāfan kaṡīran",
+      "transliterasi_en": "afalā yatadabbarūna al-qurʾāna walaw kāna min ʿindi ghayri Allāhi lawajadū fīhi akhtilāfan kathīran",
+      "arti": "Tidakkah mereka merenungkan Al-Qur'an? Seandainya (Al-Qur'an) itu bukan dari Allah, pastilah mereka menemukan banyak pertentangan di dalamnya.",
+      "arti_en": "Do they not then reflect on the Quran? Had it been from anyone other than Allah, they would have certainly found in it many inconsistencies.",
+      "sumber": {
+        "kitab": "Al-Qur’an",
+        "nomor": "QS. An-Nisa: 82",
+        "catatan": "Teks Arab: Tanzil 1.1, dipertahankan apa adanya. Tanda ... menandai penghilangan teks dan tidak dibaca. Transliterasi merupakan bantuan baca, bukan panduan seluruh hukum tajwid.",
+        "derajat": "Al-Qur’an (bukan penilaian hadis)",
+        "kitab_en": "The Quran",
+        "nomor_en": "Qur'an, An-Nisa: 82",
+        "catatan_en": "Arabic: Tanzil 1.1, retained unchanged. The ... marks omitted text and is not recited. Transliteration is a reading aid, not a guide to all tajwid rules.",
+        "derajat_en": "Quranic text (not a hadith grading)",
+        "url": "https://quran.com/4/82"
+      },
+      "konteks": "Ajakan merenungkan Al-Qur’an dan tidak adanya pertentangan di dalamnya. Materi tadabur, tanpa menetapkan bacaan doa khusus. Ayat yang menerangkan dzikir atau ruqyah tidak otomatis menetapkan pengamalan khusus ayat itu sendiri.",
+      "konteks_en": "A call to reflect on the Quran and its freedom from contradiction. Reflection material, without prescribing a dedicated prayer recitation. A verse teaching remembrance or discussing healing does not itself prescribe a special recitation of that verse.",
+      "status": "disetujui",
+      "catatan_telaah": "Tahap 4: layak terbit di ruang tadabur/tilawah setelah teks Arab dibandingkan persis dengan Tanzil 1.1 dan kelengkapan dua bahasa diperiksa. Bukan kandidat AI pencarian doa atau jadwal dzikir. Telaah dan terjemahan tahap sebelumnya dipertahankan; tidak ditambahkan keutamaan, waktu, atau hitungan baru.",
+      "ditelaah_oleh": "Codex — telaah berbantuan AI",
+      "sumber_asal": "https://quran.com/duas/remembrance-reflection#4:82",
+      "diambil_pada": "2026-10-13",
+      "butuh_terjemahan_id": false,
+      "created_at": "2026-10-13 10:47:53.854645+00",
+      "updated_at": "2026-10-16 08:36:55.363364+00",
+      "jenis_materi": "ayat_renungan",
+      "status_verifikasi": "terverifikasi",
+      "bukti_telaah": [
+        {
+          "url": "https://quran.com/4/82",
+          "catatan": "Ajakan merenungkan Al-Qur’an dan tidak adanya pertentangan di dalamnya. Materi narasi/pengajaran tidak diubah menjadi doa atau ritual khusus."
+        },
+        {
+          "url": "https://tanzil.net/download/",
+          "catatan": "Teks lengkap menggunakan kata kanonik Tanzil 1.1."
+        },
+        {
+          "url": "https://tanzil.net/download/",
+          "catatan": "Tahap 4: cocok persis dengan lafaz kanonik; batas ayat dan nomor tampil dipisahkan dari lafaz. Diterbitkan sebagai materi tadabur/tilawah."
+        }
+      ],
+      "ditelaah_pada": "2026-10-16T08:02:35.120955+00:00",
+      "duplicate_of": null
+    },
+    {
+      "id": "quran-dua-40-61",
+      "judul": "Nikmat malam, siang, dan rasa syukur",
+      "judul_en": "Night, day, and gratitude",
+      "situasi": "Tadabur: Nikmat malam, siang, dan rasa syukur",
+      "situasi_en": "Reflection: Night, day, and gratitude",
+      "tags": [
+        "al-quran",
+        "ayat-renungan"
+      ],
+      "arab": "ٱللَّهُ ٱلَّذِى جَعَلَ لَكُمُ ٱلَّيْلَ لِتَسْكُنُوا۟ فِيهِ وَٱلنَّهَارَ مُبْصِرًا ۚ إِنَّ ٱللَّهَ لَذُو فَضْلٍ عَلَى ٱلنَّاسِ وَلَٰكِنَّ أَكْثَرَ ٱلنَّاسِ لَا يَشْكُرُونَ",
+      "transliterasi": "Allāhu al-lażī ja‘ala lakumu al-laila litaskunū fīhi wa-al-nahāra mubṣiran inna Allāha lażū faḍlin ‘alā al-nāsi walākinna akṡara al-nāsi lā yasykurūna",
+      "transliterasi_en": "Allāhu al-ladhī jaʿala lakumu al-layla litaskunū fīhi wa-al-nahāra mubṣiran inna Allāha ladhū faḍlin ʿalā al-nāsi walākinna akthara al-nāsi lā yashkurūna",
+      "arti": "Allah-lah yang menjadikan malam untukmu agar kamu beristirahat di dalamnya, dan siang yang terang. Sesungguhnya Allah benar-benar memiliki karunia atas manusia, tetapi kebanyakan manusia tidak bersyukur.",
+      "arti_en": "It is Allah Who has made the night for you to rest in and the day bright. Surely Allah is ever Bountiful to humanity, but most people are ungrateful.",
+      "sumber": {
+        "kitab": "Al-Qur’an",
+        "nomor": "QS. Ghafir: 61",
+        "catatan": "Teks Arab: Tanzil 1.1, dipertahankan apa adanya. Tanda ... menandai penghilangan teks dan tidak dibaca. Transliterasi merupakan bantuan baca, bukan panduan seluruh hukum tajwid.",
+        "derajat": "Al-Qur’an (bukan penilaian hadis)",
+        "kitab_en": "The Quran",
+        "nomor_en": "Qur'an, Ghafir: 61",
+        "catatan_en": "Arabic: Tanzil 1.1, retained unchanged. The ... marks omitted text and is not recited. Transliteration is a reading aid, not a guide to all tajwid rules.",
+        "derajat_en": "Quranic text (not a hadith grading)",
+        "url": "https://quran.com/40/61"
+      },
+      "konteks": "Keterangan tentang karunia malam serta siang dan teguran atas kurangnya syukur. Materi tadabur, tanpa menetapkan bacaan doa khusus. Ayat yang menerangkan dzikir atau ruqyah tidak otomatis menetapkan pengamalan khusus ayat itu sendiri.",
+      "konteks_en": "The gift of night and day and a rebuke of ingratitude. Reflection material, without prescribing a dedicated prayer recitation. A verse teaching remembrance or discussing healing does not itself prescribe a special recitation of that verse.",
+      "status": "disetujui",
+      "catatan_telaah": "Tahap 4: layak terbit di ruang tadabur/tilawah setelah teks Arab dibandingkan persis dengan Tanzil 1.1 dan kelengkapan dua bahasa diperiksa. Bukan kandidat AI pencarian doa atau jadwal dzikir. Telaah dan terjemahan tahap sebelumnya dipertahankan; tidak ditambahkan keutamaan, waktu, atau hitungan baru.",
+      "ditelaah_oleh": "Codex — telaah berbantuan AI",
+      "sumber_asal": "https://quran.com/duas/day-night#40:61",
+      "diambil_pada": "2026-10-13",
+      "butuh_terjemahan_id": false,
+      "created_at": "2026-10-13 10:47:53.854645+00",
+      "updated_at": "2026-10-16 08:36:55.363364+00",
+      "jenis_materi": "ayat_renungan",
+      "status_verifikasi": "terverifikasi",
+      "bukti_telaah": [
+        {
+          "url": "https://quran.com/40/61",
+          "catatan": "Keterangan tentang karunia malam serta siang dan teguran atas kurangnya syukur. Materi narasi/pengajaran tidak diubah menjadi doa atau ritual khusus."
+        },
+        {
+          "url": "https://tanzil.net/download/",
+          "catatan": "Teks lengkap menggunakan kata kanonik Tanzil 1.1."
+        },
+        {
+          "url": "https://tanzil.net/download/",
+          "catatan": "Tahap 4: cocok persis dengan lafaz kanonik; batas ayat dan nomor tampil dipisahkan dari lafaz. Diterbitkan sebagai materi tadabur/tilawah."
+        }
+      ],
+      "ditelaah_pada": "2026-10-16T08:02:35.120955+00:00",
+      "duplicate_of": null
+    }
+  ]
+}
+

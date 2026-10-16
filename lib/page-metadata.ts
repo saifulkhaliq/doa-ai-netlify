@@ -11,6 +11,10 @@ const copy = {
     id: ['Dzikir Pagi & Petang', 'Bacaan dzikir pagi dan petang dengan teks Arab, transliterasi, arti, dan rujukan sumber.'],
     en: ['Morning & Evening Dhikr', 'Morning and evening remembrance with Arabic text, transliteration, meanings, and source references.'],
   },
+  readings: {
+    id: ['Tadabur & Tilawah', 'Ruang membaca ayat untuk tadabur dan tilawah, dengan teks Arab, arti, transliterasi, konteks, dan sumber.'],
+    en: ['Reflection & Recitation', 'Read Quran passages for reflection and recitation, with Arabic, meanings, transliteration, context, and sources.'],
+  },
   collection: {
     id: ['Koleksi Doamu', 'Doa yang kamu simpan di perangkat ini, tanpa akun. Buka judul untuk membaca isinya.'],
     en: ['Your Prayer Collection', 'Prayers saved on this device, without an account. Expand a title to read the prayer.'],
@@ -31,3 +35,4 @@ export function pageMetadata(page: PageKey, locale: Locale): Metadata {
     twitter: { card: 'summary', title: `${title} · DOA-AI`, description },
   };
 }
+

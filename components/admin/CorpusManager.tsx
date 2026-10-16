@@ -659,8 +659,8 @@ export default function CorpusManager() {
             <div className="grid sm:grid-cols-2 gap-4">
               <Field id="cm-status" title="Status" wajib>
                 <select id="cm-status" value={form.status} onChange={(e) => setForm({ ...form, status: e.target.value })} className={inputCls}>
-                  <option value="draf">draf â€” belum tayang</option>
-                  <option value="disetujui">disetujui â€” tayang ke publik</option>
+                  <option value="draf">draf — belum tayang</option>
+                  <option value="disetujui">disetujui — tayang ke publik</option>
                 </select>
               </Field>
               <Field id="cm-ditelaah-oleh" title="Ditelaah oleh">
@@ -669,7 +669,7 @@ export default function CorpusManager() {
             </div>
 
             <div className="grid sm:grid-cols-2 gap-4">
-              <Field id="cm-jenis" title="Jenis materi" wajib><select id="cm-jenis" className={inputCls} value={form.jenis_materi} onChange={e => setForm({ ...form, jenis_materi: e.target.value })}><option value="doa">Doa</option><option value="dzikir">Dzikir</option><option value="ayat_renungan">Ayat renungan</option></select></Field>
+              <Field id="cm-jenis" title="Jenis materi" wajib><select id="cm-jenis" className={inputCls} value={form.jenis_materi} onChange={e => setForm({ ...form, jenis_materi: e.target.value })}><option value="doa">Doa</option><option value="dzikir">Dzikir</option><option value="ayat_renungan">Ayat tadabur / tilawah</option></select><p className="text-xs text-muted-ink mt-2">{form.jenis_materi === 'ayat_renungan' ? 'Materi ini terbit di ruang Tadabur & Tilawah, bukan pada pencarian doa atau jadwal dzikir.' : 'Materi doa dan dzikir dapat dipakai pada pencarian doa setelah disetujui.'}</p></Field>
               <Field id="cm-verifikasi" title="Hasil telaah" wajib><select id="cm-verifikasi" className={inputCls} value={form.status_verifikasi} onChange={e => setForm({ ...form, status_verifikasi: e.target.value })}><option value="belum">Belum ditelaah</option><option value="terverifikasi">Terverifikasi</option><option value="ditahan">Ditahan</option></select></Field>
               <Field id="cm-url" title="Tautan rujukan" wajib><input id="cm-url" type="url" className={inputCls} value={form.url} onChange={e => setForm({ ...form, url: e.target.value })}/></Field>
               <Field id="cm-tanggal-telaah" title="Tanggal telaah (ISO)" wajib><input id="cm-tanggal-telaah" className={inputCls} value={form.ditelaah_pada} onChange={e => setForm({ ...form, ditelaah_pada: e.target.value })} placeholder="2026-10-13T00:00:00Z"/></Field>
@@ -719,4 +719,5 @@ export default function CorpusManager() {
     </section>
   );
 }
+
 

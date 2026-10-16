@@ -66,6 +66,7 @@ export default function Header() {
     { href: ROUTES.home[locale], label: t.nav_home },
     { href: ROUTES.collection[locale], label: t.nav_collection },
     { href: ROUTES.dhikr[locale], label: t.nav_dzikir },
+    { href: ROUTES.readings[locale], label: locale === 'en' ? 'Readings' : 'Tadabur' },
     { href: ROUTES.about[locale], label: t.nav_about },
   ];
 
@@ -83,7 +84,7 @@ export default function Header() {
 
   return (
     <header className="w-full border-b border-sand bg-ivory/90 backdrop-blur sticky top-0 z-40">
-      <div className="max-w-3xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-2">
+      <div className="max-w-4xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-2">
         <Link
           href={ROUTES.home[locale]}
           className="flex items-center gap-2.5 shrink-0"
@@ -100,9 +101,9 @@ export default function Header() {
         </Link>
 
         {/* Tablet/desktop: navigasi penuh */}
-        <nav className="hidden md:flex items-center gap-1 sm:gap-2 text-sm font-medium" aria-label={locale === 'en' ? 'Main navigation' : 'Utama'}>
+        <nav className="hidden lg:flex items-center gap-1 sm:gap-2 text-sm font-medium" aria-label={locale === 'en' ? 'Main navigation' : 'Utama'}>
           {tautan.map((l) => {
-            const sedangAktif = pathname === l.href;
+            const sedangAktif = pathname === l.href || (l.href === ROUTES.readings[locale] && pathname.startsWith(l.href + '/'));
             return (
               <Link
                 key={l.href}
@@ -122,7 +123,7 @@ export default function Header() {
         </nav>
 
         {/* Mobile: toggle bahasa + tombol hamburger */}
-        <div className="flex md:hidden items-center gap-1.5">
+        <div className="flex lg:hidden items-center gap-1.5">
           <LocaleToggle />
           <button
             type="button"
@@ -138,9 +139,9 @@ export default function Header() {
 
       {/* Panel menu mobile */}
       {menuBuka && (
-        <nav className="md:hidden border-t border-sand bg-ivory px-4 py-2" aria-label="Menu">
+        <nav className="lg:hidden border-t border-sand bg-ivory px-4 py-2" aria-label="Menu">
           {tautan.map((l) => {
-            const sedangAktif = pathname === l.href;
+            const sedangAktif = pathname === l.href || (l.href === ROUTES.readings[locale] && pathname.startsWith(l.href + '/'));
             return (
               <Link
                 key={l.href}
@@ -162,4 +163,5 @@ export default function Header() {
     </header>
   );
 }
+
 

@@ -1,3 +1,5 @@
+> Materi ayat kini memiliki pembaca terpisah; lihat [publikasi tadabur/tilawah](reading-library-2026-10-16.md). Gerbang pencarian doa tetap menolak jenis ayat renungan.
+
 > Pembaruan gerbang publikasi dan hasil telaah 2026: lihat [catatan telaah](content-review-2026-10-14.md). Telaah AI harus dicatat sebagai telaah AI; draf tidak pernah otomatis disetujui oleh ingestion.
 
 # Alur Kerja Korpus DOA-AI: Ingest → Draf → Telaah → Tayang
@@ -144,4 +146,5 @@ Belum ada cron yang dibangun — ini hanya skema siap pakai.
 ---
 
 *Ditulis 2026-10-13 (revisi: migrasi Supabase).*
+
 

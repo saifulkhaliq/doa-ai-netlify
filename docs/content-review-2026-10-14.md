@@ -1,6 +1,6 @@
 # Telaah korpus dan pembaca DOA-AI
 
-Supabase `ecqhqzrvplublsxuemuo` memuat 200 entri: 139 tayang dan 61 tetap draf. Sebanyak 131 draf baru diterbitkan setelah telaah berbantuan AI; delapan entri yang sebelumnya tayang dipertahankan setelah diperiksa ulang. Nama penelaah dicatat sebagai **Codex — telaah berbantuan AI**, beserta tanggal dan bukti. Status terverifikasi bukan klaim bahwa semua penilaian hadis disepakati ulama.
+Supabase `ecqhqzrvplublsxuemuo` memuat 200 entri: 139 doa/dzikir dan 49 materi tadabur/tilawah tayang, serta 12 tetap draf. Sebanyak 180 draf baru diterbitkan setelah telaah berbantuan AI; delapan entri yang sebelumnya tayang dipertahankan setelah diperiksa ulang. Nama penelaah dicatat sebagai **Codex — telaah berbantuan AI**, beserta tanggal dan bukti. Status terverifikasi bukan klaim bahwa semua penilaian hadis disepakati ulama.
 
 ## Keputusan konten
 
@@ -16,7 +16,7 @@ Supabase `ecqhqzrvplublsxuemuo` memuat 200 entri: 139 tayang dan 61 tetap draf. 
 
 Database dan validasi aplikasi menolak publikasi tanpa teks serta konteks dua bahasa, sumber beralamat HTTPS, penilaian riwayat dua bahasa, bukti, penelaah, tanggal, dan hasil terverifikasi. Entri alias dan ayat renungan tidak diterbitkan sebagai doa. Perubahan isi pada entri tayang harus ditelaah kembali dan bukti diperbarui; gerbang teknis tidak bisa membuktikan kebenaran materi sendiri.
 
-Seed aplikasi memuat hanya 139 entri tayang, dipisah ke berkas Quran dan hadis agar pembaruan per bagian mudah diperiksa. Metadata hak cipta Tanzil disertakan pada bagian yang memuat teksnya. Cadangan sebelum audit dan laporan per entri diserahkan kepada pemilik proyek; draf tetap berada di Supabase.
+Seed doa memuat 139 entri tayang; seed pembaca terpisah memuat 49 bacaan. Materi doa dipisah ke berkas Quran dan hadis agar pembaruan per bagian mudah diperiksa. Metadata hak cipta Tanzil disertakan pada bagian yang memuat teksnya. Cadangan sebelum audit dan laporan per entri diserahkan kepada pemilik proyek; draf tetap berada di Supabase.
 
 ## AI dan koleksi
 
@@ -58,3 +58,8 @@ Pemeriksaan silang juga memperbaiki makna dzikir fitrah pagi yang sudah tayang: 
 ## Pembaruan tahap 3
 
 Hasil 16 Oktober 2026 menggantikan keputusan penahanan yang terlalu menyamaratakan perbedaan derajat: lima entri diterbitkan dengan atribusi sahih/hasan serta penilaian pembanding, satu tahlil dijadikan alias, dan dua riwayat tetap ditahan dengan catatan perubahan penilaian. Lihat [telaah tahap 3](content-review-2026-10-16.md) untuk alasan dan bukti lengkap. Bagian telaah 84 draf di atas mencatat hasil historis tahap sebelumnya.
+
+## Ruang baca tahap 4
+
+Sebanyak 49 materi tadabur/tilawah kini diterbitkan di pembaca tersendiri, dan ayat 21:85 menjadi alias bacaan 21:85–86. Pencarian AI, koleksi doa dan jadwal tetap memisahkan materi tersebut dari 139 doa/dzikir. Catatan tahap sebelumnya di atas bersifat historis; lihat [ruang tadabur dan tilawah](reading-library-2026-10-16.md) untuk hasil terbaru dan verifikasinya.
+

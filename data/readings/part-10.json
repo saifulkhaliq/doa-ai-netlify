@@ -1,0 +1,281 @@
+{
+  "_copyright": "# PLEASE DO NOT REMOVE OR CHANGE THIS COPYRIGHT BLOCK\n#====================================================================\n#\n#  Tanzil Quran Text (Uthmani, Version 1.1)\n#  Copyright (C) 2007-2026 Tanzil Project\n#  License: Creative Commons Attribution 3.0\n#\n#  This copy of the Quran text is carefully produced, highly \n#  verified and continuously monitored by a group of specialists \n#  at Tanzil Project.\n#\n#  TERMS OF USE:\n#\n#  - Permission is granted to copy and distribute verbatim copies \n#    of this text, but CHANGING IT IS NOT ALLOWED.\n#\n#  - This Quran text can be used in any website or application, \n#    provided that its source (Tanzil Project) is clearly indicated, \n#    and a link is made to tanzil.net to enable users to keep\n#    track of changes.\n#\n#  - This copyright notice shall be included in all verbatim copies \n#    of the text, and shall be reproduced appropriately in all files \n#    derived from or containing substantial portion of this text.\n#\n#  Please check updates at: http://tanzil.net/updates/\n#\n#====================================================================",
+  "doa": [
+    {
+      "id": "quran-dua-7-205",
+      "judul": "Adab mengingat Allah pagi dan petang",
+      "judul_en": "The manners of remembrance morning and evening",
+      "situasi": "Tadabur: Adab mengingat Allah pagi dan petang",
+      "situasi_en": "Reflection: The manners of remembrance morning and evening",
+      "tags": [
+        "al-quran",
+        "ayat-renungan"
+      ],
+      "arab": "وَٱذْكُر رَّبَّكَ فِى نَفْسِكَ تَضَرُّعًا وَخِيفَةً وَدُونَ ٱلْجَهْرِ مِنَ ٱلْقَوْلِ بِٱلْغُدُوِّ وَٱلْـَٔاصَالِ وَلَا تَكُن مِّنَ ٱلْغَٰفِلِينَ",
+      "transliterasi": "ważkur rabbaka fī nafsika taḍarru‘an wakhīfatan wadūna al-jahri mina al-qauli bi-al-ghuduwwi wa-al-’āṣāli walā takun mina al-ghāfilīna",
+      "transliterasi_en": "wadhkur rabbaka fī nafsika taḍarruʿan wakhīfatan wadūna al-jahri mina al-qawli bi-al-ghuduwwi wa-al-ʾāṣāli walā takun mina al-ghāfilīna",
+      "arti": "Dan ingatlah Tuhanmu dalam hatimu dengan rendah diri dan rasa takut, dengan suara yang tidak keras, pada waktu pagi dan petang. Dan janganlah kamu termasuk orang-orang yang lalai.",
+      "arti_en": "Remember your Lord inwardly with humility and reverence and in a moderate tone of voice, both morning and evening. And do not be one of the heedless.",
+      "sumber": {
+        "kitab": "Al-Qur’an",
+        "nomor": "QS. Al-A'raf: 205",
+        "catatan": "Teks Arab: Tanzil 1.1, dipertahankan apa adanya. Tanda ... menandai penghilangan teks dan tidak dibaca. Transliterasi merupakan bantuan baca, bukan panduan seluruh hukum tajwid.",
+        "derajat": "Al-Qur’an (bukan penilaian hadis)",
+        "kitab_en": "The Quran",
+        "nomor_en": "Qur'an, Al-A'raf: 205",
+        "catatan_en": "Arabic: Tanzil 1.1, retained unchanged. The ... marks omitted text and is not recited. Transliteration is a reading aid, not a guide to all tajwid rules.",
+        "derajat_en": "Quranic text (not a hadith grading)",
+        "url": "https://quran.com/7/205"
+      },
+      "konteks": "Tuntunan mengingat Allah dengan rendah hati, rasa takut, dan suara yang tidak keras. Materi tadabur, tanpa menetapkan bacaan doa khusus. Ayat yang menerangkan dzikir atau ruqyah tidak otomatis menetapkan pengamalan khusus ayat itu sendiri.",
+      "konteks_en": "Guidance on remembering Allah with humility, reverence, and a restrained voice. Reflection material, without prescribing a dedicated prayer recitation. A verse teaching remembrance or discussing healing does not itself prescribe a special recitation of that verse.",
+      "status": "disetujui",
+      "catatan_telaah": "Tahap 4: layak terbit di ruang tadabur/tilawah setelah teks Arab dibandingkan persis dengan Tanzil 1.1 dan kelengkapan dua bahasa diperiksa. Bukan kandidat AI pencarian doa atau jadwal dzikir. Telaah dan terjemahan tahap sebelumnya dipertahankan; tidak ditambahkan keutamaan, waktu, atau hitungan baru.",
+      "ditelaah_oleh": "Codex — telaah berbantuan AI",
+      "sumber_asal": "https://quran.com/duas/remembrance-reflection#7:205",
+      "diambil_pada": "2026-10-13",
+      "butuh_terjemahan_id": false,
+      "created_at": "2026-10-13 10:47:43.940962+00",
+      "updated_at": "2026-10-16 08:36:56.611822+00",
+      "jenis_materi": "ayat_renungan",
+      "status_verifikasi": "terverifikasi",
+      "bukti_telaah": [
+        {
+          "url": "https://quran.com/7/205",
+          "catatan": "Tuntunan mengingat Allah dengan rendah hati, rasa takut, dan suara yang tidak keras. Materi narasi/pengajaran tidak diubah menjadi doa atau ritual khusus."
+        },
+        {
+          "url": "https://tanzil.net/download/",
+          "catatan": "Teks lengkap menggunakan kata kanonik Tanzil 1.1."
+        },
+        {
+          "url": "https://tanzil.net/download/",
+          "catatan": "Tahap 4: cocok persis dengan lafaz kanonik; batas ayat dan nomor tampil dipisahkan dari lafaz. Diterbitkan sebagai materi tadabur/tilawah."
+        }
+      ],
+      "ditelaah_pada": "2026-10-16T08:02:35.120955+00:00",
+      "duplicate_of": null
+    },
+    {
+      "id": "quran-dua-71-10-12",
+      "judul": "Seruan Nuh untuk memohon ampun",
+      "judul_en": "Nuh's call to seek forgiveness",
+      "situasi": "Tadabur: Seruan Nuh untuk memohon ampun",
+      "situasi_en": "Reflection: Nuh's call to seek forgiveness",
+      "tags": [
+        "al-quran",
+        "ayat-renungan"
+      ],
+      "arab": "فَقُلْتُ ٱسْتَغْفِرُوا۟ رَبَّكُمْ إِنَّهُۥ كَانَ غَفَّارًا يُرْسِلِ ٱلسَّمَآءَ عَلَيْكُم مِّدْرَارًا وَيُمْدِدْكُم بِأَمْوَٰلٍ وَبَنِينَ وَيَجْعَل لَّكُمْ جَنَّٰتٍ وَيَجْعَل لَّكُمْ أَنْهَٰرًا",
+      "transliterasi": "faqultu istaghfirū rabbakum innahu kāna ghaffāran yursili al-samā’a ‘alaikum midrāran wayumdidkum bi’amwālin wabanīna wayaj‘al lakum jannātin wayaj‘al lakum anhāran",
+      "transliterasi_en": "faqultu istaghfirū rabbakum innahu kāna ghaffāran yursili al-samāʾa ʿalaykum midrāran wayumdidkum biʾamwālin wabanīna wayajʿal lakum jannātin wayajʿal lakum anhāran",
+      "arti": "(Seraya berkata), 'Mohonlah ampunan kepada Tuhan kalian; sesungguhnya Dia Maha Pengampun. Niscaya Dia akan menurunkan hujan yang lebat dari langit kepada kalian, memperbanyak harta dan anak-anak kalian, mengadakan kebun-kebun untuk kalian, dan mengadakan sungai-sungai (pula) untuk kalian.'",
+      "arti_en": "saying, ‘Seek your Lord’s forgiveness, (for) He is truly Most Forgiving. He will shower you with abundant rain, supply you with wealth and children, and give you gardens as well as rivers.",
+      "sumber": {
+        "kitab": "Al-Qur’an",
+        "nomor": "QS. Nuh: 10-12",
+        "catatan": "Teks Arab: Tanzil 1.1, dipertahankan apa adanya. Tanda ... menandai penghilangan teks dan tidak dibaca. Transliterasi merupakan bantuan baca, bukan panduan seluruh hukum tajwid.",
+        "derajat": "Al-Qur’an (bukan penilaian hadis)",
+        "kitab_en": "The Quran",
+        "nomor_en": "Qur'an, Nuh: 10-12",
+        "catatan_en": "Arabic: Tanzil 1.1, retained unchanged. The ... marks omitted text and is not recited. Transliteration is a reading aid, not a guide to all tajwid rules.",
+        "derajat_en": "Quranic text (not a hadith grading)",
+        "url": "https://quran.com/71/10"
+      },
+      "konteks": "Seruan Nabi Nuh kepada kaumnya untuk memohon ampun, disertai keterangan mengenai karunia Allah. Materi tadabur, tanpa menetapkan bacaan doa khusus. Ayat yang menerangkan dzikir atau ruqyah tidak otomatis menetapkan pengamalan khusus ayat itu sendiri.",
+      "konteks_en": "Nuh's call to his people to seek forgiveness, with a description of Allah's gifts. Reflection material, without prescribing a dedicated prayer recitation. A verse teaching remembrance or discussing healing does not itself prescribe a special recitation of that verse.",
+      "status": "disetujui",
+      "catatan_telaah": "Tahap 4: layak terbit di ruang tadabur/tilawah setelah teks Arab dibandingkan persis dengan Tanzil 1.1 dan kelengkapan dua bahasa diperiksa. Bukan kandidat AI pencarian doa atau jadwal dzikir. Telaah dan terjemahan tahap sebelumnya dipertahankan; tidak ditambahkan keutamaan, waktu, atau hitungan baru.",
+      "ditelaah_oleh": "Codex — telaah berbantuan AI",
+      "sumber_asal": "https://quran.com/duas/rain#71:10-12",
+      "diambil_pada": "2026-10-13",
+      "butuh_terjemahan_id": false,
+      "created_at": "2026-10-13 10:47:53.854645+00",
+      "updated_at": "2026-10-16 08:36:56.611822+00",
+      "jenis_materi": "ayat_renungan",
+      "status_verifikasi": "terverifikasi",
+      "bukti_telaah": [
+        {
+          "url": "https://quran.com/71/10",
+          "catatan": "Seruan Nabi Nuh kepada kaumnya untuk memohon ampun, disertai keterangan mengenai karunia Allah. Materi narasi/pengajaran tidak diubah menjadi doa atau ritual khusus."
+        },
+        {
+          "url": "https://tanzil.net/download/",
+          "catatan": "Teks lengkap menggunakan kata kanonik Tanzil 1.1."
+        },
+        {
+          "url": "https://tanzil.net/download/",
+          "catatan": "Tahap 4: cocok persis dengan lafaz kanonik; batas ayat dan nomor tampil dipisahkan dari lafaz. Diterbitkan sebagai materi tadabur/tilawah."
+        }
+      ],
+      "ditelaah_pada": "2026-10-16T08:02:35.120955+00:00",
+      "duplicate_of": null
+    },
+    {
+      "id": "quran-dua-78-9-11",
+      "judul": "Nikmat tidur, malam, dan siang",
+      "judul_en": "The blessings of sleep, night, and day",
+      "situasi": "Tadabur: Nikmat tidur, malam, dan siang",
+      "situasi_en": "Reflection: The blessings of sleep, night, and day",
+      "tags": [
+        "al-quran",
+        "ayat-renungan"
+      ],
+      "arab": "وَجَعَلْنَا نَوْمَكُمْ سُبَاتًا وَجَعَلْنَا ٱلَّيْلَ لِبَاسًا وَجَعَلْنَا ٱلنَّهَارَ مَعَاشًا",
+      "transliterasi": "waja‘alnā naumakum subātan waja‘alnā al-laila libāsan waja‘alnā al-nahāra ma‘āsyan",
+      "transliterasi_en": "wajaʿalnā nawmakum subātan wajaʿalnā al-layla libāsan wajaʿalnā al-nahāra maʿāshan",
+      "arti": "Kami menjadikan tidurmu untuk istirahat, Kami menjadikan malam sebagai pakaian (penutup), dan Kami menjadikan siang untuk mencari penghidupan.",
+      "arti_en": "We made your sleep a rest, the night a covering, and the day a time for livelihood.",
+      "sumber": {
+        "kitab": "Al-Qur’an",
+        "nomor": "QS. An-Naba: 9-11",
+        "catatan": "Teks Arab: Tanzil 1.1, dipertahankan apa adanya. Tanda ... menandai penghilangan teks dan tidak dibaca. Transliterasi merupakan bantuan baca, bukan panduan seluruh hukum tajwid.",
+        "derajat": "Al-Qur’an (bukan penilaian hadis)",
+        "kitab_en": "The Quran",
+        "nomor_en": "Qur'an, An-Naba: 9-11",
+        "catatan_en": "Arabic: Tanzil 1.1, retained unchanged. The ... marks omitted text and is not recited. Transliteration is a reading aid, not a guide to all tajwid rules.",
+        "derajat_en": "Quranic text (not a hadith grading)",
+        "url": "https://quran.com/78/9"
+      },
+      "konteks": "Keterangan mengenai tidur sebagai istirahat, malam sebagai penutup, dan siang untuk penghidupan. Materi tadabur, tanpa menetapkan bacaan doa khusus. Ayat yang menerangkan dzikir atau ruqyah tidak otomatis menetapkan pengamalan khusus ayat itu sendiri.",
+      "konteks_en": "Sleep as rest, night as a covering, and day for livelihood. Reflection material, without prescribing a dedicated prayer recitation. A verse teaching remembrance or discussing healing does not itself prescribe a special recitation of that verse.",
+      "status": "disetujui",
+      "catatan_telaah": "Tahap 4: layak terbit di ruang tadabur/tilawah setelah teks Arab dibandingkan persis dengan Tanzil 1.1 dan kelengkapan dua bahasa diperiksa. Bukan kandidat AI pencarian doa atau jadwal dzikir. Telaah dan terjemahan tahap sebelumnya dipertahankan; tidak ditambahkan keutamaan, waktu, atau hitungan baru.",
+      "ditelaah_oleh": "Codex — telaah berbantuan AI",
+      "sumber_asal": "https://quran.com/duas/day-night#78:9-11",
+      "diambil_pada": "2026-10-13",
+      "butuh_terjemahan_id": false,
+      "created_at": "2026-10-13 10:47:53.854645+00",
+      "updated_at": "2026-10-16 08:36:56.611822+00",
+      "jenis_materi": "ayat_renungan",
+      "status_verifikasi": "terverifikasi",
+      "bukti_telaah": [
+        {
+          "url": "https://quran.com/78/9",
+          "catatan": "Keterangan mengenai tidur sebagai istirahat, malam sebagai penutup, dan siang untuk penghidupan. Materi narasi/pengajaran tidak diubah menjadi doa atau ritual khusus."
+        },
+        {
+          "url": "https://tanzil.net/download/",
+          "catatan": "Teks lengkap menggunakan kata kanonik Tanzil 1.1."
+        },
+        {
+          "url": "https://tanzil.net/download/",
+          "catatan": "Tahap 4: cocok persis dengan lafaz kanonik; batas ayat dan nomor tampil dipisahkan dari lafaz. Diterbitkan sebagai materi tadabur/tilawah."
+        }
+      ],
+      "ditelaah_pada": "2026-10-16T08:02:35.120955+00:00",
+      "duplicate_of": null
+    },
+    {
+      "id": "quran-dua-8-11",
+      "judul": "Ketenteraman dan pertolongan Allah",
+      "judul_en": "Serenity and Allah's aid",
+      "situasi": "Tadabur: Ketenteraman dan pertolongan Allah",
+      "situasi_en": "Reflection: Serenity and Allah's aid",
+      "tags": [
+        "al-quran",
+        "ayat-renungan"
+      ],
+      "arab": "إِذْ يُغَشِّيكُمُ ٱلنُّعَاسَ أَمَنَةً مِّنْهُ وَيُنَزِّلُ عَلَيْكُم مِّنَ ٱلسَّمَآءِ مَآءً لِّيُطَهِّرَكُم بِهِۦ وَيُذْهِبَ عَنكُمْ رِجْزَ ٱلشَّيْطَٰنِ وَلِيَرْبِطَ عَلَىٰ قُلُوبِكُمْ وَيُثَبِّتَ بِهِ ٱلْأَقْدَامَ",
+      "transliterasi": "iż yughasysyīkumu al-nu‘āsa amanatan minhu wayunazzilu ‘alaikum mina al-samā’i mā’an liyuṭahhirakum bihi wayużhiba ‘ankum rijza al-syaiṭāni waliyarbiṭa ‘alā qulūbikum wayuṡabbita bihi al-’aqdāma",
+      "transliterasi_en": "idh yughashshīkumu al-nuʿāsa amanatan minhu wayunazzilu ʿalaykum mina al-samāʾi māʾan liyuṭahhirakum bihi wayudhhiba ʿankum rijza al-shayṭāni waliyarbiṭa ʿalā qulūbikum wayuthabbita bihi al-ʾaqdāma",
+      "arti": "(Ingatlah) ketika Dia menjadikanmu mengantuk sebagai ketenteraman dari-Nya. Dan Dia menurunkan hujan dari langit untuk menyucikanmu, menghilangkan gangguan setan darimu, menguatkan hatimu, dan meneguhkan langkahmu.",
+      "arti_en": "(Remember) when He caused drowsiness to overcome you, giving you serenity. And He sent down rain from the sky to purify you, free you from Satan’s whispers, strengthen your hearts, and make (your) steps firm.",
+      "sumber": {
+        "kitab": "Al-Qur’an",
+        "nomor": "QS. Al-Anfal: 11",
+        "catatan": "Teks Arab: Tanzil 1.1, dipertahankan apa adanya. Tanda ... menandai penghilangan teks dan tidak dibaca. Transliterasi merupakan bantuan baca, bukan panduan seluruh hukum tajwid.",
+        "derajat": "Al-Qur’an (bukan penilaian hadis)",
+        "kitab_en": "The Quran",
+        "nomor_en": "Qur'an, Al-Anfal: 11",
+        "catatan_en": "Arabic: Tanzil 1.1, retained unchanged. The ... marks omitted text and is not recited. Transliteration is a reading aid, not a guide to all tajwid rules.",
+        "derajat_en": "Quranic text (not a hadith grading)",
+        "url": "https://quran.com/8/11"
+      },
+      "konteks": "Keterangan mengenai ketenteraman, hujan, penyucian, dan keteguhan yang Allah berikan. Materi tadabur, tanpa menetapkan bacaan doa khusus. Ayat yang menerangkan dzikir atau ruqyah tidak otomatis menetapkan pengamalan khusus ayat itu sendiri.",
+      "konteks_en": "Serenity, rain, purification, and firmness granted by Allah. Reflection material, without prescribing a dedicated prayer recitation. A verse teaching remembrance or discussing healing does not itself prescribe a special recitation of that verse.",
+      "status": "disetujui",
+      "catatan_telaah": "Tahap 4: layak terbit di ruang tadabur/tilawah setelah teks Arab dibandingkan persis dengan Tanzil 1.1 dan kelengkapan dua bahasa diperiksa. Bukan kandidat AI pencarian doa atau jadwal dzikir. Telaah dan terjemahan tahap sebelumnya dipertahankan; tidak ditambahkan keutamaan, waktu, atau hitungan baru.",
+      "ditelaah_oleh": "Codex — telaah berbantuan AI",
+      "sumber_asal": "https://quran.com/duas/day-night#8:11",
+      "diambil_pada": "2026-10-13",
+      "butuh_terjemahan_id": false,
+      "created_at": "2026-10-13 10:47:53.854645+00",
+      "updated_at": "2026-10-16 08:36:56.611822+00",
+      "jenis_materi": "ayat_renungan",
+      "status_verifikasi": "terverifikasi",
+      "bukti_telaah": [
+        {
+          "url": "https://quran.com/8/11",
+          "catatan": "Keterangan mengenai ketenteraman, hujan, penyucian, dan keteguhan yang Allah berikan. Materi narasi/pengajaran tidak diubah menjadi doa atau ritual khusus."
+        },
+        {
+          "url": "https://tanzil.net/download/",
+          "catatan": "Teks lengkap menggunakan kata kanonik Tanzil 1.1."
+        },
+        {
+          "url": "https://tanzil.net/download/",
+          "catatan": "Tahap 4: cocok persis dengan lafaz kanonik; batas ayat dan nomor tampil dipisahkan dari lafaz. Diterbitkan sebagai materi tadabur/tilawah."
+        }
+      ],
+      "ditelaah_pada": "2026-10-16T08:02:35.120955+00:00",
+      "duplicate_of": null
+    },
+    {
+      "id": "quran-dua-97-1-5",
+      "judul": "Kemuliaan Lailatul Qadar",
+      "judul_en": "The honour of Laylat al-Qadr",
+      "situasi": "Tadabur: Kemuliaan Lailatul Qadar",
+      "situasi_en": "Reflection: The honour of Laylat al-Qadr",
+      "tags": [
+        "al-quran",
+        "ayat-renungan"
+      ],
+      "arab": "إِنَّآ أَنزَلْنَٰهُ فِى لَيْلَةِ ٱلْقَدْرِ وَمَآ أَدْرَىٰكَ مَا لَيْلَةُ ٱلْقَدْرِ لَيْلَةُ ٱلْقَدْرِ خَيْرٌ مِّنْ أَلْفِ شَهْرٍ تَنَزَّلُ ٱلْمَلَٰٓئِكَةُ وَٱلرُّوحُ فِيهَا بِإِذْنِ رَبِّهِم مِّن كُلِّ أَمْرٍ سَلَٰمٌ هِىَ حَتَّىٰ مَطْلَعِ ٱلْفَجْرِ",
+      "transliterasi": "innā anzalnāhu fī lailati al-qadri wamā adrāka mā lailatu al-qadri lailatu al-qadri khairun min alfi syahrin tanazzalu al-malā’ikatu wa-al-rūḥu fīhā bi’iżni rabbihim min kulli amrin salāmun hiya ḥattā maṭla‘i al-fajri",
+      "transliterasi_en": "innā anzalnāhu fī laylati al-qadri wamā adrāka mā laylatu al-qadri laylatu al-qadri khayrun min alfi shahrin tanazzalu al-malāʾikatu wa-al-rūḥu fīhā biʾidhni rabbihim min kulli amrin salāmun hiya ḥattā maṭlaʿi al-fajri",
+      "arti": "Sesungguhnya Kami telah menurunkannya (Al-Qur'an) pada malam kemuliaan (Lailatul Qadar). Dan tahukah engkau apakah malam kemuliaan itu? Malam kemuliaan itu lebih baik daripada seribu bulan. Pada malam itu turun para malaikat dan Ruh (Jibril) dengan izin Tuhannya untuk mengatur segala urusan. Sejahteralah (malam) itu sampai terbit fajar.",
+      "arti_en": "Indeed, (it is) We (Who) sent this (Quran) down on the Night of Glory. And what will make you realize what the Night of Glory is? The Night of Glory is better than a thousand months. That night the angels and the (holy) spirit descend, by the permission of their Lord, for every (decreed) matter. It is all peace until the break of dawn.",
+      "sumber": {
+        "kitab": "Al-Qur’an",
+        "nomor": "QS. Al-Qadr: 1-5",
+        "catatan": "Teks Arab: Tanzil 1.1, dipertahankan apa adanya. Tanda ... menandai penghilangan teks dan tidak dibaca. Transliterasi merupakan bantuan baca, bukan panduan seluruh hukum tajwid.",
+        "derajat": "Al-Qur’an (bukan penilaian hadis)",
+        "kitab_en": "The Quran",
+        "nomor_en": "Qur'an, Al-Qadr: 1-5",
+        "catatan_en": "Arabic: Tanzil 1.1, retained unchanged. The ... marks omitted text and is not recited. Transliteration is a reading aid, not a guide to all tajwid rules.",
+        "derajat_en": "Quranic text (not a hadith grading)",
+        "url": "https://quran.com/97/1"
+      },
+      "konteks": "Keterangan tentang turunnya Al-Qur’an dan kemuliaan Lailatul Qadar. Materi tadabur, tanpa menetapkan bacaan doa khusus. Ayat yang menerangkan dzikir atau ruqyah tidak otomatis menetapkan pengamalan khusus ayat itu sendiri.",
+      "konteks_en": "The Quran's revelation and the honour of Laylat al-Qadr. Reflection material, without prescribing a dedicated prayer recitation. A verse teaching remembrance or discussing healing does not itself prescribe a special recitation of that verse.",
+      "status": "disetujui",
+      "catatan_telaah": "Tahap 4: layak terbit di ruang tadabur/tilawah setelah teks Arab dibandingkan persis dengan Tanzil 1.1 dan kelengkapan dua bahasa diperiksa. Bukan kandidat AI pencarian doa atau jadwal dzikir. Telaah dan terjemahan tahap sebelumnya dipertahankan; tidak ditambahkan keutamaan, waktu, atau hitungan baru.",
+      "ditelaah_oleh": "Codex — telaah berbantuan AI",
+      "sumber_asal": "https://quran.com/duas/laylatul-qadr#97:1-5",
+      "diambil_pada": "2026-10-13",
+      "butuh_terjemahan_id": false,
+      "created_at": "2026-10-13 10:47:43.940962+00",
+      "updated_at": "2026-10-16 08:36:56.611822+00",
+      "jenis_materi": "ayat_renungan",
+      "status_verifikasi": "terverifikasi",
+      "bukti_telaah": [
+        {
+          "url": "https://quran.com/97/1",
+          "catatan": "Keterangan tentang turunnya Al-Qur’an dan kemuliaan Lailatul Qadar. Materi narasi/pengajaran tidak diubah menjadi doa atau ritual khusus."
+        },
+        {
+          "url": "https://tanzil.net/download/",
+          "catatan": "Teks lengkap menggunakan kata kanonik Tanzil 1.1."
+        },
+        {
+          "url": "https://tanzil.net/download/",
+          "catatan": "Tahap 4: cocok persis dengan lafaz kanonik; batas ayat dan nomor tampil dipisahkan dari lafaz. Diterbitkan sebagai materi tadabur/tilawah."
+        }
+      ],
+      "ditelaah_pada": "2026-10-16T08:02:35.120955+00:00",
+      "duplicate_of": null
+    }
+  ]
+}
+

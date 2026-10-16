@@ -1,0 +1,6 @@
+import { ReaderPage, readerMetadata } from '@/components/ReadingPages';
+import { readingManifest, READING_ALIAS } from '@/lib/readings';
+export function generateStaticParams(){return [...readingManifest.map(e=>({id:e.id})),...Object.keys(READING_ALIAS).map(id=>({id}))];}
+export function generateMetadata({params}:{params:Promise<{id:string}>}){return readerMetadata(params,'id');}
+export default function Page({params}:{params:Promise<{id:string}>}){return <ReaderPage params={params} locale="id"/>;}
+
