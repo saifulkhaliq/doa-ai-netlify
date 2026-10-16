@@ -21,7 +21,7 @@ export function validateDhikrSession(raw: unknown): DhikrSession {
     jenis: saved.jenis === 'petang' ? 'petang' : 'pagi',
     cursors: { pagi: cursor(positions.pagi), petang: cursor(positions.petang) },
     counts: Object.fromEntries(Object.entries(object(saved.counts)).filter(([key, count]) =>
-      /^(pagi|petang):[a-z0-9-]{1,160}$/.test(key) && Number.isSafeInteger(count) && Number(count) >= 0 && Number(count) <= 1000)),
+      /^(pagi|petang):[a-z0-9-]{1,160}$/.test(key) && Number.isSafeInteger(count) && Number(count) >= 0 && Number(count) <= 1000).map(([key, count]) => [key, Number(count)])),
   };
 }
 
@@ -31,3 +31,4 @@ export function dhikrIndex(items: { id: string }[], saved: Cursor | null): numbe
   const found = items.findIndex(item => item.id === saved.id);
   return found >= 0 ? found : Math.min(saved.index, items.length - 1);
 }
+
