@@ -8,12 +8,13 @@ function subscribe(callback: () => void) {
   return () => { window.removeEventListener('storage', callback); window.removeEventListener('doa-storage', callback); };
 }
 const serverSnapshot = () => null;
-export function useStoredValue<T>(key: string, fallback: T, validate: (raw: unknown) => T, initialClient?: () => T) {
+export function useStoredValue<T>(key: string, fallback: T, validate: (raw: unknown) => T, initialClient?: () => T, storage: 'local' | 'session' = 'local') {
+  const memoryKey = storage + ':' + key;
   const read = useCallback(() => {
-    if (memory.has(key)) return memory.get(key)!;
-    try { return localStorage.getItem(key) ?? (initialClient ? JSON.stringify(initialClient()) : null); }
+    if (memory.has(memoryKey)) return memory.get(memoryKey)!;
+    try { return (storage === 'session' ? sessionStorage : localStorage).getItem(key) ?? (initialClient ? JSON.stringify(initialClient()) : null); }
     catch { return initialClient ? JSON.stringify(initialClient()) : null; }
-  }, [key, initialClient]);
+  }, [key, initialClient, storage, memoryKey]);
   const raw = useSyncExternalStore(subscribe, read, serverSnapshot);
   const value = useMemo(() => {
     if (raw === null) return fallback;
@@ -22,8 +23,8 @@ export function useStoredValue<T>(key: string, fallback: T, validate: (raw: unkn
   }, [raw, fallback, validate]);
   const setValue = useCallback((next: T) => {
     const serialized = JSON.stringify(next);
-    try { localStorage.setItem(key, serialized); memory.delete(key); } catch { memory.set(key, serialized); }
+    try { (storage === 'session' ? sessionStorage : localStorage).setItem(key, serialized); memory.delete(memoryKey); } catch { memory.set(memoryKey, serialized); }
     window.dispatchEvent(new Event('doa-storage'));
-  }, [key]);
+  }, [key, storage, memoryKey]);
   return [value, setValue] as const;
 }

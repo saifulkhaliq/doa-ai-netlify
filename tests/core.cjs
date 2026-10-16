@@ -29,6 +29,22 @@ const { ROUTES, routeLocale, localizedPath } = require('../lib/routes.ts');
 const { getReadingSummaries, getReading } = require('../lib/reading-store.ts');
 const { readingManifest, readingPath, READING_ALIAS, readingAlias } = require('../lib/readings.ts');
 const { createHash } = require('node:crypto');
+const { validateDhikrSession, dhikrIndex, EMPTY_DHIKR_SESSION } = require('../lib/dhikr-session.ts');
+const dhikrItems = Array.from({length: 19}, (_, i) => ({id:`reading-${i + 1}`}));
+const savedDhikr = validateDhikrSession(JSON.parse(JSON.stringify({
+  jenis:'petang', cursors:{pagi:{id:'reading-5',index:4},petang:{id:'reading-11',index:10}},
+  counts:{'petang:reading-11':2,'pagi:reading-5':1},
+})));
+assert.equal(savedDhikr.jenis, 'petang');
+assert.equal(dhikrIndex(dhikrItems, savedDhikr.cursors.pagi), 4);
+assert.equal(dhikrIndex(dhikrItems, savedDhikr.cursors.petang), 10);
+assert.equal(savedDhikr.counts['petang:reading-11'], 2);
+assert.equal(dhikrIndex([...dhikrItems].reverse(), savedDhikr.cursors.pagi), 14, 'Restore stable ID after reordering');
+assert.equal(dhikrIndex(dhikrItems.slice(0,3), savedDhikr.cursors.petang), 2);
+assert.equal(dhikrIndex([], savedDhikr.cursors.petang), 0);
+assert.deepEqual(validateDhikrSession(null), EMPTY_DHIKR_SESSION);
+assert.deepEqual(validateDhikrSession({jenis:'bad',cursors:{pagi:{id:'bad',index:-1}},counts:{'__proto__':1,'pagi:reading-5':-2,'petang:reading-11':3}}),
+  {...EMPTY_DHIKR_SESSION,counts:{'petang:reading-11':3}});
 for (const route of Object.values(ROUTES)) {
   assert.equal(localizedPath(route.id, 'en'), route.en);
   assert.equal(localizedPath(route.en, 'id'), route.id);
