@@ -33,28 +33,32 @@
         "catatan_en": "Wording and context checked against the reference. Transliteration is a reading aid, not a substitute for tajwid."
       },
       "arti_en": "O Allah, Knower of the unseen and the visible, Creator of the heavens and earth, Lord and Owner of everything. I bear witness that none deserves worship but You. I seek refuge in You from the evil of my soul, and from Satan’s evil and his call to associating partners with You.",
-      "konteks": "Dibaca pada pagi dan petang. Jumlah pada jadwal mengikuti rujukan yang disebutkan, tanpa menjanjikan hasil duniawi di luar riwayat. Riwayat juga menyebut pembacaan menjelang tidur.",
+      "konteks": "Riwayat Tirmidzi 3392 menyebut pagi, petang dan menjelang tidur. Jadwal pagi-petang menampilkan satu pembacaan; matan tidak menyebut pengulangan khusus.",
       "situasi": "Perlindungan dari keburukan diri dan setan",
       "judul_en": "Protection from one’s own evil and Satan",
       "created_at": "2026-10-13T10:57:35.746312+00:00",
-      "konteks_en": "Recited in the morning and evening. The scheduled repetition follows the cited reference; no worldly outcomes beyond the report are promised. The report also mentions bedtime.",
+      "konteks_en": "Al-Tirmidhi 3392 mentions morning, evening and bedtime. The morning/evening schedule presents one recitation; the report assigns no special repeated count.",
       "situasi_en": "Protection from one’s own evil and Satan",
-      "updated_at": "2026-10-13T14:51:23.044828+00:00",
+      "updated_at": "2026-10-16 13:56:15.071127+00",
       "sumber_asal": "https://github.com/kanglerian/api-dzikir-pagi-petang (dzikr.json, MIT)",
       "diambil_pada": "2026-10-13",
       "ditelaah_oleh": "Codex — telaah berbantuan AI",
       "transliterasi": "Allāhumma ‘ālima al-ghaibi wa-al-syahādati fāṭira al-samāwāti wa-al-’arḍi rabba kulli syai’in wamalīkahu, asyhadu an lā ilāha illā anta, a‘ūżu bika min syarri nafsī wamin syarri al-syaiṭāni wasyirkihi",
-      "catatan_telaah": "Telaah berbantuan AI: sumber, penilaian riwayat, kesesuaian lafaz dan dua bahasa diperiksa; konteks dibatasi sesuai riwayat. ",
+      "catatan_telaah": "Telaah berbantuan AI: sumber, penilaian riwayat, kesesuaian lafaz dan dua bahasa diperiksa; konteks dibatasi sesuai riwayat. Tahap 9: Tirmidzi 3392: lafaz wa-shirkihi dan arti ajakan kesyirikan sesuai bentuk berharakat yang ditampilkan. Waktu pagi, petang dan menjelang tidur disebut sumber. Jadwal tampil sekali; tidak ada pengulangan khusus dalam matan.",
       "transliterasi_en": "Allāhumma ʿālima al-ghaybi wa-al-shahādati fāṭira al-samāwāti wa-al-ʾarḍi rabba kulli shayʾin wamalīkahu, ashhadu an lā ilāha illā anta, aʿūdhu bika min sharri nafsī wamin sharri al-shayṭāni washirkihi",
       "butuh_terjemahan_id": false,
       "status_verifikasi": "terverifikasi",
       "jenis_materi": "dzikir",
       "duplicate_of": null,
-      "ditelaah_pada": "2026-10-13T16:55:20.303354+00:00",
+      "ditelaah_pada": "2026-10-16 13:55:35.686913+00",
       "bukti_telaah": [
         {
           "url": "https://sunnah.com/tirmidhi:3392",
           "catatan": "Hasan sahih (at-Tirmidzi); Dibaca pada pagi dan petang. Jumlah pada jadwal mengikuti rujukan yang disebutkan, tanpa menjanjikan hasil duniawi di luar riwayat. "
+        },
+        {
+          "url": "https://sunnah.com/tirmidhi:3392",
+          "catatan": "Tahap 9: Tirmidzi 3392: lafaz wa-shirkihi dan arti ajakan kesyirikan sesuai bentuk berharakat yang ditampilkan. Waktu pagi, petang dan menjelang tidur disebut sumber. Jadwal tampil sekali; tidak ada pengulangan khusus dalam matan."
         }
       ]
     },
@@ -90,28 +94,32 @@
         "catatan_en": "Wording and context checked against the reference. Transliteration is a reading aid, not a substitute for tajwid."
       },
       "arti_en": "In the name of Allah, through whose name nothing on earth or in the heavens can cause harm; and He is the All-Hearing, the All-Knowing.",
-      "konteks": "Dibaca pada pagi dan petang. Jumlah pada jadwal mengikuti rujukan yang disebutkan, tanpa menjanjikan hasil duniawi di luar riwayat.",
+      "konteks": "Dibaca tiga kali pada pagi dan tiga kali pada petang menurut Abu Dawud 5088. Waktu dan jumlah berasal dari riwayat; tidak ditambah jumlah atau keutamaan baru.",
       "situasi": "Bismillah: memohon perlindungan",
       "judul_en": "In Allah’s name: asking for protection",
       "created_at": "2026-10-13T10:57:35.746312+00:00",
-      "konteks_en": "Recited in the morning and evening. The scheduled repetition follows the cited reference; no worldly outcomes beyond the report are promised.",
+      "konteks_en": "Recited three times in the morning and three times in the evening according to Abu Dawud 5088. The time and count come from the report; no extra count or virtue is added.",
       "situasi_en": "In Allah’s name: asking for protection",
-      "updated_at": "2026-10-13T14:51:23.044828+00:00",
+      "updated_at": "2026-10-16 13:56:15.071127+00",
       "sumber_asal": "https://github.com/kanglerian/api-dzikir-pagi-petang (dzikr.json, MIT)",
       "diambil_pada": "2026-10-13",
       "ditelaah_oleh": "Codex — telaah berbantuan AI",
       "transliterasi": "bismi Allāhi al-lażī lā yaḍurru ma‘a ismihi syai’un fī al-’arḍi walā fī al-samā’i wahuwa al-samī‘u al-‘alīmu",
-      "catatan_telaah": "Telaah berbantuan AI: sumber, penilaian riwayat, kesesuaian lafaz dan dua bahasa diperiksa; konteks dibatasi sesuai riwayat. ",
+      "catatan_telaah": "Telaah berbantuan AI: sumber, penilaian riwayat, kesesuaian lafaz dan dua bahasa diperiksa; konteks dibatasi sesuai riwayat. Tahap 9: Abu Dawud 5088: lafaz dan tiga kali pagi-petang sesuai, sahih al-Albani. Keterangan waktu dan angka ditulis jelas; tidak diperluas menjadi janji hasil di luar riwayat.",
       "transliterasi_en": "bismi Allāhi al-ladhī lā yaḍurru maʿa ismihi shayʾun fī al-ʾarḍi walā fī al-samāʾi wahuwa al-samīʿu al-ʿalīmu",
       "butuh_terjemahan_id": false,
       "status_verifikasi": "terverifikasi",
       "jenis_materi": "dzikir",
       "duplicate_of": null,
-      "ditelaah_pada": "2026-10-13T16:55:20.303354+00:00",
+      "ditelaah_pada": "2026-10-16 13:55:35.686913+00",
       "bukti_telaah": [
         {
           "url": "https://sunnah.com/abudawud:5088",
           "catatan": "Sahih (al-Albani); Dibaca pada pagi dan petang. Jumlah pada jadwal mengikuti rujukan yang disebutkan, tanpa menjanjikan hasil duniawi di luar riwayat. "
+        },
+        {
+          "url": "https://sunnah.com/abudawud:5088",
+          "catatan": "Tahap 9: Abu Dawud 5088: lafaz dan tiga kali pagi-petang sesuai, sahih al-Albani. Keterangan waktu dan angka ditulis jelas; tidak diperluas menjadi janji hasil di luar riwayat."
         }
       ]
     },
@@ -136,39 +144,51 @@
       "judul": "Rida kepada Allah, Islam, dan Rasul-Nya",
       "status": "disetujui",
       "sumber": {
+        "url": "https://sunnah.com/hisn:87",
         "kitab": "Hisn al-Muslim",
-        "kitab_en": "Hisn al-Muslim",
         "nomor": "87",
+        "catatan": "Tiga kali mengikuti Hisn 87 dan kutipan penghasanan sanad Ibnu Baz. Ibnu Majah 3870 memuat lafaz sama tanpa angka tiga. Abu Dawud 5072 mempunyai lafaz berbeda dan penilaian daif al-Albani; penilaian jalur tidak disamaratakan.",
+        "derajat": "Hasan sanadnya (Ibnu Baz, sebagaimana dikutip Hisn 87)",
+        "kitab_en": "Hisn al-Muslim",
         "nomor_en": "87",
-        "derajat": "Hasan (Ibnu Baz, rujukan Hisn)",
-        "derajat_en": "Hasan (Ibn Baz, as cited in Hisn)",
-        "url": "https://sunnah.com/hisn/88",
-        "catatan": "Lafaz dan konteks dicocokkan dengan rujukan. Transliterasi merupakan bantuan baca, bukan pengganti tajwid.",
-        "catatan_en": "Wording and context checked against the reference. Transliteration is a reading aid, not a substitute for tajwid."
+        "catatan_en": "Three recitations follow Hisn 87 and its citation of Ibn Baz’s hasan-chain assessment. Ibn Majah 3870 has the same wording without the count of three. Abu Dawud 5072 has different wording and is graded weak by al-Albani; assessments of distinct reports are not conflated.",
+        "derajat_en": "Hasan chain (Ibn Baz, as cited in Hisn 87)"
       },
       "arti_en": "I am content with Allah as my Lord, Islam as my religion, and Muhammad as my Prophet.",
-      "konteks": "Dibaca pada pagi dan petang. Jumlah pada jadwal mengikuti rujukan yang disebutkan, tanpa menjanjikan hasil duniawi di luar riwayat.",
+      "konteks": "Dibaca tiga kali pagi dan petang mengikuti Hisn 87. Dasar hitungan dan penghasanan sanad Ibnu Baz dinyatakan sebagai rujukan kompilasi. Ibnu Majah 3870 mendukung lafaz pagi-petang tanpa menyebut angka tiga; jalur Abu Dawud 5072 yang berlafaz berbeda dinilai daif oleh al-Albani.",
       "situasi": "Rida kepada Allah, Islam, dan Rasul-Nya",
       "judul_en": "Contentment with Allah, Islam and His Messenger",
       "created_at": "2026-10-13T10:57:35.746312+00:00",
-      "konteks_en": "Recited in the morning and evening. The scheduled repetition follows the cited reference; no worldly outcomes beyond the report are promised.",
+      "konteks_en": "Recited three times each morning and evening following Hisn 87. The count and Ibn Baz’s hasan-chain assessment are attributed to the compilation. Ibn Majah 3870 supports the morning/evening wording without stating three; the differently worded Abu Dawud 5072 report is graded weak by al-Albani.",
       "situasi_en": "Contentment with Allah, Islam and His Messenger",
-      "updated_at": "2026-10-13T14:51:23.044828+00:00",
+      "updated_at": "2026-10-16 13:56:15.071127+00",
       "sumber_asal": "https://github.com/kanglerian/api-dzikir-pagi-petang (dzikr.json, MIT)",
       "diambil_pada": "2026-10-13",
       "ditelaah_oleh": "Codex — telaah berbantuan AI",
       "transliterasi": "raḍītu billāhi rabban, wabil’islāmi dīnan, wabimuḥammadin nabiyyan",
-      "catatan_telaah": "Telaah berbantuan AI: sumber, penilaian riwayat, kesesuaian lafaz dan dua bahasa diperiksa; konteks dibatasi sesuai riwayat. ",
+      "catatan_telaah": "Telaah berbantuan AI: sumber, penilaian riwayat, kesesuaian lafaz dan dua bahasa diperiksa; konteks dibatasi sesuai riwayat. Tahap 9: Hisn 87: lafaz nabiyyan dan tiga kali pagi-petang sesuai; penilaian hasan sanadnya dinisbatkan kepada Ibnu Baz sebagaimana kutipan Hisn. Ibnu Majah 3870 memuat lafaz sama tanpa angka tiga, hasan Darussalam. Abu Dawud 5072 berlafaz berbeda dan daif al-Albani; tidak dipindahkan menjadi penilaian tunggal semua jalur.",
       "transliterasi_en": "raḍītu billāhi rabban, wabilʾislāmi dīnan, wabimuḥammadin nabiyyan",
       "butuh_terjemahan_id": false,
       "status_verifikasi": "terverifikasi",
       "jenis_materi": "dzikir",
       "duplicate_of": null,
-      "ditelaah_pada": "2026-10-13T16:55:20.303354+00:00",
+      "ditelaah_pada": "2026-10-16 13:55:35.686913+00",
       "bukti_telaah": [
         {
           "url": "https://sunnah.com/hisn/88",
           "catatan": "Hasan (Ibnu Baz, rujukan Hisn); Dibaca pada pagi dan petang. Jumlah pada jadwal mengikuti rujukan yang disebutkan, tanpa menjanjikan hasil duniawi di luar riwayat. "
+        },
+        {
+          "url": "https://sunnah.com/hisn:87",
+          "catatan": "Tahap 9: Hisn 87: lafaz nabiyyan dan tiga kali pagi-petang sesuai; penilaian hasan sanadnya dinisbatkan kepada Ibnu Baz sebagaimana kutipan Hisn. Ibnu Majah 3870 memuat lafaz sama tanpa angka tiga, hasan Darussalam. Abu Dawud 5072 berlafaz berbeda dan daif al-Albani; tidak dipindahkan menjadi penilaian tunggal semua jalur."
+        },
+        {
+          "url": "https://sunnah.com/ibnmajah:3870",
+          "catatan": "Tahap 9: Hisn 87: lafaz nabiyyan dan tiga kali pagi-petang sesuai; penilaian hasan sanadnya dinisbatkan kepada Ibnu Baz sebagaimana kutipan Hisn. Ibnu Majah 3870 memuat lafaz sama tanpa angka tiga, hasan Darussalam. Abu Dawud 5072 berlafaz berbeda dan daif al-Albani; tidak dipindahkan menjadi penilaian tunggal semua jalur."
+        },
+        {
+          "url": "https://sunnah.com/abudawud:5072",
+          "catatan": "Tahap 9: Hisn 87: lafaz nabiyyan dan tiga kali pagi-petang sesuai; penilaian hasan sanadnya dinisbatkan kepada Ibnu Baz sebagaimana kutipan Hisn. Ibnu Majah 3870 memuat lafaz sama tanpa angka tiga, hasan Darussalam. Abu Dawud 5072 berlafaz berbeda dan daif al-Albani; tidak dipindahkan menjadi penilaian tunggal semua jalur."
         }
       ]
     },

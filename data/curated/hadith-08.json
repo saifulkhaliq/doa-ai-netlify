@@ -22,39 +22,47 @@
       "judul": "Memohon kebaikan malam",
       "status": "disetujui",
       "sumber": {
+        "url": "https://sunnah.com/hisn:77",
         "kitab": "Hisn al-Muslim",
+        "nomor": "77; Muslim 2723b",
+        "catatan": "Lafaz mengikuti Hisn 77. Muslim 2723b menjadi pembanding bentuk petang dan padanan pagi; tidak menganggap seluruh varian 2723a identik.",
+        "derajat": "Sahih (Muslim 2723b)",
         "kitab_en": "Hisn al-Muslim",
-        "nomor": "77",
-        "nomor_en": "77",
-        "derajat": "Sahih (rujukan Hisn)",
-        "derajat_en": "Sahih (as cited in Hisn)",
-        "url": "https://sunnah.com/hisn/78",
-        "catatan": "Lafaz dan konteks dicocokkan dengan rujukan. Transliterasi merupakan bantuan baca, bukan pengganti tajwid.",
-        "catatan_en": "Wording and context checked against the reference. Transliteration is a reading aid, not a substitute for tajwid."
+        "nomor_en": "77; Muslim 2723b",
+        "catatan_en": "Wording follows Hisn 77. Muslim 2723b supports comparison of the evening form and its morning counterpart; not all variants in 2723a are treated as identical.",
+        "derajat_en": "Sahih (Muslim 2723b)"
       },
       "arti_en": "We have entered the evening, and all sovereignty belongs to Allah; all praise is for Allah. None has the right to be worshipped but Allah alone, with no partner. To Him belongs sovereignty and to Him belongs praise, and He has power over all things. My Lord, I ask You for the good of this night and the good that follows it. I seek refuge in You from the evil of this night and the evil that follows it. My Lord, I seek refuge in You from laziness and the troubles of old age. My Lord, I seek refuge in You from the torment of the Fire and the torment of the grave.",
-      "konteks": "Lafaz khusus petang; perubahan pagi menjadi petang dan hari menjadi malam mengikuti varian dalam Hisn al-Muslim.",
+      "konteks": "Dibaca pada petang menurut bentuk dalam Hisn 77, dengan riwayat dasar Muslim 2723b. Jadwal menampilkan satu pembacaan; matan tidak menetapkan pengulangan khusus.",
       "situasi": "Memohon kebaikan malam",
       "judul_en": "Asking for the good of the night",
       "created_at": "2026-10-13T10:57:35.746312+00:00",
-      "konteks_en": "The evening wording; changes of morning to evening and day to night follow the variant in Hisn al-Muslim.",
+      "konteks_en": "Recited in the evening using the form in Hisn 77, with Muslim 2723b as the underlying report. The schedule presents one recitation; the report assigns no special repeated count.",
       "situasi_en": "Asking for the good of the night",
-      "updated_at": "2026-10-13T14:51:23.044828+00:00",
+      "updated_at": "2026-10-16 13:56:15.071127+00",
       "sumber_asal": "https://github.com/kanglerian/api-dzikir-pagi-petang (dzikr.json, MIT)",
       "diambil_pada": "2026-10-13",
       "ditelaah_oleh": "Codex — telaah berbantuan AI",
       "transliterasi": "amsainā wa’amsā al-mulku lillāhi, wa-al-ḥamdu lillāhi, lā ilāha illā Allāhu waḥdahu lā syarīka lahu, lahu al-mulku walahu al-ḥamdu wahuwa ‘alā kulli syai’in qadīrun. rabbi as’aluka khaira mā fī hāżihi al-lailati wakhaira mā ba‘dahā, wa’a‘ūżu bika min syarri mā fī hāżihi al-lailati wasyarri mā ba‘dahā, rabbi a‘ūżu bika mina al-kasali, wasū’i al-kibari, rabbi a‘ūżu bika min ‘ażābin fī al-nāri wa‘ażābin fī al-qabri",
-      "catatan_telaah": "Telaah berbantuan AI: sumber, penilaian riwayat, kesesuaian lafaz dan dua bahasa diperiksa; konteks dibatasi sesuai riwayat. ",
+      "catatan_telaah": "Telaah berbantuan AI: sumber, penilaian riwayat, kesesuaian lafaz dan dua bahasa diperiksa; konteks dibatasi sesuai riwayat. Tahap 9: Hisn 77 memuat bentuk petang dan perubahan hari menjadi malam; Muslim 2723b cocok dengan susunan rabbi dan khayra ma fi. Arab dan dua bahasa dipertahankan. Tampil sekali, tanpa hitungan khusus yang disebut matan.",
       "transliterasi_en": "amsaynā waʾamsā al-mulku lillāhi, wa-al-ḥamdu lillāhi, lā ilāha illā Allāhu waḥdahu lā sharīka lahu, lahu al-mulku walahu al-ḥamdu wahuwa ʿalā kulli shayʾin qadīrun. rabbi asʾaluka khayra mā fī hādhihi al-laylati wakhayra mā baʿdahā, waʾaʿūdhu bika min sharri mā fī hādhihi al-laylati washarri mā baʿdahā, rabbi aʿūdhu bika mina al-kasali, wasūʾi al-kibari, rabbi aʿūdhu bika min ʿadhābin fī al-nāri waʿadhābin fī al-qabri",
       "butuh_terjemahan_id": false,
       "status_verifikasi": "terverifikasi",
       "jenis_materi": "dzikir",
       "duplicate_of": null,
-      "ditelaah_pada": "2026-10-13T16:55:20.303354+00:00",
+      "ditelaah_pada": "2026-10-16 13:55:35.686913+00",
       "bukti_telaah": [
         {
           "url": "https://sunnah.com/hisn/78",
           "catatan": "Sahih (rujukan Hisn); Lafaz khusus petang; perubahan pagi menjadi petang dan hari menjadi malam mengikuti varian dalam Hisn al-Muslim. "
+        },
+        {
+          "url": "https://sunnah.com/hisn:77",
+          "catatan": "Tahap 9: Hisn 77 memuat bentuk petang dan perubahan hari menjadi malam; Muslim 2723b cocok dengan susunan rabbi dan khayra ma fi. Arab dan dua bahasa dipertahankan. Tampil sekali, tanpa hitungan khusus yang disebut matan."
+        },
+        {
+          "url": "https://sunnah.com/muslim:2723b",
+          "catatan": "Tahap 9: Hisn 77 memuat bentuk petang dan perubahan hari menjadi malam; Muslim 2723b cocok dengan susunan rabbi dan khayra ma fi. Arab dan dua bahasa dipertahankan. Tampil sekali, tanpa hitungan khusus yang disebut matan."
         }
       ]
     },
@@ -78,39 +86,51 @@
       "judul": "Memasuki petang dengan pertolongan Allah",
       "status": "disetujui",
       "sumber": {
+        "url": "https://sunnah.com/hisn:78",
         "kitab": "Hisn al-Muslim",
-        "kitab_en": "Hisn al-Muslim",
         "nomor": "78",
-        "nomor_en": "78",
+        "catatan": "Lafaz mengikuti Hisn 78: an-nusyur pada pagi, al-masir pada petang. Penutup pada Abu Dawud 5068 dan Tirmidzi 3391 yang diperiksa berbeda; varian ditampilkan terpisah dalam bukti telaah.",
         "derajat": "Sahih (rujukan Hisn)",
-        "derajat_en": "Sahih (as cited in Hisn)",
-        "url": "https://sunnah.com/hisn/79",
-        "catatan": "Lafaz dan konteks dicocokkan dengan rujukan. Transliterasi merupakan bantuan baca, bukan pengganti tajwid.",
-        "catatan_en": "Wording and context checked against the reference. Transliteration is a reading aid, not a substitute for tajwid."
+        "kitab_en": "Hisn al-Muslim",
+        "nomor_en": "78",
+        "catatan_en": "Wording follows Hisn 78: al-nushur in the morning and al-masir in the evening. The checked Abu Dawud 5068 and al-Tirmidhi 3391 versions differ in their endings; these variants are documented separately.",
+        "derajat_en": "Sahih (as cited in Hisn)"
       },
       "arti_en": "O Allah, by Your aid and Your mercy we enter the evening, and by Your aid and Your mercy we enter the morning. By Your mercy and Your aid we live, and by Your will we die, and to You is the return.",
-      "konteks": "Lafaz khusus petang; perubahan pagi menjadi petang dan hari menjadi malam mengikuti varian dalam Hisn al-Muslim.",
+      "konteks": "Dibaca pada petang dengan penutup tentang tempat kembali menurut Hisn 78. Yang berubah ialah susunan pagi-petang dan penutup an-nusyur menjadi al-masir; tidak ada kata hari atau malam dalam lafaz ini. Jadwal menampilkan satu pembacaan, tanpa mengklaim pengulangan khusus dari riwayat.",
       "situasi": "Memasuki petang dengan pertolongan Allah",
       "judul_en": "Entering evening with Allah’s help",
       "created_at": "2026-10-13T10:57:35.746312+00:00",
-      "konteks_en": "The evening wording; changes of morning to evening and day to night follow the variant in Hisn al-Muslim.",
+      "konteks_en": "Recited in the evening with the ending about the final return according to Hisn 78. The morning/evening order and the ending change; the wording contains no day/night phrase. The schedule presents one recitation without claiming a special repeated count from the report.",
       "situasi_en": "Entering evening with Allah’s help",
-      "updated_at": "2026-10-13T14:51:23.044828+00:00",
+      "updated_at": "2026-10-16 13:56:15.071127+00",
       "sumber_asal": "https://github.com/kanglerian/api-dzikir-pagi-petang (dzikr.json, MIT)",
       "diambil_pada": "2026-10-13",
       "ditelaah_oleh": "Codex — telaah berbantuan AI",
       "transliterasi": "Allāhumma bika amsainā, wabika aṣbaḥnā, wabika naḥyā, wabika namūtu wa’ilaika al-maṣīru",
-      "catatan_telaah": "Telaah berbantuan AI: sumber, penilaian riwayat, kesesuaian lafaz dan dua bahasa diperiksa; konteks dibatasi sesuai riwayat. ",
+      "catatan_telaah": "Telaah berbantuan AI: sumber, penilaian riwayat, kesesuaian lafaz dan dua bahasa diperiksa; konteks dibatasi sesuai riwayat. Tahap 9: Hisn 78: petang berakhir al-masir. Konteks lama hari menjadi malam tidak tepat untuk bacaan ini dan diperbaiki. Abu Dawud 5068 memakai an-nusyur pada petang; Tirmidzi 3391 yang diperiksa juga berbeda. Tidak menyatakan semuanya lafaz identik.",
       "transliterasi_en": "Allāhumma bika amsaynā, wabika aṣbaḥnā, wabika naḥyā, wabika namūtu waʾilayka al-maṣīru",
       "butuh_terjemahan_id": false,
       "status_verifikasi": "terverifikasi",
       "jenis_materi": "dzikir",
       "duplicate_of": null,
-      "ditelaah_pada": "2026-10-13T16:55:20.303354+00:00",
+      "ditelaah_pada": "2026-10-16 13:55:35.686913+00",
       "bukti_telaah": [
         {
           "url": "https://sunnah.com/hisn/79",
           "catatan": "Sahih (rujukan Hisn); Lafaz khusus petang; perubahan pagi menjadi petang dan hari menjadi malam mengikuti varian dalam Hisn al-Muslim. "
+        },
+        {
+          "url": "https://sunnah.com/hisn:78",
+          "catatan": "Tahap 9: Hisn 78: petang berakhir al-masir. Konteks lama hari menjadi malam tidak tepat untuk bacaan ini dan diperbaiki. Abu Dawud 5068 memakai an-nusyur pada petang; Tirmidzi 3391 yang diperiksa juga berbeda. Tidak menyatakan semuanya lafaz identik."
+        },
+        {
+          "url": "https://sunnah.com/abudawud:5068",
+          "catatan": "Tahap 9: Hisn 78: petang berakhir al-masir. Konteks lama hari menjadi malam tidak tepat untuk bacaan ini dan diperbaiki. Abu Dawud 5068 memakai an-nusyur pada petang; Tirmidzi 3391 yang diperiksa juga berbeda. Tidak menyatakan semuanya lafaz identik."
+        },
+        {
+          "url": "https://sunnah.com/tirmidhi:3391",
+          "catatan": "Tahap 9: Hisn 78: petang berakhir al-masir. Konteks lama hari menjadi malam tidak tepat untuk bacaan ini dan diperbaiki. Abu Dawud 5068 memakai an-nusyur pada petang; Tirmidzi 3391 yang diperiksa juga berbeda. Tidak menyatakan semuanya lafaz identik."
         }
       ]
     },
