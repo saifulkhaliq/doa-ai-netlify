@@ -6,6 +6,7 @@ import { useStoredValue } from './useStoredValue';
 import { ROUTES } from '@/lib/routes';
 import { readingPath, type ReadingManifest } from '@/lib/readings';
 import type { DoaEntry } from '@/lib/corpus';
+import { QuranVerse } from './QuranArabicText';
 
 const DEFAULT = { latin: false, meaning: true, size: 28 };
 function validate(raw: unknown) {
@@ -42,7 +43,7 @@ export default function QuranReading({ entry, manifest, previous, next }: { entr
       <h2 id="reading-context" className="font-semibold text-heading">{en ? 'Before reading' : 'Sebelum membaca'}</h2>
       <p className="mt-2 text-muted max-w-prose">{en ? entry.konteks_en : entry.konteks}</p>
     </section>
-    {multiple && <nav className="mt-5 flex flex-wrap gap-2" aria-label={en ? 'Surahs in this reading' : 'Surah dalam bacaan'}>{manifest.sections.map(s => <a key={s.sura} href={`#sura-${s.sura}`} className="reader-button">{s.sura === 32 ? 'As-Sajdah' : s.sura === 67 ? 'Al-Mulk' : `${s.sura}:${s.first}–${s.last}`}</a>)}</nav>}
+    {multiple && <nav className="mt-5 flex flex-wrap gap-2" aria-label={en ? 'Surahs in this reading' : 'Surat dalam bacaan'}>{manifest.sections.map(s => <a key={s.sura} href={`#sura-${s.sura}`} className="reader-button">{s.sura === 32 ? 'As-Sajdah' : s.sura === 67 ? 'Al-Mulk' : `${s.sura}:${s.first}–${s.last}`}</a>)}</nav>}
     <div className="mt-7 space-y-6">
       {manifest.sections.map((section,i) => <section key={section.sura} id={`sura-${section.sura}`} className="reading-card scroll-mt-24" aria-labelledby={`section-title-${i}`}>
         <h2 id={`section-title-${i}`} className="text-sm font-semibold text-muted">{section.sura === 32 ? 'As-Sajdah' : section.sura === 67 ? 'Al-Mulk' : (en ? 'Quran' : 'Al-Qur’an')} · {section.sura}:{section.first}{section.last !== section.first ? `–${section.last}` : ''}</h2>
@@ -52,7 +53,7 @@ export default function QuranReading({ entry, manifest, previous, next }: { entr
           {prefs.meaning && <a className="inline-flex min-h-11 items-center text-brand underline underline-offset-4" href={`#meaning-${section.sura}`}>{t.card_meaning}</a>}
         </nav>
         <div id={`arab-${section.sura}`} className="arab mt-6 text-heading" lang="ar" dir="rtl" style={{fontSize:prefs.size}}>
-          {section.verses.map(v => <span key={v.verse} id={`verse-${section.sura}-${v.verse}`} className="scroll-mt-24">{entry.arab.slice(v.start,v.end)}{v.verse > 0 && <span lang={locale} dir="ltr" className="inline-flex items-center justify-center align-middle mx-2 border border-line rounded-full text-[.45em] min-w-[1.8em] min-h-[1.8em] font-sans" aria-label={en ? `Verse ${v.verse}` : `Ayat ${v.verse}`}>{v.verse}</span>}{' '}</span>)}
+          {section.verses.map(v => <span key={v.verse} id={`verse-${section.sura}-${v.verse}`} className="scroll-mt-24"><QuranVerse text={entry.arab.slice(v.start,v.end)} verse={v.verse} en={en} />{' '}</span>)}
         </div>
         {prefs.latin && <div id={`latin-${section.sura}`} className="mt-7 border-t border-line pt-5"><h3 className="text-xs font-semibold uppercase tracking-wide text-muted">{t.card_transliteration}</h3><p className="mt-2 text-muted italic leading-8 whitespace-pre-line max-w-prose" lang={en ? 'en-Latn' : 'id-Latn'}>{latin[i]}</p><p className="mt-3 text-sm text-muted">{en ? 'A reading aid; it does not represent every rule of tajwid.' : 'Bantuan baca; tidak mewakili seluruh kaidah tajwid.'}</p></div>}
         {prefs.meaning && <div id={`meaning-${section.sura}`} className="mt-7 border-t border-line pt-5"><h3 className="text-xs font-semibold uppercase tracking-wide text-muted">{t.card_meaning}</h3><p className="mt-2 leading-8 whitespace-pre-line max-w-prose" lang={locale}>{meanings[i]}</p></div>}

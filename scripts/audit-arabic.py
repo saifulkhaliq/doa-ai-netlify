@@ -94,6 +94,11 @@ def main():
                   for s in tree.findall("sura") for a in s.findall("aya")}
         if len(verses) != 6236:
             parser.error("incomplete reference XML")
+        short_passages = json.loads((ROOT / "data/dhikr-verse-manifest.json").read_text(encoding="utf-8"))
+        for passage in short_passages:
+            if passage["basmala"] != verses[1, 1] or any(
+                    part["text"] != verses[passage["sura"], part["verse"]] for part in passage["verses"]):
+                parser.error("verse display boundaries differ from canonical Quran: " + passage["id"])
     counts, errors = audit(entries, manifest, verses)
     expected_ids = {row["id"] for row in manifest["entries"]
                     if args.snapshot or row["status"] == "disetujui"}

@@ -13,6 +13,26 @@ Module._resolveFilename = function(request, parent, ...rest) {
   if (request.startsWith('@/')) request = path.join(process.cwd(), request.slice(2));
   return oldResolve.call(this, request, parent, ...rest);
 };
+
+// Reviewed verse boundaries must preserve the Quran text, basmala and source numbering.
+const { shortQuranPassage, arabicVerseNumber } = require('../lib/quran-verses.ts');
+const shortPassages = require('../data/dhikr-verse-manifest.json');
+const shippedSeed = require('../data/curated-corpus.ts').default;
+for (const passage of shortPassages) {
+  const original = shippedSeed.find(e => e.id === passage.id);
+  assert.ok(original, passage.id);
+  assert.equal([passage.basmala, ...passage.verses.map(v => v.text)].join('\n'), original.arab);
+  assert.deepEqual(passage.verses.map(v => v.verse), Array.from({length: passage.sura === 112 ? 4 : passage.sura === 113 ? 5 : 6}, (_, i) => i + 1));
+  assert.equal(shortQuranPassage(passage.id, original.arab), passage);
+  assert.equal(shortQuranPassage(passage.aliases[0], original.arab.replace(/\n/g, ' ')), passage);
+  assert.equal(shortQuranPassage(passage.id, original.arab.replace(/\u0652/u, '')), undefined, 'Changed Quran mark must not receive stale verse boundaries');
+  assert.equal(shortQuranPassage(passage.id, original.arab.slice(0,-1)), undefined);
+}
+assert.equal(shortQuranPassage('unknown', shortPassages[0].basmala), undefined);
+assert.equal(arabicVerseNumber(1), '١');
+assert.equal(arabicVerseNumber(10), '١٠');
+assert.equal(arabicVerseNumber(286), '٢٨٦');
+
 delete process.env.SUPABASE_URL;
 delete process.env.SUPABASE_ANON_KEY;
 delete process.env.SUPABASE_SERVICE_ROLE_KEY;
