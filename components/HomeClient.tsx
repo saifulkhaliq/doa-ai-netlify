@@ -64,7 +64,7 @@ export default function HomeClient() {
   }
 
   return (
-    <div className="home-page pt-10 sm:pt-16">
+    <div className="home-page pt-9 sm:pt-12">
       <section className="home-intro">
         <h1 className="text-3xl sm:text-5xl font-normal tracking-tight text-heading">
           {t.hero_title_a}{' '}
@@ -90,7 +90,17 @@ export default function HomeClient() {
           className="w-full rounded-xl border border-line bg-paper px-4 py-3 text-base leading-relaxed placeholder:text-muted situation-input resize-y"
         />
         <p id="situasi-limit" className="mt-2 text-xs text-muted text-right">{situasi.length}/500</p>
-        <div className="mt-3 flex flex-wrap gap-2">
+        <button
+          type="button"
+          onClick={() => carikan()}
+          disabled={status === 'loading' || situasi.trim().length < 3}
+          className="mt-4 w-full px-5 py-3.5 rounded-xl bg-brand text-white font-semibold hover:bg-heading transition-colors disabled:opacity-50 disabled:cursor-not-allowed min-h-[48px] cursor-pointer"
+        >
+          {status === 'loading' ? t.form_searching : t.form_button}
+        </button>
+        <details className="mt-3">
+          <summary className="disclosure-summary min-h-11 text-sm font-medium text-brand"><span>{locale === 'en' ? 'Try an example situation' : 'Coba contoh situasi'}</span><svg className="disclosure-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m6 9 6 6 6-6" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" /></svg></summary>
+          <div className="mt-2 flex flex-wrap gap-2">
           {t.samples.map((c: string) => (
             <button
               key={c}
@@ -103,14 +113,7 @@ export default function HomeClient() {
             </button>
           ))}
         </div>
-        <button
-          type="button"
-          onClick={() => carikan()}
-          disabled={status === 'loading' || situasi.trim().length < 3}
-          className="mt-4 w-full px-5 py-3.5 rounded-xl bg-brand text-white font-semibold hover:bg-heading transition-colors disabled:opacity-50 disabled:cursor-not-allowed min-h-[48px] cursor-pointer"
-        >
-          {status === 'loading' ? t.form_searching : t.form_button}
-        </button>
+        </details>
       </section>
 
       <section className="mt-8 space-y-6" aria-live="polite">

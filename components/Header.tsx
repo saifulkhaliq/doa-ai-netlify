@@ -94,7 +94,7 @@ export default function Header() {
           <BrandMark className="text-brand" />
           <span className="flex flex-col items-start gap-1 sm:flex-row sm:items-center sm:gap-2">
             <span className="font-bold text-lg tracking-tight text-heading leading-none">DOA-AI</span>
-            <span className="text-[8px] sm:text-[10px] font-bold uppercase tracking-wider text-muted bg-white border border-line rounded-full px-1.5 sm:px-2 py-px sm:py-0.5 leading-tight">
+            <span className="text-[10px] font-bold uppercase tracking-wider text-muted bg-white border border-line rounded-full px-1.5 sm:px-2 py-px sm:py-0.5 leading-tight">
               {t.beta_badge}
             </span>
           </span>

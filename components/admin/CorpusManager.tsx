@@ -410,7 +410,7 @@ export default function CorpusManager() {
                       <span
                         className={`text-xs font-semibold px-2.5 py-1 rounded-full ${
                           e.status === "disetujui"
-                            ? "bg-emerald-100 text-emerald-900"
+                            ? "bg-brand/10 text-brand"
                             : "bg-amber-100 text-amber-900"
                         }`}
                       >
