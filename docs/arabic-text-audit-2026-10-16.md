@@ -17,8 +17,8 @@ yang sebenarnya (ID pertama yang dipakai).
 
 | Kelompok teks | Terbit | Draf | Pemeriksaan tahap ini |
 | --- | ---: | ---: | --- |
-| Al-Qur’an | 140 | 8 | Kata, huruf, harakat, dan tanda dibandingkan dengan Tanzil Uthmani 1.1 |
-| Hadis | 48 | 4 | Karakter rusak/tersembunyi, presentation forms, dan tanda khusus mushaf |
+| Al-Qur’an | 140 | 9 | Kata, huruf, harakat, dan tanda dibandingkan dengan Tanzil Uthmani 1.1 |
+| Hadis/zikir non-Quran | 48 | 3 | Karakter rusak/tersembunyi, presentation forms, dan tanda khusus mushaf |
 | Total | 188 | 12 | Tidak ditemukan ketidaksesuaian dalam pemeriksaan tersebut |
 
 Pencocokan Quran mencakup petikan doa, surah lengkap, basmalah, serta
@@ -32,6 +32,8 @@ perubahan tatweel maupun spasi.
 Tidak ada teks Arab atau status publikasi yang diubah pada tahap ini.
 Tidak ditemukannya karakter rusak bukan pembuktian bahwa seluruh lafaz
 hadis, harakatnya, dan derajat riwayat telah diverifikasi ulang.
+Pencocokan lafaz lanjutan dicatat terpisah di
+[laporan hadis](arabic-hadith-review-2026-10-16.md).
 Tahap ini juga bukan penilaian sanad baru atau sertifikasi ulama.
 
 ## Kasus Ayat Kursi
@@ -72,3 +74,7 @@ rujukan. Jika sumber atau entri berubah, periksa perbedaannya dan bukti sumber
 sebelum memperbarui sidik. Jangan sekadar mengganti sidik agar pemeriksaan lulus.
 Skrip ini hanya membaca: tidak menulis database, menormalkan lafaz, atau
 menerbitkan draf.
+
+Koreksi klasifikasi daftar audit: duas-473 adalah petikan Quran 7:126
+(draf alias), sehingga jumlah akhir 149 entri Quran dan 51 entri non-Quran.
+Lafaz tidak berubah. Petikan ini juga lulus perbandingan kanonik.

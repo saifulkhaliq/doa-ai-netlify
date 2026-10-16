@@ -59,6 +59,8 @@ def audit(entries, manifest, verses=None):
                or c in "\u200b\u200c\u200d" for c in text):
             errors.append(ident + ": replacement, presentation-form or hidden directional character")
         kind = record["kind"]
+        if re.match(r"https://(?:www\.)?quran\.com/", row.get("sumber", {}).get("url", "")) and kind != "quran":
+            errors.append(ident + ": Quran source misclassified as hadith")
         counts[kind] += 1
         if kind == "quran" and verses is not None:
             expected = []
