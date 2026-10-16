@@ -5,11 +5,24 @@ replace green and use KFGQPC Uthmani Hafs for Arabic.
 
 ## Direction and roles
 An everyday reader with editorial restraint: paper background, dark ink,
-slate-blue actions and small clay labels. Content and the supplied hands mark
+muted plum actions and small warm-earth labels. Content and the supplied hands mark
 provide identity. No ornamental motifs, promotional stats, gradients or glass.
-`paper` #f6f5f2; `line` #d9dde4; `brand` #3c526d; `heading` #202b3b;
-`ink` #29313c; `muted` #556172; `accent` #86513e; `accent-soft` #f1e7e1.
-White reading surfaces; colors are named by role. Red/amber only for real states.
+`paper` #f2eee8; `surface` #fcfaf6; `line` #d9d0c7; `brand` #62516b;
+`heading` #302b32; `ink` #3e3740; `muted` #6b626b; `accent` #875c45;
+`accent-soft` #eee2d8; `control` #91828e; `selection` #e3d9e8;
+`scrollbar` #a99ca8. Use `surface` for cards, fields' enclosing panels, menus,
+and dialogs; reserve white for text on dark action backgrounds. Red/amber remain
+reserved for actual warning/error states. Logo and favicon use the same plum.
+
+Palette revision, 2026-10-16: warmer cream/ivory surfaces reduce the visual jump
+between page and cards. Exact colors are a project choice informed by UI-UX Pro
+Max's Book & Reading Tracker role guidance; its amber and the generic generated
+neumorphism/testimonial template were not applied to this reading application.
+Calculated sRGB contrast against paper / surface: heading 11.98 / 13.28, body
+9.95 / 11.04, muted 5.07 / 5.62, brand 6.25 / 6.93, accent 4.98 / 5.52.
+White action text on brand: 7.22; control boundary against paper: 3.14.
+These checks cover the defined solid-color pairs, not a claim of whole-site
+accessibility certification. Keep the existing single focus treatment.
 
 ## Type and rhythm
 Arabic: original KFGQPC HAFS Uthmanic Script Regular 0.18, self-hosted unchanged;
@@ -47,3 +60,10 @@ Collection: expandable titles, with removal attached to the appropriate entry.
 Check home, dhikr, collection and reader in ID/EN at phone/tablet/desktop widths.
 Verify actual fonts, diacritics, large Arabic and wrapping. Re-run the scenarios
 in `docs/dhikr-reader-state.md`; language changes never reset reading progress.
+
+Palette validation (2026-10-16): core tests, lint and production build passed.
+Browser review of the local production build covered home at desktop/phone,
+dhikr at phone (including page 2 retained across ID to EN), reading library
+and a Quran passage at tablet, and empty collection at desktop. Phone/tablet
+checks found no horizontal overflow. This pass changes only color roles and
+surface classes; prayer text, fonts, routes and progress logic stay intact.

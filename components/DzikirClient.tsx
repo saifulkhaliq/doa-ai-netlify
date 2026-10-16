@@ -68,10 +68,10 @@ export default function DzikirClient() {
   return <div className="pt-9 sm:pt-14">
     <h1 className="mt-2 text-3xl sm:text-4xl font-bold tracking-tight text-heading">{t.dzikir_title}</h1>
     <p className="mt-3 text-muted max-w-xl">{en ? 'Read at your own pace. Choose the time and a comfortable reading view.' : 'Baca dengan tenang, sesuai ritmemu. Pilih waktu dan tampilan yang nyaman untukmu.'}</p>
-    <div role="group" aria-label={en ? 'Time of day' : 'Waktu dzikir'} className="mt-7 grid grid-cols-2 gap-2 rounded-2xl border border-line bg-white p-2">
+    <div role="group" aria-label={en ? 'Time of day' : 'Waktu dzikir'} className="mt-7 grid grid-cols-2 gap-2 rounded-2xl border border-line bg-surface p-2">
       {(['pagi', 'petang'] as const).map(value => <button key={value} type="button" aria-pressed={jenis === value} onClick={() => { if (jenis !== value) { setLoading(true); setFailed(false); setSession({ ...session, jenis: value }); } }} className={`min-h-12 rounded-xl font-semibold ${jenis === value ? 'bg-brand text-white' : 'text-muted hover:bg-paper'}`}>{value === 'pagi' ? t.dzikir_pagi : t.dzikir_petang}</button>)}
     </div>
-    <details className="mt-4 rounded-2xl border border-line bg-white p-4">
+    <details className="mt-4 rounded-2xl border border-line bg-surface p-4">
       <summary className="disclosure-summary min-h-11 font-semibold text-heading"><span>{en ? 'Reading preferences' : 'Atur tampilan bacaan'}</span><svg className="disclosure-chevron shrink-0" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m6 9 6 6 6-6" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" /></svg></summary>
       <fieldset className="mt-2 grid grid-cols-1 min-[400px]:grid-cols-2 gap-2">
         <legend className="sr-only">{en ? 'Visible content' : 'Konten yang ditampilkan'}</legend>

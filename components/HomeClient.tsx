@@ -27,7 +27,7 @@ export default function HomeClient() {
         <p className="mt-3 text-sm text-muted max-w-xl">{t.beta_note}</p>
       </section>
 
-      <section className="search-panel mt-8 bg-white rounded-2xl border border-line p-5 sm:p-7">
+      <section className="search-panel mt-8 bg-surface rounded-2xl border border-line p-5 sm:p-7">
         <label htmlFor="situasi" className="block text-base font-semibold text-heading mb-3">
           {t.form_label}
         </label>
@@ -70,7 +70,7 @@ export default function HomeClient() {
 
       <section className="mt-8 space-y-6" aria-live="polite">
         {status === 'loading' && (
-          <div className="bg-white rounded-2xl border border-line p-8 text-center text-muted">
+          <div className="bg-surface rounded-2xl border border-line p-8 text-center text-muted">
             <p className="animate-pulse">{t.form_searching_note}</p>
           </div>
         )}
@@ -93,7 +93,7 @@ export default function HomeClient() {
           ))}
 
         {status === 'tidak_cocok' && (
-          <div className="bg-white rounded-2xl border border-line p-8 text-center">
+          <div className="bg-surface rounded-2xl border border-line p-8 text-center">
             <p className="font-semibold text-heading">{t.notfound_title}</p>
             <p className="mt-2 text-sm text-muted leading-relaxed max-w-md mx-auto">{pesan}</p>
             <p className="mt-3 text-xs text-muted">{t.notfound_note}</p>
@@ -101,7 +101,7 @@ export default function HomeClient() {
         )}
 
         {status === 'error' && (
-          <div className="bg-white rounded-2xl border border-red-200 p-8 text-center">
+          <div className="bg-surface rounded-2xl border border-red-200 p-8 text-center">
             <p className="font-semibold text-red-700">{t.error_title}</p>
             <p className="mt-2 text-sm text-muted">{pesan}</p>
           </div>
