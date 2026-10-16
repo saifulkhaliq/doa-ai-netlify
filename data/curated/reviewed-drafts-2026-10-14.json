@@ -89,13 +89,13 @@
       "konteks": "Dibaca ketika menyembelih kurban. Yang diterbitkan hanya tasmiyah dan takbir yang didukung riwayat sahih. Tambahan pada data impor tidak digabung ke dalam matan ini.",
       "konteks_en": "Said when slaughtering the sacrifice. Only invoking Allah's name and takbir, supported by the sahih report, are published. The imported addition is not combined with this formula.",
       "status": "disetujui",
-      "catatan_telaah": "Telaah lanjutan selesai: lafaz, dua transliterasi, arti, rujukan dan batas pengamalan diperbaiki. Dibaca ketika menyembelih kurban. Yang diterbitkan hanya tasmiyah dan takbir yang didukung riwayat sahih. Tambahan pada data impor tidak digabung ke dalam matan ini.",
+      "catatan_telaah": "Telaah lanjutan selesai: lafaz, dua transliterasi, arti, rujukan dan batas pengamalan diperbaiki. Dibaca ketika menyembelih kurban. Yang diterbitkan hanya tasmiyah dan takbir yang didukung riwayat sahih. Tambahan pada data impor tidak digabung ke dalam matan ini. Tahap 8: Bukhari 5565 mendukung tindakan tasmiyah dan takbir; redaksi singkat cocok dengan awal Hisn 246. Tetap dibedakan antara uraian perbuatan dalam Bukhari dan formula tertulis Hisn. Tambahan minka wa laka maupun taqabbal minni tidak diatribusikan kepada matan Bukhari ini.",
       "ditelaah_oleh": "Codex — telaah berbantuan AI",
       "sumber_asal": "https://duas.com/dua/378/dua-when-slaughtering-or-offering-a-sacrifice",
       "diambil_pada": "2026-10-13",
       "butuh_terjemahan_id": false,
       "created_at": "2026-10-13 10:38:15.925293+00",
-      "updated_at": "2026-10-13 23:18:38.099049+00",
+      "updated_at": "2026-10-16 13:51:18.883234+00",
       "jenis_materi": "dzikir",
       "status_verifikasi": "terverifikasi",
       "bukti_telaah": [
@@ -106,9 +106,17 @@
         {
           "url": "https://sunnah.com/hisn:246",
           "catatan": "Formula singkat ditelaah; tambahan minka wa laka pada impor tidak diterbitkan bersama dasar sahih."
+        },
+        {
+          "url": "https://sunnah.com/bukhari:5565",
+          "catatan": "Tahap 8: Bukhari 5565 mendukung tindakan tasmiyah dan takbir; redaksi singkat cocok dengan awal Hisn 246. Tetap dibedakan antara uraian perbuatan dalam Bukhari dan formula tertulis Hisn. Tambahan minka wa laka maupun taqabbal minni tidak diatribusikan kepada matan Bukhari ini."
+        },
+        {
+          "url": "https://sunnah.com/hisn:246",
+          "catatan": "Tahap 8: awal formula cocok. Bagian selanjutnya tidak diklaim sebagai lafaz Bukhari 5565."
         }
       ],
-      "ditelaah_pada": "2026-10-13T23:16:19.488790+00:00",
+      "ditelaah_pada": "2026-10-16 13:50:39.628964+00",
       "duplicate_of": null
     },
     {
