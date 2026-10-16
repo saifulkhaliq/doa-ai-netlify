@@ -46,8 +46,8 @@ assert.equal(routeLocale('/tadabur/duas-258'), 'id');
 (async () => {
   const corpus = await getCorpusTayang();
   const reasoning = modelParameters('openai/gpt-5-mini');
-  assert.equal(reasoning.reasoning_effort, 'low');
-  assert(reasoning.max_completion_tokens >= 2048);
+  assert.equal(reasoning.reasoning_effort, 'medium');
+  assert(reasoning.max_completion_tokens >= 4096);
   assert(!('max_tokens' in reasoning) && !('temperature' in reasoning));
   assert('max_tokens' in modelParameters('generic-model'));
   assert.equal(corpus.length, 139);

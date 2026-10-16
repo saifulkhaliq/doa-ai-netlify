@@ -24,7 +24,11 @@ before the final situation message creates a stable prefix for providers that
 support prompt caching. The larger catalog costs more input tokens than the old
 12-item shortlist; there is no added embedding service or extra analysis call.
 Reconsider semantic retrieval when the corpus grows substantially. Provider
-timeouts and failover remain bounded. On failure, the same loaded corpus is used
+timeouts and failover share a 45-second maximum budget (a lower configured
+LLM_TIMEOUT_MS is respected). GPT-5 uses medium reasoning and a 4096-token
+completion budget after live tests found minimal/low reasoning too imprecise for
+the full catalog. Guidance: https://developers.openai.com/cookbook/examples/gpt-5/gpt-5_prompting_guide
+On failure, the same loaded corpus is used
 for direct keyword matching, visibly labelled as a limited fallback, including
 when that fallback finds nothing.
 
