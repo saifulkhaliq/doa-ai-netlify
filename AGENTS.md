@@ -21,7 +21,7 @@ locale routing, reading state, filters, or storage hooks.
 
 ## Visual and font commitments
 
-Follow DESIGN.md for the user's modern cream/ivory/plum palette. Do not
+Follow DESIGN.md for the user's modern bright cream/ivory/terracotta palette. Do not
 restore the previous green identity or bypass semantic color roles. Arabic uses
 the original KFGQPC HAFS Uthmanic Script 0.18; retain its license and original
 font bytes. Visual work must preserve exact corpus text and all reader progress.
