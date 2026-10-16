@@ -2,6 +2,8 @@
 
 import { useEffect, useMemo, useRef, useState } from "react";
 
+import ArabicText from '../ArabicText';
+
 import type { DoaEntry } from '@/lib/corpus';
 import { corpusSearchTerms, corpusSearchText, matchesCorpusSearch, normalizeCorpusSearch } from '@/lib/admin-corpus-search';
 
@@ -437,7 +439,7 @@ export default function CorpusManager() {
                     </p>
                     {e.arab && (
                       <p dir="rtl" className="arab mt-2 text-right text-heading text-[17px] leading-[2.2] bg-paper rounded-xl border border-line px-3 py-2">
-                        {e.arab}
+                        <ArabicText text={e.arab} />
                       </p>
                     )}
                     {sedangMencari && ([['Arti Indonesia', e.arti], ['English meaning', e.arti_en]] as const).map(([label, meaning]) =>
@@ -577,7 +579,7 @@ export default function CorpusManager() {
       )}
 
       {modalBuka && (
-        <dialog ref={dialog} onCancel={() => setModalBuka(false)} aria-labelledby="corpus-dialog-title" className="my-6 max-h-[calc(100dvh-3rem)] w-[calc(100%-2rem)] max-w-2xl overflow-y-auto rounded-2xl border border-line p-0 backdrop:bg-black/40">
+        <dialog ref={dialog} onCancel={() => setModalBuka(false)} aria-labelledby="corpus-dialog-title" className="fixed inset-0 m-auto max-h-[calc(100dvh-3rem)] w-[calc(100%-2rem)] max-w-2xl overflow-y-auto rounded-2xl border border-line p-0 backdrop:bg-black/40">
           <form
             onSubmit={simpanForm}
             className="w-full bg-surface p-6 space-y-4"
