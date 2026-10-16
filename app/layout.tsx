@@ -9,9 +9,14 @@ const hafs = localFont({
   src: './fonts/kfgqpc-hafs-v018.ttf',
   weight: '400', style: 'normal', display: 'swap', preload: false,
   variable: '--font-hafs', adjustFontFallback: false,
-  // Hafs 0.18 uses a placeholder for general Arabic punctuation such as comma.
+  // Hafs 0.18 uses placeholders for general punctuation and U+06DF/U+06E0.
   // CSS font fallback renders punctuation while corpus strings stay untouched.
-  declarations: [{ prop: 'unicode-range', value: 'U+0600-060B, U+060D-061A, U+061C-061E, U+0620-08FF, U+FB50-FDFF, U+FE70-FEFF' }],
+  declarations: [{ prop: 'unicode-range', value: 'U+0600-060B, U+060D-061A, U+061C-061E, U+0620-06DE, U+06E1-08FF, U+FB50-FDFF, U+FE70-FEFF' }],
+});
+const quranFallback = localFont({
+  src: './fonts/amiri-quran-fallback.ttf',
+  weight: '400', style: 'normal', display: 'swap', preload: false,
+  variable: '--font-quran-fallback', adjustFontFallback: false,
 });
 const editorial = localFont({
   src: './fonts/noto-serif-regular.ttf',
@@ -73,7 +78,7 @@ const JSON_LD = {
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="id" className={`${hafs.variable} ${editorial.variable}`}>
+    <html lang="id" className={`${hafs.variable} ${quranFallback.variable} ${editorial.variable}`}>
       <head>
         <script
           type="application/ld+json"
