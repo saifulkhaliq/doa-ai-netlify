@@ -245,39 +245,47 @@
       "judul": "Memohon kebaikan hari",
       "status": "disetujui",
       "sumber": {
+        "url": "https://sunnah.com/hisn:77",
         "kitab": "Hisn al-Muslim",
+        "nomor": "77; Muslim 2723b",
+        "catatan": "Lafaz mengikuti Hisn 77. Muslim 2723b menjadi pembanding bentuk petang dan padanan pagi; tidak menganggap seluruh varian 2723a identik.",
+        "derajat": "Sahih (Muslim 2723b)",
         "kitab_en": "Hisn al-Muslim",
-        "nomor": "77",
-        "nomor_en": "77",
-        "derajat": "Sahih (Muslim 2723a)",
-        "derajat_en": "Sahih (Muslim 2723a)",
-        "url": "https://sunnah.com/hisn/78",
-        "catatan": "Lafaz dan konteks dicocokkan dengan rujukan. Transliterasi merupakan bantuan baca, bukan pengganti tajwid.",
-        "catatan_en": "Wording and context checked against the reference. Transliteration is a reading aid, not a substitute for tajwid."
+        "nomor_en": "77; Muslim 2723b",
+        "catatan_en": "Wording follows Hisn 77. Muslim 2723b supports comparison of the evening form and its morning counterpart; not all variants in 2723a are treated as identical.",
+        "derajat_en": "Sahih (Muslim 2723b)"
       },
       "arti_en": "We have entered the morning, and all sovereignty belongs to Allah; all praise is for Allah. None has the right to be worshipped but Allah alone, with no partner. To Him belongs sovereignty and to Him belongs praise, and He has power over all things. My Lord, I ask You for the good of this day and the good that follows it. I seek refuge in You from the evil of this day and the evil that follows it. My Lord, I seek refuge in You from laziness and the troubles of old age. My Lord, I seek refuge in You from the torment of the Fire and the torment of the grave.",
-      "konteks": "Dibaca pada pagi. Jumlah pada jadwal mengikuti rujukan yang disebutkan, tanpa menjanjikan hasil duniawi di luar riwayat.",
+      "konteks": "Dibaca pada pagi menurut bentuk dalam Hisn 77, dengan riwayat dasar Muslim 2723b. Jadwal menampilkan satu pembacaan; matan tidak menetapkan pengulangan khusus.",
       "situasi": "Memohon kebaikan hari",
       "judul_en": "Asking for the good of the day",
       "created_at": "2026-10-13T10:57:35.746312+00:00",
-      "konteks_en": "Recited in the morning. The scheduled repetition follows the cited reference; no worldly outcomes beyond the report are promised.",
+      "konteks_en": "Recited in the morning using the form in Hisn 77, with Muslim 2723b as the underlying report. The schedule presents one recitation; the report assigns no special repeated count.",
       "situasi_en": "Asking for the good of the day",
-      "updated_at": "2026-10-13T14:51:23.044828+00:00",
+      "updated_at": "2026-10-16 13:56:15.071127+00",
       "sumber_asal": "https://github.com/kanglerian/api-dzikir-pagi-petang (dzikr.json, MIT)",
       "diambil_pada": "2026-10-13",
       "ditelaah_oleh": "Codex — telaah berbantuan AI",
       "transliterasi": "aṣbaḥnā wa’aṣbaḥa al-mulku lillāhi, wa-al-ḥamdu lillāhi, lā ilāha illā Allāhu waḥdahu lā syarīka lahu, lahu al-mulku walahu al-ḥamdu wahuwa ‘alā kulli syai’in qadīrun. rabbi as’aluka khaira mā fī hāżā al-yaumi wakhaira mā ba‘dahu, wa’a‘ūżu bika min syarri mā fī hāżā al-yaumi wasyarri mā ba‘dahu, rabbi a‘ūżu bika mina al-kasali wasū’i al-kibari, rabbi a‘ūżu bika min ‘ażābin fī al-nāri wa‘ażābin fī al-qabri",
-      "catatan_telaah": "Telaah berbantuan AI: sumber, penilaian riwayat, kesesuaian lafaz dan dua bahasa diperiksa; konteks dibatasi sesuai riwayat. ",
+      "catatan_telaah": "Telaah berbantuan AI: sumber, penilaian riwayat, kesesuaian lafaz dan dua bahasa diperiksa; konteks dibatasi sesuai riwayat. Tahap 9: Hisn 77 cocok dengan lafaz pagi; Muslim 2723b lebih tepat untuk perbandingan bentuk petang dan padanan pagi daripada hanya 2723a. Tampil sekali; tidak mengklaim hitungan khusus satu kali dari matan.",
       "transliterasi_en": "aṣbaḥnā waʾaṣbaḥa al-mulku lillāhi, wa-al-ḥamdu lillāhi, lā ilāha illā Allāhu waḥdahu lā sharīka lahu, lahu al-mulku walahu al-ḥamdu wahuwa ʿalā kulli shayʾin qadīrun. rabbi asʾaluka khayra mā fī hādhā al-yawmi wakhayra mā baʿdahu, waʾaʿūdhu bika min sharri mā fī hādhā al-yawmi washarri mā baʿdahu, rabbi aʿūdhu bika mina al-kasali wasūʾi al-kibari, rabbi aʿūdhu bika min ʿadhābin fī al-nāri waʿadhābin fī al-qabri",
       "butuh_terjemahan_id": false,
       "status_verifikasi": "terverifikasi",
       "jenis_materi": "dzikir",
       "duplicate_of": null,
-      "ditelaah_pada": "2026-10-13T16:55:20.303354+00:00",
+      "ditelaah_pada": "2026-10-16 13:55:35.686913+00",
       "bukti_telaah": [
         {
           "url": "https://sunnah.com/hisn/78",
           "catatan": "Sahih (Muslim 2723a); Dibaca pada pagi. Jumlah pada jadwal mengikuti rujukan yang disebutkan, tanpa menjanjikan hasil duniawi di luar riwayat. "
+        },
+        {
+          "url": "https://sunnah.com/hisn:77",
+          "catatan": "Tahap 9: Hisn 77 cocok dengan lafaz pagi; Muslim 2723b lebih tepat untuk perbandingan bentuk petang dan padanan pagi daripada hanya 2723a. Tampil sekali; tidak mengklaim hitungan khusus satu kali dari matan."
+        },
+        {
+          "url": "https://sunnah.com/muslim:2723b",
+          "catatan": "Tahap 9: Hisn 77 cocok dengan lafaz pagi; Muslim 2723b lebih tepat untuk perbandingan bentuk petang dan padanan pagi daripada hanya 2723a. Tampil sekali; tidak mengklaim hitungan khusus satu kali dari matan."
         }
       ]
     }
