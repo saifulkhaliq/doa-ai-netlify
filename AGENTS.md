@@ -7,3 +7,15 @@ This version has breaking changes — APIs, conventions, and file structure may 
 This block is written and re-added by `next dev` — verify at `node_modules/next/dist/server/lib/generate-agent-files.js`. Removing it from a diff only re-creates the uncommitted change; committing it with your work keeps the tree clean.
 
 <!-- END:nextjs-agent-rules -->
+
+## Preserve reading progress when changing language
+
+User requirement (2026-10-16): changing language is a presentation change and must
+preserve the active dhikr reading. In swipe mode, page X must remain page X across
+`/dzikir` ↔ `/en/dhikr`, including morning/evening selection, shared-reading filter,
+reading preferences and repetition counts. Keep reading identity language-neutral;
+do not store separate progress under locale-specific keys. Session progress belongs
+to the browser tab, with a safe fallback when storage is unavailable. See
+`docs/dhikr-reader-state.md` for the required regression scenarios before changing
+locale routing, reading state, filters, or storage hooks.
+

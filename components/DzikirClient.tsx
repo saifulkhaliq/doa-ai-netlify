@@ -4,6 +4,7 @@ import { useLocale } from './LocaleContext';
 import type { Sumber } from './DoaCard';
 import { useStoredValue } from './useStoredValue';
 import ReadingNavigation from './ReadingNavigation';
+import { dhikrIndex, EMPTY_DHIKR_SESSION, validateDhikrSession } from '@/lib/dhikr-session';
 
 interface DzikirItem {
   id: string; judul: string; judul_en: string; arab: string;
@@ -29,42 +30,47 @@ function validatePreferences(raw: unknown): Preferences {
 export default function DzikirClient() {
   const { locale, t } = useLocale();
   const en = locale === 'en';
-  const [jenis, setJenis] = useState<'pagi' | 'petang'>('pagi');
+  const [session, setSession] = useStoredValue('doa-ai-dzikir-session-v1', EMPTY_DHIKR_SESSION, validateDhikrSession, undefined, 'session');
+  const { jenis, counts } = session;
   const [daftar, setDaftar] = useState<DzikirItem[]>([]);
   const [loading, setLoading] = useState(true);
   const [failed, setFailed] = useState(false);
   const [retry, setRetry] = useState(0);
   const [prefs, setPrefs] = useStoredValue(KEY, defaults, validatePreferences);
-  const [index, setIndex] = useState(0);
-  const [counts, setCounts] = useState<Record<string, number>>({});
   const touch = useRef<{ x: number; y: number } | null>(null);
   const heading = useRef<HTMLHeadingElement>(null);
   useEffect(() => {
     const controller = new AbortController();
     fetch('/api/dzikir?jenis=' + jenis, { signal: controller.signal })
       .then(async res => { if (!res.ok) throw new Error('http'); return res.json(); })
-      .then(data => { if (!Array.isArray(data.dzikir)) throw new Error('data'); setDaftar(data.dzikir); })
+      .then(data => { if (controller.signal.aborted) return; if (!Array.isArray(data.dzikir)) throw new Error('data'); setDaftar(data.dzikir); })
       .catch(() => { if (!controller.signal.aborted) { setFailed(true); setDaftar([]); } })
       .finally(() => { if (!controller.signal.aborted) setLoading(false); });
     return () => controller.abort();
   }, [jenis, retry]);
   function changePrefs(patch: Partial<Preferences>) {
-    const next = { ...prefs, ...patch }; setPrefs(next); setIndex(0);
+    setPrefs({ ...prefs, ...patch });
   }
   const visible = daftar.filter(item => prefs.bersama || !item.bersama);
-  const current = Math.min(index, Math.max(0, visible.length - 1));
+  const current = dhikrIndex(visible, session.cursors[jenis]);
   const items = prefs.mode === 'swipe' ? visible.slice(current, current + 1) : visible;
   const common = daftar.filter(item => item.bersama).length;
   function move(delta: number) {
-    setIndex(i => Math.max(0, Math.min(visible.length - 1, i + delta)));
+    const index = Math.max(0, Math.min(visible.length - 1, current + delta));
+    const item = visible[index];
+    if (!item) return;
+    setSession({ ...session, cursors: { ...session.cursors, [jenis]: { id: item.id, index } } });
     heading.current?.focus({ preventScroll: true });
+  }
+  function setCount(key: string, value: number) {
+    setSession({ ...session, counts: { ...counts, [key]: value } });
   }
   return <div className="pt-9 sm:pt-14">
     <p className="text-xs font-semibold tracking-widest uppercase text-gold">{en ? 'A moment to remember' : 'Sejenak mengingat Allah'}</p>
     <h1 className="mt-2 text-3xl sm:text-4xl font-bold tracking-tight text-emerald-ink">{t.dzikir_title}</h1>
     <p className="mt-3 text-muted-ink max-w-xl">{en ? 'Read at your own pace. Choose the time and a comfortable reading view.' : 'Baca dengan tenang, sesuai ritmemu. Pilih waktu dan tampilan yang nyaman untukmu.'}</p>
     <div role="group" aria-label={en ? 'Time of day' : 'Waktu dzikir'} className="mt-7 grid grid-cols-2 gap-2 rounded-2xl border border-sand bg-white p-2">
-      {(['pagi', 'petang'] as const).map(value => <button key={value} type="button" aria-pressed={jenis === value} onClick={() => { if (jenis !== value) { setLoading(true); setFailed(false); setJenis(value); setIndex(0); } }} className={`min-h-12 rounded-xl font-semibold ${jenis === value ? 'bg-emerald-deep text-white' : 'text-muted-ink hover:bg-ivory'}`}>{value === 'pagi' ? t.dzikir_pagi : t.dzikir_petang}</button>)}
+      {(['pagi', 'petang'] as const).map(value => <button key={value} type="button" aria-pressed={jenis === value} onClick={() => { if (jenis !== value) { setLoading(true); setFailed(false); setSession({ ...session, jenis: value }); } }} className={`min-h-12 rounded-xl font-semibold ${jenis === value ? 'bg-emerald-deep text-white' : 'text-muted-ink hover:bg-ivory'}`}>{value === 'pagi' ? t.dzikir_pagi : t.dzikir_petang}</button>)}
     </div>
     <details className="mt-4 rounded-2xl border border-sand bg-white p-4">
       <summary className="disclosure-summary min-h-11 font-semibold text-emerald-ink"><span>{en ? 'Reading preferences' : 'Atur tampilan bacaan'}</span><svg className="disclosure-chevron shrink-0" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m6 9 6 6 6-6" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" /></svg></summary>
@@ -101,7 +107,7 @@ export default function DzikirClient() {
                 {prefs.sumber && <div className="rounded-xl bg-ivory p-4"><h3 className="text-xs font-semibold uppercase tracking-wider text-muted-ink">{t.card_source}</h3><p className="mt-2 font-medium">{en ? item.sumber.kitab_en || item.sumber.kitab : item.sumber.kitab} · {en ? item.sumber.nomor_en : item.sumber.nomor}</p><p className="mt-1 text-sm">{en ? item.sumber.derajat_en : item.sumber.derajat}</p><p className="mt-2 text-sm text-muted-ink">{en ? item.sumber.catatan_en : item.sumber.catatan}</p>{item.sumber.url && <a href={item.sumber.url} target="_blank" rel="noopener noreferrer" className="inline-flex items-center min-h-11 underline text-sm text-emerald-deep">{en ? 'Read the reference' : 'Buka rujukan'}</a>}</div>}
                 <p className="text-sm text-muted-ink">{en ? item.konteks_en : item.konteks}</p>
               </div>
-              <div className="reader-controls mt-6 border-t border-sand pt-4"><button type="button" className="reader-button !bg-emerald-deep !text-white" disabled={count >= item.ulang} onClick={() => setCounts(c => ({ ...c, [key]: Math.min(item.ulang, count + 1) }))}>{count >= item.ulang ? (en ? 'Completed' : 'Selesai') : (en ? 'Count reading' : 'Hitung bacaan')} · {count}/{item.ulang}</button><button type="button" className="reader-button" disabled={count === 0} aria-label={(en ? 'Reset count: ' : 'Ulang hitungan: ') + (en ? item.judul_en : item.judul)} onClick={() => setCounts(c => ({ ...c, [key]: 0 }))}>{en ? 'Reset' : 'Ulang'}</button></div>
+              <div className="reader-controls mt-6 border-t border-sand pt-4"><button type="button" className="reader-button !bg-emerald-deep !text-white" disabled={count >= item.ulang} onClick={() => setCount(key, Math.min(item.ulang, count + 1))}>{count >= item.ulang ? (en ? 'Completed' : 'Selesai') : (en ? 'Count reading' : 'Hitung bacaan')} · {count}/{item.ulang}</button><button type="button" className="reader-button" disabled={count === 0} aria-label={(en ? 'Reset count: ' : 'Ulang hitungan: ') + (en ? item.judul_en : item.judul)} onClick={() => setCount(key, 0)}>{en ? 'Reset' : 'Ulang'}</button></div>
             </article>;
           })}
         </div>
