@@ -19,15 +19,15 @@ export default function ReadingLibrary({ entries }: { entries: ReadingSummary[] 
     <h1 className="mt-3 text-3xl sm:text-4xl font-bold tracking-tight text-heading">{en ? 'Reflection & Recitation' : 'Tadabur & Tilawah'}</h1>
     <p className="mt-4 text-muted max-w-prose">{en ? 'Pause with a Quran passage. Read its meaning, notice its context, and return to the source.' : 'Luangkan waktu bersama ayat Al-Qur’an. Baca maknanya, pahami konteksnya, dan telusuri sumbernya.'}</p>
     <p className="mt-4 text-sm text-muted">{en ? 'For a prayer to recite in a particular situation, visit ' : 'Untuk mencari doa sesuai situasimu, buka '}<Link className="text-brand underline underline-offset-4" href={ROUTES.home[locale]}>{en ? 'prayer search' : 'pencarian doa'}</Link>.</p>
-    <div className="mt-8 rounded-2xl border border-line bg-white p-4 sm:p-5">
+    <div className="mt-8 rounded-2xl border border-line bg-surface p-4 sm:p-5">
       <label htmlFor="reading-search" className="block font-semibold text-heading mb-2">{en ? 'Find a passage' : 'Cari bacaan'}</label>
       <input id="reading-search" type="search" value={query} onChange={e => setQuery(e.target.value)} placeholder={en ? 'Title, subject, or verse reference' : 'Judul, tema, atau nomor ayat'} className="w-full min-h-12 rounded-xl border border-line bg-paper px-4 py-3 text-base" />
       <div className="flex flex-wrap gap-2 mt-4" role="group" aria-label={en ? 'Reading type' : 'Jenis bacaan'}>
-        {[['all', en ? 'All passages' : 'Semua bacaan'], ['tadabbur', en ? 'Reflection' : 'Tadabur'], ['tilawah', en ? 'Recitation' : 'Tilawah']].map(([key,label]) => <button key={key} type="button" onClick={() => setCategory(key)} aria-pressed={category === key} className={`min-h-11 px-4 py-2 border rounded-xl font-medium ${category === key ? 'bg-brand text-white border-brand' : 'bg-white text-heading border-line hover:bg-line'}`}>{label}</button>)}
+        {[['all', en ? 'All passages' : 'Semua bacaan'], ['tadabbur', en ? 'Reflection' : 'Tadabur'], ['tilawah', en ? 'Recitation' : 'Tilawah']].map(([key,label]) => <button key={key} type="button" onClick={() => setCategory(key)} aria-pressed={category === key} className={`min-h-11 px-4 py-2 border rounded-xl font-medium ${category === key ? 'bg-brand text-white border-brand' : 'bg-surface text-heading border-line hover:bg-line'}`}>{label}</button>)}
       </div>
     </div>
     <p role="status" aria-atomic="true" className="mt-5 mb-3 text-sm text-muted">{en ? `${filtered.length} of ${entries.length} passages` : `${filtered.length} dari ${entries.length} bacaan`}</p>
-    {filtered.length ? <ul className="divide-y divide-line rounded-2xl border border-line bg-white overflow-hidden">
+    {filtered.length ? <ul className="divide-y divide-line rounded-2xl border border-line bg-surface overflow-hidden">
       {filtered.map(e => <li key={e.id}><Link href={readingPath(e.id, locale)} className="flex items-center justify-between gap-4 px-5 py-5 min-h-20 hover:bg-paper focus-visible:relative focus-visible:z-10 focus-visible:outline-offset-[-4px]">
         <span className="min-w-0"><span className="block text-xs font-semibold text-accent tracking-wide mb-1">{e.category === 'tilawah' ? (en ? 'RECITATION' : 'TILAWAH') : (en ? 'REFLECTION' : 'TADABUR')}<span className="text-muted"> · {e.references}</span></span><span className="block text-base sm:text-lg font-semibold text-heading">{en ? e.title_en : e.title}</span></span>
         <svg className="shrink-0 text-muted" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m9 5 7 7-7 7" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round"/></svg>

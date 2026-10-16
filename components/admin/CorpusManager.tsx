@@ -317,7 +317,7 @@ export default function CorpusManager() {
 
   if (memuat) {
     return (
-      <div className="mt-8 bg-white rounded-2xl border border-line p-6 text-sm text-muted">
+      <div className="mt-8 bg-surface rounded-2xl border border-line p-6 text-sm text-muted">
         Memuat korpus…
       </div>
     );
@@ -406,7 +406,7 @@ export default function CorpusManager() {
                 className={`px-5 py-2.5 rounded-xl text-sm font-semibold min-h-[44px] cursor-pointer transition-colors ${
                   tab === t
                     ? "bg-brand text-white"
-                    : "border border-line bg-white text-heading hover:bg-paper"
+                    : "border border-line bg-surface text-heading hover:bg-paper"
                 }`}
               >
                 {t === "draf" ? `Draf perlu telaah (${sedangMencari ? `${draf.length}/${totalDraf}` : totalDraf})` : `Tayang (${sedangMencari ? `${tayang.length}/${totalTayang}` : totalTayang})`}
@@ -423,13 +423,13 @@ export default function CorpusManager() {
 
           <div className="mt-4 space-y-3">
             {tampil.length === 0 && (
-              <div className="text-sm text-muted bg-white rounded-2xl border border-line p-5">
+              <div className="text-sm text-muted bg-surface rounded-2xl border border-line p-5">
                 <p>{sedangMencari ? `Tidak ada hasil pada tab ${tab === 'draf' ? 'Draf' : 'Tayang'}. Coba potongan teks yang lebih pendek atau kata lain.` : tab === "draf" ? "Tidak ada draf menunggu telaah." : "Belum ada entri yang tayang."}</p>
                 {sedangMencari && (tab === 'draf' ? tayang.length : draf.length) > 0 && <button type="button" onClick={() => gantiTab(tab === 'draf' ? 'tayang' : 'draf')} className="reader-button mt-3 min-h-11">{tab === 'draf' ? `Lihat ${tayang.length} hasil di Tayang` : `Lihat ${draf.length} hasil di Draf`}</button>}
               </div>
             )}
             {tampilHalaman.map((e) => (
-              <div key={e.id} className="bg-white rounded-2xl border border-line p-4">
+              <div key={e.id} className="bg-surface rounded-2xl border border-line p-4">
                 <div className="flex items-start gap-3">
                   <div className="flex-1 min-w-0">
                     <p className="font-semibold text-heading text-sm">
@@ -528,7 +528,7 @@ export default function CorpusManager() {
                   type="button"
                   onClick={() => setHalaman((h) => Math.max(1, h - 1))}
                   disabled={halamanAktif <= 1}
-                  className="px-3.5 py-2 rounded-xl border border-line bg-white text-sm font-semibold text-heading hover:bg-paper disabled:opacity-40 disabled:cursor-default min-h-[40px] cursor-pointer"
+                  className="px-3.5 py-2 rounded-xl border border-line bg-surface text-sm font-semibold text-heading hover:bg-paper disabled:opacity-40 disabled:cursor-default min-h-[40px] cursor-pointer"
                 >
                   ‹ Sebelumnya
                 </button>
@@ -552,7 +552,7 @@ export default function CorpusManager() {
                         className={`w-10 h-10 rounded-xl text-sm font-semibold transition-colors cursor-pointer ${
                           p === halamanAktif
                             ? "bg-brand text-white"
-                            : "border border-line bg-white text-heading hover:bg-paper"
+                            : "border border-line bg-surface text-heading hover:bg-paper"
                         }`}
                       >
                         {p}
@@ -563,7 +563,7 @@ export default function CorpusManager() {
                   type="button"
                   onClick={() => setHalaman((h) => Math.min(totalHalaman, h + 1))}
                   disabled={halamanAktif >= totalHalaman}
-                  className="px-3.5 py-2 rounded-xl border border-line bg-white text-sm font-semibold text-heading hover:bg-paper disabled:opacity-40 disabled:cursor-default min-h-[40px] cursor-pointer"
+                  className="px-3.5 py-2 rounded-xl border border-line bg-surface text-sm font-semibold text-heading hover:bg-paper disabled:opacity-40 disabled:cursor-default min-h-[40px] cursor-pointer"
                 >
                   Berikutnya ›
                 </button>
@@ -580,7 +580,7 @@ export default function CorpusManager() {
         <dialog ref={dialog} onCancel={() => setModalBuka(false)} aria-labelledby="corpus-dialog-title" className="my-6 max-h-[calc(100dvh-3rem)] w-[calc(100%-2rem)] max-w-2xl overflow-y-auto rounded-2xl border border-line p-0 backdrop:bg-black/40">
           <form
             onSubmit={simpanForm}
-            className="w-full bg-white p-6 space-y-4"
+            className="w-full bg-surface p-6 space-y-4"
           >
             <h2 id="corpus-dialog-title" className="text-lg font-bold text-heading">
               {modeEdit ? "Ubah entri korpus" : "Tambah draf baru"}

@@ -58,7 +58,7 @@ export default function UsageDashboard() {
 
   if (memuat) {
     return (
-      <div className="mt-6 bg-white rounded-2xl border border-line p-6">
+      <div className="mt-6 bg-surface rounded-2xl border border-line p-6">
         <p className="text-sm text-muted">Memuat data penggunaan AI…</p>
       </div>
     );
@@ -66,7 +66,7 @@ export default function UsageDashboard() {
 
   if (error || !stats) {
     return (
-      <div className="mt-6 bg-white rounded-2xl border border-line p-6">
+      <div className="mt-6 bg-surface rounded-2xl border border-line p-6">
         <p className="text-sm text-muted">
           {error || 'Belum ada data.'} Data tercatat otomatis setiap ada permintaan ke AI.
         </p>
@@ -78,7 +78,7 @@ export default function UsageDashboard() {
   const maxHarian = Math.max(...stats.perHari.map((h) => h.permintaan), 1);
 
   return (
-    <div className="mt-6 bg-white rounded-2xl border border-line p-6">
+    <div className="mt-6 bg-surface rounded-2xl border border-line p-6">
       <h2 className="text-lg font-bold text-heading mb-1">Konsumsi AI</h2>
       <p className="text-xs text-muted mb-4">
         Tercatat otomatis setiap permintaan ke provider AI. 1000 permintaan terakhir.

@@ -28,7 +28,7 @@ export default function QuranReading({ entry, manifest, previous, next }: { entr
     <Link href={ROUTES.readings[locale]} className="inline-flex items-center min-h-11 gap-2 text-brand font-medium">← {en ? 'All passages' : 'Daftar bacaan'}</Link>
     <p className="mt-5 text-xs uppercase tracking-[.16em] font-semibold text-accent">{manifest.category === 'tilawah' ? (en ? 'Recitation' : 'Tilawah') : (en ? 'Reflection' : 'Tadabur')} · {manifest.references}</p>
     <h1 className="mt-3 text-2xl sm:text-3xl font-bold tracking-tight text-heading">{title}</h1>
-    <details className="mt-6 rounded-2xl border border-line bg-white">
+    <details className="mt-6 rounded-2xl border border-line bg-surface">
       <summary className="disclosure-summary min-h-16 px-5 py-4 font-semibold text-heading"><span>{en ? 'Reading preferences' : 'Atur tampilan bacaan'}</span><svg className="disclosure-chevron shrink-0" width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m6 9 6 6 6-6" stroke="currentColor" strokeWidth="2" strokeLinecap="round"/></svg></summary>
       <div className="border-t border-line p-4 sm:p-5 space-y-4">
         <fieldset className="flex flex-wrap gap-2"><legend className="mb-2 text-sm font-semibold">{en ? 'Visible content' : 'Yang ditampilkan'}</legend>
@@ -59,7 +59,7 @@ export default function QuranReading({ entry, manifest, previous, next }: { entr
         <a href={`https://quran.com/${section.sura}/${section.first}`} target="_blank" rel="noopener noreferrer" className="inline-flex items-center min-h-11 mt-4 text-sm text-brand underline underline-offset-4">{en ? 'Read at Quran.com ↗' : 'Baca di Quran.com ↗'}</a>
       </section>)}
     </div>
-    <details className="mt-6 rounded-2xl border border-line bg-white">
+    <details className="mt-6 rounded-2xl border border-line bg-surface">
       <summary className="disclosure-summary min-h-16 px-5 py-4 font-semibold text-heading">{en ? 'Sources & review' : 'Sumber & telaah'}<span aria-hidden="true">+</span></summary>
       <div className="p-5 pt-0 text-sm text-muted space-y-3">
         <p>{en ? entry.sumber.kitab_en || entry.sumber.kitab : entry.sumber.kitab} · {en ? entry.sumber.nomor_en || entry.sumber.nomor : entry.sumber.nomor}</p>

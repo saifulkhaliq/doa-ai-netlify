@@ -188,7 +188,7 @@ export default function AiConfigPanel() {
       </datalist>
 
       {status && (
-        <div className="rounded-2xl border border-line bg-white p-5 text-sm space-y-1.5">
+        <div className="rounded-2xl border border-line bg-surface p-5 text-sm space-y-1.5">
           <p>
             <span className="font-semibold">Status:</span>{' '}
             {status.configured ? (
@@ -236,14 +236,14 @@ export default function AiConfigPanel() {
       )}
 
       {status?.source === 'env' ? (
-        <div className="mt-6 rounded-2xl border border-line bg-white p-6 text-sm text-muted leading-relaxed">
+        <div className="mt-6 rounded-2xl border border-line bg-surface p-6 text-sm text-muted leading-relaxed">
           Konfigurasi sedang diambil dari environment variable dan tidak dapat diubah lewat
           panel ini. Ubah melalui dashboard Netlify (Site settings → Environment variables).
         </div>
       ) : (
         <form onSubmit={simpan} className="mt-6 space-y-5">
           {forms.map((f, i) => (
-            <div key={i} className="bg-white rounded-2xl border border-line p-1">
+            <div key={i} className="bg-surface rounded-2xl border border-line p-1">
               <ProviderCard
                 index={i}
                 value={f}
