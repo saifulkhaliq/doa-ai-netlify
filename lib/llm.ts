@@ -231,7 +231,7 @@ async function attemptProvider(
  * Meminta LLM memilih dan mengurutkan kandidat, dengan failover berurutan
  * antar provider bila provider utama gagal (timeout, 429, 5xx, 401/403, dsb).
  *
- * Seluruh provider berbagi LLM_TIMEOUT_MS (default 15 dtk, maksimum 20 dtk).
+ * Seluruh provider berbagi LLM_TIMEOUT_MS (default/maksimum 30 dtk).
  * Kegagalan yang cepat (koneksi ditolak, 429, 5xx, auth) langsung dialihkan
  * ke provider berikutnya dalam hitungan milidetik.
  */
@@ -247,11 +247,11 @@ export async function rankCandidates(
   let timeoutMs = Number(process.env.LLM_TIMEOUT_MS || 0);
   if (!timeoutMs || timeoutMs <= 0) {
     // Model reasoning memerlukan ruang waktu untuk menghasilkan pilihan lengkap.
-    timeoutMs = 15000;
+    timeoutMs = 30000;
   }
   const errors: string[] = [];
 
-  const deadline = Date.now() + Math.min(timeoutMs, 20000);
+  const deadline = Date.now() + Math.min(timeoutMs, 30000);
   for (const provider of settings.providers) {
     const remaining = deadline - Date.now();
     if (remaining < 250) break;
@@ -271,4 +271,5 @@ export async function rankCandidates(
   }
   return { ok: false, error: 'Semua provider gagal: ' + errors.join(' | ') };
 }
+
 
