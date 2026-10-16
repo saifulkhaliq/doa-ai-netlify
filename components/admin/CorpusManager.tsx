@@ -3,6 +3,7 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 
 import type { DoaEntry } from '@/lib/corpus';
+import { corpusSearchTerms, corpusSearchText, matchesCorpusSearch, normalizeCorpusSearch } from '@/lib/admin-corpus-search';
 
 const inputCls =
   "w-full rounded-xl border border-line bg-paper px-4 py-3 focus:outline-none focus:ring-2 focus:ring-brand text-sm";
@@ -145,6 +146,7 @@ export default function CorpusManager() {
   const [memuat, setMemuat] = useState(true);
   const [tab, setTab] = useState<Tab>("draf");
   const [halaman, setHalaman] = useState(1);
+  const [pencarian, setPencarian] = useState('');
 
   const [modalBuka, setModalBuka] = useState(false);
   const dialog = useRef<HTMLDialogElement>(null);
@@ -168,8 +170,14 @@ export default function CorpusManager() {
     return () => controller.abort();
   }, []);
 
-  const tayang = useMemo(() => daftar.filter((e) => e.status === "disetujui"), [daftar]);
-  const draf = useMemo(() => daftar.filter((e) => e.status !== "disetujui"), [daftar]);
+  const indeks = useMemo(() => daftar.map(entry => ({ entry, text: corpusSearchText(entry) })), [daftar]);
+  const kataPencarian = useMemo(() => corpusSearchTerms(pencarian), [pencarian]);
+  const sedangMencari = kataPencarian.length > 0;
+  const hasil = useMemo(() => indeks.filter(item => matchesCorpusSearch(item.text, kataPencarian)).map(item => item.entry), [indeks, kataPencarian]);
+  const tayang = hasil.filter((e) => e.status === "disetujui");
+  const draf = hasil.filter((e) => e.status !== "disetujui");
+  const totalTayang = daftar.filter(e => e.status === 'disetujui').length;
+  const totalDraf = daftar.length - totalTayang;
   const tampil = tab === "tayang" ? tayang : draf;
   const totalHalaman = Math.max(1, Math.ceil(tampil.length / PER_HALAMAN));
   const halamanAktif = Math.min(halaman, totalHalaman);
@@ -177,6 +185,11 @@ export default function CorpusManager() {
 
   function gantiTab(t: Tab) {
     setTab(t);
+    setHalaman(1);
+  }
+
+  function cariDoa(value: string) {
+    setPencarian(value);
     setHalaman(1);
   }
 
@@ -359,19 +372,44 @@ export default function CorpusManager() {
 
       {(
         <>
-          <div className="mt-4 flex gap-2">
+          <div className="mt-5">
+            <label htmlFor="corpus-search" className={labelCls}>Cari doa dalam korpus</label>
+            <div className="flex flex-wrap items-center gap-2">
+              <input
+                id="corpus-search"
+                type="search"
+                dir="auto"
+                value={pencarian}
+                onChange={e => cariDoa(e.target.value)}
+                placeholder="Potongan teks Arab atau kata dalam arti"
+                aria-describedby="corpus-search-help"
+                autoComplete="off"
+                className="situation-input w-full rounded-xl border border-line bg-paper px-4 py-3 text-base min-h-11 min-w-0 flex-1 basis-60"
+              />
+              {pencarian && <button type="button" onClick={() => cariDoa('')} className="reader-button min-h-11">Hapus pencarian</button>}
+            </div>
+            <p id="corpus-search-help" className="mt-2 text-sm text-muted">
+              Cari teks Arab dengan atau tanpa harakat, arti Indonesia atau Inggris, judul, atau ID. Semua kata yang diketik harus ditemukan pada entri yang sama.
+            </p>
+            <p role="status" aria-live="polite" aria-atomic="true" className="mt-2 text-sm text-heading">
+              {sedangMencari ? `${hasil.length} hasil: ${draf.length} draf dan ${tayang.length} tayang.` : `${daftar.length} entri dalam korpus.`}
+            </p>
+          </div>
+
+          <div className="mt-4 flex flex-wrap gap-2">
             {(["draf", "tayang"] as Tab[]).map((t) => (
               <button
                 key={t}
                 type="button"
                 onClick={() => gantiTab(t)}
+                aria-pressed={tab === t}
                 className={`px-5 py-2.5 rounded-xl text-sm font-semibold min-h-[44px] cursor-pointer transition-colors ${
                   tab === t
                     ? "bg-brand text-white"
                     : "border border-line bg-white text-heading hover:bg-paper"
                 }`}
               >
-                {t === "draf" ? `Draf perlu telaah (${draf.length})` : `Tayang (${tayang.length})`}
+                {t === "draf" ? `Draf perlu telaah (${sedangMencari ? `${draf.length}/${totalDraf}` : totalDraf})` : `Tayang (${sedangMencari ? `${tayang.length}/${totalTayang}` : totalTayang})`}
               </button>
             ))}
             <button
@@ -385,9 +423,10 @@ export default function CorpusManager() {
 
           <div className="mt-4 space-y-3">
             {tampil.length === 0 && (
-              <p className="text-sm text-muted bg-white rounded-2xl border border-line p-5">
-                {tab === "draf" ? "Tidak ada draf menunggu telaah." : "Belum ada entri yang tayang."}
-              </p>
+              <div className="text-sm text-muted bg-white rounded-2xl border border-line p-5">
+                <p>{sedangMencari ? `Tidak ada hasil pada tab ${tab === 'draf' ? 'Draf' : 'Tayang'}. Coba potongan teks yang lebih pendek atau kata lain.` : tab === "draf" ? "Tidak ada draf menunggu telaah." : "Belum ada entri yang tayang."}</p>
+                {sedangMencari && (tab === 'draf' ? tayang.length : draf.length) > 0 && <button type="button" onClick={() => gantiTab(tab === 'draf' ? 'tayang' : 'draf')} className="reader-button mt-3 min-h-11">{tab === 'draf' ? `Lihat ${tayang.length} hasil di Tayang` : `Lihat ${draf.length} hasil di Draf`}</button>}
+              </div>
             )}
             {tampilHalaman.map((e) => (
               <div key={e.id} className="bg-white rounded-2xl border border-line p-4">
@@ -400,6 +439,11 @@ export default function CorpusManager() {
                       <p dir="rtl" className="arab mt-2 text-right text-heading text-[17px] leading-[2.2] bg-paper rounded-xl border border-line px-3 py-2">
                         {e.arab}
                       </p>
+                    )}
+                    {sedangMencari && ([['Arti Indonesia', e.arti], ['English meaning', e.arti_en]] as const).map(([label, meaning]) =>
+                      meaning && kataPencarian.some(term => normalizeCorpusSearch(meaning).includes(term)) ? (
+                        <p key={label} className="mt-2 text-sm text-ink leading-relaxed break-words"><span className="font-semibold">{label}: </span>{meaning}</p>
+                      ) : null
                     )}
                     <p className="text-xs text-muted mt-0.5">
                       <code className="bg-paper px-1 py-0.5 rounded">{e.id}</code>
