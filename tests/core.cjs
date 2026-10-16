@@ -33,6 +33,19 @@ assert.equal(arabicVerseNumber(1), '١');
 assert.equal(arabicVerseNumber(10), '١٠');
 assert.equal(arabicVerseNumber(286), '٢٨٦');
 
+// Presentation runs must round-trip every Arabic codepoint, including Quran pause signs.
+const { arabicDisplayRuns } = require('../lib/arabic-display.ts');
+for (const entry of shippedSeed) {
+  assert.equal(arabicDisplayRuns(entry.arab).map(run => run.text).join(''), entry.arab);
+}
+for (let mark = 0x06D6; mark <= 0x06DC; mark++) {
+  const sign = String.fromCodePoint(mark);
+  assert.deepEqual(arabicDisplayRuns('نَصٌّ ' + sign), [
+    {text:'نَصٌّ',waqf:false}, {text:' ' + sign,waqf:true},
+  ]);
+}
+assert.deepEqual(arabicDisplayRuns('يَـُٔودُهُۥ'), [{text:'يَـُٔودُهُۥ',waqf:false}]);
+
 delete process.env.SUPABASE_URL;
 delete process.env.SUPABASE_ANON_KEY;
 delete process.env.SUPABASE_SERVICE_ROLE_KEY;
