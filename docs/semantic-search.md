@@ -77,7 +77,7 @@ publication status, font bytes and reading progress are outside this change.
 
 Browser acceptance refinement: direct keyword matches are included in the final
 situation message as cross-checks for the AI, while the full stable catalog is
-retained. They are never appended automatically. Explicit morning/evening dhikr
+retained. They are never appended automatically. Explicit morning/evening, night and sleep-time wording
 and explicit during-salah metadata are checked again on the server, for both AI
 and direct fallback, to reject obvious practice mismatches. This is a narrow
 safeguard over reviewed wording, not a complete natural-language rule engine.
