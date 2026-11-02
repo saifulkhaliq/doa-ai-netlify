@@ -1,18 +1,18 @@
 @import "tailwindcss";
 @theme {
-  --color-canvas: #eef2ef;
-  --color-surface: #f5f7f6;
-  --color-control: #7d9186;
-  --color-selection: #edf5ef;
-  --color-scrollbar: #7d9186;
+  --color-canvas: #f2efeb;
+  --color-surface: #f8f6f3;
+  --color-control: #9a8876;
+  --color-selection: #f1e9df;
+  --color-scrollbar: #9a8876;
   --color-paper: #ffffff;
-  --color-line: #e1e7e3;
-  --color-brand: #257457;
-  --color-heading: #202d27;
-  --color-accent: #1d5d45;
-  --color-accent-soft: #edf5ef;
-  --color-ink: #34443a;
-  --color-muted: #626f68;
+  --color-line: #e5ddd3;
+  --color-brand: #795b43;
+  --color-heading: #302820;
+  --color-accent: #604631;
+  --color-accent-soft: #f1e9df;
+  --color-ink: #463c32;
+  --color-muted: #726557;
 }
 html { scroll-behavior: smooth; scroll-padding-top: 5.5rem; scrollbar-color: var(--color-scrollbar) var(--color-paper); }
 body { background: var(--color-canvas); color: var(--color-ink); font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif; -webkit-font-smoothing: antialiased; line-height: 1.7; }
@@ -50,6 +50,7 @@ details[open] > .disclosure-summary .disclosure-chevron { transform: rotate(180d
 .reading-navigation > button:last-child { justify-self: end; }
 .reading-navigation .reader-button { padding-inline: .75rem; font-size: .875rem; }
 .situation-input:focus, .situation-input:focus-visible { outline: none; border-color: var(--color-brand); box-shadow: 0 0 0 1px var(--color-brand); }
+.search-results { scroll-margin-top: 1rem; }
 .home-intro h1 { max-width: 30ch; }
 .home-intro p { margin-inline: 0; }
 .sample-query { text-decoration: underline; text-decoration-color: var(--color-line); text-underline-offset: .3em; }

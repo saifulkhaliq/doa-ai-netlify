@@ -3,6 +3,7 @@ import type { DoaEntry } from './corpus';
 import type { Locale } from './i18n';
 import { sbFetch, supabaseAdminConfigured } from './supabase';
 import { after } from 'next/server';
+import { MAX_SEARCH_RESULTS, prayerTextKey } from './prayer-search-policy';
 
 /** Pencatatan mengikuti lifecycle respons serverless, tanpa memblokir bacaan. */
 function catatPenggunaan(entry: {
@@ -30,7 +31,7 @@ export function modelParameters(model: string): Record<string, unknown> {
   }
   if (/^o[134](?:-|$)/.test(name)) return { max_completion_tokens: 2048, reasoning_effort: 'low' };
   if (/^gpt-(?:5\.|6)/.test(name)) return { max_completion_tokens: 2048, reasoning_effort: 'low' };
-  return { max_tokens: 300, temperature: 0.2 };
+  return { max_tokens: 1200, temperature: 0.2 };
 }
 
 export interface RankedDoa {
@@ -38,7 +39,7 @@ export interface RankedDoa {
   alasan: string;
 }
 
-export const MAX_SELECTIONS = 5;
+export const MAX_SELECTIONS = MAX_SEARCH_RESULTS;
 
 function systemPrompt(): string {
   return `You select existing, source-reviewed du'a and dhikr for DOA-AI.
@@ -50,8 +51,8 @@ SELECTION METHOD (perform internally, do not output your analysis):
 2. Identify the distinct supported needs: circumstances/hardship, feelings or fears, and hopes/desired good. Infer only what the wording reasonably supports. Do not diagnose, assume guilt, debt, illness, bereavement, travel, or religious practice merely from vague distress. A happy or grateful situation does not imply anxiety.
 3. Match these needs to each candidate's meaning, including individual phrases of the meaning, alongside its situation and practice context. A general prayer for relief, patience, guidance, protection, gratitude, or sufficient provision can fit a modern circumstance absent from its title. Understand metaphors and everyday language in either Indonesian or English, including mixed-language input.
 4. Context limits override thematic resemblance: do not select a ritual/time/event-specific prayer unless that practice actually applies. A mention of sleep, travel, death, or money alone does not establish bedtime, a journey, a funeral, or debt. Historical context is not automatically a present-day restriction only when the candidate explicitly allows general application. Check the WHOLE meaning: matching one phrase must not import an inappropriate target or act from another phrase. A prayer asking victory over disbelievers/enemies is inappropriate for caring for a patient or ordinary work stress, even if it also asks for patience. A morning/evening formula requires the user to indicate that time; general gratitude must use a general thanksgiving candidate. Do not turn a general prayer into a prescribed special ritual or promise a guaranteed result.
-5. Select the smallest complementary set covering the main supported needs, from 1 to ${MAX_SELECTIONS} IDs, normally 1–3. Prioritize the central hardship or explicit request, then meaningful unmet hopes/emotions. One broad prayer may cover several needs; do not add redundant variants to fill slots. Do not let the first clause or repeated topic crowd out a different important need. Prefer a close semantic match over a generic prayer. If only some aspects fit the corpus, return those matches; if none fits, return an empty list.
-6. Before finalizing, compare each selection against the entire catalog. Could another candidate address the explicit hardship more directly? Remove any selection supported only by a generic benefit (knowledge, general goodness, trust) when a closer candidate covers the need. Do not omit relief from worry/debt when those are central and a matching prayer exists. A candidate's extra phrases do not make every phrase a fact about the user, but its overall fit must be strong. Do not select a morning/evening-only entry for an unspecified time; select a suitable general prayer instead. Four or five selections require four or five distinct substantial needs, never just five related spiritual themes.
+5. Return the clearly relevant prayers, ordered by fit, up to ${MAX_SELECTIONS} IDs. There is no preferred count and no quota per need: several different prayers can meaningfully address the same situation. Do not stop after finding two or three, and do not discard a strong specific match just because a broader prayer already covers that need. Include useful alternatives with distinct wording or meaning, while omitting identical texts and near-identical variants that add no value. Prioritize the central hardship or explicit request, then other supported hopes/emotions. Never fill slots with loosely related prayers. If only some aspects fit the corpus, return those matches; if none fits, return an empty list.
+6. Before finalizing, scan the entire catalog again for overlooked matches, especially specific prayers whose meaning fits even when their title uses different words. Each choice must have a clear connection to an expressed or reasonably supported need; generic spiritual benefits alone are insufficient. Do not omit relief from worry/debt when those are central and matching prayers exist. A candidate's extra phrases do not make every phrase a fact about the user, but its overall fit must be strong. Keep all ritual/time/event limits. More than three selections do NOT require more than three distinct needs; assess each candidate on its own relevance.
 
 Calibration examples (not candidate IDs and not automatic associations):
 - "Kontrak saya berakhir, tagihan menumpuk, saya takut mengecewakan keluarga dan ingin tetap mencari nafkah yang halal": consider livelihood/provision and worry, with debt only if actually owed; do not assume wrongdoing or prescribe travel dhikr.
@@ -202,7 +203,7 @@ async function attemptProvider(
     const seenTexts = new Set<string>();
     for (const p of parsed.pilihan) {
       const entry = typeof p?.id === 'string' ? byId.get(p.id) : undefined;
-      const textKey = entry?.arab.normalize('NFD').replace(/[\u064b-\u065f\u0670\u06d6-\u06ed\s\p{P}]/gu, '').replace(/ٱ/g, 'ا');
+      const textKey = entry && prayerTextKey(entry.arab);
       if (entry && textKey && !seenTexts.has(textKey) && !ranked.some((r) => r.entry.id === entry.id)) {
         ranked.push({ entry, alasan: '' });
         seenTexts.add(textKey);

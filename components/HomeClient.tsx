@@ -1,5 +1,6 @@
 'use client';
 
+import { useEffect, useRef } from 'react';
 import { useHomeSearch } from './HomeSearchContext';
 import { useCollectionIds } from './useCollectionIds';
 import DoaCard, { type PublicDoa } from '@/components/DoaCard';
@@ -7,7 +8,21 @@ import { useLocale } from '@/components/LocaleContext';
 
 export default function HomeClient() {
   const { locale, t } = useLocale();
-  const { situasi, setSituasi, status, hasil, pesan, peringatan, carikan } = useHomeSearch();
+  const { situasi, setSituasi, status, hasil, pesan, peringatan, carikan, pendingResultsScroll, consumeResultsScroll } = useHomeSearch();
+  const resultsSection = useRef<HTMLElement>(null);
+
+  useEffect(() => {
+    if (!pendingResultsScroll || status !== 'hasil' || hasil.length === 0) return;
+    // Wait for the reading cards to mount. The shared provider consumes this
+    // request so changing language or saving a prayer cannot trigger it again.
+    const frame = requestAnimationFrame(() => {
+      if (!resultsSection.current) return;
+      const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      resultsSection.current.scrollIntoView({ behavior: reducedMotion ? 'instant' : 'smooth', block: 'start' });
+      consumeResultsScroll();
+    });
+    return () => cancelAnimationFrame(frame);
+  }, [pendingResultsScroll, status, hasil.length, consumeResultsScroll]);
   const [collection, saveIds] = useCollectionIds();
   const tersimpan = new Set(collection);
 
@@ -68,7 +83,12 @@ export default function HomeClient() {
         </details>
       </section>
 
-      <section className="mt-8 space-y-6" aria-live="polite">
+      <section ref={resultsSection} id="hasil-doa" className="search-results mt-8 space-y-6" aria-live="polite" aria-busy={status === 'loading'}>
+        {status === 'hasil' && hasil.length > 0 && (
+          <h2 className="text-lg font-semibold text-heading">
+            {locale === 'en' ? `${hasil.length} ${hasil.length === 1 ? 'prayer' : 'prayers'} found` : `${hasil.length} doa ditemukan`}
+          </h2>
+        )}
         {status === 'loading' && (
           <div className="bg-surface rounded-2xl border border-line p-8 text-center text-muted">
             <p className="animate-pulse">{t.form_searching_note}</p>

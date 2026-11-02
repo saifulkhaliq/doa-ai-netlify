@@ -59,7 +59,8 @@ assert.equal(matchesCorpusSearch(searchIndex, corpusSearchTerms('rezeki penyakit
 assert.equal(matchesCorpusSearch(searchIndex, corpusSearchTerms('لا توجد')), false);
 assert.equal(searchFixture.arab, 'اللَّهُمَّ اهْدِنِي وَارْزُقْنِي');
 const { normalizeCorpusEntry, publicationIssues, getCorpusTayang, getDzikirTayang } = require('../lib/korpus-store.ts');
-const { retrieve } = require('../lib/corpus.ts');
+const { retrieve, matchKeywords } = require('../lib/corpus.ts');
+const { prayerTextKey, MAX_SEARCH_RESULTS } = require('../lib/prayer-search-policy.ts');
 const { searchPrayers, SearchFailure } = require('../lib/prayer-search-client.ts');
 const { rankCandidates, modelParameters, selectionMessages } = require('../lib/llm.ts');
 const { verifyAdminSession, makeAdminSession } = require('../lib/admin-auth.ts');
@@ -179,6 +180,22 @@ assert.equal(routeLocale('/tadabur/duas-258'), 'id');
   const dup = await retrieve('ampunan dosa', 12);
   assert(dup.every(e => !e.entry.duplicate_of));
 
+  // Recall: meaning-only matches and overlapping complete prayers remain discoverable.
+  const meaningOnly = {...sample, id:'meaning-only', tags:[], judul:'Judul', judul_en:'Title',
+    situasi:'Situasi', situasi_en:'Situation', konteks:'Konteks', konteks_en:'Context',
+    arti:'Memohon keteguhan.', arti_en:'Asking for steadfastness.'};
+  assert.equal(matchKeywords('keteguhan', [meaningOnly])[0].entry.id, 'meaning-only');
+  assert.equal(matchKeywords('steadfastness', [meaningOnly])[0].entry.id, 'meaning-only');
+  const sharedPhrase = {...meaningOnly, id:'shared-phrase', arab: sample.arab + ' ' + corpus[1].arab};
+  const fullDuplicate = {...meaningOnly, id:'duplicate-text', arab:sample.arab.replace(/ /g,'  ')};
+  assert.deepEqual(matchKeywords('keteguhan', [meaningOnly, sharedPhrase, fullDuplicate]).map(r=>r.entry.id), ['meaning-only','shared-phrase']);
+  assert.deepEqual(matchKeywords('keteguhan', [
+    {...meaningOnly,status:'draf'}, {...meaningOnly,duplicate_of:sample.id}, {...meaningOnly,jenis_materi:'ayat_renungan'},
+  ]), []);
+  const originalArabic = sample.arab;
+  prayerTextKey(sample.arab);
+  assert.equal(sample.arab, originalArabic);
+
   process.env.ADMIN_TOKEN = 'test-only-token'; process.env.SETTINGS_SECRET = 'test-only-secret';
   assert(verifyAdminSession(makeAdminSession()));
   const future = String(Date.now() + 86400000);
@@ -202,6 +219,14 @@ assert.equal(routeLocale('/tadabur/duas-258'), 'id');
   assert.equal(JSON.parse(english[1].content).kandidat[0].makna, sample.arti_en);
   assert.equal(JSON.parse(english[2].content).situasi, 'mixed-language situation');
   assert.equal(selectionMessages('first', corpus, 'id')[1].content, selectionMessages('second', [...corpus].reverse(), 'id')[1].content);
+  // A provider may return several useful prayers for one need; do not truncate at 3 or 5.
+  const distinct = corpus.filter((e,i,list)=>list.findIndex(p=>prayerTextKey(p.arab)===prayerTextKey(e.arab))===i).slice(0,14);
+  global.fetch = async () => Response.json({choices:[{message:{content:JSON.stringify({tidak_cocok:false,pilihan:distinct.map(e=>({id:e.id}))})}}]});
+  const broader = await rankCandidates({providers:[{name:'test',baseUrl:'https://example.invalid/v1',apiKey:'test',model:'test'}]}, 'one supported need', distinct);
+  assert.equal(broader.ranked.length, MAX_SEARCH_RESULTS);
+  assert(broader.ranked.length > 5);
+  assert.deepEqual(broader.ranked.map(r=>r.entry.id),distinct.slice(0,MAX_SEARCH_RESULTS).map(e=>e.id));
+  assert(modelParameters('generic-model').max_tokens >= 1000, 'Longer ID lists must fit the output budget');
   global.fetch = async () => Response.json({ choices: [{ message: { content: 'null' } }] });
   assert.equal((await rankCandidates({ providers: [{ name: 'test', baseUrl: 'https://example.invalid/v1', apiKey: 'test', model: 'test' }] }, 'travel', [sample])).ok, false);
   global.fetch = async () => Response.json({ choices: [{ finish_reason: 'length', message: { content: '{' } }] });
@@ -240,6 +265,11 @@ assert.equal(routeLocale('/tadabur/duas-258'), 'id');
   const bypass = await (await POST(new NextRequest('http://localhost/api/doa', {method:'POST',body:JSON.stringify({situasi:'memohon ilmu bermanfaat',mode:'langsung'})}))).json();
   assert.equal(bypass.mode, 'tanpa_ai');
   assert(bypass.hasil.length > 0);
+  assert.equal(bypassCalls, 0);
+
+  const broadFallback = await (await POST(new NextRequest('http://localhost/api/doa', {method:'POST',body:JSON.stringify({situasi:'ampunan dosa',mode:'langsung'})}))).json();
+  assert(broadFallback.hasil.length > 3, 'Direct recovery must not retain the old three-result cap');
+  assert(broadFallback.hasil.length <= MAX_SEARCH_RESULTS);
   assert.equal(bypassCalls, 0);
 
   const clientPrayer = {...sample, alasan:''};

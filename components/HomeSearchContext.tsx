@@ -1,6 +1,6 @@
 'use client';
 
-import { createContext, useContext, useEffect, useRef, useState } from 'react';
+import { createContext, useCallback, useContext, useEffect, useRef, useState } from 'react';
 import type { PublicDoa } from './DoaCard';
 import { useLocale } from './LocaleContext';
 import { SearchFailure, searchPrayers } from '@/lib/prayer-search-client';
@@ -14,6 +14,8 @@ type SearchContext = {
   pesan: string;
   peringatan: string;
   carikan: (teks?: string) => Promise<void>;
+  pendingResultsScroll: boolean;
+  consumeResultsScroll: () => void;
 };
 const Context = createContext<SearchContext | null>(null);
 
@@ -26,6 +28,8 @@ export function HomeSearchProvider({ children }: { children: React.ReactNode }) 
   const [hasil, setHasil] = useState<PublicDoa[]>([]);
   const [pesan, setPesan] = useState('');
   const [tanpaAI, setTanpaAI] = useState(false);
+  const [pendingResultsScroll, setPendingResultsScroll] = useState(false);
+  const consumeResultsScroll = useCallback(() => setPendingResultsScroll(false), []);
   const peringatan = tanpaAI ? t.warn_fallback : '';
   const request = useRef<AbortController | null>(null);
   useEffect(() => () => request.current?.abort(), []);
@@ -38,6 +42,7 @@ export function HomeSearchProvider({ children }: { children: React.ReactNode }) 
     request.current = controller;
     setSituasi(query);
     setStatus('loading');
+    setPendingResultsScroll(false);
     setTanpaAI(false);
     try {
       const data = await searchPrayers(query, locale, controller.signal);
@@ -50,6 +55,7 @@ export function HomeSearchProvider({ children }: { children: React.ReactNode }) 
       }
       setHasil(data.hasil);
       setStatus('hasil');
+      setPendingResultsScroll(true);
     } catch (error) {
       if (controller.signal.aborted) return;
       setStatus('error');
@@ -58,7 +64,7 @@ export function HomeSearchProvider({ children }: { children: React.ReactNode }) 
     }
   }
 
-  return <Context.Provider value={{ situasi, setSituasi, status, hasil, pesan, peringatan, carikan }}>{children}</Context.Provider>;
+  return <Context.Provider value={{ situasi, setSituasi, status, hasil, pesan, peringatan, carikan, pendingResultsScroll, consumeResultsScroll }}>{children}</Context.Provider>;
 }
 
 export function useHomeSearch() {
