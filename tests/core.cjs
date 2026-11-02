@@ -60,7 +60,7 @@ assert.equal(matchesCorpusSearch(searchIndex, corpusSearchTerms('لا توجد')
 assert.equal(searchFixture.arab, 'اللَّهُمَّ اهْدِنِي وَارْزُقْنِي');
 const { normalizeCorpusEntry, publicationIssues, getCorpusTayang, getDzikirTayang } = require('../lib/korpus-store.ts');
 const { retrieve, matchKeywords } = require('../lib/corpus.ts');
-const { prayerTextKey, MAX_SEARCH_RESULTS } = require('../lib/prayer-search-policy.ts');
+const { prayerTextKey, MAX_SEARCH_RESULTS, searchContextAllows } = require('../lib/prayer-search-policy.ts');
 const { searchPrayers, SearchFailure } = require('../lib/prayer-search-client.ts');
 const { rankCandidates, modelParameters, selectionMessages } = require('../lib/llm.ts');
 const { verifyAdminSession, makeAdminSession } = require('../lib/admin-auth.ts');
@@ -162,7 +162,8 @@ assert.equal(routeLocale('/tadabur/duas-258'), 'id');
   assert(!corpus.find(e => e.id === 'dzikir-pagi-16').arab.includes('وَحْدَهُ'));
   assert(!corpus.some(e => ['duas-375', 'dzikir-pagi-18', 'dzikir-petang-20'].includes(e.id)));
   assert((await retrieve('selesai wudu memohon tobat dan kesucian', 12)).some(e => e.entry.id === 'duas-158'));
-  assert((await retrieve('tahlil hari arafah wukuf', 12)).some(e => e.entry.id === 'dzikir-pagi-20'));
+  // A comparative Arafah route does not lift this entry's explicit morning/evening limit.
+  assert(!(await retrieve('tahlil hari arafah wukuf', 12)).some(e => e.entry.id === 'dzikir-pagi-20'));
   assert(corpus.find(e => e.id === 'duas-158').konteks.includes('delapan pintu surga tidak'));
   assert.equal(new Set(corpus.map(e => e.id)).size, corpus.length);
   const sign = corpus.find(e => e.id === 'quran-dua-19-7-15');
@@ -192,6 +193,14 @@ assert.equal(routeLocale('/tadabur/duas-258'), 'id');
   assert.deepEqual(matchKeywords('keteguhan', [
     {...meaningOnly,status:'draf'}, {...meaningOnly,duplicate_of:sample.id}, {...meaningOnly,jenis_materi:'ayat_renungan'},
   ]), []);
+  const timedPrayer = {...meaningOnly, jenis_materi:'dzikir', situasi:'Dzikir pagi dan petang'};
+  assert.equal(searchContextAllows('memohon keteguhan', timedPrayer), false);
+  assert.equal(searchContextAllows('keteguhan pada pagi hari', timedPrayer), true);
+  assert.equal(searchContextAllows('not during morning, asking for help', timedPrayer), false);
+  assert.deepEqual(matchKeywords('keteguhan', [timedPrayer]), []);
+  const salahPrayer = {...meaningOnly,konteks_en:'In the report, this prayer was recited during salah.'};
+  assert.equal(searchContextAllows('memohon keteguhan', salahPrayer), false);
+  assert.equal(searchContextAllows('memohon keteguhan dalam salat', salahPrayer), true);
   const originalArabic = sample.arab;
   prayerTextKey(sample.arab);
   assert.equal(sample.arab, originalArabic);
@@ -220,7 +229,7 @@ assert.equal(routeLocale('/tadabur/duas-258'), 'id');
   assert.equal(JSON.parse(english[2].content).situasi, 'mixed-language situation');
   assert.equal(selectionMessages('first', corpus, 'id')[1].content, selectionMessages('second', [...corpus].reverse(), 'id')[1].content);
   // A provider may return several useful prayers for one need; do not truncate at 3 or 5.
-  const distinct = corpus.filter((e,i,list)=>list.findIndex(p=>prayerTextKey(p.arab)===prayerTextKey(e.arab))===i).slice(0,14);
+  const distinct = corpus.filter(e=>searchContextAllows('one supported need',e)).filter((e,i,list)=>list.findIndex(p=>prayerTextKey(p.arab)===prayerTextKey(e.arab))===i).slice(0,14);
   global.fetch = async () => Response.json({choices:[{message:{content:JSON.stringify({tidak_cocok:false,pilihan:distinct.map(e=>({id:e.id}))})}}]});
   const broader = await rankCandidates({providers:[{name:'test',baseUrl:'https://example.invalid/v1',apiKey:'test',model:'test'}]}, 'one supported need', distinct);
   assert.equal(broader.ranked.length, MAX_SEARCH_RESULTS);

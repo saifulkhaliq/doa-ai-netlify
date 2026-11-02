@@ -1,6 +1,6 @@
 import sinonimData from '../data/sinonim.json';
 import { getCorpusTayang } from './korpus-store';
-import { MAX_SEARCH_RESULTS, prayerTextKey } from './prayer-search-policy';
+import { MAX_SEARCH_RESULTS, prayerTextKey, searchContextAllows } from './prayer-search-policy';
 
 export interface Sumber {
   kitab: string;
@@ -73,7 +73,7 @@ const WORD_FORMS: Record<string, string> = {
   kesembuhan: 'sembuh', menyembuhkan: 'sembuh', kesulitan: 'sulit', kesusahan: 'susah',
   kemudahan: 'mudah', memudahkan: 'mudah', perlindungan: 'lindung', lindungilah: 'lindung',
   ampunan: 'ampun', mengampuni: 'ampun', ampunilah: 'ampun',
-  bimbingan: 'bimbing', bimbinglah: 'bimbing', rezeki: 'rezeki', rizki: 'rezeki', rizqi: 'rezeki',
+  bimbingan: 'bimbing', bimbinglah: 'bimbing', rizki: 'rezeki', rizqi: 'rezeki',
 };
 
 const STOP_WORDS = new Set('saya aku kami kita anda ingin sedang akan untuk dari dengan pada yang dan atau ini itu doa bacaan membaca ketika tidak bukan lebih dalam memohon mohon minta meminta tolong berdoa menghadapi merasa serta agar supaya kepada saat atas sebuah seorang sangat telah sudah hanya the and for with from that this want would please prayer pray prayers recite when not can my you your our have has was are how what all some just need asking ask grant allah god wants feel feeling being help make give'.split(' '));
@@ -132,7 +132,7 @@ export function matchKeywords(situasi: string, entries: DoaEntry[], limit = MAX_
 
   const seenTexts = new Set<string>();
   return entries
-    .filter(entry => entry.status === 'disetujui' && entry.jenis_materi !== 'ayat_renungan' && !entry.duplicate_of)
+    .filter(entry => entry.status === 'disetujui' && entry.jenis_materi !== 'ayat_renungan' && !entry.duplicate_of && searchContextAllows(situasi, entry))
     .map((entry) => {
       const primary = tokenize([entry.tags.join(' '), entry.judul, entry.situasi, entry.judul_en, entry.situasi_en].join(' '));
       const meaning = tokenize(entry.arti + ' ' + entry.arti_en);
