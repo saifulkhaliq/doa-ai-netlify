@@ -45,7 +45,7 @@ with hope, negated travel, gratitude, unrelated input and instruction injection.
 The brand mark and SVG favicon reconstruct the user-supplied cupped-hands
 silhouette as vector paths. Both share the same two mirrored palm shapes, rounded
 fingers and open thumb creases. The header mark inherits the existing brand color;
-the favicon has an ivory backing for legibility on browser tab backgrounds.
+the favicon keeps its brown mark on a transparent background.
 
 ## Recall and result navigation — 2026-11-02
 
