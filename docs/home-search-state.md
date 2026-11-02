@@ -35,3 +35,10 @@ production build passed. No production administrator login was used.
 Search reliability: keep request cancellation scoped to the shared provider.
 See search-reliability-2026-10-16.md for error classification, deadlines and
 the single recovery attempt that bypasses AI.
+
+Result navigation (2026-11-02): after a successful explicit search, the shared
+provider sets pendingResultsScroll. HomeClient scrolls to the results section
+after the cards mount and consumes that flag. Locale remounts, edits to the input
+and collection updates must not repeat the scroll. Reduced motion uses instant
+scrolling. Test new searches with the same results, in-flight locale changes,
+no-match/errors, and returning to already displayed results.

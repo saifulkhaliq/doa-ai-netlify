@@ -1,37 +1,32 @@
 # DOA-AI visual system
 
-User direction, 2026-10-16: modern, simple, mobile-first, high readability;
-use the explicit Portion color reference and KFGQPC Uthmani Hafs for Arabic.
+User direction, 2026-11-02: retain the simple, mobile-first layout and high
+readability; replace the green accents with calm brown and warm neutral surfaces.
+Keep KFGQPC Uthmani Hafs for Arabic and all reading/search state commitments.
 
 ## Direction and roles
-Use the palette inspected directly at https://portion.my.id/ on 2026-10-16.
-The user's explicit reference replaces the earlier plum/terracotta exploration
-and the earlier request to avoid green. Keep the existing DOA-AI layout and type.
+The latest explicit brown request replaces the earlier Portion green reference.
+Keep semantic roles centralized in app/globals.css; do not add scattered colors.
 
-`surface` #f5f7f6; `control` #7d9186; `selection` #edf5ef; `scrollbar` #7d9186; `paper` #ffffff; `line` #e1e7e3; `brand` #257457; `heading` #202d27; `accent` #1d5d45; `accent-soft` #edf5ef; `ink` #34443a; `muted` #626f68.
+`canvas` #f2efeb; `surface` #f8f6f3; `control` #9a8876;
+`selection` / `accent-soft` #f1e9df; `scrollbar` #9a8876;
+`paper` #ffffff; `line` #e5ddd3; `brand` #795b43;
+`heading` #302820; `accent` #604631; `ink` #463c32; `muted` #726557.
 
-Observed reference values: #257457 primary actions, #1d5d45 dark green,
-#edf5ef soft green, #626f68 supporting text, #202d27 headings,
-#34443a secondary foreground, #e1e7e3 dividers, white backgrounds and #f5f7f6
-panels. Map these exact colors to the application's semantic roles. The input
-boundary/scrollbar #7d9186 is a derived supporting shade for visible controls.
-Logo and favicon follow the primary green. Keep red for destructive/error states.
-Keep the existing single focus treatment, reading progress and search state.
-
-User refinement: page background only uses `canvas` #eef2ef, a quiet gray-green.
-Apply canvas to body only. Keep paper, panels, inputs, header, buttons, text,
-logo and favicon at their existing reference colors. Do not replace paper with
-canvas globally.
+Logo, favicon, links, primary actions, reading counters and focus use these roles.
+White paper remains distinct from the warm page and panels. Keep red for errors
+and destructive actions. Fonts, source text and reader progress remain exact.
 
 Calculated sRGB contrast against white / pale panel:
-- heading: 14.32 / 13.31
-- ink: 10.32 / 9.6
-- muted: 5.26 / 4.89
-- brand: 5.65 / 5.25
-- accent: 7.77 / 7.22
+- heading: 14.48 / 13.43
+- ink: 10.75 / 9.97
+- muted: 5.65 / 5.24
+- brand: 6.19 / 5.74
+- accent: 8.69 / 8.05
+- control: 3.41 / 3.16
 
-White on primary: 5.65; control against white / panel: 3.35 / 3.11
-Checks cover defined solid-color pairs, not whole-site certification.
+White on primary exceeds 4.5:1; supporting control boundaries exceed 3:1 against
+white and the pale panel. Checks cover defined solid pairs, not whole-site certification.
 
 ## Type and rhythm
 Arabic: original KFGQPC HAFS Uthmanic Script Regular 0.18, self-hosted unchanged;

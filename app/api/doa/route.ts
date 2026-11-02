@@ -3,6 +3,7 @@ import { loadSettings } from '@/lib/settings';
 import { matchKeywords, type DoaEntry } from '@/lib/corpus';
 import { getCorpusTayang } from '@/lib/korpus-store';
 import { rankCandidates } from '@/lib/llm';
+import { MAX_SEARCH_RESULTS } from '@/lib/prayer-search-policy';
 import { STRINGS, type Locale } from '@/lib/i18n';
 
 interface PublicDoa {
@@ -82,7 +83,7 @@ export async function POST(req: NextRequest) {
   catch { return NextResponse.json({ error: locale === 'en' ? 'Could not load the collection. Please try again.' : 'Koleksi belum berhasil dimuat. Silakan coba lagi.' }, { status: 503 }); }
   if (candidates.length === 0) return nomatch();
   const fallback = () => {
-    const direct = matchKeywords(situasi, candidates, 3);
+    const direct = matchKeywords(situasi, candidates, MAX_SEARCH_RESULTS);
     if (!direct.length) return NextResponse.json({ tidak_cocok: true, pesan: `${t.warn_fallback} ${t.api_nomatch_hint}`, mode: 'tanpa_ai' });
     return NextResponse.json({ hasil: direct.map(({ entry }) => toPublic(entry, '')), mode: 'tanpa_ai', peringatan: t.warn_fallback });
   };

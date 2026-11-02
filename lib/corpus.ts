@@ -1,5 +1,6 @@
 import sinonimData from '../data/sinonim.json';
 import { getCorpusTayang } from './korpus-store';
+import { MAX_SEARCH_RESULTS, prayerTextKey, searchContextAllows } from './prayer-search-policy';
 
 export interface Sumber {
   kitab: string;
@@ -68,9 +69,14 @@ const WORD_FORMS: Record<string, string> = {
   travelling: 'travel', traveling: 'travel', traveller: 'travel', traveler: 'travel', journey: 'travel',
   anxious: 'anxiety', worried: 'anxiety', worries: 'anxiety', worrying: 'anxiety',
   illness: 'sick', illnesses: 'sick', healing: 'heal', forgiveness: 'forgive', forgiving: 'forgive',
+  kecemasan: 'cemas', kekhawatiran: 'khawatir', mengkhawatirkan: 'khawatir',
+  kesembuhan: 'sembuh', menyembuhkan: 'sembuh', kesulitan: 'sulit', kesusahan: 'susah',
+  kemudahan: 'mudah', memudahkan: 'mudah', perlindungan: 'lindung', lindungilah: 'lindung',
+  ampunan: 'ampun', mengampuni: 'ampun', ampunilah: 'ampun',
+  bimbingan: 'bimbing', bimbinglah: 'bimbing', rizki: 'rezeki', rizqi: 'rezeki',
 };
 
-const STOP_WORDS = new Set('saya aku kami kita anda ingin sedang akan untuk dari dengan pada yang dan atau ini itu doa bacaan membaca ketika tidak bukan lebih dalam the and for with from that this want would please prayer pray prayers recite when not can my you your our have has was are how what all some'.split(' '));
+const STOP_WORDS = new Set('saya aku kami kita anda ingin sedang akan untuk dari dengan pada yang dan atau ini itu doa bacaan membaca ketika tidak bukan lebih dalam memohon mohon minta meminta tolong berdoa menghadapi merasa serta agar supaya kepada saat atas sebuah seorang sangat telah sudah hanya the and for with from that this want would please prayer pray prayers recite when not can my you your our have has was are how what all some just need asking ask grant allah god wants feel feeling being help make give'.split(' '));
 
 type SinonimMap = Record<string, string[]>;
 
@@ -114,38 +120,43 @@ export interface ScoredEntry {
  * lolos dari fungsi ini, sehingga tidak ada jalur publik yang
  * menyajikan entri belum ditelaah.
  */
-export async function retrieve(situasi: string, limit = 5): Promise<ScoredEntry[]> {
+export async function retrieve(situasi: string, limit = MAX_SEARCH_RESULTS): Promise<ScoredEntry[]> {
   const entries = await getCorpusTayang();
   return matchKeywords(situasi, entries, limit);
 }
 
 /** Direct-match fallback only; semantic AI selection receives the full published corpus. */
-export function matchKeywords(situasi: string, entries: DoaEntry[], limit = 5): ScoredEntry[] {
+export function matchKeywords(situasi: string, entries: DoaEntry[], limit = MAX_SEARCH_RESULTS): ScoredEntry[] {
   const words = [...new Set(tokenize(expandQuery(situasi)))];
   if (words.length === 0) return [];
 
+  const seenTexts = new Set<string>();
   return entries
-    .filter(entry => entry.jenis_materi !== 'ayat_renungan' && !entry.duplicate_of)
+    .filter(entry => entry.status === 'disetujui' && entry.jenis_materi !== 'ayat_renungan' && !entry.duplicate_of && searchContextAllows(situasi, entry))
     .map((entry) => {
       const primary = tokenize([entry.tags.join(' '), entry.judul, entry.situasi, entry.judul_en, entry.situasi_en].join(' '));
+      const meaning = tokenize(entry.arti + ' ' + entry.arti_en);
       const context = tokenize(entry.konteks + ' ' + entry.konteks_en);
       let skor = 0;
+      let directMatch = false;
       for (const w of words) {
-        if (primary.includes(w)) skor += 4;
+        if (primary.includes(w)) { skor += 4; directMatch = true; }
+        else if (meaning.includes(w)) { skor += 2; directMatch = true; }
         else if (context.includes(w)) skor += 1;
       }
-      return { entry, skor };
+      // Context includes exclusions and historical notes; it may break ties,
+      // but must not qualify an otherwise unrelated prayer on its own.
+      return { entry, skor: directMatch ? skor : 0 };
     })
     .filter((s) => s.skor > 0)
     .sort((a, b) => b.skor - a.skor)
-    .filter((candidate, index, ranked) => {
-      const normalize = (text: string) => text.replace(/ٱ/g, 'ا').normalize('NFD').replace(/[\u064b-\u065f\u0670\u06d6-\u06ed]/g, '').replace(/[^\u0621-\u064a]/g, '');
-      const text = normalize(candidate.entry.arab);
-      return !ranked.slice(0, index).some(previous => {
-        const earlier = normalize(previous.entry.arab);
-        return earlier.includes(text) || text.includes(earlier);
-      });
+    .filter(({ entry }) => {
+      // A shared phrase does not make two complete prayers duplicates.
+      const key = prayerTextKey(entry.arab);
+      if (!key || seenTexts.has(key)) return false;
+      seenTexts.add(key);
+      return true;
     })
-    .slice(0, limit);
+    .slice(0, Math.max(0, Math.min(limit, MAX_SEARCH_RESULTS)));
 }
 
