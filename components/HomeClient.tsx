@@ -51,11 +51,6 @@ export default function HomeClient({ quote }: { quote: ReactNode }) {
               <p className="editorial-label">{locale === 'en' ? 'Prayer search' : 'Pencarian doa'}</p>
               <label id="search-panel-label" htmlFor="situasi">{t.form_label}</label>
             </div>
-            <span className="search-panel-mark" aria-hidden="true">
-              <svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">
-                <path d="M6 4h11a2 2 0 0 1 2 2v14H6a2 2 0 0 1 0-4h13M6 4a2 2 0 0 0-2 2v12M8 8h7m-7 4h5" />
-              </svg>
-            </span>
           </div>
           <div className="search-panel-field">
             <textarea
@@ -83,14 +78,14 @@ export default function HomeClient({ quote }: { quote: ReactNode }) {
           </button>
           <details className="search-panel-examples">
             <summary className="disclosure-summary min-h-11 text-sm font-medium text-brand"><span>{locale === 'en' ? 'Try an example situation' : 'Coba contoh situasi'}</span><svg className="disclosure-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m6 9 6 6 6-6" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" /></svg></summary>
-            <div className="mt-2 flex flex-wrap gap-2">
+            <div className="mt-2 flex flex-wrap gap-x-2 gap-y-1">
               {t.samples.map((c: string) => (
                 <button
                   key={c}
                   type="button"
                   onClick={() => carikan(c)}
                   disabled={status === "loading"}
-                  className="sample-query text-sm px-3 py-2 rounded-lg text-brand font-medium hover:bg-paper transition-colors min-h-[44px] cursor-pointer"
+                  className="sample-query text-sm px-3 py-1 rounded-md font-medium min-h-[44px] cursor-pointer"
                 >
                   {c}
                 </button>
