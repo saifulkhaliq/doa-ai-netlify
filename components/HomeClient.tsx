@@ -35,68 +35,56 @@ export default function HomeClient({ quote }: { quote: ReactNode }) {
   return (
     <div className="home-page">
       <div className="home-opening">
-        <div className="home-workspace">
-      <section className="home-intro">
-        <p className="editorial-label">{locale === 'en' ? 'A space for daily prayer' : 'Ruang doa sehari-hari'}</p>
-        <h1 className="text-heading">
-          {t.hero_title_a}{' '}
-          <br className="hidden sm:block" />
-          {t.hero_title_b}
-        </h1>
-        <p className="mt-5 text-muted leading-relaxed max-w-xl">{t.hero_sub}</p>
-        <p className="mt-3 text-sm text-muted max-w-xl">{t.beta_note}</p>
-      </section>
+        <section className="home-intro">
+          <p className="editorial-label">{locale === 'en' ? 'A space for daily prayer' : 'Ruang doa sehari-hari'}</p>
+          <h1 className="text-heading">
+            {t.hero_title_a}{' '}
+            {t.hero_title_b}
+          </h1>
+          <p className="mt-5 text-muted leading-relaxed max-w-xl">{t.hero_sub}</p>
+          <p className="mt-3 text-sm text-muted max-w-xl">{t.beta_note}</p>
+        </section>
 
-      <section className="search-panel mt-8 p-5 sm:p-7">
-        <label htmlFor="situasi" className="block text-base font-semibold text-heading mb-3">
-          {t.form_label}
-        </label>
-        <textarea
-          id="situasi"
-          rows={3}
-          maxLength={500}
-          aria-describedby="situasi-limit"
-          value={situasi}
-          onChange={(e) => setSituasi(e.target.value)}
-          placeholder={t.form_placeholder}
-          className="w-full rounded-xl border border-line bg-paper px-4 py-3 text-base leading-relaxed placeholder:text-muted situation-input resize-y"
-        />
-        <p id="situasi-limit" className="mt-2 text-xs text-muted text-right">{situasi.length}/500</p>
-        <button
-          type="button"
-          onClick={() => carikan()}
-          disabled={status === 'loading' || situasi.trim().length < 3}
-          className="mt-4 w-full px-5 py-3.5 rounded-xl bg-brand text-white font-semibold hover:bg-heading transition-colors disabled:opacity-50 disabled:cursor-not-allowed min-h-[48px] cursor-pointer"
-        >
-          {status === 'loading' ? t.form_searching : t.form_button}
-        </button>
-        <details className="mt-3">
-          <summary className="disclosure-summary min-h-11 text-sm font-medium text-brand"><span>{locale === 'en' ? 'Try an example situation' : 'Coba contoh situasi'}</span><svg className="disclosure-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m6 9 6 6 6-6" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" /></svg></summary>
-          <div className="mt-2 flex flex-wrap gap-2">
-          {t.samples.map((c: string) => (
-            <button
-              key={c}
-              type="button"
-              onClick={() => carikan(c)}
-              disabled={status === "loading"}
-              className="sample-query text-sm px-3 py-2 rounded-lg text-brand font-medium hover:bg-paper transition-colors min-h-[44px] cursor-pointer"
-            >
-              {c}
-            </button>
-          ))}
-        </div>
-        </details>
-      </section>
-
-        </div>
-        <aside className="home-notebook">
-          <p className="editorial-label">{locale === 'en' ? 'From the reading room' : 'Dari ruang baca'}</p>
-          {quote}
-          <nav aria-label={locale === 'en' ? 'Explore readings' : 'Jelajahi bacaan'}>
-            <Link href={ROUTES.dhikr[locale]}>{locale === 'en' ? 'Morning & evening dhikr' : 'Dzikir pagi dan petang'} <span aria-hidden="true">↗</span></Link>
-            <Link href={ROUTES.readings[locale]}>{locale === 'en' ? 'Quran readings' : 'Tadabur Al-Qur’an'} <span aria-hidden="true">↗</span></Link>
-          </nav>
-        </aside>
+        <section className="search-panel p-5 sm:p-7">
+          <label htmlFor="situasi" className="block text-base font-semibold text-heading mb-3">
+            {t.form_label}
+          </label>
+          <textarea
+            id="situasi"
+            rows={3}
+            maxLength={500}
+            aria-describedby="situasi-limit"
+            value={situasi}
+            onChange={(e) => setSituasi(e.target.value)}
+            placeholder={t.form_placeholder}
+            className="w-full rounded-xl border border-line bg-paper px-4 py-3 text-base leading-relaxed placeholder:text-muted situation-input resize-y"
+          />
+          <p id="situasi-limit" className="mt-2 text-xs text-muted text-right">{situasi.length}/500</p>
+          <button
+            type="button"
+            onClick={() => carikan()}
+            disabled={status === 'loading' || situasi.trim().length < 3}
+            className="mt-4 w-full px-5 py-3.5 rounded-xl bg-brand text-white font-semibold hover:bg-heading transition-colors disabled:opacity-50 disabled:cursor-not-allowed min-h-[48px] cursor-pointer"
+          >
+            {status === 'loading' ? t.form_searching : t.form_button}
+          </button>
+          <details className="mt-3">
+            <summary className="disclosure-summary min-h-11 text-sm font-medium text-brand"><span>{locale === 'en' ? 'Try an example situation' : 'Coba contoh situasi'}</span><svg className="disclosure-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m6 9 6 6 6-6" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" /></svg></summary>
+            <div className="mt-2 flex flex-wrap gap-2">
+              {t.samples.map((c: string) => (
+                <button
+                  key={c}
+                  type="button"
+                  onClick={() => carikan(c)}
+                  disabled={status === "loading"}
+                  className="sample-query text-sm px-3 py-2 rounded-lg text-brand font-medium hover:bg-paper transition-colors min-h-[44px] cursor-pointer"
+                >
+                  {c}
+                </button>
+              ))}
+            </div>
+          </details>
+        </section>
       </div>
 
       <section ref={resultsSection} id="hasil-doa" className="search-results mt-8 space-y-6" aria-live="polite" aria-busy={status === 'loading'}>
@@ -144,6 +132,15 @@ export default function HomeClient({ quote }: { quote: ReactNode }) {
           </div>
         )}
       </section>
+
+      <aside className="home-notebook mt-10">
+        <p className="editorial-label">{locale === 'en' ? 'From the reading room' : 'Dari ruang baca'}</p>
+        {quote}
+        <nav aria-label={locale === 'en' ? 'Explore readings' : 'Jelajahi bacaan'}>
+          <Link href={ROUTES.dhikr[locale]}>{locale === 'en' ? 'Morning & evening dhikr' : 'Dzikir pagi dan petang'} <span aria-hidden="true">↗</span></Link>
+          <Link href={ROUTES.readings[locale]}>{locale === 'en' ? 'Quran readings' : 'Tadabur Al-Qur’an'} <span aria-hidden="true">↗</span></Link>
+        </nav>
+      </aside>
 
       <section className="mt-14">
         <h2 className="text-xl font-semibold text-heading">{t.how_title}</h2>
