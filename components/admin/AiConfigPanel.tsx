@@ -3,6 +3,7 @@
 import { useEffect, useState } from 'react';
 
 interface ProviderStatus {
+  enabled: boolean;
   slot?: number;
   name: string;
   model: string;
@@ -171,7 +172,10 @@ export default function AiConfigPanel() {
       const res = await fetch('/api/admin/settings', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ providerOrder: status?.providers.map(provider => provider.slot) }),
+        body: JSON.stringify({
+          providerOrder: status?.providers.map(provider => provider.slot),
+          disabledSlots: status?.providers.filter(provider => !provider.enabled).map(provider => provider.slot),
+        }),
       });
       const data = await res.json();
       if (!res.ok) {
@@ -179,7 +183,7 @@ export default function AiConfigPanel() {
         return;
       }
       setStatus(data.status);
-      setSimpanOk('Prioritas tersimpan untuk pencarian berikutnya.');
+      setSimpanOk('Pengaturan AI tersimpan untuk pencarian berikutnya.');
     } catch {
       setSimpanError('Gagal terhubung ke server.');
     } finally {
@@ -230,10 +234,10 @@ export default function AiConfigPanel() {
             {status.configured ? (
               <span className="text-brand font-semibold">Terkonfigurasi</span>
             ) : (
-              <span className="text-red-700 font-semibold">Belum dikonfigurasi</span>
+              <span className="text-red-700 font-semibold">{status.providers.length ? 'AI tidak aktif' : 'Belum dikonfigurasi'}</span>
             )}
           </p>
-          {status.configured && (
+          {status.providers.length > 0 && (
             <>
               <p>
                 <span className="font-semibold">Sumber:</span>{' '}
@@ -244,7 +248,7 @@ export default function AiConfigPanel() {
                   <div key={p.slot ?? i} className="rounded-xl bg-paper border border-line px-3.5 py-2.5">
                     <p className="font-semibold">
                       {i + 1}. {p.name}
-                      {i === 0 && <span className="ml-2 text-xs font-normal text-muted">(utama)</span>}
+                      {p.enabled && status.providers.findIndex(provider => provider.enabled) === i && <span className="ml-2 text-xs font-normal text-muted">(utama)</span>}
                     </p>
                     <p className="text-muted text-[13px] mt-0.5">
                       {p.model} · {p.baseUrl}
@@ -253,6 +257,17 @@ export default function AiConfigPanel() {
                       API Key: {p.apiKeyLast4} (disamarkan)
                       {p.orgIdSet ? ' · Org ID terisi' : ''}
                     </p>
+                    {status.priorityEditable && (
+                      <label className="reading-toggle mt-2">
+                        <input type="checkbox" checked={p.enabled} disabled={menyimpan} onChange={e => {
+                          const enabled = e.target.checked;
+                          setStatus({ ...status, providers: status.providers.map(provider => provider.slot === p.slot ? { ...provider, enabled } : provider) });
+                          setSimpanOk('');
+                          setSimpanError('');
+                        }} />
+                        Aktifkan {p.name}
+                      </label>
+                    )}
                     {status.priorityEditable && status.providers.length > 1 && (
                       <div className="flex gap-2 mt-2">
                         <button type="button" className="reader-button" aria-label={`Naikkan prioritas ${p.name}`} disabled={menyimpan || i === 0} onClick={() => pindahProvider(i, -1)}>Naik</button>
@@ -280,12 +295,12 @@ export default function AiConfigPanel() {
       {status?.source === 'env' ? (
         <div className="mt-6 rounded-2xl border border-line bg-surface p-6 text-sm text-muted leading-relaxed">
           <p>API key, model, dan endpoint diatur melalui Environment Variables di Netlify.</p>
-          {status.priorityEditable && status.providers.length > 1 && (
+          {status.priorityEditable && (
             <button type="button" className="reader-button mt-3" disabled={menyimpan} onClick={simpanPrioritas}>
-              {menyimpan ? 'Menyimpan…' : 'Simpan prioritas'}
+              {menyimpan ? 'Menyimpan…' : 'Simpan pengaturan AI'}
             </button>
           )}
-          {!status.priorityEditable && <p className="mt-2">Penyimpanan prioritas belum tersedia. Urutan mengikuti slot Netlify.</p>}
+          {!status.priorityEditable && <p className="mt-2">Pengaturan provider tidak dapat dimuat. Pencarian langsung tetap tersedia.</p>}
           {simpanError && <p role="alert" className="text-red-700 mt-2">{simpanError}</p>}
           {simpanOk && <p role="status" className="text-brand mt-2">{simpanOk}</p>}
         </div>
