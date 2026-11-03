@@ -1,10 +1,12 @@
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import { decryptText, encryptText } from './crypto';
+import { sbFetch, supabaseAdminConfigured } from './supabase';
 import { adminTokenConfigured } from './admin-auth';
 
 /** Satu provider AI (OpenAI-compatible). Urutan array = urutan prioritas failover. */
 export interface AiProvider {
+  slot?: number;
   /** Label bebas untuk status/log, mis. "ZenMux". */
   name: string;
   apiKey: string;
@@ -24,6 +26,7 @@ export const MAX_PROVIDERS = 3;
 export type SettingsSource = 'env' | 'file' | null;
 
 export interface ProviderStatus {
+  slot?: number;
   name: string;
   model: string;
   baseUrl: string;
@@ -38,6 +41,7 @@ export interface SettingsStatus {
   /** false bila file pengaturan tidak persisten (mis. /tmp di Vercel) */
   filePersistent: boolean;
   adminEnabled: boolean;
+  priorityEditable: boolean;
 }
 
 function settingsFilePath(): string {
@@ -113,7 +117,7 @@ function providersFromEnv(): AiProvider[] {
     },
     0
   );
-  if (p1) list.push(p1);
+  if (p1) list.push({ ...p1, slot: 1 });
   for (let i = 2; i <= MAX_PROVIDERS; i++) {
     const p = buildProvider(
       {
@@ -125,15 +129,47 @@ function providersFromEnv(): AiProvider[] {
       },
       i - 1
     );
-    if (p) list.push(p);
+    if (p) list.push({ ...p, slot: i });
   }
   return list;
 }
 
-export async function loadSettings(): Promise<{ settings: AiSettings | null; source: SettingsSource }> {
+const PRIORITY_TABLE = 'ai_provider_priority';
+
+export function validProviderOrder(value: unknown): value is number[] {
+  const slots = providersFromEnv().map(p => p.slot);
+  return Array.isArray(value) && slots.length > 0 && value.length === slots.length
+    && new Set(value).size === slots.length && value.every(slot => slots.includes(slot));
+}
+
+export async function saveProviderOrder(slots: number[]): Promise<void> {
+  const rows = await sbFetch<{ slots: number[] }[]>('PATCH', PRIORITY_TABLE, {
+    query: { singleton: 'eq.true' }, body: { slots }, returning: true,
+  }, 'service');
+  if (rows.length !== 1) throw new Error('Baris prioritas tidak tersedia.');
+}
+
+async function readProviderOrder(): Promise<number[] | undefined> {
+  if (!supabaseAdminConfigured()) return undefined;
+  try {
+    const rows = await sbFetch<{ slots: number[] }[]>('GET', PRIORITY_TABLE, {
+      query: { select: 'slots', singleton: 'eq.true' }, timeoutMs: 1500,
+    }, 'service');
+    return rows[0]?.slots;
+  } catch {
+    return undefined;
+  }
+}
+
+export async function loadSettings(): Promise<{ settings: AiSettings | null; source: SettingsSource; priorityEditable?: boolean }> {
   const envProviders = providersFromEnv();
   if (envProviders.length > 0) {
-    return { source: 'env', settings: { providers: envProviders, updatedAt: 'env' } };
+    const order = await readProviderOrder();
+    const providers = order
+      ? [...new Set([...order, ...envProviders.map(p => p.slot)])]
+        .flatMap(slot => envProviders.filter(provider => provider.slot === slot))
+      : envProviders;
+    return { source: 'env', settings: { providers, updatedAt: 'env' }, priorityEditable: !!order };
   }
   try {
     const raw = await fs.readFile(/* turbopackIgnore: true */ settingsFilePath(), 'utf8');
@@ -194,17 +230,19 @@ export async function saveSettingsFile(input: {
 }
 
 export async function getSettingsStatus(): Promise<SettingsStatus> {
-  const { settings, source } = await loadSettings();
+  const { settings, source, priorityEditable } = await loadSettings();
   return {
     configured: !!settings && settings.providers.length > 0,
     source,
     providers: (settings?.providers ?? []).map((p) => ({
+      slot: p.slot,
       name: p.name,
       model: p.model,
       baseUrl: p.baseUrl,
       apiKeyLast4: '••••' + p.apiKey.slice(-4),
       orgIdSet: !!p.orgId,
     })),
+    priorityEditable: !!priorityEditable,
     filePersistent: isFilePersistent(),
     adminEnabled: adminTokenConfigured(),
   };

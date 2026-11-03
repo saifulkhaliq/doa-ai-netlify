@@ -3,6 +3,7 @@
 import { useEffect, useState } from 'react';
 
 interface ProviderStatus {
+  slot?: number;
   name: string;
   model: string;
   baseUrl: string;
@@ -16,6 +17,7 @@ interface Status {
   providers: ProviderStatus[];
   filePersistent: boolean;
   adminEnabled: boolean;
+  priorityEditable: boolean;
 }
 
 interface ProviderForm {
@@ -151,6 +153,40 @@ export default function AiConfigPanel() {
     });
   }, []);
 
+  function pindahProvider(index: number, delta: number) {
+    if (!status) return;
+    const providers = [...status.providers];
+    const target = index + delta;
+    [providers[index], providers[target]] = [providers[target], providers[index]];
+    setStatus({ ...status, providers });
+    setSimpanOk('');
+    setSimpanError('');
+  }
+
+  async function simpanPrioritas() {
+    setSimpanError('');
+    setSimpanOk('');
+    setMenyimpan(true);
+    try {
+      const res = await fetch('/api/admin/settings', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ providerOrder: status?.providers.map(provider => provider.slot) }),
+      });
+      const data = await res.json();
+      if (!res.ok) {
+        setSimpanError(data.error ?? 'Gagal menyimpan prioritas.');
+        return;
+      }
+      setStatus(data.status);
+      setSimpanOk('Prioritas tersimpan untuk pencarian berikutnya.');
+    } catch {
+      setSimpanError('Gagal terhubung ke server.');
+    } finally {
+      setMenyimpan(false);
+    }
+  }
+
   async function simpan(e: React.FormEvent) {
     e.preventDefault();
     setSimpanError('');
@@ -205,7 +241,7 @@ export default function AiConfigPanel() {
               </p>
               <div className="pt-1 space-y-2">
                 {status.providers.map((p, i) => (
-                  <div key={i} className="rounded-xl bg-paper border border-line px-3.5 py-2.5">
+                  <div key={p.slot ?? i} className="rounded-xl bg-paper border border-line px-3.5 py-2.5">
                     <p className="font-semibold">
                       {i + 1}. {p.name}
                       {i === 0 && <span className="ml-2 text-xs font-normal text-muted">(utama)</span>}
@@ -217,6 +253,12 @@ export default function AiConfigPanel() {
                       API Key: {p.apiKeyLast4} (disamarkan)
                       {p.orgIdSet ? ' · Org ID terisi' : ''}
                     </p>
+                    {status.priorityEditable && status.providers.length > 1 && (
+                      <div className="flex gap-2 mt-2">
+                        <button type="button" className="reader-button" aria-label={`Naikkan prioritas ${p.name}`} disabled={menyimpan || i === 0} onClick={() => pindahProvider(i, -1)}>Naik</button>
+                        <button type="button" className="reader-button" aria-label={`Turunkan prioritas ${p.name}`} disabled={menyimpan || i === status.providers.length - 1} onClick={() => pindahProvider(i, 1)}>Turun</button>
+                      </div>
+                    )}
                   </div>
                 ))}
               </div>
@@ -237,8 +279,15 @@ export default function AiConfigPanel() {
 
       {status?.source === 'env' ? (
         <div className="mt-6 rounded-2xl border border-line bg-surface p-6 text-sm text-muted leading-relaxed">
-          Konfigurasi sedang diambil dari environment variable dan tidak dapat diubah lewat
-          panel ini. Ubah melalui dashboard Netlify (Site settings → Environment variables).
+          <p>API key, model, dan endpoint diatur melalui Environment Variables di Netlify.</p>
+          {status.priorityEditable && status.providers.length > 1 && (
+            <button type="button" className="reader-button mt-3" disabled={menyimpan} onClick={simpanPrioritas}>
+              {menyimpan ? 'Menyimpan…' : 'Simpan prioritas'}
+            </button>
+          )}
+          {!status.priorityEditable && <p className="mt-2">Penyimpanan prioritas belum tersedia. Urutan mengikuti slot Netlify.</p>}
+          {simpanError && <p role="alert" className="text-red-700 mt-2">{simpanError}</p>}
+          {simpanOk && <p role="status" className="text-brand mt-2">{simpanOk}</p>}
         </div>
       ) : (
         <form onSubmit={simpan} className="mt-6 space-y-5">

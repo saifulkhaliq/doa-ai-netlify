@@ -362,5 +362,36 @@ assert.equal(routeLocale('/tadabur/duas-258'), 'id');
   global.fetch = async () => Response.json([changedArabic]);
   assert.equal(await getReading('duas-258'), null, 'Changed Arabic must not use stale verse positions');
   global.fetch = realFetch;delete process.env.SUPABASE_URL;delete process.env.SUPABASE_ANON_KEY;
+  const { POST: updateSettings } = require('../app/api/admin/settings/route.ts');
+  const { loadSettings, getSettingsStatus } = require('../lib/settings.ts');
+  Object.assign(process.env, {
+    ADMIN_TOKEN: 'test-admin', OPENAI_API_KEY: 'test-first-key',
+    AI_PROVIDER_2_API_KEY: 'test-second-key', AI_PROVIDER_2_MODEL: 'test-model',
+    SUPABASE_URL: 'https://priority.invalid', SUPABASE_SERVICE_ROLE_KEY: 'test-service',
+  });
+  let slots = [1, 2, 3];
+  global.fetch = async (url, opts) => {
+    assert.equal(new URL(url).pathname, '/rest/v1/ai_provider_priority');
+    if (opts.method === 'PATCH') slots = JSON.parse(opts.body).slots;
+    return Response.json([{ slots }]);
+  };
+  const saveOrder = (providerOrder, authenticated = true) => updateSettings(new NextRequest('http://localhost/api/admin/settings', {
+    method: 'POST',
+    headers: authenticated ? { cookie: 'doa_admin=' + makeAdminSession() } : {},
+    body: JSON.stringify({ providerOrder }),
+  }));
+  assert.equal((await saveOrder([2, 1], false)).status, 401);
+  for (const invalid of [[2, 2], [2], [3, 1], ['2', 1]]) assert.equal((await saveOrder(invalid)).status, 400);
+  assert.deepEqual((await loadSettings()).settings.providers.map(p => p.slot), [1, 2]);
+  assert.equal((await saveOrder([2, 1])).status, 200);
+  assert.deepEqual((await loadSettings()).settings.providers.map(p => p.slot), [2, 1]);
+  const status = await getSettingsStatus();
+  assert.equal(status.priorityEditable, true);
+  assert(!JSON.stringify(status).includes('test-second-key'));
+  global.fetch = async () => Response.json({}, { status: 503 });
+  assert.equal((await saveOrder([1, 2])).status, 503);
+  assert.deepEqual((await loadSettings()).settings.providers.map(p => p.slot), [1, 2]);
+  assert.equal((await getSettingsStatus()).priorityEditable, false);
+  global.fetch = realFetch;
   console.log('PASS: corpus, publication gate, schedules, bilingual retrieval, aliases, signed sessions, AI ID isolation, invalid input and held collections');
 })().catch(e => { console.error(e); process.exitCode = 1; });
