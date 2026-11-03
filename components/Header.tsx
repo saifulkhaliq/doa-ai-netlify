@@ -83,8 +83,8 @@ export default function Header() {
   const tutup = () => setMenuBuka(false);
 
   return (
-    <header className="w-full border-b border-line bg-paper sticky top-0 z-40">
-      <div className="max-w-4xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-2">
+    <header className="site-header sticky top-0 z-40">
+      <div className="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-2">
         <Link
           href={ROUTES.home[locale]}
           className="flex items-center gap-2.5 shrink-0"

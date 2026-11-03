@@ -1,12 +1,14 @@
 'use client';
 
-import { useEffect, useRef } from 'react';
+import { useEffect, useRef, type ReactNode } from 'react';
+import Link from 'next/link';
+import { ROUTES } from '@/lib/routes';
 import { useHomeSearch } from './HomeSearchContext';
 import { useCollectionIds } from './useCollectionIds';
 import DoaCard, { type PublicDoa } from '@/components/DoaCard';
 import { useLocale } from '@/components/LocaleContext';
 
-export default function HomeClient() {
+export default function HomeClient({ quote }: { quote: ReactNode }) {
   const { locale, t } = useLocale();
   const { situasi, setSituasi, status, hasil, pesan, peringatan, carikan, pendingResultsScroll, consumeResultsScroll } = useHomeSearch();
   const resultsSection = useRef<HTMLElement>(null);
@@ -31,9 +33,12 @@ export default function HomeClient() {
   }
 
   return (
-    <div className="home-page pt-9 sm:pt-12">
+    <div className="home-page">
+      <div className="home-opening">
+        <div className="home-workspace">
       <section className="home-intro">
-        <h1 className="text-3xl sm:text-5xl font-normal tracking-tight text-heading">
+        <p className="editorial-label">{locale === 'en' ? 'A space for daily prayer' : 'Ruang doa sehari-hari'}</p>
+        <h1 className="text-heading">
           {t.hero_title_a}{' '}
           <br className="hidden sm:block" />
           {t.hero_title_b}
@@ -42,7 +47,7 @@ export default function HomeClient() {
         <p className="mt-3 text-sm text-muted max-w-xl">{t.beta_note}</p>
       </section>
 
-      <section className="search-panel mt-8 bg-surface rounded-2xl border border-line p-5 sm:p-7">
+      <section className="search-panel mt-8 p-5 sm:p-7">
         <label htmlFor="situasi" className="block text-base font-semibold text-heading mb-3">
           {t.form_label}
         </label>
@@ -82,6 +87,17 @@ export default function HomeClient() {
         </div>
         </details>
       </section>
+
+        </div>
+        <aside className="home-notebook">
+          <p className="editorial-label">{locale === 'en' ? 'From the reading room' : 'Dari ruang baca'}</p>
+          {quote}
+          <nav aria-label={locale === 'en' ? 'Explore readings' : 'Jelajahi bacaan'}>
+            <Link href={ROUTES.dhikr[locale]}>{locale === 'en' ? 'Morning & evening dhikr' : 'Dzikir pagi dan petang'} <span aria-hidden="true">↗</span></Link>
+            <Link href={ROUTES.readings[locale]}>{locale === 'en' ? 'Quran readings' : 'Tadabur Al-Qur’an'} <span aria-hidden="true">↗</span></Link>
+          </nav>
+        </aside>
+      </div>
 
       <section ref={resultsSection} id="hasil-doa" className="search-results mt-8 space-y-6" aria-live="polite" aria-busy={status === 'loading'}>
         {status === 'hasil' && hasil.length > 0 && (

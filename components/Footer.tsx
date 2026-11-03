@@ -7,8 +7,8 @@ import { ROUTES } from '@/lib/routes';
 export default function Footer() {
   const { t, locale } = useLocale();
   return (
-    <footer className="w-full border-t border-line mt-8">
-      <div className="max-w-3xl mx-auto px-4 sm:px-6 py-8 text-sm text-muted">
+    <footer className="site-footer mt-8">
+      <div className="max-w-6xl mx-auto px-4 sm:px-6 py-8 text-sm text-muted">
         <p className="font-semibold text-heading">{t.footer_head}</p>
         <p className="mt-2 leading-relaxed">{t.footer_body}</p>
         <p className="mt-3 text-xs leading-relaxed">{t.footer_note}</p>

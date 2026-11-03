@@ -75,3 +75,13 @@ surface classes; prayer text, fonts, routes and progress logic stay intact.
 Portion revision validation: lint and production build passed. Browser review
 of the locally served production home confirmed computed page #ffffff, panel
 #f5f7f6 and primary button #257457, matching the inspected reference.
+
+## Atelier and Furrow references
+
+The public shell and reading surfaces draw on Hallmark's Atelier and Furrow.
+Atelier informs the serif hierarchy, thin rules and paper stock. Furrow informs
+the contour illustration and reading index. The homepage uses a two-column
+opening on wider screens and a single column on small screens. The original
+search field, results scroll and reader state keep their existing behavior.
+
+Reference [Hallmark](https://github.com/Nutlope/hallmark).

@@ -35,11 +35,11 @@ textarea[lang="ar"] { font-size: 1.65rem; }
 .reading-toggle { display: flex; align-items: center; gap: .65rem; min-height: 44px; padding: .5rem .75rem; border: 1px solid var(--color-line); border-radius: .625rem; background: var(--color-surface); font-size: .875rem; }
 .reading-toggle input { width: 1.15rem; height: 1.15rem; accent-color: var(--color-brand); flex-shrink: 0; }
 #main-content:has(> .standalone-prayer) { margin-block-start: 1.5rem; }
-.reading-card { background: var(--color-surface); border: 1px solid var(--color-line); border-radius: 1rem; padding: clamp(1.25rem, 4vw, 2.5rem); }
+.reading-card { background: var(--color-paper); border: 1px solid var(--color-line); border-radius: .4rem; padding: clamp(1.25rem, 4vw, 2.5rem); box-shadow: 0 8px 24px -22px var(--color-accent); }
 .reading-card p { overflow-wrap: anywhere; }
 .reading-card .arab { padding-block: .2em; }
 .reader-controls { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .5rem; }
-.reader-button { min-height: 44px; padding: .65rem 1rem; border-radius: .625rem; background: var(--color-surface); border: 1px solid var(--color-line); color: var(--color-heading); font-weight: 600; }
+.reader-button { min-height: 44px; padding: .65rem 1rem; border-radius: .4rem; background: var(--color-surface); border: 1px solid var(--color-line); color: var(--color-heading); font-weight: 600; }
 .reader-button:hover { background: var(--color-paper); border-color: var(--color-brand); }
 .reader-button:disabled { opacity: .45; }
 .disclosure-summary { display: flex; align-items: center; justify-content: space-between; gap: 1rem; list-style: none; }
@@ -52,7 +52,6 @@ details[open] > .disclosure-summary .disclosure-chevron { transform: rotate(180d
 .reading-navigation .reader-button { padding-inline: .75rem; font-size: .875rem; }
 .situation-input:focus, .situation-input:focus-visible { outline: none; border-color: var(--color-brand); box-shadow: 0 0 0 1px var(--color-brand); }
 .search-results { scroll-margin-top: 1rem; }
-.home-intro h1 { max-width: 30ch; }
 .home-intro p { margin-inline: 0; }
 .sample-query { text-decoration: underline; text-decoration-color: var(--color-line); text-underline-offset: .3em; }
 .sample-query:hover { text-decoration-color: var(--color-brand); }
@@ -61,7 +60,6 @@ details[open] > .disclosure-summary .disclosure-chevron { transform: rotate(180d
 .how-steps > li::before { content: counter(step); color: var(--color-accent); font-size: .875rem; font-variant-numeric: tabular-nums; grid-row: span 2; padding-top: .15rem; }
 .how-steps > li > p { grid-column: 2; }
 main > div, main > section, main > article { padding-bottom: 1rem; }
-@media (min-width: 640px) { .home-intro h1 { font-size: clamp(2.25rem, 4vw, 2.75rem); } }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, *::before, *::after { animation: none !important; transition: none !important; } }
 
 /* Verse ornaments are presentation, never inserted into stored Quran text. */
@@ -72,3 +70,52 @@ main > div, main > section, main > article { padding-bottom: 1rem; }
 /* Lower Hafs pause signs toward their own line. Preserve the existing space as
    their shaping base; collapsing it produces a dotted-circle placeholder. */
 .waqf-mark { display: inline-block; position: relative; top: .7em; white-space: pre; }
+
+/* Editorial paper and ruled reading surfaces inspired by Atelier and Furrow. */
+.site-header { background: var(--color-surface); border-bottom: 1px solid var(--color-line); }
+.site-footer { background: var(--color-surface); border-top: 1px solid var(--color-line); }
+.site-footer p { max-width: 65ch; }
+#main-content:has(.home-page) { max-width: 72rem; }
+.home-page { padding-top: clamp(1.75rem, 5vw, 4.5rem); }
+.home-opening { display: grid; gap: clamp(1.5rem, 4vw, 4rem); align-items: start; }
+.home-workspace, .home-notebook { min-width: 0; }
+.editorial-label { display: flex; align-items: center; gap: .65rem; font-size: .78rem; font-weight: 600; color: var(--color-accent); }
+.editorial-label::before { content: ''; width: 1.5rem; border-top: 1px solid currentColor; }
+.home-intro h1 { margin-top: 1rem; max-width: 16ch; font-size: clamp(2.35rem, 5.2vw, 4.6rem); line-height: 1.06; }
+.search-panel { background: var(--color-paper); border: 1px solid var(--color-line); border-radius: .5rem; box-shadow: 0 8px 24px -22px var(--color-accent); }
+.home-notebook {
+  position: relative;
+  isolation: isolate;
+  padding: clamp(1.15rem, 3vw, 2rem);
+  background: var(--color-surface);
+  border: 1px solid var(--color-line);
+  border-radius: .25rem;
+  box-shadow: 0 12px 30px -24px var(--color-accent);
+}
+.home-notebook::before {
+  content: '';
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  pointer-events: none;
+  background: url('/reading-contours.svg') right top / min(100%, 26rem) auto no-repeat;
+  opacity: .38;
+}
+.home-notebook nav { display: grid; margin-top: 1rem; }
+.home-notebook nav a { display: flex; justify-content: space-between; gap: .75rem; align-items: center; min-height: 44px; border-top: 1px solid var(--color-line); color: var(--color-accent); }
+.home-notebook nav a:hover, .home-quote a:hover { text-decoration: underline; text-underline-offset: .2em; }
+.home-quote { margin-top: 1.5rem; }
+.home-quote .arab { font-size: clamp(1.45rem, 3vw, 2rem); }
+.home-quote-meaning { font-family: var(--font-editorial), Georgia, serif; font-size: clamp(1.05rem, 1.8vw, 1.25rem); margin-block: .75rem; }
+.home-quote figcaption { display: grid; font-size: .8rem; color: var(--color-muted); }
+.home-quote a { display: flex; min-height: 44px; align-items: center; justify-self: start; color: var(--color-accent); text-decoration: underline; text-underline-offset: .2em; }
+.home-page > .search-results, .home-page > section:last-child { max-width: 48rem; margin-inline: auto; }
+.reading-card h1, .reading-card h2 { font-family: var(--font-editorial), Georgia, serif; font-weight: 400; }
+@media (min-width: 880px) {
+  .home-opening { grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); }
+  .home-notebook { margin-top: 2.75rem; }
+}
+
+.reading-index { background: var(--color-paper); border-block: 1px solid var(--color-line); }
+.reading-index li a:hover { background: var(--color-surface); }
+.reading-index li a > span > span:last-child { font-family: var(--font-editorial), Georgia, serif; font-weight: 400; }
