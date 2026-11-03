@@ -33,6 +33,7 @@ type SbRole = 'anon' | 'service';
 interface SbOptions {
   query?: Record<string, string>;
   body?: unknown;
+  timeoutMs?: number;
   /** Minta representasi baris hasil (untuk POST/PATCH). */
   returning?: boolean;
 }
@@ -76,7 +77,7 @@ export async function sbFetch<T = unknown>(
   try {
     res = await fetch(url, {
       method,
-      signal: AbortSignal.timeout(10000),
+      signal: AbortSignal.timeout(opts.timeoutMs ?? 10000),
       cache: "no-store",
       headers: headers(role, opts.returning ?? (method === 'POST' || method === 'PATCH')),
       body: opts.body === undefined ? undefined : JSON.stringify(opts.body),

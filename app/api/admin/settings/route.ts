@@ -1,6 +1,6 @@
 import { NextRequest, NextResponse } from 'next/server';
 import { ADMIN_COOKIE, verifyAdminSession } from '@/lib/admin-auth';
-import { getSettingsStatus, loadSettings, saveSettingsFile, MAX_PROVIDERS } from '@/lib/settings';
+import { getSettingsStatus, loadSettings, saveSettingsFile, saveProviderOrder, validProviderOrder, MAX_PROVIDERS } from '@/lib/settings';
 
 
 function unauthorized(req: NextRequest) {
@@ -21,6 +21,25 @@ export async function POST(req: NextRequest) {
     return NextResponse.json({ error: 'Tidak diizinkan.' }, { status: 401 });
   }
 
+  let body: unknown;
+  try {
+    body = await req.json();
+  } catch {
+    return NextResponse.json({ error: 'Permintaan tidak valid.' }, { status: 400 });
+  }
+  const b = (body ?? {}) as { providers?: unknown; providerOrder?: unknown };
+  if (b.providerOrder !== undefined) {
+    if (!validProviderOrder(b.providerOrder)) {
+      return NextResponse.json({ error: 'Urutan harus memuat setiap slot provider aktif tepat sekali.' }, { status: 400 });
+    }
+    try {
+      await saveProviderOrder(b.providerOrder);
+    } catch {
+      return NextResponse.json({ error: 'Urutan belum tersimpan. Penyimpanan prioritas tidak tersedia.' }, { status: 503 });
+    }
+    return NextResponse.json({ ok: true, status: await getSettingsStatus() });
+  }
+
   const { source } = await loadSettings();
   if (source === 'env') {
     // Kunci dari environment variable tidak boleh ditimpa lewat UI.
@@ -29,14 +48,6 @@ export async function POST(req: NextRequest) {
       { status: 409 }
     );
   }
-
-  let body: unknown;
-  try {
-    body = await req.json();
-  } catch {
-    return NextResponse.json({ error: 'Permintaan tidak valid.' }, { status: 400 });
-  }
-  const b = body as { providers?: unknown };
 
   if (!Array.isArray(b.providers) || b.providers.length === 0) {
     return NextResponse.json({ error: 'Minimal satu provider harus diisi.' }, { status: 400 });
