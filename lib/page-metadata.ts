@@ -4,8 +4,8 @@ import { ROUTES, type PageKey } from './routes';
 
 const copy = {
   home: {
-    id: ['Teman Doa Harianmu', 'Ceritakan situasimu. Temukan doa dan dzikir dari korpus yang ditelaah dengan rujukan sumber. AI tidak mengarang doa.'],
-    en: ['Your Daily Prayer Companion', 'Describe your situation. Find prayers and dhikr from a reviewed corpus with source references. AI does not compose prayers.'],
+    id: ['Doa Harian dan Dzikir Sesuai Situasi', 'Ceritakan situasimu. Temukan doa dan dzikir dari korpus yang ditelaah dengan rujukan sumber. AI tidak mengarang doa.'],
+    en: ['Daily Duas and Dhikr for Your Situation', 'Describe your situation. Find prayers and dhikr from a reviewed corpus with source references. AI does not compose prayers.'],
   },
   dhikr: {
     id: ['Dzikir Pagi & Petang', 'Bacaan dzikir pagi dan petang dengan teks Arab, transliterasi, arti, dan rujukan sumber.'],
@@ -30,6 +30,7 @@ export function pageMetadata(page: PageKey, locale: Locale): Metadata {
   const path = ROUTES[page][locale];
   return {
     title, description,
+    ...(page === 'collection' ? { robots: { index: false, follow: true } } : {}),
     alternates: { canonical: path, languages: { id: ROUTES[page].id, en: ROUTES[page].en, 'x-default': ROUTES[page].id } },
     openGraph: { title: `${title} · DOA-AI`, description, url: path, locale: locale === 'en' ? 'en_US' : 'id_ID', alternateLocale: [locale === 'en' ? 'id_ID' : 'en_US'], siteName: 'DOA-AI', type: 'website' },
     twitter: { card: 'summary', title: `${title} · DOA-AI`, description },

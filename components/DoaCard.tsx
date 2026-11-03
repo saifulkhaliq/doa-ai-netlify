@@ -1,3 +1,5 @@
+import Link from 'next/link';
+import { prayerPath } from '@/lib/routes';
 import type { Locale } from '@/lib/i18n';
 import { STRINGS } from '@/lib/i18n';
 import SourceGrade from './SourceGrade';
@@ -17,6 +19,7 @@ export interface Sumber {
 
 export interface PublicDoa {
   id: string;
+  canonical_id?: string;
   judul: string;
   judul_en: string;
   situasi: string;
@@ -38,9 +41,10 @@ interface Props {
   onSave?: () => void;
   saved?: boolean;
   embedded?: boolean;
+  standalone?: boolean;
 }
 
-export default function DoaCard({ doa, locale, onSave, saved, embedded = false }: Props) {
+export default function DoaCard({ doa, locale, onSave, saved, embedded = false, standalone = false }: Props) {
   const t = STRINGS[locale];
   const en = locale === 'en';
   const title = en ? doa.judul_en : doa.judul;
@@ -48,7 +52,13 @@ export default function DoaCard({ doa, locale, onSave, saved, embedded = false }
   return (
     <article className={embedded ? "px-5 pb-6 pt-2 sm:px-6" : "reading-card"} aria-label={embedded ? title : undefined}>
       {situation && situation !== title && <p className="text-xs font-semibold uppercase tracking-widest text-accent">{situation}</p>}
-      {!embedded && <h2 className="mt-1 text-xl font-bold text-heading">{title}</h2>}
+      {standalone && <h1 className="mt-1 text-2xl font-bold text-heading">{title}</h1>}
+      {!standalone && !embedded && <h2 className="mt-1 text-xl font-bold text-heading">{title}</h2>}
+      {!standalone && doa.canonical_id && (
+        <Link className="inline-flex min-h-11 items-center text-sm text-brand underline" href={prayerPath(doa.canonical_id, locale)}>
+          {en ? 'Open prayer page' : 'Buka halaman doa'}
+        </Link>
+      )}
 
       <p lang="ar" dir="rtl" className="arab text-[1.7rem] sm:text-4xl text-heading text-right mt-6">
         <QuranArabicText id={doa.id} text={doa.arab} en={en} />

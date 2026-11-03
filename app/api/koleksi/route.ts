@@ -1,3 +1,4 @@
+import { canonicalCorpusId } from '@/lib/corpus-id';
 import { NextRequest, NextResponse } from 'next/server';
 import { getCorpusTayang } from '@/lib/korpus-store';
 export async function GET(req: NextRequest) {
@@ -12,7 +13,7 @@ export async function GET(req: NextRequest) {
       const e = byId.get(id);
       if (!e) return [];
       const { judul, judul_en, arab, transliterasi, transliterasi_en, arti, arti_en, sumber, konteks, konteks_en } = e;
-      return [{ id, judul, judul_en, arab, transliterasi, transliterasi_en, arti, arti_en, sumber, konteks, konteks_en, alasan: '', alasan_en: '' }];
+      return [{ id, canonical_id: canonicalCorpusId(e.id), judul, judul_en, arab, transliterasi, transliterasi_en, arti, arti_en, sumber, konteks, konteks_en, alasan: '', alasan_en: '' }];
     });
     return NextResponse.json({ hasil }, { headers: { 'Cache-Control': 'no-store' } });
   } catch { return NextResponse.json({ error: 'Collection unavailable' }, { status: 503 }); }

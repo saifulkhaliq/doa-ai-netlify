@@ -232,10 +232,6 @@ export default function CorpusManager() {
     let perubahan: ReturnType<typeof formKePerubahan>;
     try { perubahan = formKePerubahan(form); }
     catch { setError('Periksa kembali bukti telaah.'); return; }
-    if (!perubahan.id) {
-      setError("ID wajib diisi (huruf kecil, angka, strip, mis. doa-tawaf-1).");
-      return;
-    }
     if (!perubahan.arab) {
       setError("Teks Arab wajib diisi.");
       return;
@@ -594,17 +590,7 @@ export default function CorpusManager() {
               </p>
             )}
 
-            <Field id="cm-id" title="ID" wajib>
-              <input
-                id="cm-id"
-                value={form.id}
-                onChange={(e) => setForm({ ...form, id: e.target.value })}
-                disabled={modeEdit}
-                placeholder="doa-tawaf-1"
-                autoComplete="off"
-                className={inputCls + (modeEdit ? " opacity-60" : "")}
-              />
-            </Field>
+            {modeEdit && <p className="text-sm text-muted">ID <code>{form.id}</code></p>}
 
             <div className="grid sm:grid-cols-2 gap-4">
               <Field id="cm-judul" title="Judul (Indonesia)" wajib>

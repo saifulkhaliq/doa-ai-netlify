@@ -1,3 +1,4 @@
+import { canonicalCorpusId, newCorpusId } from './corpus-id';
 import curatedSeed from '../data/curated-corpus';
 import { sbFetch, supabaseAdminConfigured, supabasePublicConfigured } from './supabase';
 import type { DoaEntry, StatusTelaah } from './corpus';
@@ -265,6 +266,12 @@ export async function getCorpusSemua(): Promise<{ entries: DoaEntry[]; origin: K
   return { entries: rows.map(dariBaris), origin: 'supabase' };
 }
 
+// Keep existing browser collection and dhikr session keys readable.
+function publicEntry(row: Record<string, unknown>): DoaEntry {
+  const entry = dariBaris(row);
+  return typeof row.legacy_id === 'string' ? { ...entry, id: row.legacy_id } : entry;
+}
+
 /**
  * Hanya entri 'disetujui' — satu-satunya yang boleh dipakai jalur publik.
  * Baca via anon key (RLS menegakkan filter di database). Fallback ke seed.
@@ -274,7 +281,22 @@ export async function getCorpusTayang(): Promise<DoaEntry[]> {
     return (await dariSeed()).filter((e) => e.status === 'disetujui' && e.jenis_materi !== 'ayat_renungan' && publicationIssues(e).length === 0);
   }
   const rows = await readAllRows({ select: '*', status: 'eq.disetujui', jenis_materi: 'in.(doa,dzikir)', order: 'created_at.asc,id.asc' }, 'anon');
-  return rows.map(dariBaris).filter((e) => e.status === 'disetujui' && publicationIssues(e).length === 0);
+  return rows.map(publicEntry).filter((e) => e.status === 'disetujui' && publicationIssues(e).length === 0);
+}
+
+export async function getPrayerTayang(id: string): Promise<DoaEntry | undefined> {
+  if (!ID_RE.test(id)) return undefined;
+  if (supabasePublicConfigured()) {
+    const rows = await sbFetch<Record<string, unknown>[]>('GET', TABEL, {
+      query: { select: '*', id: `eq.${id}`, status: 'eq.disetujui', jenis_materi: 'in.(doa,dzikir)', limit: '1' },
+    }, 'anon');
+    if (rows.length) {
+      const entry = publicEntry(rows[0]);
+      return entry.status === 'disetujui' && publicationIssues(entry).length === 0 ? entry : undefined;
+    }
+  }
+  // Before migration, canonical URLs resolve from old keys. After migration, this also resolves old URLs.
+  return (await getCorpusTayang()).find(entry => entry.id === id || canonicalCorpusId(entry.id) === id);
 }
 
 // ---------------- Tulis (wajib Supabase; tidak ada fallback tulis) ----------------
@@ -292,7 +314,7 @@ export async function getDzikirTayang(jenis: 'pagi' | 'petang'): Promise<Schedul
     schedules = await sbFetch<Schedule[]>('GET', 'dzikir_schedule', {
       query: { select: '*,doa_entries!inner(*)', order: 'urutan.asc' },
     }, 'anon');
-    byId = new Map(schedules.filter(s => s.doa_entries).map(s => [s.entry_id, dariBaris(s.doa_entries!)]));
+    byId = new Map(schedules.filter(s => s.doa_entries).map(s => [s.entry_id, publicEntry(s.doa_entries!)]));
   } else {
     schedules = seedSchedule as Schedule[];
     byId = new Map((await getCorpusTayang()).map(e => [e.id, e]));
@@ -324,9 +346,7 @@ async function ambilSatu(id: string): Promise<DoaEntry | null> {
  */
 export async function tambahDraf(input: unknown): Promise<DoaEntry> {
   butuhAdmin();
-  const entry = normalizeCorpusEntry({ ...((input ?? {}) as Record<string, unknown>), status: 'draf' });
-  const duplikat = await ambilSatu(entry.id);
-  if (duplikat) throw new Error(`ID "${entry.id}" sudah dipakai entri lain.`);
+  const entry = normalizeCorpusEntry({ ...((input ?? {}) as Record<string, unknown>), id: newCorpusId(), status: 'draf' });
   const rows = await sbFetch<Record<string, unknown>[]>('POST', TABEL, {
     body: keBaris(entry),
     returning: true,
