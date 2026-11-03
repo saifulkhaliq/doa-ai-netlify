@@ -42,7 +42,7 @@ export default async function HomeQuote({ locale }: { locale: Locale }) {
         <p className="home-quote-meaning">{en ? quote.meaning_en : quote.meaning_id}</p>
       </blockquote>
       <figcaption>
-        <a href={quote.source_url}>{quote.reference}</a>
+        <a href={quote.source_url} target="_blank" rel="noopener noreferrer">{quote.reference}</a>
         <span>{[kind, grade, quote.excerpt && (en ? 'Excerpt' : 'Petikan')].filter(Boolean).join(' · ')}</span>
       </figcaption>
     </figure>

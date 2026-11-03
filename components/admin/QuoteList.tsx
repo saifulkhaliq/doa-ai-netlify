@@ -125,7 +125,7 @@ export default function QuoteList() {
               {kinds[quote.kind]} · {quote.status === 'disetujui' ? 'Disetujui' : 'Draf'}
               {quote.excerpt && ' · Petikan'}
             </p>
-            <h3 className="mt-1 font-semibold"><a href={quote.source_url} className="underline underline-offset-4">{quote.reference}</a></h3>
+            <h3 className="mt-1 font-semibold"><a href={quote.source_url} target="_blank" rel="noopener noreferrer" className="underline underline-offset-4">{quote.reference}</a></h3>
             {quote.kind !== 'quran' && <p className="mt-1 text-sm text-muted">{grades[quote.grade] ?? quote.grade}</p>}
             <p lang="ar" dir="rtl" className="arab mt-4 text-2xl">{quote.arabic}</p>
             <p className="mt-3">{quote.meaning_id}</p>
