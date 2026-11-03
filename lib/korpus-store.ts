@@ -43,7 +43,7 @@ export const WAJIB_INDONESIA = ['judul', 'arti', 'transliterasi', 'konteks'] as 
 const TABEL = 'doa_entries';
 
 /** Baris DB (snake_case) -> DoaEntry. */
-function dariBaris(r: Record<string, unknown>): DoaEntry {
+export function dariBaris(r: Record<string, unknown>): DoaEntry {
   const s = (r.sumber ?? {}) as Record<string, unknown>;
   return {
     id: String(r.id ?? ''),
