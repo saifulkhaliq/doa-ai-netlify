@@ -148,3 +148,23 @@ Belum ada cron yang dibangun — ini hanya skema siap pakai.
 *Ditulis 2026-10-13 (revisi: migrasi Supabase).*
 
 
+
+## ID dan tautan publik
+
+ID korpus memakai awalan `doa-` dengan 32 digit heksadesimal. ID bersifat
+tetap setelah dibuat. Sumber, judul dan tema tetap dicatat di field
+masing-masing. Admin membuat ID otomatis ketika menambah draf. Kedua skrip
+ingestion menghasilkan ID stabil agar impor yang diulang dapat mengenali
+entri lama dan tetap hanya menambah draf.
+
+- Doa dan dzikir menggunakan `/doa/{id}` serta `/en/prayers/{id}`.
+- Bacaan tadabur menggunakan `/tadabur/{id}` serta `/en/readings/{id}`.
+- Sitemap berisi URL kanonis publik. `robots.txt` menunjuk ke sitemap.
+- Kolom `legacy_id` menjaga tautan lama dan identitas pada koleksi serta sesi
+  dzikir yang sudah disimpan di perangkat.
+
+Untuk peluncuran, deploy aplikasi yang bisa membaca kedua format ID terlebih
+dahulu. Setelah deploy siap, jalankan migrasi
+`20261103190000_uniform_corpus_ids.sql` pada database. Migrasi memindahkan
+primary key beserta relasi jadwal dzikir dan alias dalam satu transaksi.
+Verifikasi jumlah per status, jadwal, akses anonim, dan URL kanonis setelahnya.

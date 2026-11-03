@@ -129,6 +129,10 @@ async function sbInsertDraf(daftars) {
   return res.json();
 }
 
+function canonicalId(id) {
+  return /^doa-[0-9a-f]{32}$/.test(id) ? id : 'doa-' + crypto.createHash('md5').update('doa-ai:' + id).digest('hex');
+}
+
 async function utama() {
   console.log(`[quran-ingest] quran.com/duas${DRY_RUN ? ' (DRY RUN)' : ''}${SQL_OUT ? ` (SQL OUT: ${SQL_OUT})` : ''}`);
 
@@ -138,7 +142,7 @@ async function utama() {
   } else if (SQL_OUT) {
     const lokal = bacaKorpusLokal();
     ada = new Set(lokal.map((e) => hashArab(e.arab ?? '')));
-    idAda = new Set(lokal.map((e) => String(e.id).toLowerCase()));
+    idAda = new Set(lokal.map((e) => canonicalId(String(e.id))));
     console.log(`[quran-ingest] dedup dari data/corpus.json lokal: ${lokal.length} entri`);
   } else {
     if (!SB_URL || !SB_KEY) {
@@ -147,7 +151,7 @@ async function utama() {
     }
     const eksisting = await sbAmbilEksisting();
     ada = new Set(eksisting.map((e) => hashArab(e.arab ?? '')));
-    idAda = new Set(eksisting.map((e) => String(e.id).toLowerCase()));
+    idAda = new Set(eksisting.map((e) => canonicalId(String(e.id))));
     console.log(`[quran-ingest] korpus Supabase saat ini: ${eksisting.length} entri`);
   }
 
@@ -202,7 +206,7 @@ async function utama() {
       if (ada.has(hashArab(arab))) { console.log(`[quran-ingest] lewati (duplikat): ${ref}`); dilewati++; continue; }
 
       const [surahNo, rentang] = ref.split(':');
-      const entriId = `quran-dua-${surahNo}-${rentang.replace(/-/g, '-')}`;
+      const entriId = canonicalId(`quran-dua-${surahNo}-${rentang}`);
       if (idAda.has(entriId)) { console.log(`[quran-ingest] lewati (id sudah ada): ${entriId}`); dilewati++; continue; }
 
       const namaSurah = chapters[surahNo]?.transliteratedName || `Surah ${surahNo}`;
