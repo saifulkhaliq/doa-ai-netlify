@@ -130,7 +130,7 @@ async function sbInsertDraf(daftars) {
 }
 
 function canonicalId(id) {
-  return /^doa-[0-9a-f]{32}$/.test(id) ? id : 'doa-' + crypto.createHash('md5').update('doa-ai:' + id).digest('hex');
+  return /^doa-[0-9a-f]{16}(?:[0-9a-f]{16})?$/.test(id) ? id : 'doa-' + crypto.createHash('md5').update('doa-ai:' + id).digest('hex');
 }
 
 async function utama() {
@@ -142,7 +142,7 @@ async function utama() {
   } else if (SQL_OUT) {
     const lokal = bacaKorpusLokal();
     ada = new Set(lokal.map((e) => hashArab(e.arab ?? '')));
-    idAda = new Set(lokal.map((e) => canonicalId(String(e.id))));
+    idAda = new Set(lokal.map((e) => canonicalId(String(e.id)).slice(0, 20)));
     console.log(`[quran-ingest] dedup dari data/corpus.json lokal: ${lokal.length} entri`);
   } else {
     if (!SB_URL || !SB_KEY) {
@@ -151,7 +151,7 @@ async function utama() {
     }
     const eksisting = await sbAmbilEksisting();
     ada = new Set(eksisting.map((e) => hashArab(e.arab ?? '')));
-    idAda = new Set(eksisting.map((e) => canonicalId(String(e.id))));
+    idAda = new Set(eksisting.map((e) => canonicalId(String(e.id)).slice(0, 20)));
     console.log(`[quran-ingest] korpus Supabase saat ini: ${eksisting.length} entri`);
   }
 
@@ -207,7 +207,7 @@ async function utama() {
 
       const [surahNo, rentang] = ref.split(':');
       const entriId = canonicalId(`quran-dua-${surahNo}-${rentang}`);
-      if (idAda.has(entriId)) { console.log(`[quran-ingest] lewati (id sudah ada): ${entriId}`); dilewati++; continue; }
+      if (idAda.has(entriId.slice(0, 20))) { console.log(`[quran-ingest] lewati (id sudah ada): ${entriId}`); dilewati++; continue; }
 
       const namaSurah = chapters[surahNo]?.transliteratedName || `Surah ${surahNo}`;
       const transliterasi_en = verses
@@ -217,7 +217,7 @@ async function utama() {
         .map((v) => bersihTeks(v.translations?.[0]?.text))
         .filter(Boolean).join(' ');
 
-      ada.add(hashArab(arab)); idAda.add(entriId);
+      ada.add(hashArab(arab)); idAda.add(entriId.slice(0, 20));
       drafBaru.push({
         id: entriId,
         judul: '',

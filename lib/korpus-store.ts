@@ -1,4 +1,4 @@
-import { canonicalCorpusId, newCorpusId } from './corpus-id';
+import { canonicalCorpusId, newCorpusId, shortCorpusId } from './corpus-id';
 import curatedSeed from '../data/curated-corpus';
 import { sbFetch, supabaseAdminConfigured, supabasePublicConfigured } from './supabase';
 import type { DoaEntry, StatusTelaah } from './corpus';
@@ -47,6 +47,8 @@ function dariBaris(r: Record<string, unknown>): DoaEntry {
   const s = (r.sumber ?? {}) as Record<string, unknown>;
   return {
     id: String(r.id ?? ''),
+    slug: typeof r.slug === 'string' ? r.slug : undefined,
+    previous_id: typeof r.previous_id === 'string' ? r.previous_id : undefined,
     judul: String(r.judul ?? ''),
     judul_en: String(r.judul_en ?? ''),
     situasi: String(r.situasi ?? ''),
@@ -269,7 +271,8 @@ export async function getCorpusSemua(): Promise<{ entries: DoaEntry[]; origin: K
 // Keep existing browser collection and dhikr session keys readable.
 function publicEntry(row: Record<string, unknown>): DoaEntry {
   const entry = dariBaris(row);
-  return typeof row.legacy_id === 'string' ? { ...entry, id: row.legacy_id } : entry;
+  const id = typeof row.legacy_id === 'string' ? row.legacy_id : entry.previous_id ?? entry.id;
+  return { ...entry, id };
 }
 
 /**
@@ -296,7 +299,7 @@ export async function getPrayerTayang(id: string): Promise<DoaEntry | undefined>
     }
   }
   // Before migration, canonical URLs resolve from old keys. After migration, this also resolves old URLs.
-  return (await getCorpusTayang()).find(entry => entry.id === id || canonicalCorpusId(entry.id) === id);
+  return (await getCorpusTayang()).find(entry => entry.slug === id || entry.id === id || entry.previous_id === id || canonicalCorpusId(entry.id) === id || shortCorpusId(entry.id) === id);
 }
 
 // ---------------- Tulis (wajib Supabase; tidak ada fallback tulis) ----------------

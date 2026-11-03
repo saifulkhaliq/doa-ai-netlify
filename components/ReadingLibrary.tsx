@@ -28,7 +28,7 @@ export default function ReadingLibrary({ entries }: { entries: ReadingSummary[] 
     </div>
     <p role="status" aria-atomic="true" className="mt-5 mb-3 text-sm text-muted">{en ? `${filtered.length} of ${entries.length} passages` : `${filtered.length} dari ${entries.length} bacaan`}</p>
     {filtered.length ? <ul className="divide-y divide-line rounded-2xl border border-line bg-surface overflow-hidden">
-      {filtered.map(e => <li key={e.id}><Link href={readingPath(e.id, locale)} className="flex items-center justify-between gap-4 px-5 py-5 min-h-20 hover:bg-paper focus-visible:relative focus-visible:z-10 focus-visible:outline-offset-[-4px]">
+      {filtered.map(e => <li key={e.id}><Link href={readingPath(e.slug ?? e.id, locale)} className="flex items-center justify-between gap-4 px-5 py-5 min-h-20 hover:bg-paper focus-visible:relative focus-visible:z-10 focus-visible:outline-offset-[-4px]">
         <span className="min-w-0"><span className="block text-xs font-semibold text-accent tracking-wide mb-1">{e.category === 'tilawah' ? (en ? 'RECITATION' : 'TILAWAH') : (en ? 'REFLECTION' : 'TADABUR')}<span className="text-muted"> · {e.references}</span></span><span className="block text-base sm:text-lg font-semibold text-heading">{en ? e.title_en : e.title}</span></span>
         <svg className="shrink-0 text-muted" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m9 5 7 7-7 7" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round"/></svg>
       </Link></li>)}

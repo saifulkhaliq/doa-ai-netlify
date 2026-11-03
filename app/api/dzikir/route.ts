@@ -1,4 +1,4 @@
-import { canonicalCorpusId } from '@/lib/corpus-id';
+import { shortCorpusId } from '@/lib/corpus-id';
 import { NextResponse } from 'next/server';
 import { getDzikirTayang } from '@/lib/korpus-store';
 
@@ -16,7 +16,7 @@ export async function GET(req: Request) {
     const daftar = await getDzikirTayang(jenis);
     const dzikir = daftar.map((e, i) => ({
       id: e.id,
-      canonical_id: canonicalCorpusId(e.id),
+      canonical_id: shortCorpusId(e.previous_id ?? e.id), slug: e.slug,
       judul: e.judul,
       judul_en: e.judul_en,
       arab: e.arab,

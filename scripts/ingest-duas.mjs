@@ -322,7 +322,7 @@ function bacaKorpusLokal() {
 }
 
 function canonicalId(id) {
-  return /^doa-[0-9a-f]{32}$/.test(id) ? id : 'doa-' + crypto.createHash('md5').update('doa-ai:' + id).digest('hex');
+  return /^doa-[0-9a-f]{16}(?:[0-9a-f]{16})?$/.test(id) ? id : 'doa-' + crypto.createHash('md5').update('doa-ai:' + id).digest('hex');
 }
 
 async function utama() {
@@ -336,7 +336,7 @@ async function utama() {
   } else if (SQL_OUT) {
     const lokal = bacaKorpusLokal();
     ada = new Set(lokal.map((e) => hashArab(e.arab ?? '')));
-    idAda = new Set(lokal.map((e) => canonicalId(String(e.id))));
+    idAda = new Set(lokal.map((e) => canonicalId(String(e.id)).slice(0, 20)));
     console.log(`[ingest] dedup dari data/corpus.json lokal: ${lokal.length} entri`);
   } else {
     if (!sbSiap()) {
@@ -346,7 +346,7 @@ async function utama() {
     }
     const eksisting = await sbAmbilEksisting();
     ada = new Set(eksisting.map((e) => hashArab(e.arab ?? '')));
-    idAda = new Set(eksisting.map((e) => canonicalId(String(e.id))));
+    idAda = new Set(eksisting.map((e) => canonicalId(String(e.id)).slice(0, 20)));
     console.log(`[ingest] korpus Supabase saat ini: ${eksisting.length} entri`);
   }
 
@@ -375,13 +375,13 @@ async function utama() {
         continue;
       }
       const entriId = canonicalId(`duas-${info.urlId}`);
-      if (idAda.has(entriId)) {
+      if (idAda.has(entriId.slice(0, 20))) {
         console.log(`[ingest] lewati (id sudah ada): ${entriId}`);
         dilewati++;
         continue;
       }
       ada.add(hashArab(p.arab));
-      idAda.add(entriId);
+      idAda.add(entriId.slice(0, 20));
       drafBaru.push({
         id: entriId,
         judul: '',

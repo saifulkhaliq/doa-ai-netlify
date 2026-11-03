@@ -1,6 +1,6 @@
 import type { MetadataRoute } from 'next';
 import { connection } from 'next/server';
-import { canonicalCorpusId } from '@/lib/corpus-id';
+import { prayerSegment } from '@/lib/corpus-id';
 import { getCorpusTayang } from '@/lib/korpus-store';
 import { prayerPath, ROUTES } from '@/lib/routes';
 import { getReadingSummaries } from '@/lib/reading-store';
@@ -22,10 +22,10 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const [readings, prayers] = await Promise.all([getReadingSummaries(), getCorpusTayang()]);
   return [
     ...pages.flatMap(route => localizedEntries(route.id, route.en)),
-    ...prayers.flatMap(({ id }) => {
-      const canonical = canonicalCorpusId(id);
+    ...prayers.flatMap(entry => {
+      const canonical = prayerSegment(entry);
       return localizedEntries(prayerPath(canonical, 'id'), prayerPath(canonical, 'en'));
     }),
-    ...readings.flatMap(({ id }) => localizedEntries(readingPath(id, 'id'), readingPath(id, 'en'))),
+    ...readings.flatMap(({ id, slug }) => localizedEntries(readingPath(slug ?? id, 'id'), readingPath(slug ?? id, 'en'))),
   ];
 }

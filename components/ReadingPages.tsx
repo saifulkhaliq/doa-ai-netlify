@@ -2,7 +2,7 @@ import { Suspense } from 'react';
 import { notFound, permanentRedirect } from 'next/navigation';
 import type { Metadata } from 'next';
 import { getReading, getReadingSummaries } from '@/lib/reading-store';
-import { findReading, readingAlias, readingId, readingManifest, readingPath } from '@/lib/readings';
+import { findReading, readingAlias, readingId, readingPath } from '@/lib/readings';
 import type { Locale } from '@/lib/i18n';
 import ReadingLibrary from './ReadingLibrary';
 import QuranReading from './QuranReading';
@@ -14,19 +14,26 @@ async function ReadingData({ params, locale }: { params: Promise<{id:string}>; l
   const { id } = await params;
   const alias = readingAlias(id);
   const entry = await getReading(alias ?? id);
-  const manifest = findReading(alias ?? id);
+  const manifest = entry && findReading(entry.id);
   if (!entry || !manifest) notFound();
-  if (id !== readingId(manifest.id)) {
-    permanentRedirect(readingPath(manifest.id, locale) + (alias ? '#verse-21-85' : ''));
+  const segment = entry.slug ?? readingId(manifest.id);
+  if (id !== segment) {
+    permanentRedirect(readingPath(segment, locale) + (alias ? '#verse-21-85' : ''));
   }
-  const index = readingManifest.findIndex(e => e.id === manifest.id);
-  return <QuranReading entry={entry} manifest={manifest} previous={readingManifest[index-1]?.id} next={readingManifest[index+1]?.id}/>;
+  const summaries = await getReadingSummaries();
+  const index = summaries.findIndex(e => e.id === manifest.id);
+  const previous = summaries[index - 1];
+  const next = summaries[index + 1];
+  return <QuranReading entry={entry} manifest={manifest} previous={previous?.slug ?? previous?.id} next={next?.slug ?? next?.id}/>;
 }
 export function ReaderPage(props: { params: Promise<{id:string}>;locale:Locale }) { return <Suspense fallback={<Loading locale={props.locale}/>}><ReadingData {...props}/></Suspense>; }
 export async function readerMetadata(params:Promise<{id:string}>,locale:Locale):Promise<Metadata> {
-  const {id}=await params;const item=findReading(readingAlias(id) || id);
-  if(!item)return {title:locale==='en'?'Passage not found':'Bacaan tidak ditemukan',robots:{index:false}};
+  const { id } = await params;
+  const entry = await getReading(readingAlias(id) ?? id);
+  const item = entry && findReading(entry.id);
+  if(!entry || !item)return {title:locale==='en'?'Passage not found':'Bacaan tidak ditemukan',robots:{index:false}};
   const title=locale==='en'?item.title_en:item.title;
-  const path=readingPath(item.id,locale);
-  return {title,description:`${title} · ${item.references}`,alternates:{canonical:path,languages:{id:readingPath(item.id,'id'),en:readingPath(item.id,'en'),'x-default':readingPath(item.id,'id')}},openGraph:{title:`${title} · DOA-AI`,url:path,locale:locale==='en'?'en_US':'id_ID',type:'article'}};
+  const segment = entry.slug ?? item.id;
+  const path=readingPath(segment,locale);
+  return {title,description:`${title} · ${item.references}`,alternates:{canonical:path,languages:{id:readingPath(segment,'id'),en:readingPath(segment,'en'),'x-default':readingPath(segment,'id')}},openGraph:{title:`${title} · DOA-AI`,url:path,locale:locale==='en'?'en_US':'id_ID',type:'article'}};
 }
