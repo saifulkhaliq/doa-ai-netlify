@@ -45,30 +45,43 @@ export default function HomeClient({ quote }: { quote: ReactNode }) {
           <p className="mt-3 text-sm text-muted max-w-xl">{t.beta_note}</p>
         </section>
 
-        <section className="search-panel p-5 sm:p-7">
-          <label htmlFor="situasi" className="block text-base font-semibold text-heading mb-3">
-            {t.form_label}
-          </label>
-          <textarea
-            id="situasi"
-            rows={3}
-            maxLength={500}
-            aria-describedby="situasi-limit"
-            value={situasi}
-            onChange={(e) => setSituasi(e.target.value)}
-            placeholder={t.form_placeholder}
-            className="w-full rounded-xl border border-line bg-paper px-4 py-3 text-base leading-relaxed placeholder:text-muted situation-input resize-y"
-          />
-          <p id="situasi-limit" className="mt-2 text-xs text-muted text-right">{situasi.length}/500</p>
+        <section className="search-panel" aria-labelledby="search-panel-label">
+          <div className="search-panel-heading">
+            <div>
+              <p className="editorial-label">{locale === 'en' ? 'Prayer search' : 'Pencarian doa'}</p>
+              <label id="search-panel-label" htmlFor="situasi">{t.form_label}</label>
+            </div>
+            <span className="search-panel-mark" aria-hidden="true">
+              <svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">
+                <path d="M6 4h11a2 2 0 0 1 2 2v14H6a2 2 0 0 1 0-4h13M6 4a2 2 0 0 0-2 2v12M8 8h7m-7 4h5" />
+              </svg>
+            </span>
+          </div>
+          <div className="search-panel-field">
+            <textarea
+              id="situasi"
+              rows={3}
+              maxLength={500}
+              aria-describedby="situasi-limit"
+              value={situasi}
+              onChange={(e) => setSituasi(e.target.value)}
+              placeholder={t.form_placeholder}
+              className="resize-y"
+            />
+            <p id="situasi-limit">{situasi.length}/500</p>
+          </div>
           <button
             type="button"
             onClick={() => carikan()}
             disabled={status === 'loading' || situasi.trim().length < 3}
-            className="mt-4 w-full px-5 py-3.5 rounded-xl bg-brand text-white font-semibold hover:bg-heading transition-colors disabled:opacity-50 disabled:cursor-not-allowed min-h-[48px] cursor-pointer"
+            className="search-panel-submit"
           >
             {status === 'loading' ? t.form_searching : t.form_button}
+            <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+              <path d="M4 12h15m-6-6 6 6-6 6" />
+            </svg>
           </button>
-          <details className="mt-3">
+          <details className="search-panel-examples">
             <summary className="disclosure-summary min-h-11 text-sm font-medium text-brand"><span>{locale === 'en' ? 'Try an example situation' : 'Coba contoh situasi'}</span><svg className="disclosure-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m6 9 6 6 6-6" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" /></svg></summary>
             <div className="mt-2 flex flex-wrap gap-2">
               {t.samples.map((c: string) => (

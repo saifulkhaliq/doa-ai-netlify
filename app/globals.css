@@ -50,7 +50,6 @@ details[open] > .disclosure-summary .disclosure-chevron { transform: rotate(180d
 .reading-navigation > button:first-child { justify-self: start; }
 .reading-navigation > button:last-child { justify-self: end; }
 .reading-navigation .reader-button { padding-inline: .75rem; font-size: .875rem; }
-.situation-input:focus, .situation-input:focus-visible { outline: none; border-color: var(--color-brand); box-shadow: 0 0 0 1px var(--color-brand); }
 .search-results { scroll-margin-top: 1rem; }
 .home-intro p { margin-inline: 0; }
 .sample-query { text-decoration: underline; text-decoration-color: var(--color-line); text-underline-offset: .3em; }
@@ -82,7 +81,69 @@ main > div, main > section, main > article { padding-bottom: 1rem; }
 .editorial-label { display: flex; align-items: center; gap: .65rem; font-size: .78rem; font-weight: 600; color: var(--color-accent); }
 .editorial-label::before { content: ''; width: 1.5rem; border-top: 1px solid currentColor; }
 .home-intro h1 { margin-top: 1rem; max-width: 16ch; font-size: clamp(2.25rem, 4.7vw, 4rem); line-height: 1.06; }
-.search-panel { background: var(--color-paper); border: 1px solid var(--color-line); border-block-start-color: var(--color-control); border-radius: .4rem; box-shadow: 0 8px 24px -22px var(--color-accent); }
+.search-panel {
+  display: grid;
+  gap: .85rem;
+  padding: clamp(1rem, 2.7vw, 1.8rem);
+  background: var(--color-surface);
+  border: 1px solid var(--color-line);
+  border-block-start: 2px solid var(--color-brand);
+  border-radius: .5rem;
+  box-shadow: 0 15px 34px -24px var(--color-accent);
+}
+.search-panel-heading { display: flex; justify-content: space-between; align-items: start; gap: .75rem; }
+.search-panel-heading label {
+  display: block;
+  margin-top: .45rem;
+  font-family: var(--font-editorial), Georgia, serif;
+  font-size: clamp(1.25rem, 2.6vw, 1.85rem);
+  line-height: 1.25;
+  color: var(--color-heading);
+  text-wrap: balance;
+}
+.search-panel-mark {
+  display: grid;
+  place-items: center;
+  flex: 0 0 2.6rem;
+  height: 2.6rem;
+  border-radius: .4rem;
+  background: var(--color-accent-soft);
+  color: var(--color-accent);
+}
+.search-panel-field {
+  display: grid;
+  background: var(--color-paper);
+  border: 1px solid var(--color-control);
+  border-radius: .35rem;
+}
+.search-panel-field:focus-within { outline: 2px solid var(--color-brand); outline-offset: 2px; }
+.search-panel-field textarea {
+  display: block;
+  width: 100%;
+  min-height: 5.5rem;
+  padding: .8rem .9rem .35rem;
+  background: transparent;
+  line-height: 1.55;
+}
+.search-panel-field textarea::placeholder { color: var(--color-muted); }
+.search-panel-field textarea:focus { outline: none; }
+#situasi-limit { padding: .3rem .9rem .5rem; text-align: end; font-size: .75rem; font-variant-numeric: tabular-nums; color: var(--color-muted); }
+.search-panel-submit {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: .75rem;
+  min-height: 48px;
+  padding: .65rem .95rem;
+  border-radius: .35rem;
+  background: var(--color-brand);
+  color: white;
+  font-weight: 600;
+}
+.search-panel-submit:hover:not(:disabled) { background: var(--color-accent); }
+.search-panel-submit:disabled { background: var(--color-accent-soft); color: var(--color-accent); cursor: not-allowed; }
+.search-panel-examples { border-top: 1px solid var(--color-line); }
+.search-panel-examples summary { padding-inline: .15rem; }
 .home-notebook {
   position: relative;
   isolation: isolate;
@@ -112,7 +173,7 @@ main > div, main > section, main > article { padding-bottom: 1rem; }
 .home-page > .search-results, .home-page > section:last-child { max-width: 48rem; margin-inline: auto; }
 .reading-card h1, .reading-card h2 { font-family: var(--font-editorial), Georgia, serif; font-weight: 400; }
 @media (min-width: 880px) {
-  .home-opening { grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); }
+  .home-opening { grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); }
   .home-notebook { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); column-gap: clamp(1.5rem, 4vw, 4rem); }
   .home-notebook > .editorial-label { grid-column: 1 / -1; }
   .home-notebook:has(.home-quote) > nav { grid-column: 2; align-self: start; }
