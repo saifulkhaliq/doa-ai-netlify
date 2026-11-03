@@ -51,7 +51,6 @@ export const metadata: Metadata = {
   authors: [{ name: "DOA-AI" }],
   creator: "DOA-AI",
   robots: { index: true, follow: true },
-  alternates: { canonical: "/" },
   openGraph: {
     type: "website",
     locale: "id_ID",
