@@ -168,3 +168,19 @@ dahulu. Setelah deploy siap, jalankan migrasi
 `20261103190000_uniform_corpus_ids.sql` pada database. Migrasi memindahkan
 primary key beserta relasi jadwal dzikir dan alias dalam satu transaksi.
 Verifikasi jumlah per status, jadwal, akses anonim, dan URL kanonis setelahnya.
+
+## ID pendek dan slug
+
+Setelah migrasi `20261103210000_short_corpus_ids_and_slugs.sql`, ID database
+memakai `doa-` dan 16 digit heksadesimal. ID 32 digit sebelumnya disimpan
+dalam `previous_id`. Format panjang masih diterima saat memasukkan entri
+agar ingestion dapat berjalan selama transisi.
+
+Slug memakai judul Indonesia untuk kedua bahasa dan mendapat nomor tambahan
+jika sudah dipakai. Database menetapkannya saat entri disetujui dan
+menyimpannya saat judul diperbarui. Halaman publik dan sitemap memakai slug.
+Tautan lama tetap bisa dibuka melalui pengalihan. Draf baru mendapat slug
+saat disetujui melalui gerbang telaah yang berlaku.
+
+Deploy aplikasi yang kompatibel sebelum menerapkan migrasi. Setelah itu
+verifikasi URL slug, pengalihan URL lama, sitemap, dan jumlah per status.

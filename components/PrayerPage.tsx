@@ -1,7 +1,7 @@
 import type { Metadata } from 'next';
 import { notFound, permanentRedirect } from 'next/navigation';
 import { cache } from 'react';
-import { canonicalCorpusId } from '@/lib/corpus-id';
+import { prayerSegment } from '@/lib/corpus-id';
 import type { Locale } from '@/lib/i18n';
 import { getPrayerTayang } from '@/lib/korpus-store';
 import { prayerPath } from '@/lib/routes';
@@ -15,7 +15,7 @@ export async function prayerMetadata({ params, locale }: Props): Promise<Metadat
   const { id } = await params;
   const entry = await findPrayer(id);
   if (!entry) return { robots: { index: false } };
-  const canonical = canonicalCorpusId(entry.id);
+  const canonical = prayerSegment(entry);
   const title = locale === 'en' ? entry.judul_en : entry.judul;
   const description = (locale === 'en' ? entry.arti_en : entry.arti).slice(0, 160);
   const path = prayerPath(canonical, locale);
@@ -31,7 +31,7 @@ export async function PrayerPage({ params, locale }: Props) {
   const { id } = await params;
   const entry = await findPrayer(id);
   if (!entry) notFound();
-  const canonical = canonicalCorpusId(entry.id);
+  const canonical = prayerSegment(entry);
   if (id !== canonical) permanentRedirect(prayerPath(canonical, locale));
   return <DoaCard doa={{ ...entry, alasan: '' }} locale={locale} standalone />;
 }

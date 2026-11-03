@@ -23,6 +23,8 @@ export interface Sumber {
 export type StatusTelaah = 'draf' | 'disetujui';
 
 export interface DoaEntry {
+  slug?: string;
+  previous_id?: string;
   id: string;
   judul: string;
   judul_en: string;

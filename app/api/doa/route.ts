@@ -1,4 +1,4 @@
-import { canonicalCorpusId } from '@/lib/corpus-id';
+import { shortCorpusId } from '@/lib/corpus-id';
 import { NextRequest, NextResponse } from 'next/server';
 import { loadSettings } from '@/lib/settings';
 import { matchKeywords, type DoaEntry } from '@/lib/corpus';
@@ -10,6 +10,7 @@ import { STRINGS, type Locale } from '@/lib/i18n';
 interface PublicDoa {
   id: string;
   canonical_id: string;
+  slug?: string;
   judul: string;
   judul_en: string;
   situasi: string;
@@ -32,7 +33,7 @@ interface PublicDoa {
 function toPublic(entry: DoaEntry, alasan: string): PublicDoa {
   return {
     id: entry.id,
-    canonical_id: canonicalCorpusId(entry.id),
+    canonical_id: shortCorpusId(entry.previous_id ?? entry.id), slug: entry.slug,
     judul: entry.judul,
     judul_en: entry.judul_en,
     situasi: entry.situasi,
