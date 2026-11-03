@@ -27,13 +27,19 @@ export async function POST(req: NextRequest) {
   } catch {
     return NextResponse.json({ error: 'Permintaan tidak valid.' }, { status: 400 });
   }
-  const b = (body ?? {}) as { providers?: unknown; providerOrder?: unknown };
+  const b = (body ?? {}) as { providers?: unknown; providerOrder?: unknown; disabledSlots?: unknown };
   if (b.providerOrder !== undefined) {
     if (!validProviderOrder(b.providerOrder)) {
-      return NextResponse.json({ error: 'Urutan harus memuat setiap slot provider aktif tepat sekali.' }, { status: 400 });
+      return NextResponse.json({ error: 'Urutan harus memuat setiap slot provider terkonfigurasi tepat sekali.' }, { status: 400 });
+    }
+    const disabled = b.disabledSlots;
+    const order = b.providerOrder;
+    if (disabled !== undefined && (!Array.isArray(disabled) ||
+      new Set(disabled).size !== disabled.length || !disabled.every(slot => order.includes(slot)))) {
+      return NextResponse.json({ error: 'Slot nonaktif tidak valid.' }, { status: 400 });
     }
     try {
-      await saveProviderOrder(b.providerOrder);
+      await saveProviderOrder(order, disabled);
     } catch {
       return NextResponse.json({ error: 'Urutan belum tersimpan. Penyimpanan prioritas tidak tersedia.' }, { status: 503 });
     }

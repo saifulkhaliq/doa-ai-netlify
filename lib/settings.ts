@@ -26,6 +26,7 @@ export const MAX_PROVIDERS = 3;
 export type SettingsSource = 'env' | 'file' | null;
 
 export interface ProviderStatus {
+  enabled: boolean;
   slot?: number;
   name: string;
   model: string;
@@ -142,34 +143,41 @@ export function validProviderOrder(value: unknown): value is number[] {
     && new Set(value).size === slots.length && value.every(slot => slots.includes(slot));
 }
 
-export async function saveProviderOrder(slots: number[]): Promise<void> {
+export async function saveProviderOrder(slots: number[], disabledSlots?: number[]): Promise<void> {
   const rows = await sbFetch<{ slots: number[] }[]>('PATCH', PRIORITY_TABLE, {
-    query: { singleton: 'eq.true' }, body: { slots }, returning: true,
+    query: { singleton: 'eq.true' }, body: { slots, disabled_slots: disabledSlots }, returning: true,
   }, 'service');
   if (rows.length !== 1) throw new Error('Baris prioritas tidak tersedia.');
 }
 
-async function readProviderOrder(): Promise<number[] | undefined> {
+async function readProviderOrder() {
   if (!supabaseAdminConfigured()) return undefined;
   try {
-    const rows = await sbFetch<{ slots: number[] }[]>('GET', PRIORITY_TABLE, {
-      query: { select: 'slots', singleton: 'eq.true' }, timeoutMs: 1500,
+    const rows = await sbFetch<{ slots: number[]; disabled_slots: number[] }[]>('GET', PRIORITY_TABLE, {
+      query: { select: 'slots,disabled_slots', singleton: 'eq.true' }, timeoutMs: 1500,
     }, 'service');
-    return rows[0]?.slots;
+    return rows[0];
   } catch {
     return undefined;
   }
 }
 
-export async function loadSettings(): Promise<{ settings: AiSettings | null; source: SettingsSource; priorityEditable?: boolean }> {
+export async function loadSettings(): Promise<{ settings: AiSettings | null; source: SettingsSource; priorityEditable?: boolean; configuredProviders?: AiProvider[] }> {
   const envProviders = providersFromEnv();
   if (envProviders.length > 0) {
-    const order = await readProviderOrder();
+    const preference = await readProviderOrder();
+    const order = preference?.slots;
     const providers = order
       ? [...new Set([...order, ...envProviders.map(p => p.slot)])]
         .flatMap(slot => envProviders.filter(provider => provider.slot === slot))
       : envProviders;
-    return { source: 'env', settings: { providers, updatedAt: 'env' }, priorityEditable: !!order };
+    const activeProviders = !preference && supabaseAdminConfigured()
+      ? []
+      : providers.filter(p => !preference?.disabled_slots?.includes(p.slot!));
+    return {
+      source: 'env', settings: { providers: activeProviders, updatedAt: 'env' },
+      configuredProviders: providers, priorityEditable: !!preference,
+    };
   }
   try {
     const raw = await fs.readFile(/* turbopackIgnore: true */ settingsFilePath(), 'utf8');
@@ -230,12 +238,13 @@ export async function saveSettingsFile(input: {
 }
 
 export async function getSettingsStatus(): Promise<SettingsStatus> {
-  const { settings, source, priorityEditable } = await loadSettings();
+  const { settings, source, priorityEditable, configuredProviders } = await loadSettings();
   return {
     configured: !!settings && settings.providers.length > 0,
     source,
-    providers: (settings?.providers ?? []).map((p) => ({
+    providers: (configuredProviders ?? settings?.providers ?? []).map((p) => ({
       slot: p.slot,
+      enabled: settings?.providers.includes(p) ?? false,
       name: p.name,
       model: p.model,
       baseUrl: p.baseUrl,

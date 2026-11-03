@@ -370,15 +370,20 @@ assert.equal(routeLocale('/tadabur/duas-258'), 'id');
     SUPABASE_URL: 'https://priority.invalid', SUPABASE_SERVICE_ROLE_KEY: 'test-service',
   });
   let slots = [1, 2, 3];
+  let disabledSlots = [];
   global.fetch = async (url, opts) => {
     assert.equal(new URL(url).pathname, '/rest/v1/ai_provider_priority');
-    if (opts.method === 'PATCH') slots = JSON.parse(opts.body).slots;
-    return Response.json([{ slots }]);
+    if (opts.method === 'PATCH') {
+      const patch = JSON.parse(opts.body);
+      slots = patch.slots;
+      disabledSlots = patch.disabled_slots ?? disabledSlots;
+    }
+    return Response.json([{ slots, disabled_slots: disabledSlots }]);
   };
-  const saveOrder = (providerOrder, authenticated = true) => updateSettings(new NextRequest('http://localhost/api/admin/settings', {
+  const saveOrder = (providerOrder, authenticated = true, disabledSlots) => updateSettings(new NextRequest('http://localhost/api/admin/settings', {
     method: 'POST',
     headers: authenticated ? { cookie: 'doa_admin=' + makeAdminSession() } : {},
-    body: JSON.stringify({ providerOrder }),
+    body: JSON.stringify({ providerOrder, disabledSlots }),
   }));
   assert.equal((await saveOrder([2, 1], false)).status, 401);
   for (const invalid of [[2, 2], [2], [3, 1], ['2', 1]]) assert.equal((await saveOrder(invalid)).status, 400);
@@ -388,9 +393,18 @@ assert.equal(routeLocale('/tadabur/duas-258'), 'id');
   const status = await getSettingsStatus();
   assert.equal(status.priorityEditable, true);
   assert(!JSON.stringify(status).includes('test-second-key'));
+  assert.equal((await saveOrder([2, 1], true, [3])).status, 400);
+  assert.equal((await saveOrder([2, 1], true, [2])).status, 200);
+  assert.deepEqual((await loadSettings()).settings.providers.map(p => p.slot), [1]);
+  assert.deepEqual((await getSettingsStatus()).providers.map(p => [p.slot, p.enabled]), [[2, false], [1, true]]);
+  assert.equal((await saveOrder([2, 1], true, [1, 2])).status, 200);
+  assert.deepEqual((await loadSettings()).settings.providers, []);
+  assert.equal((await getSettingsStatus()).providers.length, 2);
+  assert.equal((await saveOrder([2, 1], true, [])).status, 200);
+  assert.deepEqual((await loadSettings()).settings.providers.map(p => p.slot), [2, 1]);
   global.fetch = async () => Response.json({}, { status: 503 });
   assert.equal((await saveOrder([1, 2])).status, 503);
-  assert.deepEqual((await loadSettings()).settings.providers.map(p => p.slot), [1, 2]);
+  assert.deepEqual((await loadSettings()).settings.providers, []);
   assert.equal((await getSettingsStatus()).priorityEditable, false);
   global.fetch = realFetch;
   console.log('PASS: corpus, publication gate, schedules, bilingual retrieval, aliases, signed sessions, AI ID isolation, invalid input and held collections');
