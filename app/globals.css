@@ -34,6 +34,7 @@ textarea[lang="ar"] { font-size: 1.65rem; }
 .skip-link:focus { top: 1rem; }
 .reading-toggle { display: flex; align-items: center; gap: .65rem; min-height: 44px; padding: .5rem .75rem; border: 1px solid var(--color-line); border-radius: .625rem; background: var(--color-surface); font-size: .875rem; }
 .reading-toggle input { width: 1.15rem; height: 1.15rem; accent-color: var(--color-brand); flex-shrink: 0; }
+#main-content:has(> .standalone-prayer) { margin-block-start: 1.5rem; }
 .reading-card { background: var(--color-surface); border: 1px solid var(--color-line); border-radius: 1rem; padding: clamp(1.25rem, 4vw, 2.5rem); }
 .reading-card p { overflow-wrap: anywhere; }
 .reading-card .arab { padding-block: .2em; }

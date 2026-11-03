@@ -33,5 +33,9 @@ export async function PrayerPage({ params, locale }: Props) {
   if (!entry) notFound();
   const canonical = canonicalCorpusId(entry.id);
   if (id !== canonical) permanentRedirect(prayerPath(canonical, locale));
-  return <DoaCard doa={{ ...entry, alasan: '' }} locale={locale} standalone />;
+  return (
+    <div className="standalone-prayer">
+      <DoaCard doa={{ ...entry, alasan: '' }} locale={locale} standalone />
+    </div>
+  );
 }
