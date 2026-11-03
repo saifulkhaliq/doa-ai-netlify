@@ -4,8 +4,9 @@ import { useEffect, useState } from 'react';
 import CorpusManager from '@/components/admin/CorpusManager';
 import UsageDashboard from '@/components/admin/UsageDashboard';
 import AiConfigPanel from '@/components/admin/AiConfigPanel';
+import QuoteList from '@/components/admin/QuoteList';
 
-type Tab = 'ai' | 'korpus';
+type Tab = 'ai' | 'korpus' | 'kutipan';
 
 export default function Admin() {
   const [token, setToken] = useState('');
@@ -85,17 +86,19 @@ export default function Admin() {
       </div>
 
       {/* Navigasi tab */}
-      <div className="mt-6 flex gap-2 border-b border-line">
+      <div className="mt-6 flex flex-wrap gap-2 border-b border-line">
         {(
           [
             { id: 'ai', label: 'AI' },
             { id: 'korpus', label: 'Korpus Doa' },
+            { id: 'kutipan', label: 'Kutipan' },
           ] as Array<{ id: Tab; label: string }>
         ).map((t) => (
           <button
             key={t.id}
             type="button"
             onClick={() => setTab(t.id)}
+            aria-pressed={tab === t.id}
             className={`px-5 py-3 text-sm font-semibold border-b-2 -mb-px transition-colors cursor-pointer ${
               tab === t.id
                 ? 'border-brand text-brand'
@@ -115,6 +118,7 @@ export default function Admin() {
           </>
         )}
         {tab === 'korpus' && <CorpusManager />}
+        {tab === 'kutipan' && <QuoteList />}
       </div>
     </div>
   );
