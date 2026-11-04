@@ -19,11 +19,6 @@ const quranFallback = localFont({
   weight: '400', style: 'normal', display: 'swap', preload: false,
   variable: '--font-quran-fallback', adjustFontFallback: false,
 });
-const display = localFont({
-  src: './fonts/red-hat-display.ttf',
-  weight: '300 900', style: 'normal', display: 'swap',
-  variable: '--font-display',
-});
 const body = localFont({
   src: './fonts/afacad.ttf',
   weight: '400 700', style: 'normal', display: 'swap',
@@ -83,7 +78,7 @@ const JSON_LD = {
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="id" className={`${hafs.variable} ${quranFallback.variable} ${display.variable} ${body.variable}`}>
+    <html lang="id" className={`${hafs.variable} ${quranFallback.variable} ${body.variable}`}>
       <head>
         <script
           type="application/ld+json"

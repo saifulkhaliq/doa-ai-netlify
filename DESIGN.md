@@ -4,10 +4,9 @@ User direction, 2026-11-04. Use the Hallmark Furrow reference with #F5F1E9
 and #FFFDFA backgrounds and #FB6B33 accent fills.
 
 The homepage pairs a bold introduction with an orange search panel. Cards use
-warm paper, fine rules and modest corners. Display type uses self-hosted
-Red Hat Display, with Afacad (Google Fonts) for the interface, replacing Red Hat
-Text per the user's 2026-11-04 update. Both use the SIL Open
-Font License, included in public. Arabic keeps the original KFGQPC HAFS
+warm paper, fine rules and modest corners. All Latin typography, including
+headings, labels and body text, uses self-hosted Afacad from Google Fonts.
+Its SIL Open Font License is included in public. Arabic keeps the original KFGQPC HAFS
 Uthmanic Script 0.18 and its fallback.
 
 ## Color roles
