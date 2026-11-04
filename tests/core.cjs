@@ -105,6 +105,15 @@ assert.equal(routeLocale('/en/readings/' + readingId('duas-258')), 'en');
 assert.equal(routeLocale('/tadabur/duas-258'), 'id');
 
 (async () => {
+  const { prayerSegment } = require('../lib/corpus-id.ts');
+  const { getPrayerTayang, getCorpusTayang } = require('../lib/korpus-store.ts');
+  for (const entry of (await getCorpusTayang()).slice(0, 5)) {
+    const en = prayerSegment(entry, 'en');
+    assert.match(en, /^[a-z0-9-]+--doa-[0-9a-f]{16}$/);
+    assert.equal((await getPrayerTayang(en))?.id, entry.id);
+    assert.equal((await getPrayerTayang(prayerSegment(entry, 'id')))?.id, entry.id);
+    assert.equal((await getPrayerTayang('old-title--' + en.split('--')[1]))?.id, entry.id);
+  }
   const corpus = await getCorpusTayang();
   const reasoning = modelParameters('openai/gpt-5-mini');
   assert.equal(reasoning.reasoning_effort, 'medium');
