@@ -41,3 +41,9 @@ yarn-error.log*
 next-env.d.ts
 data/settings.local.enc.json
 data/sumber-rujukan.local.enc.json
+
+# Local hosting state and private database snapshots
+.netlify/
+backups/
+.local/
+!.env.example

@@ -9,6 +9,9 @@ apa adanya dari korpus di server, tidak pernah dari output model.
 
 ## Menjalankan lokal
 
+Panduan alur lokal → GitHub → auto deploy Netlify dan lokasi backup database:
+[docs/local-workflow.md](docs/local-workflow.md).
+
 ```bash
 npm install
 cp .env.example .env.local   # lalu isi ADMIN_TOKEN dan SETTINGS_SECRET
