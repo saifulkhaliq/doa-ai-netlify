@@ -134,14 +134,16 @@ export default function HomeClient({ quote }: { quote: ReactNode }) {
         )}
       </section>
 
-      <aside className="home-notebook mt-10">
-        <p className="editorial-label">{locale === 'en' ? 'From the reading room' : 'Dari ruang baca'}</p>
-        {quote}
-        <nav aria-label={locale === 'en' ? 'Explore readings' : 'Jelajahi bacaan'}>
-          <Link href={ROUTES.dhikr[locale]}>{locale === 'en' ? 'Morning & evening dhikr' : 'Dzikir pagi dan petang'} <span aria-hidden="true">↗</span></Link>
-          <Link href={ROUTES.readings[locale]}>{locale === 'en' ? 'Quran readings' : 'Tadabur Al-Qur’an'} <span aria-hidden="true">↗</span></Link>
-        </nav>
-      </aside>
+      {status === 'idle' && (
+        <aside className="home-notebook mt-10">
+          <p className="editorial-label">{locale === 'en' ? 'From the reading room' : 'Dari ruang baca'}</p>
+          {quote}
+          <nav aria-label={locale === 'en' ? 'Explore readings' : 'Jelajahi bacaan'}>
+            <Link href={ROUTES.dhikr[locale]}>{locale === 'en' ? 'Morning & evening dhikr' : 'Dzikir pagi dan petang'} <span aria-hidden="true">↗</span></Link>
+            <Link href={ROUTES.readings[locale]}>{locale === 'en' ? 'Quran readings' : 'Tadabur Al-Qur’an'} <span aria-hidden="true">↗</span></Link>
+          </nav>
+        </aside>
+      )}
 
       <section className="mt-14">
         <h2 className="text-xl font-semibold text-heading">{t.how_title}</h2>
