@@ -38,13 +38,11 @@ export default function HomeClient({ quote }: { quote: ReactNode }) {
       <SearchProgressDialog active={status === 'loading'} title={t.form_searching} description={t.form_searching_note} />
       <div className="home-opening">
         <section className="home-intro">
-          <p className="editorial-label">{locale === 'en' ? 'A space for daily prayer' : 'Ruang doa sehari-hari'}</p>
           <h1 className="text-heading">
             {t.hero_title_a}{' '}
             {t.hero_title_b}
           </h1>
           <p className="mt-5 text-muted leading-relaxed max-w-xl">{t.hero_sub}</p>
-          <p className="mt-3 text-sm text-muted max-w-xl">{t.beta_note}</p>
         </section>
 
         <section className="search-panel" aria-labelledby="search-panel-label">
@@ -136,7 +134,7 @@ export default function HomeClient({ quote }: { quote: ReactNode }) {
 
       {status === 'idle' && (
         <aside className="home-notebook mt-10">
-          <p className="editorial-label">{locale === 'en' ? 'From the reading room' : 'Dari ruang baca'}</p>
+          <p className="editorial-label">{locale === 'en' ? 'A reminder about prayer' : 'Pengingat tentang doa'}</p>
           {quote}
           <nav aria-label={locale === 'en' ? 'Explore readings' : 'Jelajahi bacaan'}>
             <Link href={ROUTES.dhikr[locale]}>{locale === 'en' ? 'Morning & evening dhikr' : 'Dzikir pagi dan petang'} <span aria-hidden="true">↗</span></Link>
