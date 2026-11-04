@@ -62,7 +62,11 @@ layanan, secret, dan riwayat migrasi server tidak direplikasi. Saat diperiksa,
 tetap tersedia di `supabase/migrations/`.
 
 Data diekspor per tabel, bukan satu snapshot transaksi lintas tabel. Restore
-diuji pada PostgreSQL 17 terpisah. Untuk backup penuh konsisten, gunakan
+diuji pada PGlite 0.5.15 (PostgreSQL 18.6 tertanam) terpisah; jumlah baris dan
+checksum seluruh isi enam tabel cocok dengan sumber. Hasilnya dicatat di
+`verification.json`, dan database hasil restore disimpan sebagai
+`pglite-data.tar.gz`. Docker lokal gagal berjalan karena filesystem internalnya
+read-only; tidak ada server Supabase lokal yang aktif. Untuk backup penuh konsisten, gunakan
 Supabase CLI/pg_dump dengan koneksi database yang berwenang.
 
 Perubahan file SQL dan `git push` tidak otomatis menjalankan migrasi Supabase.
