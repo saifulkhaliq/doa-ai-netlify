@@ -33,6 +33,7 @@ export function LocaleProvider({ children }: { children: React.ReactNode }) {
   const locale = routeLocale(pathname) ?? storedLocale;
   const setLocale = useCallback((l: Locale) => {
     setStoredLocale(l);
+    document.cookie = `doa-ai-language=${l}; Path=/; Max-Age=31536000; SameSite=Lax${location.protocol === 'https:' ? '; Secure' : ''}`;
     const target = localizedPath(pathname, l);
     if (target !== pathname) router.push(target + window.location.search + window.location.hash, { scroll: false });
   }, [pathname, router, setStoredLocale]);
