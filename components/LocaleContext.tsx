@@ -33,6 +33,10 @@ export function LocaleProvider({ children }: { children: React.ReactNode }) {
   const locale = routeLocale(pathname) ?? storedLocale;
   const setLocale = useCallback((l: Locale) => {
     setStoredLocale(l);
+    // Make the explicit choice available before the next document request.
+    try {
+      document.cookie = `${KEY}=${l}; Path=/; Max-Age=31536000; SameSite=Lax${location.protocol === 'https:' ? '; Secure' : ''}`;
+    } catch { /* In-session language switching still works without cookies. */ }
     const target = localizedPath(pathname, l);
     if (target !== pathname) router.push(target + window.location.search + window.location.hash, { scroll: false });
   }, [pathname, router, setStoredLocale]);

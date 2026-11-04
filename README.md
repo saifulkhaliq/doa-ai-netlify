@@ -137,7 +137,7 @@ wal Jamaah; kecualikan aliran menyimpang dan amalan tanpa sanad kuat
 
 Antarmuka tersedia dalam Bahasa Indonesia dan Inggris (`lib/i18n.ts`).
 
-- Default bahasa ditentukan di sisi klien (`components/LocaleContext.tsx`): pengunjung dari **Indonesia, Malaysia, dan Brunei** (kode negara ID/MY/BN via ipapi.co) mendapat Bahasa Indonesia; selainnya Bahasa Inggris. Hasilnya disimpan di `localStorage` (`doa-ai-locale`).
+- Saat homepage `/` dibuka langsung, Netlify menentukan bahasa dari negara IP: Indonesia (ID), Malaysia (MY), dan Brunei (BN) memakai Indonesia; negara lain atau lokasi tidak diketahui dialihkan ke `/en`. Pilihan manual ID/EN disimpan dalam cookie `doa-ai-locale` selama satu tahun dan diprioritaskan. URL `/en` tetap berbahasa Inggris. Deteksi negara berjalan pada Netlify, bukan `npm run dev`.
 - Pengguna bisa mengganti bahasa kapan saja lewat tombol **ID/EN** di header.
 - Korpus (`data/corpus.json`) menyimpan varian Inggris per entri: `judul_en`, `situasi_en`, `konteks_en`, `transliterasi_en` (transliterasi Arab ke Inggris), `arti_en` (terjemahan Inggris), plus kata kunci Inggris di `tags` agar pencarian berbahasa Inggris tetap cocok.
 - `POST /api/doa` menerima `locale: "id" | "en"`; pesan API dan bahasa "alasan" dari LLM mengikuti locale.
