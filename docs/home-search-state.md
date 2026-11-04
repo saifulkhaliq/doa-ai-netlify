@@ -42,3 +42,11 @@ after the cards mount and consumes that flag. Locale remounts, edits to the inpu
 and collection updates must not repeat the scroll. Reduced motion uses instant
 scrolling. Test new searches with the same results, in-flight locale changes,
 no-match/errors, and returning to already displayed results.
+
+
+Homepage language defaults use Netlify's country information on requests to /
+only. Indonesia (ID), Malaysia (MY) and Brunei (BN) keep the Indonesian home.
+Other or unavailable countries receive a temporary, uncached redirect to /en.
+The explicit language toggle sets a one-year doa-ai-language cookie. This
+preference overrides country defaults on later visits. Explicit /en links keep
+the English route. Other pages keep their existing locale routes.
