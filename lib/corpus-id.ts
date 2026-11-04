@@ -8,8 +8,8 @@ export function shortCorpusId(id: string): string {
   return canonicalCorpusId(id).slice(0, 20);
 }
 
-export function prayerSegment(entry: Pick<DoaEntry, 'id' | 'slug' | 'previous_id' | 'judul_en'>, locale: 'id' | 'en' = 'id'): string {
-  if (locale === 'en') return englishPrayerSlug(entry.judul_en, shortCorpusId(entry.previous_id ?? entry.id));
+export function prayerSegment(entry: Pick<DoaEntry, 'id' | 'slug' | 'slug_en' | 'previous_id' | 'judul_en'>, locale: 'id' | 'en' = 'id'): string {
+  if (locale === 'en') return entry.slug_en ?? englishPrayerSlug(entry.judul_en, shortCorpusId(entry.previous_id ?? entry.id));
   return entry.slug ?? entry.previous_id ?? canonicalCorpusId(entry.id);
 }
 

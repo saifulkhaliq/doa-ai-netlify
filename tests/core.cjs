@@ -106,6 +106,10 @@ assert.equal(routeLocale('/tadabur/duas-258'), 'id');
 
 (async () => {
   const { prayerSegment } = require('../lib/corpus-id.ts');
+  const stable = { id: 'doa-50df11c372e6e7b4', slug: 'doa-memohon-ilmu', slug_en: 'prayer-for-knowledge', judul_en: 'A changed title' };
+  assert.equal(prayerSegment(stable, 'en'), 'prayer-for-knowledge');
+  assert.equal(prayerSegment(stable, 'id'), 'doa-memohon-ilmu');
+  assert.equal(require('../lib/korpus-store.ts').dariBaris(stable).slug_en, stable.slug_en);
   const { getPrayerTayang, getCorpusTayang } = require('../lib/korpus-store.ts');
   for (const entry of (await getCorpusTayang()).slice(0, 5)) {
     const en = prayerSegment(entry, 'en');

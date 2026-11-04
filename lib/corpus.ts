@@ -24,6 +24,7 @@ export type StatusTelaah = 'draf' | 'disetujui';
 
 export interface DoaEntry {
   slug?: string;
+  slug_en?: string;
   previous_id?: string;
   id: string;
   judul: string;

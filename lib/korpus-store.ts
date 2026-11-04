@@ -47,6 +47,7 @@ export function dariBaris(r: Record<string, unknown>): DoaEntry {
   const s = (r.sumber ?? {}) as Record<string, unknown>;
   return {
     id: String(r.id ?? ''),
+    slug_en: typeof r.slug_en === 'string' ? r.slug_en : undefined,
     slug: typeof r.slug === 'string' ? r.slug : undefined,
     previous_id: typeof r.previous_id === 'string' ? r.previous_id : undefined,
     judul: String(r.judul ?? ''),
@@ -300,7 +301,7 @@ export async function getPrayerTayang(id: string): Promise<DoaEntry | undefined>
     }
   }
   // Before migration, canonical URLs resolve from old keys. After migration, this also resolves old URLs.
-  return (await getCorpusTayang()).find(entry => entry.slug === id || entry.id === id || entry.previous_id === id || canonicalCorpusId(entry.id) === id || shortCorpusId(entry.id) === id);
+  return (await getCorpusTayang()).find(entry => entry.slug_en === id || entry.slug === id || entry.id === id || entry.previous_id === id || canonicalCorpusId(entry.id) === id || shortCorpusId(entry.id) === id);
 }
 
 // ---------------- Tulis (wajib Supabase; tidak ada fallback tulis) ----------------

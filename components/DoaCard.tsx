@@ -22,6 +22,7 @@ export interface PublicDoa {
   id: string;
   canonical_id?: string;
   slug?: string;
+  slug_en?: string;
   judul: string;
   judul_en: string;
   situasi: string;
@@ -57,7 +58,7 @@ export default function DoaCard({ doa, locale, onSave, saved, embedded = false, 
       {standalone && <h1 className="mt-1 text-2xl font-bold text-heading">{title}</h1>}
       {!standalone && !embedded && <h2 className="mt-1 text-xl font-bold text-heading">{title}</h2>}
       {!standalone && doa.canonical_id && (
-        <Link className="inline-flex min-h-11 items-center text-sm text-accent underline" href={prayerPath(locale === 'en' ? englishPrayerSlug(doa.judul_en, doa.canonical_id!) : doa.slug ?? doa.canonical_id, locale)}>
+        <Link className="inline-flex min-h-11 items-center text-sm text-accent underline" href={prayerPath(locale === 'en' ? (doa.slug_en ?? englishPrayerSlug(doa.judul_en, doa.canonical_id!)) : doa.slug ?? doa.canonical_id, locale)}>
           {en ? 'Open prayer page' : 'Buka halaman doa'}
         </Link>
       )}

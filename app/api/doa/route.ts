@@ -11,6 +11,7 @@ interface PublicDoa {
   id: string;
   canonical_id: string;
   slug?: string;
+  slug_en?: string;
   judul: string;
   judul_en: string;
   situasi: string;
@@ -33,7 +34,7 @@ interface PublicDoa {
 function toPublic(entry: DoaEntry, alasan: string): PublicDoa {
   return {
     id: entry.id,
-    canonical_id: shortCorpusId(entry.previous_id ?? entry.id), slug: entry.slug,
+    canonical_id: shortCorpusId(entry.previous_id ?? entry.id), slug: entry.slug, slug_en: entry.slug_en,
     judul: entry.judul,
     judul_en: entry.judul_en,
     situasi: entry.situasi,

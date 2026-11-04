@@ -16,7 +16,7 @@ export async function GET(req: Request) {
     const daftar = await getDzikirTayang(jenis);
     const dzikir = daftar.map((e, i) => ({
       id: e.id,
-      canonical_id: shortCorpusId(e.previous_id ?? e.id), slug: e.slug,
+      canonical_id: shortCorpusId(e.previous_id ?? e.id), slug: e.slug, slug_en: e.slug_en,
       judul: e.judul,
       judul_en: e.judul_en,
       arab: e.arab,
