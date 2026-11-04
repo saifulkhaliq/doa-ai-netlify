@@ -20,8 +20,8 @@ const quranFallback = localFont({
   variable: '--font-quran-fallback', adjustFontFallback: false,
 });
 const body = localFont({
-  src: './fonts/afacad.ttf',
-  weight: '400 700', style: 'normal', display: 'swap',
+  src: './fonts/plus-jakarta-sans.ttf',
+  weight: '200 800', style: 'normal', display: 'swap',
   variable: '--font-body',
 });
 

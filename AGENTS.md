@@ -23,7 +23,7 @@ locale routing, reading state, filters, or storage hooks.
 
 Follow DESIGN.md for the user's latest palette (2026-11-04): #F5F1E9 and
 #FFFDFA backgrounds, #FB6B33 accent fills, and dark ink for contrast. Use
-the Hallmark Furrow reference and Afacad (Google Fonts) for all Latin text,
+the Hallmark Furrow reference and Plus Jakarta Sans (Google Fonts) for all Latin text,
 including headings and interface/body text. This request
 replaces the earlier brown and green palettes. Preserve semantic color roles. Arabic uses
 the original KFGQPC HAFS Uthmanic Script 0.18; retain its license and original

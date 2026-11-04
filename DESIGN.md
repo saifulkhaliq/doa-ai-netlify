@@ -5,7 +5,7 @@ and #FFFDFA backgrounds and #FB6B33 accent fills.
 
 The homepage pairs a bold introduction with an orange search panel. Cards use
 warm paper, fine rules and modest corners. All Latin typography, including
-headings, labels and body text, uses self-hosted Afacad from Google Fonts.
+headings, labels and body text, uses self-hosted Plus Jakarta Sans from Google Fonts.
 Its SIL Open Font License is included in public. Arabic keeps the original KFGQPC HAFS
 Uthmanic Script 0.18 and its fallback.
 
