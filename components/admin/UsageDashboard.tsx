@@ -211,7 +211,7 @@ export default function UsageDashboard() {
                     </td>
                     <td className="px-4 py-2">
                       {r.sukses ? (
-                        <span className="text-brand font-medium">Sukses</span>
+                        <span className="text-accent font-medium">Sukses</span>
                       ) : (
                         <span className="text-red-700 font-medium" title={r.error ?? ''}>
                           Gagal{r.error ? `: ${r.error}` : ''}

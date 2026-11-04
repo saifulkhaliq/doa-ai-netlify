@@ -2,6 +2,7 @@
 
 import { useEffect, useRef, type ReactNode } from 'react';
 import Link from 'next/link';
+import SearchProgressDialog from './SearchProgressDialog';
 import { ROUTES } from '@/lib/routes';
 import { useHomeSearch } from './HomeSearchContext';
 import { useCollectionIds } from './useCollectionIds';
@@ -34,6 +35,7 @@ export default function HomeClient({ quote }: { quote: ReactNode }) {
 
   return (
     <div className="home-page">
+      <SearchProgressDialog active={status === 'loading'} title={t.form_searching} description={t.form_searching_note} />
       <div className="home-opening">
         <section className="home-intro">
           <p className="editorial-label">{locale === 'en' ? 'A space for daily prayer' : 'Ruang doa sehari-hari'}</p>
@@ -47,10 +49,7 @@ export default function HomeClient({ quote }: { quote: ReactNode }) {
 
         <section className="search-panel" aria-labelledby="search-panel-label">
           <div className="search-panel-heading">
-            <div>
-              <p className="editorial-label">{locale === 'en' ? 'Prayer search' : 'Pencarian doa'}</p>
-              <label id="search-panel-label" htmlFor="situasi">{t.form_label}</label>
-            </div>
+            <label id="search-panel-label" htmlFor="situasi">{t.form_label}</label>
           </div>
           <div className="search-panel-field">
             <textarea
@@ -77,8 +76,8 @@ export default function HomeClient({ quote }: { quote: ReactNode }) {
             </svg>
           </button>
           <details className="search-panel-examples">
-            <summary className="disclosure-summary min-h-11 text-sm font-medium text-brand"><span>{locale === 'en' ? 'Try an example situation' : 'Coba contoh situasi'}</span><svg className="disclosure-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m6 9 6 6 6-6" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" /></svg></summary>
-            <div className="mt-2 flex flex-wrap gap-x-2 gap-y-1">
+            <summary className="disclosure-summary min-h-11 text-sm font-medium text-accent"><span>{locale === 'en' ? 'Try an example situation' : 'Coba contoh situasi'}</span><svg className="disclosure-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m6 9 6 6 6-6" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" /></svg></summary>
+            <div className="mt-2 flex flex-wrap gap-2">
               {t.samples.map((c: string) => (
                 <button
                   key={c}
@@ -101,12 +100,6 @@ export default function HomeClient({ quote }: { quote: ReactNode }) {
             {locale === 'en' ? `${hasil.length} ${hasil.length === 1 ? 'prayer' : 'prayers'} found` : `${hasil.length} doa ditemukan`}
           </h2>
         )}
-        {status === 'loading' && (
-          <div className="bg-surface rounded-2xl border border-line p-8 text-center text-muted">
-            <p className="animate-pulse">{t.form_searching_note}</p>
-          </div>
-        )}
-
         {peringatan && (
           <div className="rounded-xl bg-accent-soft border border-accent/40 px-4 py-3 text-sm text-heading">
             {peringatan}

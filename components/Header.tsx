@@ -17,7 +17,7 @@ function LocaleToggle() {
       onClick={() => setLocale(l)}
       aria-pressed={locale === l}
       className={`px-2.5 py-1.5 text-xs font-semibold rounded-md transition-colors min-h-[44px] min-w-[44px] cursor-pointer ${
-        locale === l ? 'bg-brand text-white' : 'text-muted hover:text-heading'
+        locale === l ? 'bg-brand text-heading' : 'text-muted hover:text-heading'
       }`}
     >
       {label}

@@ -12,9 +12,9 @@ export default function TentangClient() {
 
       <section className="mt-10">
         <h2 className="text-xl font-bold text-heading">{t.tentang_principle_title}</h2>
-        <div className="mt-4 bg-brand text-white rounded-2xl p-6 sm:p-8">
+        <div className="mt-4 bg-brand text-heading rounded-2xl p-6 sm:p-8">
           <p className="text-lg font-semibold leading-relaxed">{t.tentang_principle_head}</p>
-          <p className="mt-3 text-sm leading-relaxed text-white/85">{t.tentang_principle_body}</p>
+          <p className="mt-3 text-sm leading-relaxed text-heading">{t.tentang_principle_body}</p>
         </div>
       </section>
 

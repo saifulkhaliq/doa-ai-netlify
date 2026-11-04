@@ -117,7 +117,7 @@ export default function QuoteList() {
       {error && <p className="mt-4 text-red-700" role="alert">Daftar kutipan belum bisa dimuat.</p>}
       {!error && !quotes && <p className="mt-4 text-muted" role="status">Memuat kutipan…</p>}
       {quotes?.length === 0 && <p className="mt-4 text-muted">Belum ada kutipan.</p>}
-      {message && <p role="status" className="mt-4 text-brand">{message}</p>}
+      {message && <p role="status" className="mt-4 text-accent">{message}</p>}
       <ul className="mt-4 space-y-4">
         {quotes?.map(quote => (
           <li key={quote.id} className="reading-card">

@@ -19,10 +19,15 @@ const quranFallback = localFont({
   weight: '400', style: 'normal', display: 'swap', preload: false,
   variable: '--font-quran-fallback', adjustFontFallback: false,
 });
-const editorial = localFont({
-  src: './fonts/noto-serif-regular.ttf',
-  weight: '400', style: 'normal', display: 'swap', preload: false,
-  variable: '--font-editorial',
+const display = localFont({
+  src: './fonts/red-hat-display.ttf',
+  weight: '300 900', style: 'normal', display: 'swap',
+  variable: '--font-display',
+});
+const body = localFont({
+  src: './fonts/red-hat-text.ttf',
+  weight: '300 700', style: 'normal', display: 'swap',
+  variable: '--font-body',
 });
 
 const SITE_URL = "https://doa.ai.id";
@@ -78,7 +83,7 @@ const JSON_LD = {
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="id" className={`${hafs.variable} ${quranFallback.variable} ${editorial.variable}`}>
+    <html lang="id" className={`${hafs.variable} ${quranFallback.variable} ${display.variable} ${body.variable}`}>
       <head>
         <script
           type="application/ld+json"

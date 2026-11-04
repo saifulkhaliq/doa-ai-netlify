@@ -63,7 +63,7 @@ export default function Admin() {
           {tokenError && <p className="text-sm text-red-700">{tokenError}</p>}
           <button
             type="submit"
-            className="w-full px-5 py-3.5 rounded-xl bg-brand text-white font-semibold hover:bg-heading transition-colors min-h-[48px] cursor-pointer"
+            className="w-full px-5 py-3.5 rounded-xl bg-brand text-heading font-semibold hover:bg-brand-hover transition-colors min-h-[48px] cursor-pointer"
           >
             Masuk
           </button>
@@ -101,7 +101,7 @@ export default function Admin() {
             aria-pressed={tab === t.id}
             className={`px-5 py-3 text-sm font-semibold border-b-2 -mb-px transition-colors cursor-pointer ${
               tab === t.id
-                ? 'border-brand text-brand'
+                ? 'border-brand text-accent'
                 : 'border-transparent text-muted hover:text-heading'
             }`}
           >
