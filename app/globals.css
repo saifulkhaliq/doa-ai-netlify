@@ -15,6 +15,14 @@
   --color-ink: #373A32;
   --color-muted: #62665B;
 }
+/* Softer orange for Firefox; keep the approved palette in Chromium. */
+@supports (-moz-appearance: none) {
+  :root {
+    --color-brand: #E36F45;
+    --color-brand-hover: #EB916E;
+  }
+}
+
 html { scroll-behavior: smooth; scroll-padding-top: 5.5rem; scrollbar-color: var(--color-scrollbar) var(--color-paper); }
 body { background: var(--color-canvas); color: var(--color-ink); font-family: var(--font-body), ui-sans-serif, system-ui, sans-serif; -webkit-font-smoothing: antialiased; line-height: 1.7; }
 h1 { font-family: var(--font-display), ui-sans-serif, sans-serif; font-weight: 600; line-height: 1.08; letter-spacing: -.035em; text-wrap: balance; }
