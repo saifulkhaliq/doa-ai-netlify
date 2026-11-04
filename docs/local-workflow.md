@@ -18,7 +18,9 @@ npm run dev
 ```
 
 Buka http://localhost:3000. Pada komputer yang disiapkan tanggal 4 November
-2026, `.env.local` sudah diisi dari environment Netlify dan tidak masuk Git.
+2026, `.env.local` sudah disiapkan dan tidak masuk Git. Netlify menyamarkan
+nilai secret ketika diekspor; secret AI dan service-role harus diisi sendiri
+untuk mengaktifkan fitur yang memerlukannya.
 Jangan menimpanya dengan template kosong.
 
 **Koneksi database aplikasi lokal saat ini tetap ke Supabase cloud.**
