@@ -403,7 +403,7 @@ export default function CorpusManager() {
                 aria-pressed={tab === t}
                 className={`px-5 py-2.5 rounded-xl text-sm font-semibold min-h-[44px] cursor-pointer transition-colors ${
                   tab === t
-                    ? "bg-brand text-white"
+                    ? "bg-brand text-heading"
                     : "border border-line bg-surface text-heading hover:bg-paper"
                 }`}
               >
@@ -413,7 +413,7 @@ export default function CorpusManager() {
             <button
               type="button"
               onClick={bukaTambah}
-              className="ml-auto px-5 py-2.5 rounded-xl border border-brand text-brand text-sm font-semibold hover:bg-brand hover:text-white transition-colors min-h-[44px] cursor-pointer"
+              className="ml-auto px-5 py-2.5 rounded-xl border border-brand text-accent text-sm font-semibold hover:bg-brand hover:text-heading transition-colors min-h-[44px] cursor-pointer"
             >
               + Tambah draf
             </button>
@@ -452,7 +452,7 @@ export default function CorpusManager() {
                       <span
                         className={`text-xs font-semibold px-2.5 py-1 rounded-full ${
                           e.status === "disetujui"
-                            ? "bg-brand/10 text-brand"
+                            ? "bg-brand/10 text-accent"
                             : "bg-amber-100 text-amber-900"
                         }`}
                       >
@@ -470,7 +470,7 @@ export default function CorpusManager() {
                           href={e.sumber_asal}
                           target="_blank"
                           rel="noopener noreferrer"
-                          className="text-brand underline break-all"
+                          className="text-accent underline break-all"
                         >
                           Sumber asal â†—
                         </a>
@@ -488,7 +488,7 @@ export default function CorpusManager() {
                     <button
                       type="button"
                       onClick={() => bukaUbah(e)}
-                      className="text-sm font-medium text-brand hover:text-heading px-3 py-2 cursor-pointer"
+                      className="text-sm font-medium text-accent hover:text-heading px-3 py-2 cursor-pointer"
                     >
                       Ubah
                     </button>
@@ -497,7 +497,7 @@ export default function CorpusManager() {
                         type="button"
                         onClick={() => setujui(e)}
                         disabled={menyimpan}
-                        className="text-sm font-semibold text-white bg-brand hover:bg-heading px-3 py-2 rounded-xl disabled:opacity-50 cursor-pointer"
+                        className="text-sm font-semibold text-heading bg-brand hover:bg-brand-hover px-3 py-2 rounded-xl disabled:opacity-50 cursor-pointer"
                       >
                         Setujui &amp; tayangkan
                       </button>
@@ -549,7 +549,7 @@ export default function CorpusManager() {
                         aria-current={p === halamanAktif ? "page" : undefined}
                         className={`w-10 h-10 rounded-xl text-sm font-semibold transition-colors cursor-pointer ${
                           p === halamanAktif
-                            ? "bg-brand text-white"
+                            ? "bg-brand text-heading"
                             : "border border-line bg-surface text-heading hover:bg-paper"
                         }`}
                       >
@@ -570,7 +570,7 @@ export default function CorpusManager() {
           )}
 
           {error && <p className="mt-3 text-sm text-red-700">{error}</p>}
-          {ok && <p className="mt-3 text-sm text-brand font-medium">{ok}</p>}
+          {ok && <p className="mt-3 text-sm text-accent font-medium">{ok}</p>}
         </>
       )}
 
@@ -733,7 +733,7 @@ export default function CorpusManager() {
               <button
                 type="submit"
                 disabled={menyimpan}
-                className="flex-1 px-5 py-3.5 rounded-xl bg-brand text-white font-semibold hover:bg-heading transition-colors disabled:opacity-50 min-h-[48px] cursor-pointer"
+                className="flex-1 px-5 py-3.5 rounded-xl bg-brand text-heading font-semibold hover:bg-brand-hover transition-colors disabled:opacity-50 min-h-[48px] cursor-pointer"
               >
                 {menyimpan ? "Menyimpan…" : modeEdit ? "Simpan perubahan" : "Simpan sebagai draf"}
               </button>

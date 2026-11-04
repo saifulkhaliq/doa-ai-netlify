@@ -77,7 +77,7 @@ export default function HomeClient({ quote }: { quote: ReactNode }) {
             </svg>
           </button>
           <details className="search-panel-examples">
-            <summary className="disclosure-summary min-h-11 text-sm font-medium text-brand"><span>{locale === 'en' ? 'Try an example situation' : 'Coba contoh situasi'}</span><svg className="disclosure-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m6 9 6 6 6-6" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" /></svg></summary>
+            <summary className="disclosure-summary min-h-11 text-sm font-medium text-accent"><span>{locale === 'en' ? 'Try an example situation' : 'Coba contoh situasi'}</span><svg className="disclosure-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m6 9 6 6 6-6" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" /></svg></summary>
             <div className="mt-2 flex flex-wrap gap-x-2 gap-y-1">
               {t.samples.map((c: string) => (
                 <button

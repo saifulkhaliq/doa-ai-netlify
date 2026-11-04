@@ -52,11 +52,11 @@ export default function DoaCard({ doa, locale, onSave, saved, embedded = false, 
   const situation = en ? doa.situasi_en : doa.situasi;
   return (
     <article className={embedded ? "px-5 pb-6 pt-2 sm:px-6" : "reading-card"} aria-label={embedded ? title : undefined}>
-      {situation && situation !== title && <p className="text-xs font-semibold uppercase tracking-widest text-accent">{situation}</p>}
+      {situation && situation !== title && <p className="text-xs font-semibold  text-accent">{situation}</p>}
       {standalone && <h1 className="mt-1 text-2xl font-bold text-heading">{title}</h1>}
       {!standalone && !embedded && <h2 className="mt-1 text-xl font-bold text-heading">{title}</h2>}
       {!standalone && doa.canonical_id && (
-        <Link className="inline-flex min-h-11 items-center text-sm text-brand underline" href={prayerPath(doa.slug ?? doa.canonical_id, locale)}>
+        <Link className="inline-flex min-h-11 items-center text-sm text-accent underline" href={prayerPath(doa.slug ?? doa.canonical_id, locale)}>
           {en ? 'Open prayer page' : 'Buka halaman doa'}
         </Link>
       )}
@@ -67,19 +67,19 @@ export default function DoaCard({ doa, locale, onSave, saved, embedded = false, 
 
       <div className="mt-6 space-y-4 text-base leading-relaxed">
         <div>
-          <p className="text-xs font-semibold uppercase tracking-wider text-muted mb-1">
+          <p className="text-xs font-semibold  text-muted mb-1">
             {t.card_transliteration}
           </p>
           <p className="italic text-ink">{en ? doa.transliterasi_en : doa.transliterasi}</p>
         </div>
         <div>
-          <p className="text-xs font-semibold uppercase tracking-wider text-muted mb-1">
+          <p className="text-xs font-semibold  text-muted mb-1">
             {t.card_meaning}
           </p>
           <p>{en ? doa.arti_en : doa.arti}</p>
         </div>
         <div className="rounded-xl bg-paper border border-line p-4">
-          <p className="text-xs font-semibold uppercase tracking-wider text-muted mb-2">
+          <p className="text-xs font-semibold  text-muted mb-2">
             {t.card_source}
           </p>
           <div className="flex flex-wrap items-center gap-2">
@@ -89,7 +89,7 @@ export default function DoaCard({ doa, locale, onSave, saved, embedded = false, 
               {(en ? doa.sumber.nomor_en || doa.sumber.nomor : doa.sumber.nomor) ? ` · ${(en ? doa.sumber.nomor_en || doa.sumber.nomor : doa.sumber.nomor)}` : ''}
             </span>
           </div>
-          {doa.sumber.url && <a href={doa.sumber.url} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-11 items-center underline text-sm text-brand">{en ? 'Read the reference' : 'Buka rujukan'}</a>}
+          {doa.sumber.url && <a href={doa.sumber.url} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-11 items-center underline text-sm text-accent">{en ? 'Read the reference' : 'Buka rujukan'}</a>}
           {doa.sumber.catatan && (
             <p className="mt-2 text-sm text-muted">
               {en ? doa.sumber.catatan_en || doa.sumber.catatan : doa.sumber.catatan}
@@ -97,7 +97,7 @@ export default function DoaCard({ doa, locale, onSave, saved, embedded = false, 
           )}
         </div>
         <div>
-          <p className="text-xs font-semibold uppercase tracking-wider text-muted mb-1">
+          <p className="text-xs font-semibold  text-muted mb-1">
             {t.card_when}
           </p>
           <p className="text-sm">{en ? doa.konteks_en : doa.konteks}</p>
@@ -115,7 +115,7 @@ export default function DoaCard({ doa, locale, onSave, saved, embedded = false, 
           className={`mt-6 w-full sm:w-auto px-5 py-3 rounded-xl font-semibold text-sm transition-colors min-h-[44px] cursor-pointer ${
             saved
               ? 'bg-line text-muted cursor-default'
-              : 'bg-brand text-white hover:bg-heading'
+              : 'bg-brand text-heading hover:bg-brand-hover'
           }`}
         >
           {saved ? t.card_saved : t.card_save}

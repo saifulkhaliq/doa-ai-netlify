@@ -17,7 +17,7 @@ const references: SourceCredit[] = [
 
 export default function AboutCredits({ locale }: { locale: Locale }) {
   const en = locale === 'en';
-  const linkClass = 'inline-flex min-h-11 items-center text-brand underline underline-offset-4 font-semibold';
+  const linkClass = 'inline-flex min-h-11 items-center text-accent underline underline-offset-4 font-semibold';
   return <section className="mt-10" aria-labelledby="credits-title">
     <h2 id="credits-title" className="text-xl font-bold text-heading">{en ? 'Sources & credits' : 'Sumber & kredit'}</h2>
     <p className="mt-3 leading-relaxed">{en ? 'These are the text sources and review references recorded in our corpus. The source, wording, and attributed grading for each prayer are explained in its own notes; differences in scholarly assessments are retained.' : 'Berikut sumber teks dan rujukan telaah yang tercatat dalam korpus kami. Sumber, lafaz, dan atribusi penilaian setiap doa dijelaskan pada catatannya masing-masing; perbedaan penilaian ulama tetap dicantumkan.'}</p>
@@ -31,6 +31,10 @@ export default function AboutCredits({ locale }: { locale: Locale }) {
       <div>
         <p>{en ? 'Arabic typeface: ' : 'Font Arab: '}<a href="/FONT-LICENSES.txt" className={linkClass}>KFGQPC HAFS Uthmanic Script</a></p>
         <p className="text-sm text-muted leading-relaxed">{en ? 'Original typeface from the King Fahd Glorious Quran Printing Complex. The license file also credits Amiri Quran, used for fallback glyphs, and Noto Serif.' : 'Font asli dari Kompleks Percetakan Al-Qur’an Raja Fahd. Berkas lisensi juga memuat kredit Amiri Quran untuk glif pendukung dan Noto Serif.'}</p>
+      </div>
+      <div>
+        <p>{en ? 'Interface typefaces: ' : 'Font antarmuka: '}<a href="/RED-HAT-DISPLAY-OFL.txt" className={linkClass}>Red Hat Display</a>{' · '}<a href="/RED-HAT-TEXT-OFL.txt" className={linkClass}>Red Hat Text</a></p>
+        <p className="text-sm text-muted">{en ? 'Self-hosted fonts, licensed under the SIL Open Font License 1.1.' : 'Font disajikan dari situs ini dengan lisensi SIL Open Font License 1.1.'}</p>
       </div>
     </div>
 

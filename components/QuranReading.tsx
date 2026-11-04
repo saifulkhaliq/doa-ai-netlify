@@ -26,7 +26,7 @@ export default function QuranReading({ entry, manifest, previous, next }: { entr
     {next ? <Link className="reader-button" href={readingPath(next, locale)}>{en ? 'Next passage →' : 'Bacaan berikutnya →'}</Link> : <span/>}
   </nav>;
   return <article className="py-8 sm:py-12">
-    <Link href={ROUTES.readings[locale]} className="inline-flex items-center min-h-11 gap-2 text-brand font-medium">← {en ? 'All passages' : 'Daftar bacaan'}</Link>
+    <Link href={ROUTES.readings[locale]} className="inline-flex items-center min-h-11 gap-2 text-accent font-medium">← {en ? 'All passages' : 'Daftar bacaan'}</Link>
     <p className="mt-5 text-xs uppercase tracking-[.16em] font-semibold text-accent">{manifest.category === 'tilawah' ? (en ? 'Recitation' : 'Tilawah') : (en ? 'Reflection' : 'Tadabur')} · {manifest.references}</p>
     <h1 className="mt-3 text-2xl sm:text-3xl font-bold tracking-tight text-heading">{title}</h1>
     <details className="mt-6 rounded-2xl border border-line bg-surface">
@@ -48,16 +48,16 @@ export default function QuranReading({ entry, manifest, previous, next }: { entr
       {manifest.sections.map((section,i) => <section key={section.sura} id={`sura-${section.sura}`} className="reading-card scroll-mt-24" aria-labelledby={`section-title-${i}`}>
         <h2 id={`section-title-${i}`} className="text-sm font-semibold text-muted">{section.sura === 32 ? 'As-Sajdah' : section.sura === 67 ? 'Al-Mulk' : (en ? 'Quran' : 'Al-Qur’an')} · {section.sura}:{section.first}{section.last !== section.first ? `–${section.last}` : ''}</h2>
         <nav className="flex flex-wrap gap-3 mt-3 text-sm" aria-label={en ? `Reading sections ${i+1}` : `Bagian bacaan ${i+1}`}>
-          <a className="inline-flex min-h-11 items-center text-brand underline underline-offset-4" href={`#arab-${section.sura}`}>{en?'Arabic':'Arab'}</a>
-          {prefs.latin && <a className="inline-flex min-h-11 items-center text-brand underline underline-offset-4" href={`#latin-${section.sura}`}>{t.card_transliteration}</a>}
-          {prefs.meaning && <a className="inline-flex min-h-11 items-center text-brand underline underline-offset-4" href={`#meaning-${section.sura}`}>{t.card_meaning}</a>}
+          <a className="inline-flex min-h-11 items-center text-accent underline underline-offset-4" href={`#arab-${section.sura}`}>{en?'Arabic':'Arab'}</a>
+          {prefs.latin && <a className="inline-flex min-h-11 items-center text-accent underline underline-offset-4" href={`#latin-${section.sura}`}>{t.card_transliteration}</a>}
+          {prefs.meaning && <a className="inline-flex min-h-11 items-center text-accent underline underline-offset-4" href={`#meaning-${section.sura}`}>{t.card_meaning}</a>}
         </nav>
         <div id={`arab-${section.sura}`} className="arab mt-6 text-heading" lang="ar" dir="rtl" style={{fontSize:prefs.size}}>
           {section.verses.map(v => <span key={v.verse} id={`verse-${section.sura}-${v.verse}`} className="scroll-mt-24"><QuranVerse text={entry.arab.slice(v.start,v.end)} verse={v.verse} en={en} />{' '}</span>)}
         </div>
         {prefs.latin && <div id={`latin-${section.sura}`} className="mt-7 border-t border-line pt-5"><h3 className="text-xs font-semibold uppercase tracking-wide text-muted">{t.card_transliteration}</h3><p className="mt-2 text-muted italic leading-8 whitespace-pre-line max-w-prose" lang={en ? 'en-Latn' : 'id-Latn'}>{latin[i]}</p><p className="mt-3 text-sm text-muted">{en ? 'A reading aid; it does not represent every rule of tajwid.' : 'Bantuan baca; tidak mewakili seluruh kaidah tajwid.'}</p></div>}
         {prefs.meaning && <div id={`meaning-${section.sura}`} className="mt-7 border-t border-line pt-5"><h3 className="text-xs font-semibold uppercase tracking-wide text-muted">{t.card_meaning}</h3><p className="mt-2 leading-8 whitespace-pre-line max-w-prose" lang={locale}>{meanings[i]}</p></div>}
-        <a href={`https://quran.com/${section.sura}/${section.first}`} target="_blank" rel="noopener noreferrer" className="inline-flex items-center min-h-11 mt-4 text-sm text-brand underline underline-offset-4">{en ? 'Read at Quran.com ↗' : 'Baca di Quran.com ↗'}</a>
+        <a href={`https://quran.com/${section.sura}/${section.first}`} target="_blank" rel="noopener noreferrer" className="inline-flex items-center min-h-11 mt-4 text-sm text-accent underline underline-offset-4">{en ? 'Read at Quran.com ↗' : 'Baca di Quran.com ↗'}</a>
       </section>)}
     </div>
     <details className="mt-6 rounded-2xl border border-line bg-surface">
@@ -65,11 +65,11 @@ export default function QuranReading({ entry, manifest, previous, next }: { entr
       <div className="p-5 pt-0 text-sm text-muted space-y-3">
         <p>{en ? entry.sumber.kitab_en || entry.sumber.kitab : entry.sumber.kitab} · {en ? entry.sumber.nomor_en || entry.sumber.nomor : entry.sumber.nomor}</p>
         <p>{en ? entry.sumber.derajat_en : entry.sumber.derajat}</p><p>{en ? entry.sumber.catatan_en : entry.sumber.catatan}</p>
-        <a className="inline-flex items-center min-h-11 text-brand underline underline-offset-4" href={entry.sumber.url} target="_blank" rel="noopener noreferrer">{en ? 'Open source reference ↗' : 'Buka rujukan sumber ↗'}</a>
+        <a className="inline-flex items-center min-h-11 text-accent underline underline-offset-4" href={entry.sumber.url} target="_blank" rel="noopener noreferrer">{en ? 'Open source reference ↗' : 'Buka rujukan sumber ↗'}</a>
         <p>{en ? 'Arabic text: Tanzil 1.1. Reviewed with AI assistance. This is not a fatwa or a claim that every hadith grading is unanimous.' : 'Teks Arab: Tanzil 1.1. Ditelaah dengan bantuan AI. Bukan fatwa atau klaim bahwa setiap penilaian hadis disepakati semua ulama.'}</p>
       </div>
     </details>
     <div className="mt-8">{navigation()}</div>
-    <Link className="inline-flex items-center min-h-11 mt-5 text-brand underline underline-offset-4" href={ROUTES.readings[locale]}>{en ? 'Back to all passages' : 'Kembali ke daftar bacaan'}</Link>
+    <Link className="inline-flex items-center min-h-11 mt-5 text-accent underline underline-offset-4" href={ROUTES.readings[locale]}>{en ? 'Back to all passages' : 'Kembali ke daftar bacaan'}</Link>
   </article>;
 }

@@ -46,7 +46,7 @@ export default function KoleksiClient() {
           <p className="mt-2 text-sm text-muted">{t.koleksi_empty_sub}</p>
           <Link
             href={ROUTES.home[locale]}
-            className="inline-block mt-5 px-5 py-3 rounded-xl bg-brand text-white text-sm font-semibold hover:bg-heading transition-colors min-h-[44px]"
+            className="inline-block mt-5 px-5 py-3 rounded-xl bg-brand text-heading text-sm font-semibold hover:bg-brand-hover transition-colors min-h-[44px]"
           >
             {t.koleksi_cta}
           </Link>

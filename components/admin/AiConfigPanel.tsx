@@ -60,7 +60,7 @@ function ProviderCard({
       <legend className="px-2 text-sm font-bold text-heading">
         Provider {index + 1}
         {utama ? (
-          <span className="ml-2 rounded-full bg-brand text-white text-xs font-semibold px-2.5 py-0.5">
+          <span className="ml-2 rounded-full bg-brand text-heading text-xs font-semibold px-2.5 py-0.5">
             Utama
           </span>
         ) : (
@@ -232,7 +232,7 @@ export default function AiConfigPanel() {
           <p>
             <span className="font-semibold">Status:</span>{' '}
             {status.configured ? (
-              <span className="text-brand font-semibold">Terkonfigurasi</span>
+              <span className="text-accent font-semibold">Terkonfigurasi</span>
             ) : (
               <span className="text-red-700 font-semibold">{status.providers.length ? 'AI tidak aktif' : 'Belum dikonfigurasi'}</span>
             )}
@@ -302,7 +302,7 @@ export default function AiConfigPanel() {
           )}
           {!status.priorityEditable && <p className="mt-2">Pengaturan provider tidak dapat dimuat. Pencarian langsung tetap tersedia.</p>}
           {simpanError && <p role="alert" className="text-red-700 mt-2">{simpanError}</p>}
-          {simpanOk && <p role="status" className="text-brand mt-2">{simpanOk}</p>}
+          {simpanOk && <p role="status" className="text-accent mt-2">{simpanOk}</p>}
         </div>
       ) : (
         <form onSubmit={simpan} className="mt-6 space-y-5">
@@ -324,12 +324,12 @@ export default function AiConfigPanel() {
           </p>
 
           {simpanError && <p className="text-sm text-red-700">{simpanError}</p>}
-          {simpanOk && <p className="text-sm text-brand font-medium">{simpanOk}</p>}
+          {simpanOk && <p className="text-sm text-accent font-medium">{simpanOk}</p>}
 
           <button
             type="submit"
             disabled={menyimpan}
-            className="w-full px-5 py-3.5 rounded-xl bg-brand text-white font-semibold hover:bg-heading transition-colors disabled:opacity-50 min-h-[48px] cursor-pointer"
+            className="w-full px-5 py-3.5 rounded-xl bg-brand text-heading font-semibold hover:bg-brand-hover transition-colors disabled:opacity-50 min-h-[48px] cursor-pointer"
           >
             {menyimpan ? 'Menyimpan…' : 'Simpan konfigurasi'}
           </button>
