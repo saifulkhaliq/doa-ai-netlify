@@ -24,7 +24,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     ...pages.flatMap(route => localizedEntries(route.id, route.en)),
     ...prayers.flatMap(entry => {
       const canonical = prayerSegment(entry);
-      return localizedEntries(prayerPath(canonical, 'id'), prayerPath(canonical, 'en'));
+      return localizedEntries(prayerPath(canonical, 'id'), prayerPath(prayerSegment(entry, 'en'), 'en'));
     }),
     ...readings.flatMap(({ id, slug }) => localizedEntries(readingPath(slug ?? id, 'id'), readingPath(slug ?? id, 'en'))),
   ];

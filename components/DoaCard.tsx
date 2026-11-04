@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import { englishPrayerSlug } from '@/lib/prayer-slug';
 import { prayerPath } from '@/lib/routes';
 import type { Locale } from '@/lib/i18n';
 import { STRINGS } from '@/lib/i18n';
@@ -56,7 +57,7 @@ export default function DoaCard({ doa, locale, onSave, saved, embedded = false, 
       {standalone && <h1 className="mt-1 text-2xl font-bold text-heading">{title}</h1>}
       {!standalone && !embedded && <h2 className="mt-1 text-xl font-bold text-heading">{title}</h2>}
       {!standalone && doa.canonical_id && (
-        <Link className="inline-flex min-h-11 items-center text-sm text-accent underline" href={prayerPath(doa.slug ?? doa.canonical_id, locale)}>
+        <Link className="inline-flex min-h-11 items-center text-sm text-accent underline" href={prayerPath(locale === 'en' ? englishPrayerSlug(doa.judul_en, doa.canonical_id!) : doa.slug ?? doa.canonical_id, locale)}>
           {en ? 'Open prayer page' : 'Buka halaman doa'}
         </Link>
       )}

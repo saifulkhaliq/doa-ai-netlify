@@ -15,14 +15,14 @@ export async function prayerMetadata({ params, locale }: Props): Promise<Metadat
   const { id } = await params;
   const entry = await findPrayer(id);
   if (!entry) return { robots: { index: false } };
-  const canonical = prayerSegment(entry);
+  const canonical = prayerSegment(entry, locale);
   const title = locale === 'en' ? entry.judul_en : entry.judul;
   const description = (locale === 'en' ? entry.arti_en : entry.arti).slice(0, 160);
   const path = prayerPath(canonical, locale);
-  const idPath = prayerPath(canonical, 'id');
+  const idPath = prayerPath(prayerSegment(entry, 'id'), 'id');
   return {
     title, description,
-    alternates: { canonical: path, languages: { id: idPath, en: prayerPath(canonical, 'en'), 'x-default': idPath } },
+    alternates: { canonical: path, languages: { id: idPath, en: prayerPath(prayerSegment(entry, 'en'), 'en'), 'x-default': idPath } },
     openGraph: { title, description, url: path, type: 'article', locale: locale === 'en' ? 'en_US' : 'id_ID' },
   };
 }
@@ -31,7 +31,7 @@ export async function PrayerPage({ params, locale }: Props) {
   const { id } = await params;
   const entry = await findPrayer(id);
   if (!entry) notFound();
-  const canonical = prayerSegment(entry);
+  const canonical = prayerSegment(entry, locale);
   if (id !== canonical) permanentRedirect(prayerPath(canonical, locale));
   return (
     <div className="standalone-prayer">

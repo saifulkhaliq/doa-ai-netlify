@@ -2,6 +2,7 @@
 import { useEffect, useRef, useState } from 'react';
 import { useLocale } from './LocaleContext';
 import Link from 'next/link';
+import { englishPrayerSlug } from '@/lib/prayer-slug';
 import { prayerPath } from '@/lib/routes';
 import type { Sumber } from './DoaCard';
 import { useStoredValue } from './useStoredValue';
@@ -103,7 +104,7 @@ export default function DzikirClient() {
             return <article key={key} className="reading-card">
               <div className="flex flex-wrap items-start justify-between gap-3"><h2 ref={prefs.mode === 'swipe' ? heading : undefined} tabIndex={prefs.mode === 'swipe' ? -1 : undefined} className="text-xl font-semibold text-heading">{item.nomor}. {en ? item.judul_en : item.judul}</h2><span className="rounded-full bg-accent-soft px-3 py-1 text-sm font-semibold text-accent">{item.ulang}×</span></div>
               {item.bersama && <p className="mt-2 text-sm text-muted">{en ? 'Morning & evening' : 'Pagi & petang'}</p>}
-              <Link className="inline-flex min-h-11 items-center text-sm text-accent underline" href={prayerPath(item.slug ?? item.canonical_id, locale)}>{en ? "Open prayer page" : "Buka halaman doa"}</Link>
+              <Link className="inline-flex min-h-11 items-center text-sm text-accent underline" href={prayerPath(locale === 'en' ? englishPrayerSlug(item.judul_en, item.canonical_id!) : item.slug ?? item.canonical_id, locale)}>{en ? "Open prayer page" : "Buka halaman doa"}</Link>
               <p lang="ar" dir="rtl" className="arab mt-7 text-[1.85rem] sm:text-[2.3rem] text-heading"><QuranArabicText id={item.id} text={item.arab} en={en} /></p>
               <div className="mt-7 space-y-5">
                 {prefs.transliterasi && <div><h3 className="text-xs font-semibold  text-muted">{t.card_transliteration}</h3><p className="mt-2 italic">{en ? item.transliterasi_en : item.transliterasi}</p></div>}

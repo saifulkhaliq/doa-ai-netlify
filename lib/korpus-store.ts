@@ -288,6 +288,7 @@ export async function getCorpusTayang(): Promise<DoaEntry[]> {
 }
 
 export async function getPrayerTayang(id: string): Promise<DoaEntry | undefined> {
+  id = id.match(/--(doa-[0-9a-f]{16}(?:[0-9a-f]{16})?)$/)?.[1] ?? id;
   if (!ID_RE.test(id)) return undefined;
   if (supabasePublicConfigured()) {
     const rows = await sbFetch<Record<string, unknown>[]>('GET', TABEL, {
