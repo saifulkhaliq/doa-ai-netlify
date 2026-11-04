@@ -25,8 +25,8 @@ const display = localFont({
   variable: '--font-display',
 });
 const body = localFont({
-  src: './fonts/red-hat-text.ttf',
-  weight: '300 700', style: 'normal', display: 'swap',
+  src: './fonts/afacad.ttf',
+  weight: '400 700', style: 'normal', display: 'swap',
   variable: '--font-body',
 });
 

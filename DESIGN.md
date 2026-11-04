@@ -5,7 +5,8 @@ and #FFFDFA backgrounds and #FB6B33 accent fills.
 
 The homepage pairs a bold introduction with an orange search panel. Cards use
 warm paper, fine rules and modest corners. Display type uses self-hosted
-Red Hat Display, with Red Hat Text for the interface. Both use the SIL Open
+Red Hat Display, with Afacad (Google Fonts) for the interface, replacing Red Hat
+Text per the user's 2026-11-04 update. Both use the SIL Open
 Font License, included in public. Arabic keeps the original KFGQPC HAFS
 Uthmanic Script 0.18 and its fallback.
 

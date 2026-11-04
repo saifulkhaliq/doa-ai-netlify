@@ -33,7 +33,7 @@ export default function AboutCredits({ locale }: { locale: Locale }) {
         <p className="text-sm text-muted leading-relaxed">{en ? 'Original typeface from the King Fahd Glorious Quran Printing Complex. The license file also credits Amiri Quran, used for fallback glyphs, and Noto Serif.' : 'Font asli dari Kompleks Percetakan Al-Qur’an Raja Fahd. Berkas lisensi juga memuat kredit Amiri Quran untuk glif pendukung dan Noto Serif.'}</p>
       </div>
       <div>
-        <p>{en ? 'Interface typefaces: ' : 'Font antarmuka: '}<a href="/RED-HAT-DISPLAY-OFL.txt" className={linkClass}>Red Hat Display</a>{' · '}<a href="/RED-HAT-TEXT-OFL.txt" className={linkClass}>Red Hat Text</a></p>
+        <p>{en ? 'Interface typefaces: ' : 'Font antarmuka: '}<a href="/RED-HAT-DISPLAY-OFL.txt" className={linkClass}>Red Hat Display</a>{' · '}<a href="/AFACAD-OFL.txt" className={linkClass}>Afacad</a></p>
         <p className="text-sm text-muted">{en ? 'Self-hosted fonts, licensed under the SIL Open Font License 1.1.' : 'Font disajikan dari situs ini dengan lisensi SIL Open Font License 1.1.'}</p>
       </div>
     </div>
