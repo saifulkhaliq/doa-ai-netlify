@@ -1,7 +1,7 @@
 import type { PublicDoa } from '@/components/DoaCard';
 import type { Locale } from './i18n';
 
-export type SearchFailureKind = 'offline' | 'network' | 'timeout' | 'server' | 'response' | 'input';
+export type SearchFailureKind = 'offline' | 'network' | 'timeout' | 'server' | 'response' | 'input' | 'rate_limit';
 export class SearchFailure extends Error {
   constructor(public kind: SearchFailureKind, public status = 0) { super(kind); }
 }
@@ -29,7 +29,7 @@ async function attempt(payload: { situasi: string; locale: Locale; mode?: 'langs
     const response = await fetcher('/api/doa', { method: 'POST', signal: controller.signal, headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(payload) });
     // Hosting gateways may return HTML/plain text for 502/504. Never label JSON
     // decoding failures as the user's connection being offline.
-    if (!response.ok) throw new SearchFailure([400, 422].includes(response.status) ? 'input' : 'server', response.status);
+    if (!response.ok) throw new SearchFailure(response.status === 429 ? 'rate_limit' : [400, 422].includes(response.status) ? 'input' : 'server', response.status);
     let data: Record<string, unknown>;
     try { data = await response.json(); }
     catch (error) { if (controller.signal.aborted) throw error; throw new SearchFailure('response'); }
@@ -55,7 +55,7 @@ export async function searchPrayers(situasi: string, locale: Locale, signal: Abo
   try {
     return await attempt({ situasi, locale }, signal, options.timeoutMs ?? 35000, fetcher, online);
   } catch (error) {
-    if (!(error instanceof SearchFailure) || ['input', 'offline'].includes(error.kind) || signal.aborted) throw error;
+    if (!(error instanceof SearchFailure) || ['input', 'offline', 'rate_limit'].includes(error.kind) || signal.aborted) throw error;
     // Exactly one recovery request bypasses AI; never repeat a slow paid AI call.
     return attempt({ situasi, locale, mode: 'langsung' }, signal, options.recoveryTimeoutMs ?? 12000, fetcher, online);
   }

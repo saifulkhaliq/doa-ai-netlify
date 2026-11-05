@@ -35,7 +35,7 @@ export default function PrayerArabic({ id, text, en = false, className = '' }: {
       {note.examples && <div className="mt-3 grid gap-3">
         {note.examples.map((example, index) => <div key={index} className="rounded-lg border border-line bg-paper p-3">
           <p className="text-xs font-semibold text-heading">{en ? example.label_en : example.label_id}</p>
-          <p lang="ar" dir="rtl" className="arab mt-2"><ArabicText text={example.arab} /></p>
+          <p lang="ar" dir="rtl" className="arab prayer-example-arab mt-2"><ArabicText text={example.arab} /></p>
           <p className="mt-2 text-sm">{en ? example.latin_en : example.latin_id}</p>
         </div>)}
       </div>}

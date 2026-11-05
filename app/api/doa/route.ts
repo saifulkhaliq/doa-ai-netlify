@@ -6,6 +6,7 @@ import { getCorpusTayang } from '@/lib/korpus-store';
 import { rankCandidates } from '@/lib/llm';
 import { MAX_SEARCH_RESULTS } from '@/lib/prayer-search-policy';
 import { STRINGS, type Locale } from '@/lib/i18n';
+import { enforceAiRateLimit } from '@/lib/ai-rate-limit';
 
 interface PublicDoa {
   id: string;
@@ -74,6 +75,11 @@ export async function POST(req: NextRequest) {
   if (situasi.length < 3 || situasi.length > 500) {
     return NextResponse.json({ error: t.api_short }, { status: 400 });
   }
+
+  // A valid search consumes one shared per-IP slot, including direct recovery.
+  // Reject before loading the corpus/settings or contacting any AI provider.
+  const limited = await enforceAiRateLimit(req, locale);
+  if (limited) return limited;
 
   const nomatch = () =>
     NextResponse.json({

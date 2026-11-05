@@ -32,6 +32,7 @@ export interface StringsShape {
   error_network: string;
   error_timeout: string;
   error_service: string;
+  error_rate_limit: string;
   error_retry: string;
   error_short: string;
   card_transliteration: string;
@@ -134,6 +135,7 @@ export const STRINGS: Record<Locale, StringsShape> = {
     error_network: 'Layanan belum dapat dijangkau. Ini bisa disebabkan jaringan atau layanan yang sedang terganggu. Silakan coba lagi.',
     error_timeout: 'Pencarian membutuhkan waktu terlalu lama. Teks situasimu tetap ada; silakan coba lagi.',
     error_service: 'Layanan pencarian sedang mengalami kendala. Teks situasimu tetap ada; silakan coba lagi.',
+    error_rate_limit: 'Batas 10 permintaan per menit untuk koneksi internet ini telah tercapai. Tunggu hingga satu menit, lalu coba lagi. Teks situasimu tetap ada.',
     error_retry: 'Coba lagi',
     error_short: 'Ceritakan situasimu dalam 3 sampai 500 karakter.',
     card_transliteration: 'Transliterasi',
@@ -226,6 +228,7 @@ export const STRINGS: Record<Locale, StringsShape> = {
     error_network: 'The service could not be reached. There may be a network or service disruption. Please try again.',
     error_timeout: 'The search took too long. Your situation text is still here; please try again.',
     error_service: 'The search service is having trouble. Your situation text is still here; please try again.',
+    error_rate_limit: 'This internet connection has reached the limit of 10 requests per minute. Wait up to a minute, then try again. Your situation text is still here.',
     error_retry: 'Try again',
     error_short: 'Describe your situation in 3 to 500 characters.',
     card_transliteration: 'Transliteration',

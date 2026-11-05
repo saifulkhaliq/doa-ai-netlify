@@ -7,7 +7,9 @@
  *   membatasi SELECT hanya ke status='disetujui' — pertahanan berlapis
  *   agar draf tidak bisa bocor walau ada bug di kode.
  * - ADMIN (service_role key): untuk /api/admin — bypass RLS, bisa
- *   baca semua + tulis. Jangan pernah dipakai di jalur publik.
+ *   baca semua + tulis. Hanya di server; jangan pernah dikirim ke browser.
+ *   Rate limiter memakai service role khusus untuk RPC consume_ai_rate_limit;
+ *   pembacaan korpus publik tetap memakai anon agar tunduk pada RLS.
  *
  * Env: SUPABASE_URL, SUPABASE_ANON_KEY, SUPABASE_SERVICE_ROLE_KEY.
  */

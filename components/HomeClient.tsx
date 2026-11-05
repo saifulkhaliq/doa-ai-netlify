@@ -102,7 +102,7 @@ export default function HomeClient({ quote }: { quote: ReactNode }) {
           </h2>
         )}
         {status === 'hasil' && hasil.length > 0 && <fieldset className="reading-options"><legend className="text-sm font-semibold">{locale === 'en' ? 'Reading display' : 'Tampilan bacaan'}</legend>
-          {(Object.keys(readingDefaults) as (keyof typeof readingDefaults)[]).map(key => <label className="reading-toggle" key={key}><input type="checkbox" checked={preferences[key]} onChange={e => setPreferences({ ...preferences, [key]: e.target.checked })} />{locale === 'en' ? {transliteration:'Show transliteration',meaning:'Show meaning',source:'Show source',context:'Show when to read'}[key] : {transliteration:'Tampilkan transliterasi',meaning:'Tampilkan arti',source:'Tampilkan sumber',context:'Tampilkan info kapan dibaca'}[key]}</label>)}
+          {(Object.keys(readingDefaults) as (keyof typeof readingDefaults)[]).map(key => <label className="reading-toggle" key={key}><input type="checkbox" checked={preferences[key]} onChange={e => setPreferences({ ...preferences, [key]: e.target.checked })} />{locale === 'en' ? {transliteration:'Transliteration',meaning:'Meaning',source:'Source',context:'When to read'}[key] : {transliteration:'Transliterasi',meaning:'Arti',source:'Sumber',context:'Info kapan dibaca'}[key]}</label>)}
           <p className="w-full text-xs text-muted">{locale === 'en' ? 'Open or close sections for all results. You can also use each section heading.' : 'Buka atau tutup bagian pada semua hasil. Bisa juga melalui judul masing-masing bagian.'}</p>
         </fieldset>}
         {peringatan && (

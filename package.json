@@ -7,7 +7,7 @@
     "build": "next build",
     "start": "next start",
     "lint": "eslint",
-    "test": "node tests/core.cjs && node tests/home-language.mjs"
+    "test": "node tests/core.cjs && node tests/home-language.mjs && node tests/ai-rate-limit.cjs"
   },
   "dependencies": {
     "next": "16.4.4",

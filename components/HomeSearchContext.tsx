@@ -60,7 +60,7 @@ export function HomeSearchProvider({ children }: { children: React.ReactNode }) 
       if (controller.signal.aborted) return;
       setStatus('error');
       const kind = error instanceof SearchFailure ? error.kind : 'server';
-      setPesan(kind === 'offline' ? t.error_offline : kind === 'timeout' ? t.error_timeout : kind === 'network' ? t.error_network : kind === 'input' ? t.error_short : t.error_service);
+      setPesan(kind === 'rate_limit' ? t.error_rate_limit : kind === 'offline' ? t.error_offline : kind === 'timeout' ? t.error_timeout : kind === 'network' ? t.error_network : kind === 'input' ? t.error_short : t.error_service);
     }
   }
 

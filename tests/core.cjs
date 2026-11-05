@@ -419,6 +419,12 @@ assert.equal(routeLocale('/tadabur/duas-258'), 'id');
   let badInputCalls=0;
   await assert.rejects(searchPrayers('abc','id',new AbortController().signal,{fetcher:async()=>{badInputCalls++;return Response.json({error:'bad input'},{status:400});}}),e=>e.kind==='input');
   assert.equal(badInputCalls,1);
+  // A quota response is final: do not turn it into another direct-search request.
+  for (const limited of [() => Response.json({code:'RATE_LIMITED'},{status:429,headers:{'Retry-After':'60'}}), () => new Response('Too many requests',{status:429})]) {
+    let calls=0;
+    await assert.rejects(searchPrayers('abc','id',new AbortController().signal,{fetcher:async()=>{calls++;return limited();}}),e=>e.kind==='rate_limit' && e.status===429);
+    assert.equal(calls,1);
+  }
   await assert.rejects(searchPrayers('abc','id',new AbortController().signal,{online:()=>true,fetcher:async()=>new Response('gateway error',{status:503})}),e=>e.kind==='server');
   const noMatch=await searchPrayers('xyz','id',new AbortController().signal,{fetcher:async()=>Response.json({tidak_cocok:true,pesan:'No match'})});
   assert.equal(noMatch.kind,'no_match');

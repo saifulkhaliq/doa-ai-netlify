@@ -131,3 +131,21 @@ The About page's responsive transliteration tables must follow the active ID/EN
 corpus convention, including sy/ż/ṡ/‘/’ versus sh/dh/th/ʿ/ʾ. See
 `docs/reader-accordion-and-transliteration-2026-11-05.md` for the corrected
 interaction requirements and public guide maintenance rules.
+
+User refinement (2026-11-05): adaptation-guide Arabic examples stay RTL but
+align left, with responsive 24–30 px type. Home checkbox labels are Transliterasi,
+Arti, Sumber, Info kapan dibaca (and concise EN equivalents); preserve keys/state.
+See `docs/ai-rate-limit-and-reading-guidance-2026-11-05.md`.
+
+## AI request limits
+
+All AI HTTP endpoints must use `enforceAiRateLimit` before corpus/provider work:
+10 valid requests per rolling 60 seconds per trusted connection IP, shared
+across instances, locales and endpoints through the atomic Supabase RPC.
+Currently the AI entry point is `POST /api/doa`, including direct recovery.
+Only Netlify's connection-IP header is trusted; never use client-supplied
+forwarding headers as fallback. Store HMAC keys, not raw IPs or search text.
+Return 429 with Retry-After and no automatic browser retry. Fail closed (503)
+if the production limiter is unavailable. The in-memory loopback limiter is
+development-only. New AI handlers must be added to the inventory and tests in
+`docs/ai-rate-limit-and-reading-guidance-2026-11-05.md`.
