@@ -1,4 +1,5 @@
 'use client';
+import SourceGrade from './SourceGrade';
 
 import Link from 'next/link';
 import { useLocale } from './LocaleContext';
@@ -64,7 +65,7 @@ export default function QuranReading({ entry, manifest, previous, next }: { entr
       <summary className="disclosure-summary min-h-16 px-5 py-4 font-semibold text-heading">{en ? 'Sources & review' : 'Sumber & telaah'}<span aria-hidden="true">+</span></summary>
       <div className="p-5 pt-0 text-sm text-muted space-y-3">
         <p>{en ? entry.sumber.kitab_en || entry.sumber.kitab : entry.sumber.kitab} · {en ? entry.sumber.nomor_en || entry.sumber.nomor : entry.sumber.nomor}</p>
-        <p>{en ? entry.sumber.derajat_en : entry.sumber.derajat}</p><p>{en ? entry.sumber.catatan_en : entry.sumber.catatan}</p>
+        <SourceGrade sumber={entry.sumber} locale={en ? 'en' : 'id'} /><p>{en ? entry.sumber.catatan_en : entry.sumber.catatan}</p>
         <a className="inline-flex items-center min-h-11 text-accent underline underline-offset-4" href={entry.sumber.url} target="_blank" rel="noopener noreferrer">{en ? 'Open source reference ↗' : 'Buka rujukan sumber ↗'}</a>
         <p>{en ? 'Arabic text: Tanzil 1.1. Reviewed with AI assistance. This is not a fatwa or a claim that every hadith grading is unanimous.' : 'Teks Arab: Tanzil 1.1. Ditelaah dengan bantuan AI. Bukan fatwa atau klaim bahwa setiap penilaian hadis disepakati semua ulama.'}</p>
       </div>

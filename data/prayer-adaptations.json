@@ -16,7 +16,25 @@
     "aliases": [
       "scrape-doa-1fc0bc32859c",
       "doa-0359355e84642912eb496cb2bd4adc15"
-    ]
+    ],
+    "examples": [
+      {
+        "label_id": "Satu laki-laki",
+        "label_en": "One man",
+        "arab": "اللَّهُمَّ اهْدِهِ",
+        "latin_id": "Allāhumma ihdihi",
+        "latin_en": "Allāhumma ihdihi"
+      },
+      {
+        "label_id": "Satu perempuan",
+        "label_en": "One woman",
+        "arab": "اللَّهُمَّ اهْدِهَا",
+        "latin_id": "Allāhumma ihdihā",
+        "latin_en": "Allāhumma ihdihā"
+      }
+    ],
+    "how_id": "Untuk menyebut nama, ucapkan “Allāhumma ihdi” lalu nama orang yang dimaksud. Contoh dhamir berikut berarti “Ya Allah, berilah dia petunjuk”; ini permohonan pribadi yang diturunkan dari makna riwayat.",
+    "how_en": "To name someone, say “Allāhumma ihdi” followed by their name. The pronoun examples mean “O Allah, guide him/her”; these are personal requests based on the narration’s meaning."
   },
   {
     "id": "doa-2c4edd77abbee9a7",
@@ -35,7 +53,25 @@
     "aliases": [
       "equran-doa-216",
       "doa-2c4edd77abbee9a7ffa93b6b951260c2"
-    ]
+    ],
+    "examples": [
+      {
+        "label_id": "Jika yang dimaksud laki-laki",
+        "label_en": "For a man",
+        "arab": "مِنْهُ وَأَحْزَابِهِ",
+        "latin_id": "minhu wa aḥzābihi",
+        "latin_en": "minhu wa aḥzābihi"
+      },
+      {
+        "label_id": "Jika yang dimaksud perempuan",
+        "label_en": "For a woman",
+        "arab": "مِنْهَا وَأَحْزَابِهَا",
+        "latin_id": "minhā wa aḥzābihā",
+        "latin_en": "minhā wa aḥzābihā"
+      }
+    ],
+    "how_id": "“Fulan bin fulan” adalah tempat menyebut identitas orang yang dimaksud, bukan nama untuk dibaca apa adanya. “Bin” berarti anak laki-laki dari; nama ayah tidak harus disebut. Pilihan yang lebih mudah adalah memakai contoh “darinya dan kelompoknya” di bawah sambil meniatkan orang tersebut; ganti seluruh frasa nama beserta “wa aḥzābihi”, bukan hanya kata fulan.",
+    "how_en": "“So-and-so, son of so-and-so” is a placeholder for the intended person’s identity, not a name to recite literally. A father’s name need not be stated. An easier option is the “from him/her and his/her supporters” phrase below while intending that person; replace the entire name phrase together with “wa aḥzābihi”, not just the placeholder word."
   },
   {
     "id": "doa-09dd936f7c1d7744",
@@ -54,7 +90,25 @@
     "aliases": [
       "scrape-doa-89e5706a98e4",
       "doa-09dd936f7c1d774455de003d82c89fac"
-    ]
+    ],
+    "examples": [
+      {
+        "label_id": "Laki-laki yang sakit",
+        "label_en": "Sick man",
+        "arab": "اللَّهُمَّ اشْفِهِ",
+        "latin_id": "Allāhumma isyfihi",
+        "latin_en": "Allāhumma ishfihi"
+      },
+      {
+        "label_id": "Perempuan yang sakit",
+        "label_en": "Sick woman",
+        "arab": "اللَّهُمَّ اشْفِهَا",
+        "latin_id": "Allāhumma isyfihā",
+        "latin_en": "Allāhumma ishfihā"
+      }
+    ],
+    "how_id": "Untuk menyebut nama, ucapkan “Allāhumma isyfi” lalu nama orang yang sakit. Contoh pendek berikut hanya memohon kesembuhan; bagian hijrah pada riwayat tidak otomatis ikut diterapkan.",
+    "how_en": "To name the sick person, say “Allāhumma ishfi” followed by their name. These short examples ask only for healing; the narration’s migration clause is not automatically included."
   },
   {
     "id": "doa-a222fe542ec04c7d",
@@ -72,7 +126,25 @@
     "aliases": [
       "equran-doa-30",
       "doa-a222fe542ec04c7d426f554be0e32dba"
-    ]
+    ],
+    "examples": [
+      {
+        "label_id": "Jenazah laki-laki",
+        "label_en": "Deceased man",
+        "arab": "اللَّهُمَّ اغْفِرْ لَهُ",
+        "latin_id": "Allāhumma ighfir lahu",
+        "latin_en": "Allāhumma ighfir lahu"
+      },
+      {
+        "label_id": "Jenazah perempuan",
+        "label_en": "Deceased woman",
+        "arab": "اللَّهُمَّ اغْفِرْ لَهَا",
+        "latin_id": "Allāhumma ighfir lahā",
+        "latin_en": "Allāhumma ighfir lahā"
+      }
+    ],
+    "how_id": "Nama Abu Salamah dapat diganti dengan nama Muslim yang wafat. Untuk pemula, contoh pendek di bawah bisa dipakai sebagai permohonan ampunan bagi “dia”, dengan meniatkan orang tersebut. Melanjutkan seluruh riwayat memerlukan keselarasan semua kata gantinya.",
+    "how_en": "Abu Salamah’s name may be replaced with the deceased Muslim’s name. Beginners can use the short requests below for “him/her”, intending that person. Continuing the full narration requires consistent pronouns throughout."
   },
   {
     "id": "doa-8c33f9b4f53edb9a",
@@ -90,12 +162,23 @@
     "aliases": [
       "equran-doa-226",
       "doa-8c33f9b4f53edb9a5c6c7b450331d885"
-    ]
+    ],
+    "examples": [
+      {
+        "label_id": "Perkara yang dimaksud",
+        "label_en": "The intended matter",
+        "arab": "هَذَا الأَمْرَ",
+        "latin_id": "hāżā al-amra",
+        "latin_en": "hādhā al-amra"
+      }
+    ],
+    "how_id": "Ketika sampai “hāżā al-amra” (urusan ini), sebutkan keperluan konkret, misalnya menerima pekerjaan tertentu atau menikah dengan orang tertentu. Maksud urusannya sama pada bagian “baik” dan “buruk”; jangan mengganti kata ganti yang ditujukan kepada Allah.",
+    "how_en": "At “hādhā al-amra” (this matter), name the actual need, such as accepting a particular job or marrying a particular person. The same matter is meant in both alternatives; pronouns addressing Allah remain unchanged."
   },
   {
     "id": "doa-0466210d730c4008",
     "legacy_id": "scrape-doa-165e0b9b143a",
-    "arab": "بِاسْمِ اللَّهِ أَرْقِيكَ مِنْ كُلِّ شَىْءٍ يُؤْذِيكَ مِنْ شَرِّ كُلِّ نَفْسٍ أَوْ\n عَيْنِ حَاسِدٍ اللَّهُ يَشْفِيكَ بِاسْمِ اللَّهِ أَرْقِيكَ",
+    "arab": "بِاسْمِ اللَّهِ أَرْقِيكَ مِنْ كُلِّ شَيْءٍ يُؤْذِيكَ مِنْ شَرِّ كُلِّ نَفْسٍ أَوْ\n عَيْنِ حَاسِدٍ اللَّهُ يَشْفِيكَ بِاسْمِ اللَّهِ أَرْقِيكَ",
     "kind": "adapt",
     "targets": [
       "أَرْقِيكَ",
@@ -110,7 +193,25 @@
     "aliases": [
       "scrape-doa-165e0b9b143a",
       "doa-0466210d730c40080288411f505bd487"
-    ]
+    ],
+    "examples": [
+      {
+        "label_id": "Kepada perempuan",
+        "label_en": "To a woman",
+        "arab": "أَرْقِيكِ، يُؤْذِيكِ، يَشْفِيكِ",
+        "latin_id": "arqīki; yu’żīki; yasyfīki",
+        "latin_en": "arqīki; yuʾdhīki; yashfīki"
+      },
+      {
+        "label_id": "Kepada beberapa orang",
+        "label_en": "To a group",
+        "arab": "أَرْقِيكُمْ، يُؤْذِيكُمْ، يَشْفِيكُمْ",
+        "latin_id": "arqīkum; yu’żīkum; yasyfīkum",
+        "latin_en": "arqīkum; yuʾdhīkum; yashfīkum"
+      }
+    ],
+    "how_id": "Pilih contoh sesuai orang yang dituju. Contoh di bawah adalah penyesuaian tata bahasa; gunakan bagian yang ditunjukkan pada tempatnya dalam doa. Akhiran untuk Allah tetap “-ka” (Engkau), meskipun orang yang didoakan perempuan. Jika lebih nyaman, sampaikan maksud doa dalam bahasa Indonesia dengan menyebut namanya.",
+    "how_en": "Choose the example matching the recipient. These are grammatical adaptations; use the shown portions in their corresponding places. Endings addressing Allah remain “-ka” (You), even when praying for a woman. You may also express the request in your own language and name the person."
   },
   {
     "id": "doa-183252c33f52c686",
@@ -128,7 +229,25 @@
     "aliases": [
       "equran-doa-191",
       "doa-183252c33f52c68672bc1e58ac0b822c"
-    ]
+    ],
+    "examples": [
+      {
+        "label_id": "Kepada perempuan",
+        "label_en": "To a woman",
+        "arab": "جَزَاكِ اللَّهُ خَيْرًا",
+        "latin_id": "Jazāki Allāhu khayran",
+        "latin_en": "Jazāki Allāhu khayran"
+      },
+      {
+        "label_id": "Kepada beberapa orang",
+        "label_en": "To a group",
+        "arab": "جَزَاكُمُ اللَّهُ خَيْرًا",
+        "latin_id": "Jazākumu Allāhu khayran",
+        "latin_en": "Jazākumu Allāhu khayran"
+      }
+    ],
+    "how_id": "Pilih contoh sesuai orang yang dituju. Contoh di bawah adalah penyesuaian tata bahasa; gunakan bagian yang ditunjukkan pada tempatnya dalam doa. Akhiran untuk Allah tetap “-ka” (Engkau), meskipun orang yang didoakan perempuan. Jika lebih nyaman, sampaikan maksud doa dalam bahasa Indonesia dengan menyebut namanya.",
+    "how_en": "Choose the example matching the recipient. These are grammatical adaptations; use the shown portions in their corresponding places. Endings addressing Allah remain “-ka” (You), even when praying for a woman. You may also express the request in your own language and name the person."
   },
   {
     "id": "doa-2780bb4fdb44d760",
@@ -147,7 +266,18 @@
     "aliases": [
       "equran-doa-193",
       "doa-2780bb4fdb44d7603327b837526e6abd"
-    ]
+    ],
+    "examples": [
+      {
+        "label_id": "Kepada perempuan",
+        "label_en": "To a woman",
+        "arab": "أَحَبَّكِ الَّذِي أَحْبَبْتِنِي لَهُ",
+        "latin_id": "Aḥabbaki allażī aḥbabtinī lahu",
+        "latin_en": "Aḥabbaki alladhī aḥbabtinī lahu"
+      }
+    ],
+    "how_id": "Pilih contoh sesuai orang yang dituju. Contoh di bawah adalah penyesuaian tata bahasa; gunakan bagian yang ditunjukkan pada tempatnya dalam doa. Akhiran untuk Allah tetap “-ka” (Engkau), meskipun orang yang didoakan perempuan. Jika lebih nyaman, sampaikan maksud doa dalam bahasa Indonesia dengan menyebut namanya.",
+    "how_en": "Choose the example matching the recipient. These are grammatical adaptations; use the shown portions in their corresponding places. Endings addressing Allah remain “-ka” (You), even when praying for a woman. You may also express the request in your own language and name the person."
   },
   {
     "id": "doa-2fa8519a14c0d362",
@@ -167,7 +297,25 @@
     "aliases": [
       "equran-doa-45",
       "doa-2fa8519a14c0d3624d1452ee166728ac"
-    ]
+    ],
+    "examples": [
+      {
+        "label_id": "Kepada perempuan",
+        "label_en": "To a woman",
+        "arab": "لَكِ، أَهْلِكِ، وَمَالِكِ",
+        "latin_id": "laki; ahliki; wa māliki",
+        "latin_en": "laki; ahliki; wa māliki"
+      },
+      {
+        "label_id": "Kepada beberapa orang",
+        "label_en": "To a group",
+        "arab": "لَكُمْ، أَهْلِكُمْ، وَمَالِكُمْ",
+        "latin_id": "lakum; ahlikum; wa mālikum",
+        "latin_en": "lakum; ahlikum; wa mālikum"
+      }
+    ],
+    "how_id": "Pilih contoh sesuai orang yang dituju. Contoh di bawah adalah penyesuaian tata bahasa; gunakan bagian yang ditunjukkan pada tempatnya dalam doa. Akhiran untuk Allah tetap “-ka” (Engkau), meskipun orang yang didoakan perempuan. Jika lebih nyaman, sampaikan maksud doa dalam bahasa Indonesia dengan menyebut namanya.",
+    "how_en": "Choose the example matching the recipient. These are grammatical adaptations; use the shown portions in their corresponding places. Endings addressing Allah remain “-ka” (You), even when praying for a woman. You may also express the request in your own language and name the person."
   },
   {
     "id": "doa-550586bd9a0f4883",
@@ -187,7 +335,25 @@
     "aliases": [
       "equran-doa-44",
       "doa-550586bd9a0f48831d40b4c55d89fb40"
-    ]
+    ],
+    "examples": [
+      {
+        "label_id": "Kepada perempuan",
+        "label_en": "To a woman",
+        "arab": "لَكِ، أَهْلِكِ، وَمَالِكِ",
+        "latin_id": "laki; ahliki; wa māliki",
+        "latin_en": "laki; ahliki; wa māliki"
+      },
+      {
+        "label_id": "Kepada beberapa orang",
+        "label_en": "To a group",
+        "arab": "لَكُمْ، أَهْلِكُمْ، وَمَالِكُمْ",
+        "latin_id": "lakum; ahlikum; wa mālikum",
+        "latin_en": "lakum; ahlikum; wa mālikum"
+      }
+    ],
+    "how_id": "Pilih contoh sesuai orang yang dituju. Contoh di bawah adalah penyesuaian tata bahasa; gunakan bagian yang ditunjukkan pada tempatnya dalam doa. Akhiran untuk Allah tetap “-ka” (Engkau), meskipun orang yang didoakan perempuan. Jika lebih nyaman, sampaikan maksud doa dalam bahasa Indonesia dengan menyebut namanya.",
+    "how_en": "Choose the example matching the recipient. These are grammatical adaptations; use the shown portions in their corresponding places. Endings addressing Allah remain “-ka” (You), even when praying for a woman. You may also express the request in your own language and name the person."
   },
   {
     "id": "doa-84ccfc8abb015738",
@@ -206,7 +372,25 @@
     "aliases": [
       "scrape-doa-5afcf057045d",
       "doa-84ccfc8abb01573850ab775a89f609b5"
-    ]
+    ],
+    "examples": [
+      {
+        "label_id": "Bagi perempuan",
+        "label_en": "For a woman",
+        "arab": "ارْزُقْهَا، لَهَا",
+        "latin_id": "urzuqhā; lahā",
+        "latin_en": "urzuqhā; lahā"
+      },
+      {
+        "label_id": "Bagi beberapa orang",
+        "label_en": "For a group",
+        "arab": "ارْزُقْهُمْ، لَهُمْ",
+        "latin_id": "urzuqhum; lahum",
+        "latin_en": "urzuqhum; lahum"
+      }
+    ],
+    "how_id": "Pilih contoh sesuai orang yang dituju. Contoh di bawah adalah penyesuaian tata bahasa; gunakan bagian yang ditunjukkan pada tempatnya dalam doa. Akhiran untuk Allah tetap “-ka” (Engkau), meskipun orang yang didoakan perempuan. Jika lebih nyaman, sampaikan maksud doa dalam bahasa Indonesia dengan menyebut namanya.",
+    "how_en": "Choose the example matching the recipient. These are grammatical adaptations; use the shown portions in their corresponding places. Endings addressing Allah remain “-ka” (You), even when praying for a woman. You may also express the request in your own language and name the person."
   },
   {
     "id": "doa-9c3075c321abc938",
@@ -226,7 +410,18 @@
     "aliases": [
       "equran-doa-50",
       "doa-9c3075c321abc9386d02c9f2f4fdd806"
-    ]
+    ],
+    "examples": [
+      {
+        "label_id": "Kepada perempuan",
+        "label_en": "To a woman",
+        "arab": "دِينَكِ وَأَمَانَتَكِ وَخَوَاتِيمَ عَمَلِكِ",
+        "latin_id": "dīnaki wa amānataki wa khawātīma ‘amaliki",
+        "latin_en": "dīnaki wa amānataki wa khawātīma ʿamaliki"
+      }
+    ],
+    "how_id": "Pilih contoh sesuai orang yang dituju. Contoh di bawah adalah penyesuaian tata bahasa; gunakan bagian yang ditunjukkan pada tempatnya dalam doa. Akhiran untuk Allah tetap “-ka” (Engkau), meskipun orang yang didoakan perempuan. Jika lebih nyaman, sampaikan maksud doa dalam bahasa Indonesia dengan menyebut namanya.",
+    "how_en": "Choose the example matching the recipient. These are grammatical adaptations; use the shown portions in their corresponding places. Endings addressing Allah remain “-ka” (You), even when praying for a woman. You may also express the request in your own language and name the person."
   },
   {
     "id": "doa-b914397f71a0c787",
@@ -245,7 +440,25 @@
     "aliases": [
       "duas-445",
       "doa-b914397f71a0c787dc0a85b43c32b676"
-    ]
+    ],
+    "examples": [
+      {
+        "label_id": "Bagi perempuan",
+        "label_en": "For a woman",
+        "arab": "لَهَا، عَلَيْهَا",
+        "latin_id": "lahā; ‘alayhā",
+        "latin_en": "lahā; ʿalayhā"
+      },
+      {
+        "label_id": "Bagi beberapa orang",
+        "label_en": "For a group",
+        "arab": "لَهُمْ، عَلَيْهِمْ",
+        "latin_id": "lahum; ‘alayhim",
+        "latin_en": "lahum; ʿalayhim"
+      }
+    ],
+    "how_id": "Pilih contoh sesuai orang yang dituju. Contoh di bawah adalah penyesuaian tata bahasa; gunakan bagian yang ditunjukkan pada tempatnya dalam doa. Akhiran untuk Allah tetap “-ka” (Engkau), meskipun orang yang didoakan perempuan. Jika lebih nyaman, sampaikan maksud doa dalam bahasa Indonesia dengan menyebut namanya.",
+    "how_en": "Choose the example matching the recipient. These are grammatical adaptations; use the shown portions in their corresponding places. Endings addressing Allah remain “-ka” (You), even when praying for a woman. You may also express the request in your own language and name the person."
   },
   {
     "id": "doa-ba9f8576a2d2f25b",
@@ -263,7 +476,25 @@
     "aliases": [
       "doa-kesembuhan",
       "doa-ba9f8576a2d2f25ba8a7d4d5ef9464d1"
-    ]
+    ],
+    "examples": [
+      {
+        "label_id": "Bagi perempuan",
+        "label_en": "For a woman",
+        "arab": "اشْفِهَا",
+        "latin_id": "isyfihā",
+        "latin_en": "ishfihā"
+      },
+      {
+        "label_id": "Bagi beberapa orang",
+        "label_en": "For a group",
+        "arab": "اشْفِهِمْ",
+        "latin_id": "isyfihim",
+        "latin_en": "ishfihim"
+      }
+    ],
+    "how_id": "Pilih contoh sesuai orang yang dituju. Contoh di bawah adalah penyesuaian tata bahasa; gunakan bagian yang ditunjukkan pada tempatnya dalam doa. Akhiran untuk Allah tetap “-ka” (Engkau), meskipun orang yang didoakan perempuan. Jika lebih nyaman, sampaikan maksud doa dalam bahasa Indonesia dengan menyebut namanya.",
+    "how_en": "Choose the example matching the recipient. These are grammatical adaptations; use the shown portions in their corresponding places. Endings addressing Allah remain “-ka” (You), even when praying for a woman. You may also express the request in your own language and name the person."
   },
   {
     "id": "doa-ce169f63ca98627a",
@@ -281,7 +512,25 @@
     "aliases": [
       "equran-doa-194",
       "doa-ce169f63ca98627aadf7c424b03a9bbe"
-    ]
+    ],
+    "examples": [
+      {
+        "label_id": "Kepada perempuan",
+        "label_en": "To a woman",
+        "arab": "وَفِيكِ بَارَكَ اللَّهُ",
+        "latin_id": "Wa fīki bāraka Allāhu",
+        "latin_en": "Wa fīki bāraka Allāhu"
+      },
+      {
+        "label_id": "Kepada beberapa orang",
+        "label_en": "To a group",
+        "arab": "وَفِيكُمْ بَارَكَ اللَّهُ",
+        "latin_id": "Wa fīkum bāraka Allāhu",
+        "latin_en": "Wa fīkum bāraka Allāhu"
+      }
+    ],
+    "how_id": "Pilih contoh sesuai orang yang dituju. Contoh di bawah adalah penyesuaian tata bahasa; gunakan bagian yang ditunjukkan pada tempatnya dalam doa. Akhiran untuk Allah tetap “-ka” (Engkau), meskipun orang yang didoakan perempuan. Jika lebih nyaman, sampaikan maksud doa dalam bahasa Indonesia dengan menyebut namanya.",
+    "how_en": "Choose the example matching the recipient. These are grammatical adaptations; use the shown portions in their corresponding places. Endings addressing Allah remain “-ka” (You), even when praying for a woman. You may also express the request in your own language and name the person."
   },
   {
     "id": "doa-d237a9c258b25b81",
@@ -299,7 +548,25 @@
     "aliases": [
       "scrape-doa-4c40c1fd593b",
       "doa-d237a9c258b25b818e13bcb515cee905"
-    ]
+    ],
+    "examples": [
+      {
+        "label_id": "Bagi perempuan",
+        "label_en": "For a woman",
+        "arab": "اللَّهُمَّ فَقِّهْهَا فِي الدِّينِ",
+        "latin_id": "Allāhumma faqqihhā fī al-dīni",
+        "latin_en": "Allāhumma faqqihhā fī al-dīni"
+      },
+      {
+        "label_id": "Bagi diri sendiri",
+        "label_en": "For oneself",
+        "arab": "اللَّهُمَّ فَقِّهْنِي فِي الدِّينِ",
+        "latin_id": "Allāhumma faqqihnī fī al-dīni",
+        "latin_en": "Allāhumma faqqihnī fī al-dīni"
+      }
+    ],
+    "how_id": "Pilih contoh sesuai orang yang dituju. Contoh di bawah adalah penyesuaian tata bahasa; gunakan bagian yang ditunjukkan pada tempatnya dalam doa. Akhiran untuk Allah tetap “-ka” (Engkau), meskipun orang yang didoakan perempuan. Jika lebih nyaman, sampaikan maksud doa dalam bahasa Indonesia dengan menyebut namanya.",
+    "how_en": "Choose the example matching the recipient. These are grammatical adaptations; use the shown portions in their corresponding places. Endings addressing Allah remain “-ka” (You), even when praying for a woman. You may also express the request in your own language and name the person."
   },
   {
     "id": "doa-dffc55d0c7f30e21",
@@ -320,7 +587,18 @@
     "aliases": [
       "scrape-doa-5c6acb9890cf",
       "doa-dffc55d0c7f30e2158cfd93214317193"
-    ]
+    ],
+    "examples": [
+      {
+        "label_id": "Bagi perempuan",
+        "label_en": "For a woman",
+        "arab": "مَالَهَا وَوَلَدَهَا، لَهَا، أَعْطَيْتَهَا",
+        "latin_id": "mālahā wa waladahā; lahā; a‘ṭaytahā",
+        "latin_en": "mālahā wa waladahā; lahā; aʿṭaytahā"
+      }
+    ],
+    "how_id": "Pilih contoh sesuai orang yang dituju. Contoh di bawah adalah penyesuaian tata bahasa; gunakan bagian yang ditunjukkan pada tempatnya dalam doa. Akhiran untuk Allah tetap “-ka” (Engkau), meskipun orang yang didoakan perempuan. Jika lebih nyaman, sampaikan maksud doa dalam bahasa Indonesia dengan menyebut namanya.",
+    "how_en": "Choose the example matching the recipient. These are grammatical adaptations; use the shown portions in their corresponding places. Endings addressing Allah remain “-ka” (You), even when praying for a woman. You may also express the request in your own language and name the person."
   },
   {
     "id": "doa-996fcd080a74684d",
@@ -340,7 +618,18 @@
     "aliases": [
       "equran-doa-22",
       "doa-996fcd080a74684d9b9fd3c7b7d5525f"
-    ]
+    ],
+    "examples": [
+      {
+        "label_id": "Kepada mempelai perempuan",
+        "label_en": "To the bride",
+        "arab": "لَكِ، عَلَيْكِ، بَيْنَكُمَا",
+        "latin_id": "laki; ‘alayki; baynakumā",
+        "latin_en": "laki; ʿalayki; baynakumā"
+      }
+    ],
+    "how_id": "Pilih contoh sesuai orang yang dituju. Contoh di bawah adalah penyesuaian tata bahasa; gunakan bagian yang ditunjukkan pada tempatnya dalam doa. Akhiran untuk Allah tetap “-ka” (Engkau), meskipun orang yang didoakan perempuan. Jika lebih nyaman, sampaikan maksud doa dalam bahasa Indonesia dengan menyebut namanya.",
+    "how_en": "Choose the example matching the recipient. These are grammatical adaptations; use the shown portions in their corresponding places. Endings addressing Allah remain “-ka” (You), even when praying for a woman. You may also express the request in your own language and name the person."
   },
   {
     "id": "doa-e484471c6b0f450a",
@@ -358,7 +647,39 @@
     "aliases": [
       "equran-doa-77",
       "doa-e484471c6b0f450a7423ee5006d85099"
-    ]
+    ],
+    "examples": [
+      {
+        "label_id": "Satu anak laki-laki",
+        "label_en": "One boy",
+        "arab": "أُعِيذُكَ",
+        "latin_id": "u‘īżuka",
+        "latin_en": "uʿīdhuka"
+      },
+      {
+        "label_id": "Satu anak perempuan",
+        "label_en": "One girl",
+        "arab": "أُعِيذُكِ",
+        "latin_id": "u‘īżuki",
+        "latin_en": "uʿīdhuki"
+      },
+      {
+        "label_id": "Dua anak",
+        "label_en": "Two children",
+        "arab": "أُعِيذُكُمَا",
+        "latin_id": "u‘īżukumā",
+        "latin_en": "uʿīdhukumā"
+      },
+      {
+        "label_id": "Beberapa anak",
+        "label_en": "Several children",
+        "arab": "أُعِيذُكُمْ",
+        "latin_id": "u‘īżukum",
+        "latin_en": "uʿīdhukum"
+      }
+    ],
+    "how_id": "Pilih contoh sesuai orang yang dituju. Contoh di bawah adalah penyesuaian tata bahasa; gunakan bagian yang ditunjukkan pada tempatnya dalam doa. Akhiran untuk Allah tetap “-ka” (Engkau), meskipun orang yang didoakan perempuan. Jika lebih nyaman, sampaikan maksud doa dalam bahasa Indonesia dengan menyebut namanya.",
+    "how_en": "Choose the example matching the recipient. These are grammatical adaptations; use the shown portions in their corresponding places. Endings addressing Allah remain “-ka” (You), even when praying for a woman. You may also express the request in your own language and name the person."
   },
   {
     "id": "doa-1ed39ba262a002c5",
@@ -390,7 +711,18 @@
     "aliases": [
       "scrape-doa-8ec0471a20f9",
       "doa-1ed39ba262a002c52296e1afae9041e3"
-    ]
+    ],
+    "examples": [
+      {
+        "label_id": "Pembuka untuk perempuan",
+        "label_en": "Opening for a woman",
+        "arab": "اللَّهُمَّ اغْفِرْ لَهَا وَارْحَمْهَا وَعَافِهَا وَاعْفُ عَنْهَا",
+        "latin_id": "Allāhumma ighfir lahā wa irḥamhā wa ‘āfihā wa ‘fu ‘anhā",
+        "latin_en": "Allāhumma ighfir lahā wa irḥamhā wa ʿāfihā wa ʿfu ʿanhā"
+      }
+    ],
+    "how_id": "Pilih contoh sesuai orang yang dituju. Contoh di bawah adalah penyesuaian tata bahasa; gunakan bagian yang ditunjukkan pada tempatnya dalam doa. Akhiran untuk Allah tetap “-ka” (Engkau), meskipun orang yang didoakan perempuan. Jika lebih nyaman, sampaikan maksud doa dalam bahasa Indonesia dengan menyebut namanya.",
+    "how_en": "Choose the example matching the recipient. These are grammatical adaptations; use the shown portions in their corresponding places. Endings addressing Allah remain “-ka” (You), even when praying for a woman. You may also express the request in your own language and name the person."
   },
   {
     "id": "doa-89e62dd5adfd2a90",
@@ -410,7 +742,18 @@
     "aliases": [
       "duas-297",
       "doa-89e62dd5adfd2a906d598a010694e29e"
-    ]
+    ],
+    "examples": [
+      {
+        "label_id": "Jenazah perempuan",
+        "label_en": "Deceased woman",
+        "arab": "أَجْرَهَا، بَعْدَهَا",
+        "latin_id": "ajrahā; ba‘dahā",
+        "latin_en": "ajrahā; baʿdahā"
+      }
+    ],
+    "how_id": "Pilih contoh sesuai orang yang dituju. Contoh di bawah adalah penyesuaian tata bahasa; gunakan bagian yang ditunjukkan pada tempatnya dalam doa. Akhiran untuk Allah tetap “-ka” (Engkau), meskipun orang yang didoakan perempuan. Jika lebih nyaman, sampaikan maksud doa dalam bahasa Indonesia dengan menyebut namanya.",
+    "how_en": "Choose the example matching the recipient. These are grammatical adaptations; use the shown portions in their corresponding places. Endings addressing Allah remain “-ka” (You), even when praying for a woman. You may also express the request in your own language and name the person."
   },
   {
     "id": "doa-f07e112cdd828e46",
@@ -430,7 +773,18 @@
     "aliases": [
       "equran-doa-33",
       "doa-f07e112cdd828e46a47f60393e5f4780"
-    ]
+    ],
+    "examples": [
+      {
+        "label_id": "Jenazah perempuan",
+        "label_en": "Deceased woman",
+        "arab": "اللَّهُمَّ اغْفِرْ لَهَا، اللَّهُمَّ ثَبِّتْهَا",
+        "latin_id": "Allāhumma ighfir lahā; Allāhumma ṡabbiṡā",
+        "latin_en": "Allāhumma ighfir lahā; Allāhumma thabbithā"
+      }
+    ],
+    "how_id": "Pilih contoh sesuai orang yang dituju. Contoh di bawah adalah penyesuaian tata bahasa; gunakan bagian yang ditunjukkan pada tempatnya dalam doa. Akhiran untuk Allah tetap “-ka” (Engkau), meskipun orang yang didoakan perempuan. Jika lebih nyaman, sampaikan maksud doa dalam bahasa Indonesia dengan menyebut namanya.",
+    "how_en": "Choose the example matching the recipient. These are grammatical adaptations; use the shown portions in their corresponding places. Endings addressing Allah remain “-ka” (You), even when praying for a woman. You may also express the request in your own language and name the person."
   },
   {
     "id": "doa-64d83cc687372089",
@@ -448,7 +802,25 @@
     "aliases": [
       "equran-doa-49",
       "doa-64d83cc6873720897147d902b7b79432"
-    ]
+    ],
+    "examples": [
+      {
+        "label_id": "Kepada satu laki-laki",
+        "label_en": "To one man",
+        "arab": "أَسْتَوْدِعُكَ",
+        "latin_id": "astawdi‘uka",
+        "latin_en": "astawdiʿuka"
+      },
+      {
+        "label_id": "Kepada satu perempuan",
+        "label_en": "To one woman",
+        "arab": "أَسْتَوْدِعُكِ",
+        "latin_id": "astawdi‘uki",
+        "latin_en": "astawdiʿuki"
+      }
+    ],
+    "how_id": "Pilih contoh sesuai orang yang dituju. Contoh di bawah adalah penyesuaian tata bahasa; gunakan bagian yang ditunjukkan pada tempatnya dalam doa. Akhiran untuk Allah tetap “-ka” (Engkau), meskipun orang yang didoakan perempuan. Jika lebih nyaman, sampaikan maksud doa dalam bahasa Indonesia dengan menyebut namanya.",
+    "how_en": "Choose the example matching the recipient. These are grammatical adaptations; use the shown portions in their corresponding places. Endings addressing Allah remain “-ka” (You), even when praying for a woman. You may also express the request in your own language and name the person."
   },
   {
     "id": "doa-95ddf12a4c3e3ada",
@@ -468,7 +840,25 @@
     "aliases": [
       "scrape-doa-4c7b3e378529",
       "doa-95ddf12a4c3e3ada6115c0fae3ede7a4"
-    ]
+    ],
+    "examples": [
+      {
+        "label_id": "Bagi satu perempuan",
+        "label_en": "For one woman",
+        "arab": "لَهَا، رَزَقْتَهَا، وَارْحَمْهَا",
+        "latin_id": "lahā; razaqtahā; wa irḥamhā",
+        "latin_en": "lahā; razaqtahā; wa irḥamhā"
+      },
+      {
+        "label_id": "Bagi satu laki-laki",
+        "label_en": "For one man",
+        "arab": "لَهُ، رَزَقْتَهُ، وَارْحَمْهُ",
+        "latin_id": "lahu; razaqtahu; wa irḥamhu",
+        "latin_en": "lahu; razaqtahu; wa irḥamhu"
+      }
+    ],
+    "how_id": "Pilih contoh sesuai orang yang dituju. Contoh di bawah adalah penyesuaian tata bahasa; gunakan bagian yang ditunjukkan pada tempatnya dalam doa. Akhiran untuk Allah tetap “-ka” (Engkau), meskipun orang yang didoakan perempuan. Jika lebih nyaman, sampaikan maksud doa dalam bahasa Indonesia dengan menyebut namanya.",
+    "how_en": "Choose the example matching the recipient. These are grammatical adaptations; use the shown portions in their corresponding places. Endings addressing Allah remain “-ka” (You), even when praying for a woman. You may also express the request in your own language and name the person."
   },
   {
     "id": "doa-b34fa588545b03f1",
@@ -488,7 +878,25 @@
     "aliases": [
       "equran-doa-142",
       "doa-b34fa588545b03f186ac92b219e54be6"
-    ]
+    ],
+    "examples": [
+      {
+        "label_id": "Kepada satu perempuan",
+        "label_en": "To one woman",
+        "arab": "عِنْدَكِ، طَعَامَكِ، عَلَيْكِ",
+        "latin_id": "‘indaki; ṭa‘āmaki; ‘alayki",
+        "latin_en": "ʿindaki; ṭaʿāmaki; ʿalayki"
+      },
+      {
+        "label_id": "Kepada satu laki-laki",
+        "label_en": "To one man",
+        "arab": "عِنْدَكَ، طَعَامَكَ، عَلَيْكَ",
+        "latin_id": "‘indaka; ṭa‘āmaka; ‘alayka",
+        "latin_en": "ʿindaka; ṭaʿāmaka; ʿalayka"
+      }
+    ],
+    "how_id": "Pilih contoh sesuai orang yang dituju. Contoh di bawah adalah penyesuaian tata bahasa; gunakan bagian yang ditunjukkan pada tempatnya dalam doa. Akhiran untuk Allah tetap “-ka” (Engkau), meskipun orang yang didoakan perempuan. Jika lebih nyaman, sampaikan maksud doa dalam bahasa Indonesia dengan menyebut namanya.",
+    "how_en": "Choose the example matching the recipient. These are grammatical adaptations; use the shown portions in their corresponding places. Endings addressing Allah remain “-ka” (You), even when praying for a woman. You may also express the request in your own language and name the person."
   },
   {
     "id": "doa-2afd0630d08334fa",
@@ -506,7 +914,25 @@
     "aliases": [
       "equran-doa-145",
       "doa-2afd0630d08334fa96f919e2e21701f1"
-    ]
+    ],
+    "examples": [
+      {
+        "label_id": "Kepada satu laki-laki",
+        "label_en": "To one man",
+        "arab": "وَمِنْكَ",
+        "latin_id": "wa minka",
+        "latin_en": "wa minka"
+      },
+      {
+        "label_id": "Kepada satu perempuan",
+        "label_en": "To one woman",
+        "arab": "وَمِنْكِ",
+        "latin_id": "wa minki",
+        "latin_en": "wa minki"
+      }
+    ],
+    "how_id": "Pilih contoh sesuai orang yang dituju. Contoh di bawah adalah penyesuaian tata bahasa; gunakan bagian yang ditunjukkan pada tempatnya dalam doa. Akhiran untuk Allah tetap “-ka” (Engkau), meskipun orang yang didoakan perempuan. Jika lebih nyaman, sampaikan maksud doa dalam bahasa Indonesia dengan menyebut namanya.",
+    "how_en": "Choose the example matching the recipient. These are grammatical adaptations; use the shown portions in their corresponding places. Endings addressing Allah remain “-ka” (You), even when praying for a woman. You may also express the request in your own language and name the person."
   },
   {
     "id": "doa-b88026ee6f4f1032",
@@ -560,7 +986,18 @@
     "aliases": [
       "equran-doa-186",
       "doa-b72d0d924e7f9ff421d4dfdfb3ac7536"
-    ]
+    ],
+    "examples": [
+      {
+        "label_id": "Bagi orang-orang yang dituju",
+        "label_en": "For the intended people",
+        "arab": "اللَّهُمَّ اغْفِرْ لَهُمْ",
+        "latin_id": "Allāhumma ighfir lahum",
+        "latin_en": "Allāhumma ighfir lahum"
+      }
+    ],
+    "how_id": "Pilih contoh sesuai orang yang dituju. Contoh di bawah adalah penyesuaian tata bahasa; gunakan bagian yang ditunjukkan pada tempatnya dalam doa. Akhiran untuk Allah tetap “-ka” (Engkau), meskipun orang yang didoakan perempuan. Jika lebih nyaman, sampaikan maksud doa dalam bahasa Indonesia dengan menyebut namanya.",
+    "how_en": "Choose the example matching the recipient. These are grammatical adaptations; use the shown portions in their corresponding places. Endings addressing Allah remain “-ka” (You), even when praying for a woman. You may also express the request in your own language and name the person."
   },
   {
     "id": "doa-b9f11d10d7af453a",
@@ -578,7 +1015,18 @@
     "aliases": [
       "scrape-doa-275ecb43d10a",
       "doa-b9f11d10d7af453a3d7e13e7bd54dff3"
-    ]
+    ],
+    "examples": [
+      {
+        "label_id": "Bagi keluarga sendiri",
+        "label_en": "For one’s own family",
+        "arab": "اللَّهُمَّ اجْعَلْ رِزْقَ أَهْلِي قُوتًا",
+        "latin_id": "Allāhumma ij‘al rizqa ahlī qūtan",
+        "latin_en": "Allāhumma ijʿal rizqa ahlī qūtan"
+      }
+    ],
+    "how_id": "Pilih contoh sesuai orang yang dituju. Contoh di bawah adalah penyesuaian tata bahasa; gunakan bagian yang ditunjukkan pada tempatnya dalam doa. Akhiran untuk Allah tetap “-ka” (Engkau), meskipun orang yang didoakan perempuan. Jika lebih nyaman, sampaikan maksud doa dalam bahasa Indonesia dengan menyebut namanya.",
+    "how_en": "Choose the example matching the recipient. These are grammatical adaptations; use the shown portions in their corresponding places. Endings addressing Allah remain “-ka” (You), even when praying for a woman. You may also express the request in your own language and name the person."
   },
   {
     "id": "doa-dd7ca805844b9102",
@@ -746,7 +1194,18 @@
     "aliases": [
       "equran-doa-75",
       "doa-b5108c69242388fb641536c8da41ee8f"
-    ]
+    ],
+    "examples": [
+      {
+        "label_id": "Bagi perempuan",
+        "label_en": "For a woman",
+        "arab": "ذَنْبَهَا، قَلْبَهَا، فَرْجَهَا",
+        "latin_id": "żanbahā; qalbahā; farjahā",
+        "latin_en": "dhanbahā; qalbahā; farjahā"
+      }
+    ],
+    "how_id": "Pilih contoh sesuai orang yang dituju. Contoh di bawah adalah penyesuaian tata bahasa; gunakan bagian yang ditunjukkan pada tempatnya dalam doa. Akhiran untuk Allah tetap “-ka” (Engkau), meskipun orang yang didoakan perempuan. Jika lebih nyaman, sampaikan maksud doa dalam bahasa Indonesia dengan menyebut namanya.",
+    "how_en": "Choose the example matching the recipient. These are grammatical adaptations; use the shown portions in their corresponding places. Endings addressing Allah remain “-ka” (You), even when praying for a woman. You may also express the request in your own language and name the person."
   },
   {
     "id": "doa-848ca1cd67b3d332",
@@ -786,7 +1245,18 @@
     "aliases": [
       "dzikir-pagi-8",
       "doa-1a911847261c07737b4828d5905ee940"
-    ]
+    ],
+    "examples": [
+      {
+        "label_id": "Pembaca perempuan",
+        "label_en": "Female reader",
+        "arab": "أَمَتُكَ",
+        "latin_id": "amatuka",
+        "latin_en": "amatuka"
+      }
+    ],
+    "how_id": "Pilih contoh sesuai orang yang dituju. Contoh di bawah adalah penyesuaian tata bahasa; gunakan bagian yang ditunjukkan pada tempatnya dalam doa. Akhiran untuk Allah tetap “-ka” (Engkau), meskipun orang yang didoakan perempuan. Jika lebih nyaman, sampaikan maksud doa dalam bahasa Indonesia dengan menyebut namanya.",
+    "how_en": "Choose the example matching the recipient. These are grammatical adaptations; use the shown portions in their corresponding places. Endings addressing Allah remain “-ka” (You), even when praying for a woman. You may also express the request in your own language and name the person."
   },
   {
     "id": "doa-b9faa7a36c0688f5",
@@ -806,6 +1276,225 @@
     "aliases": [
       "duas-172",
       "doa-b9faa7a36c0688f59002e5ca09f36b58"
+    ],
+    "examples": [
+      {
+        "label_id": "Pembaca perempuan",
+        "label_en": "Female reader",
+        "arab": "أَمَتُكَ",
+        "latin_id": "amatuka",
+        "latin_en": "amatuka"
+      }
+    ],
+    "how_id": "Pilih contoh sesuai orang yang dituju. Contoh di bawah adalah penyesuaian tata bahasa; gunakan bagian yang ditunjukkan pada tempatnya dalam doa. Akhiran untuk Allah tetap “-ka” (Engkau), meskipun orang yang didoakan perempuan. Jika lebih nyaman, sampaikan maksud doa dalam bahasa Indonesia dengan menyebut namanya.",
+    "how_en": "Choose the example matching the recipient. These are grammatical adaptations; use the shown portions in their corresponding places. Endings addressing Allah remain “-ka” (You), even when praying for a woman. You may also express the request in your own language and name the person."
+  },
+  {
+    "id": "doa-b1ebf5df4c698ccb",
+    "legacy_id": "quran-dua-20-29-32",
+    "aliases": [
+      "quran-dua-20-29-32",
+      "doa-b1ebf5df4c698ccbff1b4988d9116f05"
+    ],
+    "arab": "وَٱجْعَل لِّى وَزِيرًا مِّنْ أَهْلِى هَٰرُونَ أَخِى ٱشْدُدْ بِهِۦٓ أَزْرِى وَأَشْرِكْهُ فِىٓ أَمْرِى",
+    "kind": "context",
+    "targets": [
+      "مِّنْ أَهْلِى",
+      "هَٰرُونَ",
+      "أَخِى"
+    ],
+    "note_id": "“Dari keluargaku”, “Harun”, dan “saudaraku” adalah permohonan Musa mengenai Harun. Saat membaca ayat, bacalah utuh. Untuk keadaan sendiri, sampaikan doa pribadi dalam bahasa yang dipahami: mohon pendamping yang membantu tugas, sebutkan nama yang dituju, dan sebut hubungan keluarga hanya bila sesuai. Penyesuaian pribadi tersebut bukan lagi kutipan ayat.",
+    "note_en": "“From my family”, “Harun”, and “my brother” belong to Musa’s request concerning Harun. Recite the verse intact. For your own circumstances, make a personal request in a language you understand: ask for a helper in your task, name the intended person, and mention a family relationship only when applicable. Such adaptation is no longer a Quran quotation.",
+    "references": [
+      "https://quran.com/20/29"
+    ]
+  },
+  {
+    "id": "doa-b01f466d04e785a7",
+    "legacy_id": "quran-dua-14-35-38",
+    "aliases": [
+      "quran-dua-14-35-38",
+      "doa-b01f466d04e785a7c22bc8e58bbc5dff"
+    ],
+    "arab": "... رَبِّ ٱجْعَلْ هَٰذَا ٱلْبَلَدَ ءَامِنًا وَٱجْنُبْنِى وَبَنِىَّ أَن نَّعْبُدَ ٱلْأَصْنَامَ رَبِّ إِنَّهُنَّ أَضْلَلْنَ كَثِيرًا مِّنَ ٱلنَّاسِ ۖ فَمَن تَبِعَنِى فَإِنَّهُۥ مِنِّى ۖ وَمَنْ عَصَانِى فَإِنَّكَ غَفُورٌ رَّحِيمٌ رَّبَّنَآ إِنِّىٓ أَسْكَنتُ مِن ذُرِّيَّتِى بِوَادٍ غَيْرِ ذِى زَرْعٍ عِندَ بَيْتِكَ ٱلْمُحَرَّمِ رَبَّنَا لِيُقِيمُوا۟ ٱلصَّلَوٰةَ فَٱجْعَلْ أَفْـِٔدَةً مِّنَ ٱلنَّاسِ تَهْوِىٓ إِلَيْهِمْ وَٱرْزُقْهُم مِّنَ ٱلثَّمَرَٰتِ لَعَلَّهُمْ يَشْكُرُونَ رَبَّنَآ إِنَّكَ تَعْلَمُ مَا نُخْفِى وَمَا نُعْلِنُ ۗ وَمَا يَخْفَىٰ عَلَى ٱللَّهِ مِن شَىْءٍ فِى ٱلْأَرْضِ وَلَا فِى ٱلسَّمَآءِ",
+    "kind": "context",
+    "targets": [
+      "هَٰذَا ٱلْبَلَدَ",
+      "بِوَادٍ غَيْرِ ذِى زَرْعٍ"
+    ],
+    "note_id": "“Negeri ini” dan “lembah tanpa tanaman” berkaitan dengan Mekah dan keluarga Ibrahim. Untuk negeri atau keluarga sendiri, ungkapkan permohonan keamanan dan keteguhan tauhid dalam doa pribadi. Lafaz ayat tetap dibaca sesuai sumber.",
+    "note_en": "“This city” and “a valley without crops” concern Makkah and Ibrahim’s family. For your own country or family, express a personal request for safety and steadfast faith. The Quran quotation remains intact.",
+    "references": [
+      "https://quran.com/14/35"
+    ]
+  },
+  {
+    "id": "doa-3595e089652e2396",
+    "legacy_id": "scrape-doa-53661e4fc44a",
+    "aliases": [
+      "scrape-doa-53661e4fc44a",
+      "doa-3595e089652e2396f1c79d5804f78219"
+    ],
+    "arab": "رَبِّ ٱغْفِرْ لِى وَهَبْ لِى مُلْكًا لَّا يَنۢبَغِى لِأَحَدٍ مِّنۢ بَعْدِىٓ ۖ إِنَّكَ أَنتَ ٱلْوَهَّابُ",
+    "kind": "context",
+    "targets": [
+      "مُلْكًا"
+    ],
+    "note_id": "Permohonan kerajaan yang tidak dimiliki seorang pun sesudahnya adalah kekhususan doa Sulaiman. Untuk tanggung jawab sendiri, mohon kemampuan, amanah dan pertolongan dalam doa pribadi; jangan menganggap klausa kekhususan ini sebagai isian nama atau jabatan.",
+    "note_en": "The request for a kingdom granted to no one afterward belongs to Sulayman’s prayer. For your own responsibilities, ask for ability, trustworthiness and help in a personal prayer; this special clause is not a name or job placeholder.",
+    "references": [
+      "https://tanzil.net/"
+    ]
+  },
+  {
+    "id": "doa-f6940fe0563715fc",
+    "legacy_id": "quran-dua-14-39",
+    "aliases": [
+      "quran-dua-14-39",
+      "doa-f6940fe0563715fc0fce9a6bdbd6af06"
+    ],
+    "arab": "ٱلْحَمْدُ لِلَّهِ ٱلَّذِى وَهَبَ لِى عَلَى ٱلْكِبَرِ إِسْمَـٰعِيلَ وَإِسْحَـٰقَ ۚ إِنَّ رَبِّى لَسَمِيعُ ٱلدُّعَآءِ",
+    "kind": "context",
+    "targets": [
+      "عَلَى ٱلْكِبَرِ",
+      "إِسْمَـٰعِيلَ",
+      "وَإِسْحَـٰقَ"
+    ],
+    "note_id": "Ayat ini adalah syukur Ibrahim atas Ismail dan Ishaq pada usia senja. Nama dan keadaan itu tetap dibaca ketika mengutip ayat. Untuk bersyukur atas anak sendiri, sampaikan doa pribadi dengan nama anak dan keadaan yang benar dalam bahasa yang dipahami; jangan menamainya kutipan ayat.",
+    "note_en": "This verse expresses Ibrahim’s gratitude for Ismail and Ishaq in old age. Retain those names and circumstances when quoting the verse. To give thanks for your own child, use a personal prayer in a language you understand, naming the child and the actual circumstances; do not label it a Quran quotation.",
+    "references": [
+      "https://tanzil.net/"
+    ]
+  },
+  {
+    "id": "doa-5697a26980bf18f8",
+    "legacy_id": "quran-dua-2-127-128",
+    "aliases": [
+      "quran-dua-2-127-128",
+      "doa-5697a26980bf18f8bd71af1e3a6c6789"
+    ],
+    "arab": "... رَبَّنَا تَقَبَّلْ مِنَّآ ۖ إِنَّكَ أَنتَ ٱلسَّمِيعُ ٱلْعَلِيمُ رَبَّنَا وَٱجْعَلْنَا مُسْلِمَيْنِ لَكَ وَمِن ذُرِّيَّتِنَآ أُمَّةً مُّسْلِمَةً لَّكَ وَأَرِنَا مَنَاسِكَنَا وَتُبْ عَلَيْنَآ ۖ إِنَّكَ أَنتَ ٱلتَّوَّابُ ٱلرَّحِيمُ",
+    "kind": "context",
+    "targets": [
+      "مُسْلِمَيْنِ"
+    ],
+    "note_id": "“Muslimayni” berarti dua orang yang berserah diri, yaitu Ibrahim dan Ismail dalam konteks ayat. Bacalah kutipan ayat utuh. Untuk diri sendiri atau jumlah orang lain, ungkapkan permohonan ketundukan dalam bahasa yang dipahami; bentuk dua orang ini bukan isian yang otomatis diubah.",
+    "note_en": "“Muslimayni” refers to two people submitting to Allah: Ibrahim and Ismail in the verse’s context. Recite the quotation intact. For yourself or a different number of people, express a personal request for submission in a language you understand; the dual form is not automatically replaced.",
+    "references": [
+      "https://quran.com/2/127"
+    ]
+  },
+  {
+    "id": "doa-c5d8f336890fd9f0",
+    "legacy_id": "quran-dua-2-127-129",
+    "aliases": [
+      "quran-dua-2-127-129",
+      "doa-c5d8f336890fd9f0d2c6e4704a818e96"
+    ],
+    "arab": "... رَبَّنَا تَقَبَّلْ مِنَّآ ۖ إِنَّكَ أَنتَ ٱلسَّمِيعُ ٱلْعَلِيمُ رَبَّنَا وَٱجْعَلْنَا مُسْلِمَيْنِ لَكَ وَمِن ذُرِّيَّتِنَآ أُمَّةً مُّسْلِمَةً لَّكَ وَأَرِنَا مَنَاسِكَنَا وَتُبْ عَلَيْنَآ ۖ إِنَّكَ أَنتَ ٱلتَّوَّابُ ٱلرَّحِيمُ رَبَّنَا وَٱبْعَثْ فِيهِمْ رَسُولًا مِّنْهُمْ يَتْلُوا۟ عَلَيْهِمْ ءَايَٰتِكَ وَيُعَلِّمُهُمُ ٱلْكِتَٰبَ وَٱلْحِكْمَةَ وَيُزَكِّيهِمْ ۚ إِنَّكَ أَنتَ ٱلْعَزِيزُ ٱلْحَكِيمُ",
+    "kind": "context",
+    "targets": [
+      "مُسْلِمَيْنِ"
+    ],
+    "note_id": "“Muslimayni” berarti dua orang yang berserah diri, yaitu Ibrahim dan Ismail dalam konteks ayat. Bacalah kutipan ayat utuh. Untuk diri sendiri atau jumlah orang lain, ungkapkan permohonan ketundukan dalam bahasa yang dipahami; bentuk dua orang ini bukan isian yang otomatis diubah.",
+    "note_en": "“Muslimayni” refers to two people submitting to Allah: Ibrahim and Ismail in the verse’s context. Recite the quotation intact. For yourself or a different number of people, express a personal request for submission in a language you understand; the dual form is not automatically replaced.",
+    "references": [
+      "https://quran.com/2/127"
+    ]
+  },
+  {
+    "id": "doa-e7a977870a8488a4",
+    "legacy_id": "quran-dua-2-126",
+    "aliases": [
+      "quran-dua-2-126",
+      "doa-e7a977870a8488a41d39eee2785017a4"
+    ],
+    "arab": "... رَبِّ ٱجْعَلْ هَٰذَا بَلَدًا ءَامِنًا وَٱرْزُقْ أَهْلَهُۥ مِنَ ٱلثَّمَرَٰتِ مَنْ ءَامَنَ مِنْهُم بِٱللَّهِ وَٱلْيَوْمِ ٱلْـَٔاخِرِ ...",
+    "kind": "context",
+    "targets": [
+      "هَٰذَا بَلَدًا ءَامِنًا"
+    ],
+    "note_id": "“Negeri yang aman” di sini berkaitan dengan permohonan Ibrahim bagi Mekah. Saat membaca ayat, lafaz tetap utuh. Untuk kota sendiri, sampaikan permohonan keamanan dan rezeki sebagai doa pribadi dengan menyebut kotanya.",
+    "note_en": "The request for a secure city here concerns Ibrahim’s prayer for Makkah. Keep the verse intact when reciting it. For your own city, make a personal request for safety and provision and name that city.",
+    "references": [
+      "https://quran.com/2/126"
+    ]
+  },
+  {
+    "id": "doa-9ce16b166cd21e0a",
+    "legacy_id": "quran-dua-14-37-38",
+    "aliases": [
+      "quran-dua-14-37-38",
+      "doa-9ce16b166cd21e0a099f117c526c631b"
+    ],
+    "arab": "رَّبَّنَآ إِنِّىٓ أَسْكَنتُ مِن ذُرِّيَّتِى بِوَادٍ غَيْرِ ذِى زَرْعٍ عِندَ بَيْتِكَ ٱلْمُحَرَّمِ رَبَّنَا لِيُقِيمُوا۟ ٱلصَّلَوٰةَ فَٱجْعَلْ أَفْـِٔدَةً مِّنَ ٱلنَّاسِ تَهْوِىٓ إِلَيْهِمْ وَٱرْزُقْهُم مِّنَ ٱلثَّمَرَٰتِ لَعَلَّهُمْ يَشْكُرُونَ رَبَّنَآ إِنَّكَ تَعْلَمُ مَا نُخْفِى وَمَا نُعْلِنُ ۗ وَمَا يَخْفَىٰ عَلَى ٱللَّهِ مِن شَىْءٍ فِى ٱلْأَرْضِ وَلَا فِى ٱلسَّمَآءِ",
+    "kind": "context",
+    "targets": [
+      "بِوَادٍ غَيْرِ ذِى زَرْعٍ",
+      "عِندَ بَيْتِكَ ٱلْمُحَرَّمِ"
+    ],
+    "note_id": "Lembah dan Rumah Suci dalam ayat merujuk Mekah, tempat Ibrahim menempatkan keluarganya. Kutipan tetap dibaca utuh. Untuk keluarga di tempat lain, sampaikan doa pribadi dengan keadaan yang sebenarnya dalam bahasa yang dipahami.",
+    "note_en": "The valley and Sacred House refer to Makkah, where Ibrahim settled his family. Recite the quotation intact. For family elsewhere, make a personal prayer describing the actual circumstances in a language you understand.",
+    "references": [
+      "https://quran.com/14/37"
+    ]
+  },
+  {
+    "id": "doa-6774f6a7dd318b3f",
+    "legacy_id": "quran-dua-19-4-5",
+    "aliases": [
+      "quran-dua-19-4-5",
+      "doa-6774f6a7dd318b3fd895bd33991c9e65"
+    ],
+    "arab": "... رَبِّ إِنِّى وَهَنَ ٱلْعَظْمُ مِنِّى وَٱشْتَعَلَ ٱلرَّأْسُ شَيْبًا وَلَمْ أَكُنۢ بِدُعَآئِكَ رَبِّ شَقِيًّا وَإِنِّى خِفْتُ ٱلْمَوَٰلِىَ مِن وَرَآءِى وَكَانَتِ ٱمْرَأَتِى عَاقِرًا فَهَبْ لِى مِن لَّدُنكَ وَلِيًّا",
+    "kind": "context",
+    "targets": [
+      "وَهَنَ ٱلْعَظْمُ مِنِّى",
+      "وَٱشْتَعَلَ ٱلرَّأْسُ شَيْبًا",
+      "وَكَانَتِ ٱمْرَأَتِى عَاقِرًا"
+    ],
+    "note_id": "Keadaan usia lanjut dan istri yang mandul adalah keadaan Zakaria dalam ayat. Membaca ayat tidak berarti pembaca sedang menyatakan kondisi dirinya. Jika memohon keturunan dengan keadaan berbeda, ungkapkan doa pribadi sesuai keadaan sendiri; jangan mengubah kutipan ayat.",
+    "note_en": "Old age and a barren wife describe Zakaria’s circumstances. Reciting the verse does not assert that the reader has those circumstances. When asking for children in a different situation, make a personal request reflecting your own life; keep the Quran quotation unchanged.",
+    "references": [
+      "https://quran.com/19/4"
+    ]
+  },
+  {
+    "id": "doa-5422c911b4db87b9",
+    "legacy_id": "quran-dua-66-11",
+    "aliases": [
+      "quran-dua-66-11",
+      "doa-5422c911b4db87b9b60f2d158502ed60"
+    ],
+    "arab": "... رَبِّ ٱبْنِ لِى عِندَكَ بَيْتًا فِى ٱلْجَنَّةِ وَنَجِّنِى مِن فِرْعَوْنَ وَعَمَلِهِۦ وَنَجِّنِى مِنَ ٱلْقَوْمِ ٱلظَّٰلِمِينَ",
+    "kind": "context",
+    "targets": [
+      "فِرْعَوْنَ",
+      "وَعَمَلِهِۦ"
+    ],
+    "note_id": "Fir‘aun adalah tokoh dalam doa istri Fir‘aun, bukan tempat nama yang otomatis diganti. Bacalah ayat sesuai sumber. Untuk kezaliman yang dihadapi sendiri, sampaikan permohonan perlindungan dalam doa pribadi dengan menyebut orang atau keadaan yang dimaksud.",
+    "note_en": "Pharaoh is the person referred to in his wife’s prayer, not an automatic name slot. Recite the sourced verse intact. For oppression you face, make a personal request for protection, specifying the intended person or situation.",
+    "references": [
+      "https://quran.com/66/11"
+    ]
+  },
+  {
+    "id": "doa-d244a83c678d0949",
+    "legacy_id": "quran-dua-12-101",
+    "aliases": [
+      "quran-dua-12-101",
+      "doa-d244a83c678d094985ff55768e7ba18d"
+    ],
+    "arab": "رَبِّ قَدْ ءَاتَيْتَنِى مِنَ ٱلْمُلْكِ وَعَلَّمْتَنِى مِن تَأْوِيلِ ٱلْأَحَادِيثِ ۚ فَاطِرَ ٱلسَّمَٰوَٰتِ وَٱلْأَرْضِ أَنتَ وَلِىِّۦ فِى ٱلدُّنْيَا وَٱلْـَٔاخِرَةِ ۖ تَوَفَّنِى مُسْلِمًا وَأَلْحِقْنِى بِٱلصَّٰلِحِينَ",
+    "kind": "context",
+    "targets": [
+      "قَدْ ءَاتَيْتَنِى مِنَ ٱلْمُلْكِ",
+      "وَعَلَّمْتَنِى مِن تَأْوِيلِ ٱلْأَحَادِيثِ"
+    ],
+    "note_id": "Kekuasaan dan ilmu takwil yang disebut adalah karunia bagi Yusuf. Kutipan ayat tetap utuh; untuk bersyukur atas karunia sendiri dan memohon akhir hidup yang baik, ungkapkan permohonan pribadi sesuai keadaan dalam bahasa yang dipahami.",
+    "note_en": "The authority and knowledge of interpretation mentioned were gifts granted to Yusuf. Keep the verse intact; to thank Allah for your own blessings and ask for a good ending, make a personal request reflecting your circumstances in a language you understand.",
+    "references": [
+      "https://quran.com/12/101"
     ]
   }
 ]

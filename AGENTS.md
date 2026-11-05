@@ -108,3 +108,18 @@ use the existing Amiri companion for complete affected words as implemented in
 `lib/arabic-display.ts`. Never replace ي with ى (or the reverse) to fix rendering,
 split joining letters, or normalize stored/displayed Arabic. Verify text round trips,
 joining, vowels, pause signs and verse markers when changing Arabic presentation.
+
+## Reading controls and editorial maintenance
+
+User requirement (2026-11-05): follow `docs/reader-editorial-update-2026-11-05.md`
+for Quran-only grades (`-`, no empty frontend badge), locale-specific
+transliteration audits, reviewed database yeh corrections, beginner adaptation
+examples and exact-text editorial pause manifests. Never force valid identical
+ID/EN transliterations to differ. Keep Quran wording and signs unchanged.
+Use `PrayerActions` for deep links, sharing and source-text copy options.
+Hide a situation line only when verbatim equal to its localized title.
+Home result cards keep headings/actions outside their scrollable reading body.
+Persist only the four display booleans under the locale-neutral
+`doa-ai-home-reading-v1` key, with a safe storage fallback; preserve home search
+and dhikr session state. New editorial decisions belong in a dated ledger;
+retain previous review evidence and update relevant Markdown guidance.

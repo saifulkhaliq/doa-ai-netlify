@@ -70,6 +70,46 @@ const istikharaNote = adaptationNotes.find(n => n.legacy_id === 'equran-doa-226'
 assert.equal(adaptationRuns(istikharaNote.arab, istikharaNote.targets).filter(r => r.marked).length, 2);
 for (const passage of shortPassages) assert.equal(prayerAdaptation(passage.id, [passage.basmala, ...passage.verses.map(v => v.text)].join('\n')), undefined);
 
+// Reviewed reading aids must fail closed after an Arabic edit and preserve every source byte.
+const { prayerPauses, prayerReadingRuns } = require('../lib/prayer-pauses.ts');
+const readerReview = require('../data/reader-review-2026-11-05.json');
+assert.equal(readerReview.entries.length, 491);
+for (const note of adaptationNotes) {
+  assert.equal(readerReview.entries.find(e => e.id === note.id).arab_after_sha256, require('node:crypto').createHash('sha256').update(note.arab).digest('hex'));
+}
+for (const entry of require('../data/prayer-pauses.json')) {
+  assert.equal(readerReview.entries.find(e => e.id === entry.id).arab_after_sha256, require('node:crypto').createHash('sha256').update(entry.arab).digest('hex'));
+  for (const id of [entry.id, ...entry.aliases]) assert.deepEqual(prayerPauses(id, entry.arab), entry.breaks);
+  assert.deepEqual(prayerPauses(entry.id, entry.arab + ' '), []);
+  assert.deepEqual(prayerPauses('unknown', entry.arab), []);
+  assert.ok(entry.breaks.every(at => at > 0 && at < entry.arab.length && /\s/u.test(entry.arab[at])));
+  const note = prayerAdaptation(entry.id, entry.arab);
+  const runs = prayerReadingRuns(entry.arab, note?.targets ?? [], entry.breaks);
+  assert.equal(runs.map(r => r.text).join(''), entry.arab);
+  assert.equal(runs.filter(r => r.pauseAfter).length, entry.breaks.length);
+}
+for (const entry of shippedSeed) assert.equal(prayerReadingRuns(entry.arab, [], []).map(r => r.text).join(''), entry.arab);
+for (const note of adaptationNotes.filter(n => n.kind === 'adapt')) {
+  assert.ok(note.how_id && note.how_en && note.examples.length, note.id);
+  for (const example of note.examples) assert.ok(example.arab && example.latin_id && example.latin_en && example.label_id && example.label_en);
+}
+const { readingDefaults, readingPreferences } = require('../lib/reading-preferences.ts');
+assert.deepEqual(readingPreferences(null), readingDefaults);
+assert.deepEqual(readingPreferences({transliteration:false,meaning:false,source:false,context:false}), {transliteration:false,meaning:false,source:false,context:false});
+assert.deepEqual(readingPreferences({source:'false',meaning:false,unexpected:true}), {...readingDefaults,meaning:false});
+require.extensions['.tsx'] = (module, filename) => module._compile(ts.transpileModule(fs.readFileSync(filename, 'utf8'), {
+  compilerOptions: { target: ts.ScriptTarget.ES2022, module: ts.ModuleKind.CommonJS, esModuleInterop: true, jsx: ts.JsxEmit.ReactJSX },
+}).outputText, filename);
+const React = require('react');
+const { renderToStaticMarkup } = require('react-dom/server');
+const SourceGrade = require('../components/SourceGrade.tsx').default;
+for (const locale of ['id','en']) {
+  for (const empty of ['', '  ', '-', ' - ', null, undefined, 'Al-Qur’an (bukan penilaian hadis)', 'Quranic text (not a hadith grading)']) {
+    assert.equal(renderToStaticMarkup(React.createElement(SourceGrade, {sumber:{derajat:empty,derajat_en:empty},locale})), '');
+  }
+  assert.match(renderToStaticMarkup(React.createElement(SourceGrade, {sumber:{derajat:'Sahih',derajat_en:'Sahih'},locale})), /<span[^>]+>Sahih<\/span>/);
+}
+
 delete process.env.SUPABASE_URL;
 delete process.env.SUPABASE_ANON_KEY;
 delete process.env.SUPABASE_SERVICE_ROLE_KEY;

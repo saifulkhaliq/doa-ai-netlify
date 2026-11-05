@@ -184,3 +184,12 @@ saat disetujui melalui gerbang telaah yang berlaku.
 
 Deploy aplikasi yang kompatibel sebelum menerapkan migrasi. Setelah itu
 verifikasi URL slug, pengalihan URL lama, sitemap, dan jumlah per status.
+
+## Pemeliharaan editorial 5 November 2026
+
+Ikuti [panduan korpus dan pembaca](reader-editorial-update-2026-11-05.md) untuk
+derajat Quran, konvensi transliterasi ID/EN, koreksi ya, contoh penyesuaian dan
+jeda editorial. Kesamaan transliterasi merupakan calon telaah, bukan alasan
+mengubah ejaan yang sah. Quran-only memakai `-` pada kedua derajat; frontend
+tidak menampilkan badge. Koreksi ejaan tidak mengubah status draf/disetujui.
+Simpan ledger baru dan perbarui manifest berbasis teks persis bila Arab berubah.

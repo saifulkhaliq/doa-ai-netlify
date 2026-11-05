@@ -1,4 +1,5 @@
-import Link from 'next/link';
+import PrayerActions from './PrayerActions';
+import { readingDefaults, type ReadingPreferences } from '@/lib/reading-preferences';
 import { englishPrayerSlug } from '@/lib/prayer-slug';
 import { prayerPath } from '@/lib/routes';
 import type { Locale } from '@/lib/i18n';
@@ -45,9 +46,11 @@ interface Props {
   saved?: boolean;
   embedded?: boolean;
   standalone?: boolean;
+  preferences?: ReadingPreferences;
+  scrollable?: boolean;
 }
 
-export default function DoaCard({ doa, locale, onSave, saved, embedded = false, standalone = false }: Props) {
+export default function DoaCard({ doa, locale, onSave, saved, embedded = false, standalone = false, preferences = readingDefaults, scrollable = false }: Props) {
   const t = STRINGS[locale];
   const en = locale === 'en';
   const title = en ? doa.judul_en : doa.judul;
@@ -57,28 +60,24 @@ export default function DoaCard({ doa, locale, onSave, saved, embedded = false, 
       {situation && situation !== title && <p className="text-xs font-semibold  text-accent">{situation}</p>}
       {standalone && <h1 className="mt-1 text-2xl font-bold text-heading">{title}</h1>}
       {!standalone && !embedded && <h2 className="mt-1 text-xl font-bold text-heading">{title}</h2>}
-      {!standalone && doa.canonical_id && (
-        <Link className="inline-flex min-h-11 items-center text-sm text-accent underline" href={prayerPath(locale === 'en' ? (doa.slug_en ?? englishPrayerSlug(doa.judul_en, doa.canonical_id!)) : doa.slug ?? doa.canonical_id, locale)}>
-          {en ? 'Open prayer page' : 'Buka halaman doa'}
-        </Link>
-      )}
-
+      <PrayerActions href={prayerPath(en ? (doa.slug_en ?? englishPrayerSlug(doa.judul_en, doa.canonical_id ?? doa.id)) : (doa.slug ?? doa.canonical_id ?? doa.id), locale)} title={title} arab={doa.arab} transliteration={en ? doa.transliterasi_en : doa.transliterasi} meaning={en ? doa.arti_en : doa.arti} en={en} standalone={standalone} />
+      <div className={scrollable ? 'prayer-card-scroll' : undefined} tabIndex={scrollable ? 0 : undefined} role={scrollable ? 'region' : undefined} aria-label={scrollable ? (en ? `Reading: ${title}` : `Bacaan: ${title}`) : undefined}>
       <PrayerArabic id={doa.id} text={doa.arab} en={en} className="text-[1.7rem] sm:text-4xl text-heading text-right mt-6" />
 
       <div className="mt-6 space-y-4 text-base leading-relaxed">
-        <div>
+        {preferences.transliteration && <div>
           <p className="text-xs font-semibold  text-muted mb-1">
             {t.card_transliteration}
           </p>
           <p className="italic text-ink">{en ? doa.transliterasi_en : doa.transliterasi}</p>
-        </div>
-        <div>
+        </div>}
+        {preferences.meaning && <div>
           <p className="text-xs font-semibold  text-muted mb-1">
             {t.card_meaning}
           </p>
           <p>{en ? doa.arti_en : doa.arti}</p>
-        </div>
-        <div className="rounded-xl bg-paper border border-line p-4">
+        </div>}
+        {preferences.source && <div className="rounded-xl bg-paper border border-line p-4">
           <p className="text-xs font-semibold  text-muted mb-2">
             {t.card_source}
           </p>
@@ -95,16 +94,18 @@ export default function DoaCard({ doa, locale, onSave, saved, embedded = false, 
               {en ? doa.sumber.catatan_en || doa.sumber.catatan : doa.sumber.catatan}
             </p>
           )}
-        </div>
-        <div>
+        </div>}
+        {preferences.context && <div>
           <p className="text-xs font-semibold  text-muted mb-1">
             {t.card_when}
           </p>
           <p className="text-sm">{en ? doa.konteks_en : doa.konteks}</p>
-        </div>
+        </div>}
         {doa.alasan && (
           <p className="text-sm text-muted border-l-2 border-accent pl-3">{doa.alasan}</p>
         )}
+      </div>
+
       </div>
 
       {onSave && (

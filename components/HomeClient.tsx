@@ -2,6 +2,8 @@
 
 import { useEffect, useRef, type ReactNode } from 'react';
 import Link from 'next/link';
+import { useStoredValue } from './useStoredValue';
+import { readingDefaults, readingPreferences } from '@/lib/reading-preferences';
 import SearchProgressDialog from './SearchProgressDialog';
 import { ROUTES } from '@/lib/routes';
 import { useHomeSearch } from './HomeSearchContext';
@@ -12,6 +14,7 @@ import { useLocale } from '@/components/LocaleContext';
 export default function HomeClient({ quote }: { quote: ReactNode }) {
   const { locale, t } = useLocale();
   const { situasi, setSituasi, status, hasil, pesan, peringatan, carikan, pendingResultsScroll, consumeResultsScroll } = useHomeSearch();
+  const [preferences, setPreferences] = useStoredValue('doa-ai-home-reading-v1', readingDefaults, readingPreferences);
   const resultsSection = useRef<HTMLElement>(null);
 
   useEffect(() => {
@@ -98,6 +101,9 @@ export default function HomeClient({ quote }: { quote: ReactNode }) {
             {locale === 'en' ? `${hasil.length} ${hasil.length === 1 ? 'prayer' : 'prayers'} found` : `${hasil.length} doa ditemukan`}
           </h2>
         )}
+        {status === 'hasil' && hasil.length > 0 && <fieldset className="reading-options"><legend className="text-sm font-semibold">{locale === 'en' ? 'Reading display' : 'Tampilan bacaan'}</legend>
+          {(Object.keys(readingDefaults) as (keyof typeof readingDefaults)[]).map(key => <label className="reading-toggle" key={key}><input type="checkbox" checked={preferences[key]} onChange={e => setPreferences({ ...preferences, [key]: e.target.checked })} />{locale === 'en' ? {transliteration:'Show transliteration',meaning:'Show meaning',source:'Show source',context:'Show when to read'}[key] : {transliteration:'Tampilkan transliterasi',meaning:'Tampilkan arti',source:'Tampilkan sumber',context:'Tampilkan info kapan dibaca'}[key]}</label>)}
+        </fieldset>}
         {peringatan && (
           <div className="rounded-xl bg-accent-soft border border-accent/40 px-4 py-3 text-sm text-heading">
             {peringatan}
@@ -109,6 +115,8 @@ export default function HomeClient({ quote }: { quote: ReactNode }) {
             <DoaCard
               key={doa.id}
               doa={doa}
+              preferences={preferences}
+              scrollable
               locale={locale}
               onSave={() => simpan(doa)}
               saved={tersimpan.has(doa.id)}

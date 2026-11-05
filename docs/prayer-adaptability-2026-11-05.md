@@ -126,3 +126,12 @@ The counts describe that review snapshot; they are not limits on future coverage
    yeh versus genuine alif maqsura, joining/harakat, pause signs and Quran markers.
    Check ID/EN notes on mobile and desktop; changes touching the dhikr reader
    must also pass [the progress scenarios](dhikr-reader-state.md).
+
+## Follow-up review on 5 November 2026
+
+The later [reader/editorial update](reader-editorial-update-2026-11-05.md)
+extends this review to 53 annotations, adds bilingual grammatical examples to
+all 31 adaptable entries, and records 26 non-Quran yeh corrections. The original
+491-row ledger above remains historical; consult `data/reader-review-2026-11-05.json`
+for the subsequent decisions and fingerprints. Optional editorial pauses are
+stored separately in `data/prayer-pauses.json`; source-text copying excludes them.

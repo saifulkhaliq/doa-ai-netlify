@@ -42,3 +42,11 @@ after the cards mount and consumes that flag. Locale remounts, edits to the inpu
 and collection updates must not repeat the scroll. Reduced motion uses instant
 scrolling. Test new searches with the same results, in-flight locale changes,
 no-match/errors, and returning to already displayed results.
+
+Reading presentation (2026-11-05): four result-card options (transliteration,
+meaning, source, when to read) default to true. Only these booleans persist in
+`doa-ai-home-reading-v1` through `useStoredValue`, with an in-memory fallback.
+They are shared across languages. This exception does not permit persisting
+the situation or results. Verify reload, ID/EN switching and denied storage.
+Headings/actions stay outside the scrollable reading body; keyboard users can
+focus that region. See [the reader update](reader-editorial-update-2026-11-05.md).

@@ -39,6 +39,17 @@ button, a { transition: background-color 160ms ease, color 160ms ease, border-co
 .arab, textarea[lang="ar"] { font-family: var(--font-hafs), var(--font-quran-fallback), "Traditional Arabic", serif; direction: rtl; unicode-bidi: isolate; font-weight: 400; font-style: normal; font-synthesis: none; letter-spacing: 0; line-height: 2.1; overflow-wrap: anywhere; color: var(--color-heading); text-wrap: wrap; }
 textarea[lang="ar"] { font-size: 1.65rem; }
 .arab-dotted-yeh { font-family: var(--font-quran-fallback), "Traditional Arabic", serif; }
+.prayer-actions { display: flex; align-items: center; flex-wrap: wrap; gap: .5rem; margin-top: 1rem; }
+.prayer-open, .prayer-action { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; border: 1px solid var(--color-line); border-radius: .75rem; color: var(--color-accent); background: var(--color-paper); }
+.prayer-open { gap: .75rem; padding: .5rem 1rem; font-size: .875rem; font-weight: 600; }
+.prayer-action { width: 44px; }
+.prayer-open:hover, .prayer-action:hover { background: var(--color-accent-soft); border-color: var(--color-accent); }
+.prayer-copy-dialog { margin: auto; width: min(92vw, 440px); max-height: 85dvh; overflow-y: auto; padding: 1.5rem; border: 1px solid var(--color-line); border-radius: 1rem; background: var(--color-paper); color: var(--color-ink); }
+.prayer-copy-dialog::backdrop { background: rgb(35 37 31 / .45); }
+.prayer-card-scroll { max-height: min(65dvh, 640px); overflow-y: auto; padding-inline-end: .75rem; margin-top: 1rem; border-block: 1px solid var(--color-line); scrollbar-gutter: stable; }
+.reading-options { display: flex; flex-wrap: wrap; gap: .5rem; }
+.reading-options legend { margin-bottom: .75rem; }
+.editorial-pause { font-family: var(--font-quran-fallback), serif; color: var(--color-accent); user-select: none; }
 .prayer-annotation { color: inherit; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .3em; text-decoration-skip-ink: auto; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
 .prayer-annotation-adapt { background: linear-gradient(to top, var(--color-accent-soft) 1.2em, transparent 1.2em); text-decoration-color: var(--color-accent); }
 .prayer-annotation-context { background: transparent; text-decoration-style: dotted; text-decoration-color: var(--color-muted); }
