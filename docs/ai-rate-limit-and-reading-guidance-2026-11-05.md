@@ -92,6 +92,15 @@ endpoint AI dibatasi 10 permintaan per menit per IP.
 - Browser ID/EN pada 320/390/1440 px: contoh Arab identik, kiri/RTL, 24–30 px,
   tanpa overflow. Label pendek, state setelah ganti bahasa/reload, pesan 429,
   tidak ada retry otomatis dan input tetap ada: lulus.
+- Produksi, commit `a1e9423`, deploy Netlify `6aec9cf2f9aa9c1771603873`:
+  12 pencarian langsung serentak pada satu koneksi HTTP/2 menghasilkan 10
+  respons 200 dan 2 respons 429 (`Retry-After` 55/58 detik). Ketiga header
+  `X-Forwarded-For`, `X-Real-IP` dan `X-Nf-Client-Connection-Ip` diganti-ganti
+  oleh klien uji; kuota tetap bersama. Seluruh bucket database maksimal 10.
+  Pengujian browser di atas juga lulus terhadap situs produksi.
+  Catatan alat uji: fetch dengan pool koneksi keluar melalui beberapa IP;
+  untuk menguji satu IP gunakan koneksi tetap, bukan menganggap satu proses
+  selalu memiliki satu IP keluar. Uji expiry atomik dilakukan melalui SQL.
 - Advisor: tidak ada temuan ERROR/WARN baru. INFO RLS tanpa policy pada tabel
   kuota disengaja: tidak ada akses pengguna, hanya server dengan service role.
   [Penjelasan advisor](https://supabase.com/docs/guides/database/database-linter?lint=0008_rls_enabled_no_policy).
