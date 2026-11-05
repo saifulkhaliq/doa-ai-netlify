@@ -117,9 +117,17 @@ transliteration audits, reviewed database yeh corrections, beginner adaptation
 examples and exact-text editorial pause manifests. Never force valid identical
 ID/EN transliterations to differ. Keep Quran wording and signs unchanged.
 Use `PrayerActions` for deep links, sharing and source-text copy options.
-Hide a situation line only when verbatim equal to its localized title.
-Home result cards keep headings/actions outside their scrollable reading body.
+Hide a situation line when equal to its localized title after trimming outer
+whitespace and ignoring one final period; do not use fuzzy matching.
+Home result cards use four optional accordions, not internal scrolling. Their
+open states follow the four shared checkboxes; section-heading buttons update
+the same preferences. Keep every accordion heading visible when closed.
 Persist only the four display booleans under the locale-neutral
 `doa-ai-home-reading-v1` key, with a safe storage fallback; preserve home search
 and dhikr session state. New editorial decisions belong in a dated ledger;
 retain previous review evidence and update relevant Markdown guidance.
+
+The About page's responsive transliteration tables must follow the active ID/EN
+corpus convention, including sy/ż/ṡ/‘/’ versus sh/dh/th/ʿ/ʾ. See
+`docs/reader-accordion-and-transliteration-2026-11-05.md` for the corrected
+interaction requirements and public guide maintenance rules.

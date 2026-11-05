@@ -92,10 +92,11 @@ kata. Perubahan Arab menonaktifkan manifest lama sampai ditelaah ulang.
   clipboard ditolak, tampilkan teks yang bisa dipilih manual. Jangan menyatakan
   berhasil sebelum operasi berhasil. Dialog harus dapat ditutup dengan Escape
   dan mengembalikan fokus ke pemicu. Semua ikon punya label aksesibel.
-- Sembunyikan situasi hanya ketika sama **verbatim** dengan judul dalam bahasa
-  aktif. Jangan memakai pencocokan samar atau menghapus situasi yang berbeda.
-- Pada hasil beranda, judul/tindakan/simpan berada di luar area isi yang dapat
-  digulir. Area isi dapat difokuskan dengan keyboard dan mempunyai nama aksesibel.
+- Sembunyikan situasi ketika sama dengan judul dalam bahasa aktif setelah
+  mengabaikan satu titik penutup dan spasi tepi. Jangan memakai pencocokan samar.
+- Koreksi arahan pengguna: bagian opsional pada hasil beranda memakai accordion,
+  bukan scroll internal. Checklist mengatur terbuka/tertutup, dan judul bagian
+  tetap terlihat serta dapat diklik untuk mengubah preferensi yang sama.
 - Empat opsi tampil default aktif: transliterasi, arti, sumber, kapan dibaca.
   Simpan hanya empat boolean pada `doa-ai-home-reading-v1` di localStorage,
   dengan fallback memori. Kunci sama untuk ID/EN. Jangan menyimpan situasi
@@ -118,3 +119,6 @@ perbedaan newline OS saja. Jalankan pula regresi progres dzikir sebelum deploy.
 
 Untuk telaah berikutnya, buat ledger lanjutan dan pertahankan bukti lama.
 Snapshot cadangan database lokal bukan seed untuk impor tanpa pemeriksaan ulang.
+
+Koreksi interaksi dan panduan publik berikutnya dicatat pada
+[panduan accordion dan transliterasi](reader-accordion-and-transliteration-2026-11-05.md).

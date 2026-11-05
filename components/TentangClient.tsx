@@ -2,6 +2,7 @@
 
 import { useLocale } from '@/components/LocaleContext';
 import AboutCredits from './AboutCredits';
+import TransliterationGuide from './TransliterationGuide';
 
 export default function TentangClient() {
   const { t, locale } = useLocale();
@@ -24,6 +25,7 @@ export default function TentangClient() {
         <p className="mt-4 text-[15px] leading-relaxed">{t.tentang_source_p3}</p>
       </section>
 
+      <TransliterationGuide locale={locale} />
       <AboutCredits locale={locale} />
 
       <section className="mt-10">

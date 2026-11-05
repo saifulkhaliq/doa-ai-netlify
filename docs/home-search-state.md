@@ -48,5 +48,8 @@ meaning, source, when to read) default to true. Only these booleans persist in
 `doa-ai-home-reading-v1` through `useStoredValue`, with an in-memory fallback.
 They are shared across languages. This exception does not permit persisting
 the situation or results. Verify reload, ID/EN switching and denied storage.
-Headings/actions stay outside the scrollable reading body; keyboard users can
-focus that region. See [the reader update](reader-editorial-update-2026-11-05.md).
+User clarification: optional sections are accordions, with no internal scrolling.
+Checked means open; unchecked means closed, while the section heading remains
+visible. Clicking a section heading updates the same shared preference for all
+results. Verify Enter/Space, hidden-panel focus behavior, locale/reload persistence
+and exact Arabic. See [the corrected requirements](reader-accordion-and-transliteration-2026-11-05.md).

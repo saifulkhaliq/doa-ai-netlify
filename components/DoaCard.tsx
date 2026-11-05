@@ -6,6 +6,8 @@ import type { Locale } from '@/lib/i18n';
 import { STRINGS } from '@/lib/i18n';
 import SourceGrade from './SourceGrade';
 import PrayerArabic from './PrayerArabic';
+import PrayerSection from './PrayerSection';
+import { repeatsPrayerTitle } from '@/lib/prayer-card-heading';
 
 export interface Sumber {
   kitab: string;
@@ -47,40 +49,32 @@ interface Props {
   embedded?: boolean;
   standalone?: boolean;
   preferences?: ReadingPreferences;
-  scrollable?: boolean;
+  onPreferenceChange?: (key: keyof ReadingPreferences, open: boolean) => void;
 }
 
-export default function DoaCard({ doa, locale, onSave, saved, embedded = false, standalone = false, preferences = readingDefaults, scrollable = false }: Props) {
+export default function DoaCard({ doa, locale, onSave, saved, embedded = false, standalone = false, preferences = readingDefaults, onPreferenceChange }: Props) {
   const t = STRINGS[locale];
   const en = locale === 'en';
   const title = en ? doa.judul_en : doa.judul;
   const situation = en ? doa.situasi_en : doa.situasi;
+  const toggle = (key: keyof ReadingPreferences) => onPreferenceChange ? (open: boolean) => onPreferenceChange(key, open) : undefined;
   return (
     <article className={embedded ? "px-5 pb-6 pt-2 sm:px-6" : "reading-card"} aria-label={embedded ? title : undefined}>
-      {situation && situation !== title && <p className="text-xs font-semibold  text-accent">{situation}</p>}
+      {situation && !repeatsPrayerTitle(situation, title) && <p className="text-xs font-semibold  text-accent">{situation}</p>}
       {standalone && <h1 className="mt-1 text-2xl font-bold text-heading">{title}</h1>}
       {!standalone && !embedded && <h2 className="mt-1 text-xl font-bold text-heading">{title}</h2>}
       <PrayerActions href={prayerPath(en ? (doa.slug_en ?? englishPrayerSlug(doa.judul_en, doa.canonical_id ?? doa.id)) : (doa.slug ?? doa.canonical_id ?? doa.id), locale)} title={title} arab={doa.arab} transliteration={en ? doa.transliterasi_en : doa.transliterasi} meaning={en ? doa.arti_en : doa.arti} en={en} standalone={standalone} />
-      <div className={scrollable ? 'prayer-card-scroll' : undefined} tabIndex={scrollable ? 0 : undefined} role={scrollable ? 'region' : undefined} aria-label={scrollable ? (en ? `Reading: ${title}` : `Bacaan: ${title}`) : undefined}>
       <PrayerArabic id={doa.id} text={doa.arab} en={en} className="text-[1.7rem] sm:text-4xl text-heading text-right mt-6" />
 
       <div className="mt-6 space-y-4 text-base leading-relaxed">
-        {preferences.transliteration && <div>
-          <p className="text-xs font-semibold  text-muted mb-1">
-            {t.card_transliteration}
-          </p>
+        <PrayerSection label={t.card_transliteration} open={preferences.transliteration} onToggle={toggle('transliteration')}>
           <p className="italic text-ink">{en ? doa.transliterasi_en : doa.transliterasi}</p>
-        </div>}
-        {preferences.meaning && <div>
-          <p className="text-xs font-semibold  text-muted mb-1">
-            {t.card_meaning}
-          </p>
+        </PrayerSection>
+        <PrayerSection label={t.card_meaning} open={preferences.meaning} onToggle={toggle('meaning')}>
           <p>{en ? doa.arti_en : doa.arti}</p>
-        </div>}
-        {preferences.source && <div className="rounded-xl bg-paper border border-line p-4">
-          <p className="text-xs font-semibold  text-muted mb-2">
-            {t.card_source}
-          </p>
+        </PrayerSection>
+        <PrayerSection label={t.card_source} open={preferences.source} onToggle={toggle('source')}>
+        <div className="rounded-xl bg-paper border border-line p-4">
           <div className="flex flex-wrap items-center gap-2">
             <SourceGrade sumber={doa.sumber} locale={locale} />
             <span className="text-sm font-medium">
@@ -94,18 +88,14 @@ export default function DoaCard({ doa, locale, onSave, saved, embedded = false, 
               {en ? doa.sumber.catatan_en || doa.sumber.catatan : doa.sumber.catatan}
             </p>
           )}
-        </div>}
-        {preferences.context && <div>
-          <p className="text-xs font-semibold  text-muted mb-1">
-            {t.card_when}
-          </p>
+        </div>
+        </PrayerSection>
+        <PrayerSection label={t.card_when} open={preferences.context} onToggle={toggle('context')}>
           <p className="text-sm">{en ? doa.konteks_en : doa.konteks}</p>
-        </div>}
+        </PrayerSection>
         {doa.alasan && (
           <p className="text-sm text-muted border-l-2 border-accent pl-3">{doa.alasan}</p>
         )}
-      </div>
-
       </div>
 
       {onSave && (

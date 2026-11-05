@@ -94,6 +94,13 @@ for (const note of adaptationNotes.filter(n => n.kind === 'adapt')) {
   for (const example of note.examples) assert.ok(example.arab && example.latin_id && example.latin_en && example.label_id && example.label_en);
 }
 const { readingDefaults, readingPreferences } = require('../lib/reading-preferences.ts');
+const { repeatsPrayerTitle } = require('../lib/prayer-card-heading.ts');
+assert.equal(repeatsPrayerTitle('Menyebut nama Allah ketika terlupa sebelum makan.', 'Menyebut nama Allah ketika terlupa sebelum makan'), true);
+assert.equal(repeatsPrayerTitle('  Remembering Allah before eating.  ', 'Remembering Allah before eating'), true);
+assert.equal(repeatsPrayerTitle('Sebelum makan', 'Sebelum makan.'), true);
+assert.equal(repeatsPrayerTitle('Sebelum makan', 'Sesudah makan'), false);
+assert.equal(repeatsPrayerTitle('Sebelum. makan', 'Sebelum makan'), false);
+assert.equal(repeatsPrayerTitle('Sebelum makan?', 'Sebelum makan'), false);
 assert.deepEqual(readingPreferences(null), readingDefaults);
 assert.deepEqual(readingPreferences({transliteration:false,meaning:false,source:false,context:false}), {transliteration:false,meaning:false,source:false,context:false});
 assert.deepEqual(readingPreferences({source:'false',meaning:false,unexpected:true}), {...readingDefaults,meaning:false});

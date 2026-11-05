@@ -103,6 +103,7 @@ export default function HomeClient({ quote }: { quote: ReactNode }) {
         )}
         {status === 'hasil' && hasil.length > 0 && <fieldset className="reading-options"><legend className="text-sm font-semibold">{locale === 'en' ? 'Reading display' : 'Tampilan bacaan'}</legend>
           {(Object.keys(readingDefaults) as (keyof typeof readingDefaults)[]).map(key => <label className="reading-toggle" key={key}><input type="checkbox" checked={preferences[key]} onChange={e => setPreferences({ ...preferences, [key]: e.target.checked })} />{locale === 'en' ? {transliteration:'Show transliteration',meaning:'Show meaning',source:'Show source',context:'Show when to read'}[key] : {transliteration:'Tampilkan transliterasi',meaning:'Tampilkan arti',source:'Tampilkan sumber',context:'Tampilkan info kapan dibaca'}[key]}</label>)}
+          <p className="w-full text-xs text-muted">{locale === 'en' ? 'Open or close sections for all results. You can also use each section heading.' : 'Buka atau tutup bagian pada semua hasil. Bisa juga melalui judul masing-masing bagian.'}</p>
         </fieldset>}
         {peringatan && (
           <div className="rounded-xl bg-accent-soft border border-accent/40 px-4 py-3 text-sm text-heading">
@@ -116,7 +117,7 @@ export default function HomeClient({ quote }: { quote: ReactNode }) {
               key={doa.id}
               doa={doa}
               preferences={preferences}
-              scrollable
+              onPreferenceChange={(key, open) => setPreferences({ ...preferences, [key]: open })}
               locale={locale}
               onSave={() => simpan(doa)}
               saved={tersimpan.has(doa.id)}
