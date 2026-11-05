@@ -75,3 +75,36 @@ Hafs 0.18 shapes Arabic-Indic digits into numbered ornaments: do not prepend
 U+06DD or manually overlay another frame. Preserve the font and Arabic bytes.
 Use Surat/surat in Indonesian titles and copy; keep English fields separate.
 See docs/quran-verse-markers.md for verification and progress-state requirements.
+
+## Dhikr source coverage and bilingual editorial completeness
+
+User requirement (2026-11-05): additions and edits to morning/evening dhikr must
+preserve coverage of the official Hisnul Muslim chapter 27, numbers 75–98.
+Use `data/dhikr-source-manifest.json` and
+`docs/dhikr-hisn-27-2026-11-05.md` for the source mapping and maintenance rules.
+The chapter has 24 numbered items; cards split surat and morning/evening variants,
+so card totals are not source-item totals. Preserve distinct evidence for wording,
+time, repetition and virtues; a daily target must not become two daily targets.
+Complete reviewed Arabic/tashkil, ID/EN transliteration, ID/EN meaning, source
+grading, situation, tags and context together. Follow the current corpus's
+locale-specific transliteration. Approval is an editorial status, not a sahih grade;
+retain differing assessments and earlier review evidence.
+
+## Contextual adaptations and dotted Arabic yeh
+
+User requirement (2026-11-05): AI does not invent prayers. Review new or edited
+entries for contextual names, placeholders, referents and gender/number. Explain
+legitimate personal adaptations while preserving the quoted source text. Quran,
+salawat names and historical references must not become automatic replaceable slots.
+Use `docs/prayer-adaptability-2026-11-05.md` and its future-edit checklist.
+Maintain `data/prayer-adaptations.json` with exact IDs/aliases, Arabic, whole-word
+targets, bilingual guidance and references; changed Arabic requires a new review.
+Use the shared `PrayerArabic` / `ArabicText` renderers and preserve Quran markers.
+Solid underline/highlight denotes adaptation; dotted underline denotes context.
+Keep guidance visible and accessible in ID/EN, with accurate AI-assisted attribution.
+
+Final U+064A ي must remain visibly dotted. Keep the original Hafs font bytes and
+use the existing Amiri companion for complete affected words as implemented in
+`lib/arabic-display.ts`. Never replace ي with ى (or the reverse) to fix rendering,
+split joining letters, or normalize stored/displayed Arabic. Verify text round trips,
+joining, vowels, pause signs and verse markers when changing Arabic presentation.

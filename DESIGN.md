@@ -24,3 +24,19 @@ surfaces, ruled indexes, contour decoration and moulded controls.
 
 Preserve search state, saved collections, reading progress, locale continuity,
 all Arabic text and reviewed verse boundaries.
+
+## Arabic rendering and contextual guidance
+
+Maintenance requirement, 2026-11-05: preserve the original Hafs 0.18 and Amiri
+font files and licenses. Words ending in U+064A use the existing Amiri companion
+so final ya retains visible dots; genuine U+0649 remains unchanged. Apply this
+through the shared Arabic renderer, keeping complete words joined and preserving
+every source character, Quran sign and verse marker.
+
+Reviewed adaptable portions use pale orange highlighting and a solid underline.
+Context/referent portions use a dotted underline. Keep dark ink and visible
+ID/EN explanations; meaning must not depend on color or hover alone. Guidance
+must distinguish personal adaptation from the source quotation and disclose
+AI-assisted editorial review accurately. Follow
+[the maintenance checklist](docs/prayer-adaptability-2026-11-05.md) when adding
+or editing annotations or Arabic presentation.

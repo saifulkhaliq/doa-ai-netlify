@@ -83,3 +83,46 @@ Arabic DOM text, show the correct note and have no horizontal overflow. Visual
 checks confirm dotted ya in Ya Hayyu and connected highlighted Arabic. Dhikr
 browser regression checks preserve morning/evening cursors, repetition counts,
 locale changes, reload, shared-reading filter and the storage-disabled fallback.
+
+## Required workflow for future additions and edits
+
+The decisions above are maintenance requirements established on 5 November 2026.
+The counts describe that review snapshot; they are not limits on future coverage.
+
+1. Review each new or edited entry for names, placeholders, speaker/recipient,
+   referents, gender and number. Consult the actual source and relevant explanation
+   before marking an adaptable part. A name match alone is insufficient evidence.
+   Distinguish personal adaptation, a referent needing only intention, and a
+   historical or liturgical expression whose context must be retained.
+2. Preserve the sourced Arabic, transliteration and meaning as the quotation.
+   Record personal-adaptation guidance separately. Do not generate personalized
+   Arabic or perform blanket name/pronoun substitution. Explain agreement across
+   related words and any clause that does not transfer to another situation.
+   Never turn Quran names, salawat or testimony of faith into replacement slots.
+3. Maintain `data/prayer-adaptations.json`: reviewed ID and explicit aliases,
+   exact Arabic, whole-word targets, `adapt` / `referent` / `context`, Indonesian
+   and English notes, and supporting references. Review both languages together.
+   An Arabic edit intentionally disables the old note; recheck every target and
+   explanation before updating the exact-text guard. Do not weaken that guard or
+   normalize Arabic to make an old annotation match.
+4. Record review scope and evidence. Preserve the dated 491-entry ledger as a
+   historical snapshot; record later reviews separately with their date, affected
+   IDs, text fingerprints and decisions. Candidates still in draft remain subject
+   to the ordinary publication review; an annotation does not approve an entry.
+5. Use the shared `PrayerArabic` and `ArabicText` components across public prayer
+   pages, search/saved cards and dhikr. Preserve reading IDs used for Quran verse
+   lookup. Use orange highlighting with solid underline for adaptation and dotted
+   underline for context/referents. Show the explanation without requiring hover;
+   retain accessible association, keyboard access, source links and honest
+   AI-assisted editorial attribution. Do not assign verification to readers.
+6. Fix font shaping through presentation. Retain original Hafs/Amiri files and
+   licenses; route complete words ending in U+064A through the companion font.
+   Preserve U+0649, all source characters, tatweel and Quran signs. Do not split
+   individual joining letters into separate font runs. New Arabic displays must
+   use the shared renderer rather than bypassing its shaping and pause-sign rules.
+7. Run `npm test` and `npm run build` for renderer/annotation changes. For corpus
+   changes also run `python scripts/audit-arabic.py` and
+   `python tests/arabic-audit.py`. Verify exact Arabic DOM/copy text, dotted final
+   yeh versus genuine alif maqsura, joining/harakat, pause signs and Quran markers.
+   Check ID/EN notes on mobile and desktop; changes touching the dhikr reader
+   must also pass [the progress scenarios](dhikr-reader-state.md).
