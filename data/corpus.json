@@ -338,8 +338,10 @@
   },
   {
     "id": "doa-menuntut-ilmu",
-    "arab": "اللَّهُمَّ إِنِّي أَسْأَلُكَ عِلْمًا نَافِعًا، وَرِزْقًا طَيِّبًا، وَعَمَلًا مُتَقَبَّلًا",
-    "arti": "Ya Allah, sesungguhnya aku memohon kepada-Mu ilmu yang bermanfaat, rezeki yang baik, dan amal yang diterima.",
+    "judul": "Doa memohon ilmu yang bermanfaat",
+    "judul_en": "Du'a for beneficial knowledge",
+    "situasi": "Memohon ilmu bermanfaat, rezeki yang baik, dan amal yang diterima; diriwayatkan setelah salam salat Subuh",
+    "situasi_en": "Asking for beneficial knowledge, wholesome provision, and accepted deeds; reported after completing Fajr",
     "tags": [
       "belajar",
       "ilmu",
@@ -368,40 +370,34 @@
       "setelah-subuh",
       "provision",
       "accepted-deeds",
-      "fajr"
+      "fajr",
+      "dzikir",
+      "hisn-al-muslim",
+      "pagi",
+      "morning"
     ],
-    "judul": "Doa memohon ilmu yang bermanfaat",
-    "status": "disetujui",
-    "sumber": {
-      "kitab": "Sunan Ibnu Majah",
-      "kitab_en": "Sunan Ibn Majah",
-      "nomor": "925",
-      "nomor_en": "925",
-      "derajat": "Sahih (Darussalam)",
-      "derajat_en": "Sahih (Darussalam)",
-      "url": "https://sunnah.com/ibnmajah:925",
-      "catatan": "Lafaz dan konteks dicocokkan dengan rujukan. Transliterasi merupakan bantuan baca, bukan pengganti tajwid.",
-      "catatan_en": "Wording and context checked against the reference. Transliteration is a reading aid, not a substitute for tajwid."
-    },
-    "arti_en": "O Allah, I ask You for beneficial knowledge, wholesome provision, and accepted deeds.",
-    "konteks": "Dalam riwayat Ummu Salamah, Nabi membacanya setelah salam salat Subuh. Isinya dapat dimohonkan sebagai doa umum; bukan bacaan khusus ujian atau jaminan nilai.",
-    "situasi": "Memohon ilmu bermanfaat, rezeki yang baik, dan amal yang diterima; diriwayatkan setelah salam salat Subuh",
-    "judul_en": "Du'a for beneficial knowledge",
-    "created_at": "2026-10-13T08:48:15.512224+00:00",
-    "konteks_en": "In Umm Salamah’s report, the Prophet recited this after completing Fajr. Its meaning can be used as a general prayer; no exam ritual or guaranteed result is claimed.",
-    "situasi_en": "Asking for beneficial knowledge, wholesome provision, and accepted deeds; reported after completing Fajr",
-    "updated_at": "2026-10-16 13:41:07.327809+00",
-    "sumber_asal": null,
-    "diambil_pada": null,
-    "ditelaah_oleh": "Codex — telaah berbantuan AI",
+    "arab": "اللَّهُمَّ إِنِّي أَسْأَلُكَ عِلْمًا نَافِعًا، وَرِزْقًا طَيِّبًا، وَعَمَلًا مُتَقَبَّلًا",
     "transliterasi": "Allāhumma innī as’aluka ‘ilman nāfi‘an, warizqan ṭayyiban, wa‘amalan mutaqabbalan",
-    "catatan_telaah": "Telaah berbantuan AI: sumber, penilaian riwayat, kesesuaian lafaz dan dua bahasa diperiksa; konteks dibatasi sesuai riwayat. Tahap 6: Ibnu Majah 925: lafaz dan arti sesuai; label sahih Darussalam dipertahankan. Tiga permohonan ilmu, rezeki dan amal serta konteks setelah Subuh diperjelas dalam situasi/tag. Bukan ritual khusus ujian.",
     "transliterasi_en": "Allāhumma innī asʾaluka ʿilman nāfiʿan, warizqan ṭayyiban, waʿamalan mutaqabbalan",
-    "butuh_terjemahan_id": false,
-    "status_verifikasi": "terverifikasi",
-    "jenis_materi": "doa",
-    "duplicate_of": null,
-    "ditelaah_pada": "2026-10-16 13:37:05.073555+00",
+    "arti": "Ya Allah, sesungguhnya aku memohon kepada-Mu ilmu yang bermanfaat, rezeki yang baik, dan amal yang diterima.",
+    "arti_en": "O Allah, I ask You for beneficial knowledge, wholesome provision, and accepted deeds.",
+    "sumber": {
+      "url": "https://sunnah.com/ibnmajah:925",
+      "kitab": "Sunan Ibnu Majah",
+      "nomor": "925",
+      "catatan": "Lafaz dan konteks dicocokkan dengan rujukan. Transliterasi merupakan bantuan baca, bukan pengganti tajwid.",
+      "derajat": "Sahih (Darussalam)",
+      "kitab_en": "Sunan Ibn Majah",
+      "nomor_en": "925",
+      "catatan_en": "Wording and context checked against the reference. Transliteration is a reading aid, not a substitute for tajwid.",
+      "derajat_en": "Sahih (Darussalam)"
+    },
+    "konteks": "Dalam riwayat Ummu Salamah, Nabi membacanya setelah salam salat Subuh. Isinya dapat dimohonkan sebagai doa umum; bukan bacaan khusus ujian atau jaminan nilai.",
+    "konteks_en": "In Umm Salamah’s report, the Prophet recited this after completing Fajr. Its meaning can be used as a general prayer; no exam ritual or guaranteed result is claimed.",
+    "status": "disetujui",
+    "catatan_telaah": "Telaah berbantuan AI, 5 November 2026: dicocokkan dengan bab 27, Hisn 95, pada situs resmi penulis. Lafaz/tasykil, transliterasi ID–EN, arti, situasi, konteks, waktu dan hitungan ditelaah. Disetujui untuk publikasi sesuai permintaan eksplisit pengguna 5 November 2026 untuk melengkapi bab ini dan deploy. Status editorial bukan penilaian sahih baru atau sertifikasi ulama; perbedaan derajat tetap ditampilkan. Keputusan lama diarsipkan dalam bukti telaah.",
+    "ditelaah_oleh": "Codex — telaah berbantuan AI",
+    "ditelaah_pada": "2026-11-05T03:18:10.476913+00:00",
     "bukti_telaah": [
       {
         "url": "https://sunnah.com/ibnmajah:925",
@@ -410,7 +406,41 @@
       {
         "url": "https://sunnah.com/ibnmajah:925",
         "catatan": "Tahap 6: Ibnu Majah 925: lafaz dan arti sesuai; label sahih Darussalam dipertahankan. Tiga permohonan ilmu, rezeki dan amal serta konteks setelah Subuh diperjelas dalam situasi/tag. Bukan ritual khusus ujian."
+      },
+      {
+        "url": "https://binwahaf.com/ar/audio-book-lesson/1135/",
+        "type": "previous_editorial_state",
+        "catatan": "Arsip sebelum pelengkapan bab 27 pada 5 November 2026; bukan keputusan saat ini.",
+        "previous_editorial_state": {
+          "status": "disetujui",
+          "status_verifikasi": "terverifikasi",
+          "sumber": {
+            "url": "https://sunnah.com/ibnmajah:925",
+            "kitab": "Sunan Ibnu Majah",
+            "nomor": "925",
+            "catatan": "Lafaz dan konteks dicocokkan dengan rujukan. Transliterasi merupakan bantuan baca, bukan pengganti tajwid.",
+            "derajat": "Sahih (Darussalam)",
+            "kitab_en": "Sunan Ibn Majah",
+            "nomor_en": "925",
+            "catatan_en": "Wording and context checked against the reference. Transliteration is a reading aid, not a substitute for tajwid.",
+            "derajat_en": "Sahih (Darussalam)"
+          },
+          "konteks": "Dalam riwayat Ummu Salamah, Nabi membacanya setelah salam salat Subuh. Isinya dapat dimohonkan sebagai doa umum; bukan bacaan khusus ujian atau jaminan nilai.",
+          "konteks_en": "In Umm Salamah’s report, the Prophet recited this after completing Fajr. Its meaning can be used as a general prayer; no exam ritual or guaranteed result is claimed.",
+          "catatan_telaah": "Telaah berbantuan AI: sumber, penilaian riwayat, kesesuaian lafaz dan dua bahasa diperiksa; konteks dibatasi sesuai riwayat. Tahap 6: Ibnu Majah 925: lafaz dan arti sesuai; label sahih Darussalam dipertahankan. Tiga permohonan ilmu, rezeki dan amal serta konteks setelah Subuh diperjelas dalam situasi/tag. Bukan ritual khusus ujian.",
+          "ditelaah_pada": "2026-10-16 13:37:05.073555+00"
+        }
+      },
+      {
+        "url": "https://binwahaf.com/ar/audio-book-lesson/1135/",
+        "catatan": "Hisn 95: lafaz dan varian waktu diperiksa; jumlah 1; cakupan setelah Subuh. Terjemahan dan transliterasi disusun/ditelaah DOA-AI dengan bantuan AI, bukan disalin dari terjemahan situs."
       }
-    ]
+    ],
+    "status_verifikasi": "terverifikasi",
+    "jenis_materi": "doa",
+    "sumber_asal": "https://binwahaf.com/ar/audio-book-lesson/1135/",
+    "diambil_pada": "2026-11-05",
+    "butuh_terjemahan_id": false,
+    "duplicate_of": null
   }
 ]

@@ -123,15 +123,21 @@
       "id": "dzikir-pagi-19",
       "judul": "Allah mencukupi: ikrar tawakal",
       "judul_en": "Allah is sufficient: affirming trust",
-      "situasi": "Allah mencukupi: ikrar tawakal",
-      "situasi_en": "Allah is sufficient: affirming trust",
+      "situasi": "Dzikir pagi dan petang",
+      "situasi_en": "Remembrance in the morning and evening",
       "tags": [
         "tawakal",
         "kecukupan",
         "perlindungan",
         "trust",
         "reliance",
-        "protection"
+        "protection",
+        "dzikir",
+        "hisn-al-muslim",
+        "pagi",
+        "petang",
+        "morning",
+        "evening"
       ],
       "arab": "... حَسْبِىَ ٱللَّهُ لَآ إِلَٰهَ إِلَّا هُوَ ۖ عَلَيْهِ تَوَكَّلْتُ ۖ وَهُوَ رَبُّ ٱلْعَرْشِ ٱلْعَظِيمِ",
       "transliterasi": "... ḥasbiya Allāhu lā ilāha illā huwa ‘alaihi tawakkaltu wahuwa rabbu al-‘arsyi al-‘aẓīmi",
@@ -139,28 +145,22 @@
       "arti": "Cukuplah Allah bagiku. Tidak ada tuhan selain Dia. Kepada-Nya aku bertawakal, dan Dialah Tuhan pemilik Arasy yang agung.",
       "arti_en": "Allah is sufficient for me. There is no god but Him. In Him I place my trust, and He is the Lord of the mighty Throne.",
       "sumber": {
-        "kitab": "Al-Qur’an",
-        "kitab_en": "The Quran",
-        "nomor": "QS. At-Taubah: 129",
-        "nomor_en": "Quran, At-Tawbah: 129",
         "url": "https://quran.com/9/129",
-        "derajat": "Al-Qur’an; klaim tujuh kali tidak diterapkan",
-        "derajat_en": "Quranic text; no sevenfold practice assigned",
-        "catatan": "Petikan ayat dipertahankan menurut Tanzil 1.1. Abu Dawud 5081 adalah atsar Abu Darda; al-Albani menilai versi berkeutamaan khusus itu maudhu. Penilaian tersebut tidak mengenai keaslian ayat.",
-        "catatan_en": "The verse excerpt follows Tanzil 1.1. Abu Dawud 5081 is a report from Abu Darda; al-Albani grades its special-merit version fabricated. That assessment does not concern the authenticity of the Quranic words."
+        "kitab": "Al-Qur’an",
+        "nomor": "QS. At-Taubah: 129",
+        "catatan": "Teks ayat sah; penempatan tujuh kali mengikuti Hisn 83 dengan penilaian riwayat khusus ditampilkan terpisah.",
+        "derajat": "Al-Qur’an; riwayat tujuh kali Abu Dawud 5081: maudhu menurut al-Albani",
+        "kitab_en": "The Quran",
+        "nomor_en": "Quran, At-Tawbah: 129",
+        "catatan_en": "Authentic Quranic text; seven repetitions follow Hisn 83 with the special report’s grading shown separately.",
+        "derajat_en": "Quran; sevenfold report Abu Dawud 5081: fabricated according to al-Albani"
       },
-      "konteks": "Petikan ikrar tawakal dari At-Taubah 9:129. Diterbitkan sebagai dzikir Al-Qur’an umum; tidak dimasukkan ke jadwal tujuh kali pagi–petang dan tidak membawa janji keutamaan riwayat tersebut.",
-      "konteks_en": "An affirmation of trust from At-Tawbah 9:129. Published as general Quranic remembrance, without a sevenfold morning-evening schedule or the disputed report's promise.",
+      "konteks": "Petikan At-Taubah 9:129, dengan ejaan Utsmani Tanzil tetap utuh. Hisn 83 menempatkannya tujuh kali pagi–petang dan menyebut Abu Dawud 5081 sebagai atsar mauquf, serta Ibnu as-Sunni 71 sebagai marfu. Al-Albani menilai versi Abu Dawud 5081 maudhu. Penilaian ini mengenai riwayat keutamaan khusus, bukan keaslian ayat. Hitungan tujuh menampilkan susunan Hisn; janji kecukupan dari riwayat tersebut tidak dinyatakan sebagai kepastian.",
+      "konteks_en": "An excerpt from Quran 9:129, retaining Tanzil Uthmani spelling. Hisn 83 places it seven times in the morning and evening, identifying Abu Dawud 5081 as a companion report and Ibn al-Sunni 71 as a prophetic report. Al-Albani grades the Abu Dawud 5081 version fabricated. That concerns its special-merit report, not the Quranic text. Seven reflects the Hisn compilation; the reported promise is not presented as established.",
       "status": "disetujui",
-      "catatan_telaah": "Telaah lanjutan selesai: lafaz, dua transliterasi, arti, rujukan dan batas pengamalan diperbaiki. Petikan ikrar tawakal dari At-Taubah 9:129. Diterbitkan sebagai dzikir Al-Qur’an umum; tidak dimasukkan ke jadwal tujuh kali pagi–petang dan tidak membawa janji keutamaan riwayat tersebut.",
+      "catatan_telaah": "Telaah berbantuan AI, 5 November 2026: dicocokkan dengan bab 27, Hisn 83, pada situs resmi penulis. Lafaz/tasykil, transliterasi ID–EN, arti, situasi, konteks, waktu dan hitungan ditelaah. Disetujui untuk publikasi sesuai permintaan eksplisit pengguna 5 November 2026 untuk melengkapi bab ini dan deploy. Status editorial bukan penilaian sahih baru atau sertifikasi ulama; perbedaan derajat tetap ditampilkan. Keputusan lama diarsipkan dalam bukti telaah.",
       "ditelaah_oleh": "Codex — telaah berbantuan AI",
-      "sumber_asal": "https://github.com/kanglerian/api-dzikir-pagi-petang (dzikr.json, MIT)",
-      "diambil_pada": "2026-10-13",
-      "butuh_terjemahan_id": false,
-      "created_at": "2026-10-13 10:57:35.746312+00",
-      "updated_at": "2026-10-13 23:18:39.569868+00",
-      "jenis_materi": "dzikir",
-      "status_verifikasi": "terverifikasi",
+      "ditelaah_pada": "2026-11-05T03:18:10.476913+00:00",
       "bukti_telaah": [
         {
           "url": "https://quran.com/9/129",
@@ -173,24 +173,62 @@
         {
           "url": "https://tanzil.net/download/",
           "catatan": "Lafaz Quran menggunakan teks kanonik Tanzil 1.1."
+        },
+        {
+          "url": "https://binwahaf.com/ar/audio-book-lesson/1123/",
+          "type": "previous_editorial_state",
+          "catatan": "Arsip sebelum pelengkapan bab 27 pada 5 November 2026; bukan keputusan saat ini.",
+          "previous_editorial_state": {
+            "status": "disetujui",
+            "status_verifikasi": "terverifikasi",
+            "sumber": {
+              "url": "https://quran.com/9/129",
+              "kitab": "Al-Qur’an",
+              "nomor": "QS. At-Taubah: 129",
+              "catatan": "Petikan ayat dipertahankan menurut Tanzil 1.1. Abu Dawud 5081 adalah atsar Abu Darda; al-Albani menilai versi berkeutamaan khusus itu maudhu. Penilaian tersebut tidak mengenai keaslian ayat.",
+              "derajat": "Al-Qur’an; klaim tujuh kali tidak diterapkan",
+              "kitab_en": "The Quran",
+              "nomor_en": "Quran, At-Tawbah: 129",
+              "catatan_en": "The verse excerpt follows Tanzil 1.1. Abu Dawud 5081 is a report from Abu Darda; al-Albani grades its special-merit version fabricated. That assessment does not concern the authenticity of the Quranic words.",
+              "derajat_en": "Quranic text; no sevenfold practice assigned"
+            },
+            "konteks": "Petikan ikrar tawakal dari At-Taubah 9:129. Diterbitkan sebagai dzikir Al-Qur’an umum; tidak dimasukkan ke jadwal tujuh kali pagi–petang dan tidak membawa janji keutamaan riwayat tersebut.",
+            "konteks_en": "An affirmation of trust from At-Tawbah 9:129. Published as general Quranic remembrance, without a sevenfold morning-evening schedule or the disputed report's promise.",
+            "catatan_telaah": "Telaah lanjutan selesai: lafaz, dua transliterasi, arti, rujukan dan batas pengamalan diperbaiki. Petikan ikrar tawakal dari At-Taubah 9:129. Diterbitkan sebagai dzikir Al-Qur’an umum; tidak dimasukkan ke jadwal tujuh kali pagi–petang dan tidak membawa janji keutamaan riwayat tersebut.",
+            "ditelaah_pada": "2026-10-13 23:16:19.48879+00"
+          }
+        },
+        {
+          "url": "https://binwahaf.com/ar/audio-book-lesson/1123/",
+          "catatan": "Hisn 83: lafaz dan varian waktu diperiksa; jumlah 7; cakupan pagi/petang menurut jadwal. Terjemahan dan transliterasi disusun/ditelaah DOA-AI dengan bantuan AI, bukan disalin dari terjemahan situs."
         }
       ],
-      "ditelaah_pada": "2026-10-13T23:16:19.488790+00:00",
+      "status_verifikasi": "terverifikasi",
+      "jenis_materi": "dzikir",
+      "sumber_asal": "https://binwahaf.com/ar/audio-book-lesson/1123/",
+      "diambil_pada": "2026-11-05",
+      "butuh_terjemahan_id": false,
       "duplicate_of": null
     },
     {
       "id": "dzikir-pagi-26",
       "judul": "Memohon salawat dan salam bagi Nabi",
       "judul_en": "Asking for blessings and peace upon the Prophet",
-      "situasi": "Memohon salawat dan salam bagi Nabi",
-      "situasi_en": "Asking for blessings and peace upon the Prophet",
+      "situasi": "Dzikir pagi dan petang",
+      "situasi_en": "Remembrance in the morning and evening",
       "tags": [
         "salawat",
         "salam",
         "nabi",
         "blessings",
         "peace",
-        "prophet"
+        "prophet",
+        "dzikir",
+        "hisn-al-muslim",
+        "pagi",
+        "petang",
+        "morning",
+        "evening"
       ],
       "arab": "اللَّهُمَّ صَلِّ وَسَلِّمْ عَلَى نَبِيِّنَا مُحَمَّدٍ",
       "transliterasi": "Allāhumma ṣalli wasallim ‘alā nabiyyinā Muḥammadin",
@@ -198,28 +236,22 @@
       "arti": "Ya Allah, limpahkanlah salawat dan salam kepada Nabi kami Muhammad.",
       "arti_en": "O Allah, grant Your blessings and peace to our Prophet Muhammad.",
       "sumber": {
-        "url": "https://sunnah.com/hisn/99",
-        "kitab": "Hisn al-Muslim; dasar perintah Al-Qur’an",
+        "url": "https://binwahaf.com/ar/audio-book-lesson/1138/",
+        "kitab": "Hisn al-Muslim; rujukan dan penilaian pembanding",
         "nomor": "98; QS. Al-Ahzab: 56",
-        "catatan": "Formula salawat ini tercantum dalam Hisn 98; bukan kutipan lafaz ayat 33:56 atau klaim hadis sahih dengan redaksi ini. Perintah umum bersalawat dibedakan dari riwayat sepuluh kali pagi–petang.",
-        "derajat": "Perintah salawat dalam Al-Qur’an; tanpa jumlah khusus",
-        "kitab_en": "Hisn al-Muslim; Quranic basis for the command",
+        "catatan": "Formula dan sepuluh kali mengikuti Hisn 98; tidak menjanjikan syafaat sebagai hasil pasti.",
+        "derajat": "Riwayat khusus diperselisihkan: hasan al-Albani 6357; daif dalam Adh-Dhaifah 5788",
+        "kitab_en": "Hisn al-Muslim; comparative references and assessments",
         "nomor_en": "98; Quran, Al-Ahzab: 56",
-        "catatan_en": "This formula occurs in Hisn 98; it is not the text of verse 33:56 or a claim of a sahih hadith with this wording. The general command is separated from the tenfold morning-evening report.",
-        "derajat_en": "Quranic command for blessings; no special count"
+        "catatan_en": "Formula and ten repetitions follow Hisn 98; intercession is not promised as a guaranteed result.",
+        "derajat_en": "Special report disputed: hasan al-Albani 6357; weak in al-Daifah 5788"
       },
-      "konteks": "Doa salawat umum sesuai perintah Al-Ahzab 33:56, memakai formula yang tercantum dalam Hisn. Jumlah sepuluh pagi–petang dan janji syafaat dari riwayat khusus tidak diterapkan pada entri ini.",
-      "konteks_en": "General prayer for blessings, following the command in Al-Ahzab 33:56 and using a formula found in Hisn. The tenfold morning-evening count and the special report's promise of intercession are not assigned.",
+      "konteks": "Formula salawat dalam Hisn 98, sepuluh kali pagi dan petang menurut susunan sumber. Situs resmi mengutip penghasanan al-Albani dalam Sahih al-Jami 6357; penilaian lemahnya atas riwayat keutamaan khusus dalam Adh-Dhaifah 5788 juga tercatat. Perintah umum bersalawat (Al-Ahzab 33:56) tidak dipakai untuk mengesahkan hitungan atau janji syafaat riwayat khusus.",
+      "konteks_en": "The blessing formula in Hisn 98, ten times in the morning and evening according to that compilation. The official site cites al-Albani’s hasan assessment in Sahih al-Jami 6357; his weak assessment of the special-merit report in al-Daifah 5788 is also recorded. The general command to send blessings (Quran 33:56) does not authenticate the particular count or intercession promise.",
       "status": "disetujui",
-      "catatan_telaah": "Telaah lanjutan selesai: lafaz, dua transliterasi, arti, rujukan dan batas pengamalan diperbaiki. Doa salawat umum sesuai perintah Al-Ahzab 33:56, memakai formula yang tercantum dalam Hisn. Jumlah sepuluh pagi–petang dan janji syafaat dari riwayat khusus tidak diterapkan pada entri ini.",
+      "catatan_telaah": "Telaah berbantuan AI, 5 November 2026: dicocokkan dengan bab 27, Hisn 98, pada situs resmi penulis. Lafaz/tasykil, transliterasi ID–EN, arti, situasi, konteks, waktu dan hitungan ditelaah. Disetujui untuk publikasi sesuai permintaan eksplisit pengguna 5 November 2026 untuk melengkapi bab ini dan deploy. Status editorial bukan penilaian sahih baru atau sertifikasi ulama; perbedaan derajat tetap ditampilkan. Keputusan lama diarsipkan dalam bukti telaah.",
       "ditelaah_oleh": "Codex — telaah berbantuan AI",
-      "sumber_asal": "https://github.com/kanglerian/api-dzikir-pagi-petang (dzikr.json, MIT)",
-      "diambil_pada": "2026-10-13",
-      "butuh_terjemahan_id": false,
-      "created_at": "2026-10-13 10:57:35.746312+00",
-      "updated_at": "2026-10-13 23:22:55.434717+00",
-      "jenis_materi": "dzikir",
-      "status_verifikasi": "terverifikasi",
+      "ditelaah_pada": "2026-11-05T03:18:10.476913+00:00",
       "bukti_telaah": [
         {
           "url": "https://quran.com/33/56",
@@ -232,17 +264,49 @@
         {
           "url": "https://dorar.net/hadith-category/cat/27b330c81a71262833b06a326c85b637?new=&page=9",
           "catatan": "Penilaian al-Albani dalam Silsilah Daifah 5788 atas riwayat keutamaan sepuluh kali dibedakan dari perintah umum."
+        },
+        {
+          "url": "https://binwahaf.com/ar/audio-book-lesson/1138/",
+          "type": "previous_editorial_state",
+          "catatan": "Arsip sebelum pelengkapan bab 27 pada 5 November 2026; bukan keputusan saat ini.",
+          "previous_editorial_state": {
+            "status": "disetujui",
+            "status_verifikasi": "terverifikasi",
+            "sumber": {
+              "url": "https://sunnah.com/hisn/99",
+              "kitab": "Hisn al-Muslim; dasar perintah Al-Qur’an",
+              "nomor": "98; QS. Al-Ahzab: 56",
+              "catatan": "Formula salawat ini tercantum dalam Hisn 98; bukan kutipan lafaz ayat 33:56 atau klaim hadis sahih dengan redaksi ini. Perintah umum bersalawat dibedakan dari riwayat sepuluh kali pagi–petang.",
+              "derajat": "Perintah salawat dalam Al-Qur’an; tanpa jumlah khusus",
+              "kitab_en": "Hisn al-Muslim; Quranic basis for the command",
+              "nomor_en": "98; Quran, Al-Ahzab: 56",
+              "catatan_en": "This formula occurs in Hisn 98; it is not the text of verse 33:56 or a claim of a sahih hadith with this wording. The general command is separated from the tenfold morning-evening report.",
+              "derajat_en": "Quranic command for blessings; no special count"
+            },
+            "konteks": "Doa salawat umum sesuai perintah Al-Ahzab 33:56, memakai formula yang tercantum dalam Hisn. Jumlah sepuluh pagi–petang dan janji syafaat dari riwayat khusus tidak diterapkan pada entri ini.",
+            "konteks_en": "General prayer for blessings, following the command in Al-Ahzab 33:56 and using a formula found in Hisn. The tenfold morning-evening count and the special report's promise of intercession are not assigned.",
+            "catatan_telaah": "Telaah lanjutan selesai: lafaz, dua transliterasi, arti, rujukan dan batas pengamalan diperbaiki. Doa salawat umum sesuai perintah Al-Ahzab 33:56, memakai formula yang tercantum dalam Hisn. Jumlah sepuluh pagi–petang dan janji syafaat dari riwayat khusus tidak diterapkan pada entri ini.",
+            "ditelaah_pada": "2026-10-13 23:22:55.434717+00"
+          }
+        },
+        {
+          "url": "https://binwahaf.com/ar/audio-book-lesson/1138/",
+          "catatan": "Hisn 98: lafaz dan varian waktu diperiksa; jumlah 10; cakupan pagi/petang menurut jadwal. Terjemahan dan transliterasi disusun/ditelaah DOA-AI dengan bantuan AI, bukan disalin dari terjemahan situs."
         }
       ],
-      "ditelaah_pada": "2026-10-13 23:22:55.434717+00",
+      "status_verifikasi": "terverifikasi",
+      "jenis_materi": "dzikir",
+      "sumber_asal": "https://binwahaf.com/ar/audio-book-lesson/1138/",
+      "diambil_pada": "2026-11-05",
+      "butuh_terjemahan_id": false,
       "duplicate_of": null
     },
     {
       "id": "dzikir-petang-16",
       "judul": "Petang di atas fitrah Islam",
       "judul_en": "Entering evening upon the natural faith of Islam",
-      "situasi": "Petang di atas fitrah Islam",
-      "situasi_en": "Entering evening upon the natural faith of Islam",
+      "situasi": "Dzikir petang",
+      "situasi_en": "Remembrance in the evening",
       "tags": [
         "petang",
         "fitrah",
@@ -250,7 +314,9 @@
         "tauhid",
         "evening",
         "faith",
-        "monotheism"
+        "monotheism",
+        "dzikir",
+        "hisn-al-muslim"
       ],
       "arab": "أَمْسَيْنَا عَلَى فِطْرَةِ الْإِسْلَامِ، وَعَلَى كَلِمَةِ الْإِخْلَاصِ، وَعَلَى دِينِ نَبِيِّنَا مُحَمَّدٍ، وَعَلَى مِلَّةِ أَبِينَا إِبْرَاهِيمَ، حَنِيفًا مُسْلِمًا وَمَا كَانَ مِنَ الْمُشْرِكِينَ",
       "transliterasi": "amsainā ‘alā fiṭrati al-islāmi, wa‘alā kalimati al-’ikhlāṣi, wa‘alā dīni nabiyyinā muḥammadin, wa‘alā millati abīnā ibrāhīma, ḥanīfan musliman wamā kāna mina al-musyrikīna",
@@ -258,28 +324,22 @@
       "arti": "Kami memasuki petang di atas fitrah Islam, kalimat keikhlasan, agama Nabi kami Muhammad, dan jalan agama bapak kami Ibrahim, yang lurus, berserah diri kepada Allah, dan bukan termasuk orang-orang musyrik.",
       "arti_en": "We enter the evening upon the natural faith of Islam, the word of sincere devotion, the religion of our Prophet Muhammad, and the faith of our father Ibrahim, upright, submitted to Allah, and not among those who associate partners with Him.",
       "sumber": {
-        "kitab": "Musnad Ahmad; Hisn al-Muslim",
-        "kitab_en": "Musnad Ahmad; Hisn al-Muslim",
-        "nomor": "15363; Hisn 90",
-        "nomor_en": "15363; Hisn 90",
         "url": "https://sunnah.com/hisn/91",
-        "derajat": "Sanad sahih (Ibnu Baz); varian petang dalam Hisn",
-        "derajat_en": "Sahih chain (Ibn Baz); evening variant in Hisn",
+        "kitab": "Musnad Ahmad; Hisn al-Muslim",
+        "nomor": "15363; Hisn 90",
         "catatan": "Ibnu Baz menilai sanad riwayat yang menyebut pagi dan petang sahih (Majmu Fatawa 26/32). Hisn 90 secara eksplisit mengganti asbahna dengan amsayna saat petang. Jalur dengan lafaz sunnah tidak dicampur dengan jalur din.",
-        "catatan_en": "Ibn Baz grades the report mentioning morning and evening sahih (Majmu Fatawa 26/32). Hisn 90 explicitly uses amsayna in the evening. The sunnah and din wording routes are not combined."
+        "derajat": "Sanad sahih (Ibnu Baz); varian petang dalam Hisn",
+        "kitab_en": "Musnad Ahmad; Hisn al-Muslim",
+        "nomor_en": "15363; Hisn 90",
+        "catatan_en": "Ibn Baz grades the report mentioning morning and evening sahih (Majmu Fatawa 26/32). Hisn 90 explicitly uses amsayna in the evening. The sunnah and din wording routes are not combined.",
+        "derajat_en": "Sahih chain (Ibn Baz); evening variant in Hisn"
       },
       "konteks": "Varian petang dicocokkan dengan catatan Hisn 90. Riwayat pagi–petang dan penilaian sanadnya juga ditelusuri melalui rujukan Ahmad 15363 serta penilaian Ibnu Baz. Tidak diberi keutamaan atau jumlah tambahan.",
       "konteks_en": "The evening variant follows the note in Hisn 90. Morning-evening transmission and its grading are traced through Ahmad 15363 and Ibn Baz's assessment. No additional merit or repetition is assigned.",
       "status": "disetujui",
-      "catatan_telaah": "Telaah lanjutan selesai: lafaz, dua transliterasi, arti, rujukan dan batas pengamalan diperbaiki. Varian petang dicocokkan dengan catatan Hisn 90. Riwayat pagi–petang dan penilaian sanadnya juga ditelusuri melalui rujukan Ahmad 15363 serta penilaian Ibnu Baz. Tidak diberi keutamaan atau jumlah tambahan.",
+      "catatan_telaah": "Telaah berbantuan AI, 5 November 2026: dicocokkan dengan bab 27, Hisn 90, pada situs resmi penulis. Lafaz/tasykil, transliterasi ID–EN, arti, situasi, konteks, waktu dan hitungan ditelaah. Disetujui untuk publikasi sesuai permintaan eksplisit pengguna 5 November 2026 untuk melengkapi bab ini dan deploy. Status editorial bukan penilaian sahih baru atau sertifikasi ulama; perbedaan derajat tetap ditampilkan. Keputusan lama diarsipkan dalam bukti telaah.",
       "ditelaah_oleh": "Codex — telaah berbantuan AI",
-      "sumber_asal": "https://github.com/kanglerian/api-dzikir-pagi-petang (dzikr.json, MIT)",
-      "diambil_pada": "2026-10-13",
-      "butuh_terjemahan_id": false,
-      "created_at": "2026-10-13 10:57:35.746312+00",
-      "updated_at": "2026-10-13 23:18:47.265848+00",
-      "jenis_materi": "dzikir",
-      "status_verifikasi": "terverifikasi",
+      "ditelaah_pada": "2026-11-05T03:18:10.476913+00:00",
       "bukti_telaah": [
         {
           "url": "https://sunnah.com/hisn/91",
@@ -288,9 +348,41 @@
         {
           "url": "https://dorar.net/hadith/sharh/146842",
           "catatan": "Riwayat Ahmad 15363 yang menyebut pagi dan petang: sanad sahih menurut Ibnu Baz, Majmu Fatawa 26/32. Varian sunnah pada jalur lain dibedakan."
+        },
+        {
+          "url": "https://binwahaf.com/ar/audio-book-lesson/1130/",
+          "type": "previous_editorial_state",
+          "catatan": "Arsip sebelum pelengkapan bab 27 pada 5 November 2026; bukan keputusan saat ini.",
+          "previous_editorial_state": {
+            "status": "disetujui",
+            "status_verifikasi": "terverifikasi",
+            "sumber": {
+              "url": "https://sunnah.com/hisn/91",
+              "kitab": "Musnad Ahmad; Hisn al-Muslim",
+              "nomor": "15363; Hisn 90",
+              "catatan": "Ibnu Baz menilai sanad riwayat yang menyebut pagi dan petang sahih (Majmu Fatawa 26/32). Hisn 90 secara eksplisit mengganti asbahna dengan amsayna saat petang. Jalur dengan lafaz sunnah tidak dicampur dengan jalur din.",
+              "derajat": "Sanad sahih (Ibnu Baz); varian petang dalam Hisn",
+              "kitab_en": "Musnad Ahmad; Hisn al-Muslim",
+              "nomor_en": "15363; Hisn 90",
+              "catatan_en": "Ibn Baz grades the report mentioning morning and evening sahih (Majmu Fatawa 26/32). Hisn 90 explicitly uses amsayna in the evening. The sunnah and din wording routes are not combined.",
+              "derajat_en": "Sahih chain (Ibn Baz); evening variant in Hisn"
+            },
+            "konteks": "Varian petang dicocokkan dengan catatan Hisn 90. Riwayat pagi–petang dan penilaian sanadnya juga ditelusuri melalui rujukan Ahmad 15363 serta penilaian Ibnu Baz. Tidak diberi keutamaan atau jumlah tambahan.",
+            "konteks_en": "The evening variant follows the note in Hisn 90. Morning-evening transmission and its grading are traced through Ahmad 15363 and Ibn Baz's assessment. No additional merit or repetition is assigned.",
+            "catatan_telaah": "Telaah lanjutan selesai: lafaz, dua transliterasi, arti, rujukan dan batas pengamalan diperbaiki. Varian petang dicocokkan dengan catatan Hisn 90. Riwayat pagi–petang dan penilaian sanadnya juga ditelusuri melalui rujukan Ahmad 15363 serta penilaian Ibnu Baz. Tidak diberi keutamaan atau jumlah tambahan.",
+            "ditelaah_pada": "2026-10-13 23:16:19.48879+00"
+          }
+        },
+        {
+          "url": "https://binwahaf.com/ar/audio-book-lesson/1130/",
+          "catatan": "Hisn 90: lafaz dan varian waktu diperiksa; jumlah 1; cakupan pagi/petang menurut jadwal. Terjemahan dan transliterasi disusun/ditelaah DOA-AI dengan bantuan AI, bukan disalin dari terjemahan situs."
         }
       ],
-      "ditelaah_pada": "2026-10-13T23:16:19.488790+00:00",
+      "status_verifikasi": "terverifikasi",
+      "jenis_materi": "dzikir",
+      "sumber_asal": "https://binwahaf.com/ar/audio-book-lesson/1130/",
+      "diambil_pada": "2026-11-05",
+      "butuh_terjemahan_id": false,
       "duplicate_of": null
     },
     {

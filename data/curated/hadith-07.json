@@ -5,8 +5,8 @@
       "id": "dzikir-pagi-20",
       "judul": "Tahlil dan pujian kepada Allah",
       "judul_en": "Tahlil and praise of Allah",
-      "situasi": "Tahlil pagi dan petang",
-      "situasi_en": "Morning and evening tahlil",
+      "situasi": "Dzikir pagi dan petang",
+      "situasi_en": "Remembrance in the morning and evening",
       "tags": [
         "pahala",
         "dzikir-pagi",
@@ -20,11 +20,9 @@
         "lailahaillallah",
         "pagi",
         "petang",
-        "arafah",
-        "hari-arafah",
-        "wukuf",
-        "hajj",
-        "praise"
+        "praise",
+        "morning",
+        "evening"
       ],
       "arab": "لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ",
       "transliterasi": "lā ilāha illā Allāhu waḥdahu lā syarīka lahu, lahu al-mulku walahu al-ḥamdu wahuwa ‘alā kulli syai’in qadīrun",
@@ -32,28 +30,22 @@
       "arti": "Tidak ada Ilah yang berhak diibadahi dengan benar selain Allah semata, tidak ada sekutu bagi-Nya. Bagi-Nya kerajaan dan segala pujian. Dia-lah yang berkuasa atas segala sesuatu.",
       "arti_en": "None has the right to be worshipped but Allah alone, with no partner. To Him belongs sovereignty and all praise, and He has power over all things.",
       "sumber": {
-        "url": "https://sunnah.com/abudawud:5077",
-        "kitab": "Sunan Abu Dawud",
+        "url": "https://binwahaf.com/ar/audio-book-lesson/1132/",
+        "kitab": "Hisn al-Muslim; rujukan dan penilaian pembanding",
         "nomor": "5077",
-        "catatan": "Jadwal menggunakan satu kali pagi dan petang menurut Abu Dawud 5077. Pilihan sepuluh kali dalam kompilasi lain memerlukan rujukan tersendiri.",
-        "derajat": "Sahih (al-Albani)",
-        "kitab_en": "Sunan Abi Dawud",
+        "catatan": "Sepuluh kali mengikuti Hisn 92; pilihan sekali: Abu Dawud 5077. Telaah Arafah lama tersimpan dalam riwayat, bukan konteks aktif.",
+        "derajat": "Sahih (al-Albani; rujukan Hisn 92)",
+        "kitab_en": "Hisn al-Muslim; comparative references and assessments",
         "nomor_en": "5077",
-        "catatan_en": "The schedule uses once each morning and evening according to Abu Dawud 5077. The tenfold option in other compilations needs its own reference.",
-        "derajat_en": "Sahih (al-Albani)"
+        "catatan_en": "Ten follows Hisn 92; the once-only alternative follows Abu Dawud 5077. Earlier Arafah review is retained as history, not the active context.",
+        "derajat_en": "Sahih (al-Albani; references in Hisn 92)"
       },
-      "konteks": "Dibaca pada pagi dan petang. Jumlah pada jadwal mengikuti rujukan yang disebutkan, tanpa menjanjikan hasil duniawi di luar riwayat. Bacaan yang sama juga terdapat dalam riwayat hari Arafah, at-Tirmidzi 3585: hasan gharib menurut at-Tirmidzi, hasan li-ghairihi menurut al-Albani dalam Hidayat al-Ruwat 2531, dan daif menurut edisi Darussalam. Konteks Arafah ditautkan pada satu teks kanonik; hitungan pagi–petang tidak dipindahkan menjadi hitungan khusus Arafah.",
-      "konteks_en": "Recited in the morning and evening. The scheduled repetition follows the cited reference; no worldly outcomes beyond the report are promised. The same wording also appears in the Arafah report, al-Tirmidhi 3585: hasan gharib according to al-Tirmidhi, hasan li-ghairihi according to al-Albani in Hidayat al-Ruwat 2531, and weak in the Darussalam edition. The Arafah context is linked to one canonical text; the morning-evening count is not assigned as a special Arafah count.",
+      "konteks": "Dibaca sepuluh kali pagi dan petang menurut Hisn 92, yang merujuk an-Nasa’i 9768 dan Ahmad 23568, sahih menurut al-Albani dalam Sahih at-Targhib 660. Pilihan sekali juga dicantumkan, berdasarkan Abu Dawud 5077 (sahih al-Albani). Konteks Arafah dari riwayat lain tidak diterapkan pada bacaan ini.",
+      "konteks_en": "Recited in the morning and evening, ten times according to Hisn 92, citing al-Nasa’i 9768 and Ahmad 23568, graded sahih by al-Albani in Sahih al-Targhib 660. Once is also given as an alternative, based on Abu Dawud 5077 (sahih, al-Albani). The Arafah context of a separate report is not assigned to this reading.",
       "status": "disetujui",
-      "catatan_telaah": "Tahap 3: lafaz kanonik tidak berubah. Konteks Arafah dan bukti penilaian ditambahkan; tidak menerbitkan teks kedua yang identik atau menerapkan hitungan khusus Arafah.",
+      "catatan_telaah": "Telaah berbantuan AI, 5 November 2026: dicocokkan dengan bab 27, Hisn 92, pada situs resmi penulis. Lafaz/tasykil, transliterasi ID–EN, arti, situasi, konteks, waktu dan hitungan ditelaah. Disetujui untuk publikasi sesuai permintaan eksplisit pengguna 5 November 2026 untuk melengkapi bab ini dan deploy. Status editorial bukan penilaian sahih baru atau sertifikasi ulama; perbedaan derajat tetap ditampilkan. Keputusan lama diarsipkan dalam bukti telaah.",
       "ditelaah_oleh": "Codex — telaah berbantuan AI",
-      "sumber_asal": "https://github.com/kanglerian/api-dzikir-pagi-petang (dzikr.json, MIT)",
-      "diambil_pada": "2026-10-13",
-      "butuh_terjemahan_id": false,
-      "created_at": "2026-10-13 10:57:35.746312+00",
-      "updated_at": "2026-10-16 07:50:39.928109+00",
-      "jenis_materi": "dzikir",
-      "status_verifikasi": "terverifikasi",
+      "ditelaah_pada": "2026-11-05T03:18:10.476913+00:00",
       "bukti_telaah": [
         {
           "url": "https://sunnah.com/abudawud:5077",
@@ -66,15 +58,120 @@
         {
           "url": "https://dorar.net/h/kC5Kkeav",
           "catatan": "Penilaian hasan li-ghairihi al-Albani, Hidayat al-Ruwat 2531; tidak disederhanakan menjadi sahih tanpa keterangan."
+        },
+        {
+          "url": "https://sunnah.com/muslim:597a",
+          "type": "source_occurrence_review",
+          "catatan": "Lafaz tahlil yang sama muncul sebagai penyempurna seratus setelah tasbih, tahmid dan takbir masing-masing 33 kali dalam riwayat Abu Hurairah. Artikel Muslim.or.id 7043 dan Rumaysho 23011 menyajikannya bersama petunjuk pengulangan; angka dan perintah dipisahkan dari lafaz. Ini bukti konteks sesudah salat tersendiri, tidak memindahkan hitungan pagi-petang atau ketentuan Arafah ke dalamnya. Penilaian lama mengenai riwayat Arafah tetap dicatat terpisah.",
+          "catatan_en": "The same tahlil completes a hundred after 33 glorifications, 33 praises and 33 magnifications in Abu Hurayrah’s report. Muslim.or.id 7043 and Rumaysho 23011 present it with repetition instructions; numbers and instructions are separated from the recited wording. This records a distinct post-prayer context without transferring morning-evening counts or Arafah conditions. Existing assessments concerning the Arafah report remain separately recorded.",
+          "reviewed_date": "2026-11-01",
+          "source_article_urls": [
+            "https://muslim.or.id/7043-bacaan-dzikir-setelah-shalat.html",
+            "https://rumaysho.com/23011-manhajus-salikin-dzikir-bakda-shalat.html"
+          ],
+          "source_candidate_keys": [
+            "021b738162cb3299",
+            "0400cd7838b7d5fa"
+          ],
+          "matched_formula_sha256": "743a0e56fc487b11a67a1235da8777b8bb952145a66f50457d68fbda7355f47b"
+        },
+        {
+          "url": "https://sunnah.com/abudawud:5077",
+          "type": "previous_editorial_state",
+          "catatan": "Arsip keputusan sebelum penahanan; bukan keputusan publikasi yang berlaku.",
+          "review_batch": "expanded02-published-policy-review-20261102",
+          "reviewed_date": "2026-11-02",
+          "previous_editorial_state": {
+            "status": "disetujui",
+            "sumber": {
+              "url": "https://sunnah.com/abudawud:5077",
+              "kitab": "Sunan Abu Dawud",
+              "nomor": "5077",
+              "catatan": "Jadwal menggunakan satu kali pagi dan petang menurut Abu Dawud 5077. Pilihan sepuluh kali dalam kompilasi lain memerlukan rujukan tersendiri.",
+              "derajat": "Sahih (al-Albani)",
+              "kitab_en": "Sunan Abi Dawud",
+              "nomor_en": "5077",
+              "catatan_en": "The schedule uses once each morning and evening according to Abu Dawud 5077. The tenfold option in other compilations needs its own reference.",
+              "derajat_en": "Sahih (al-Albani)"
+            },
+            "konteks": "Dibaca pada pagi dan petang. Jumlah pada jadwal mengikuti rujukan yang disebutkan, tanpa menjanjikan hasil duniawi di luar riwayat. Bacaan yang sama juga terdapat dalam riwayat hari Arafah, at-Tirmidzi 3585: hasan gharib menurut at-Tirmidzi, hasan li-ghairihi menurut al-Albani dalam Hidayat al-Ruwat 2531, dan daif menurut edisi Darussalam. Konteks Arafah ditautkan pada satu teks kanonik; hitungan pagi–petang tidak dipindahkan menjadi hitungan khusus Arafah.",
+            "konteks_en": "Recited in the morning and evening. The scheduled repetition follows the cited reference; no worldly outcomes beyond the report are promised. The same wording also appears in the Arafah report, al-Tirmidhi 3585: hasan gharib according to al-Tirmidhi, hasan li-ghairihi according to al-Albani in Hidayat al-Ruwat 2531, and weak in the Darussalam edition. The Arafah context is linked to one canonical text; the morning-evening count is not assigned as a special Arafah count.",
+            "updated_at": "2026-11-01 07:22:05.195937+00",
+            "ditelaah_oleh": "Codex — telaah berbantuan AI",
+            "ditelaah_pada": "2026-10-16 07:46:52.729682+00",
+            "catatan_telaah": "Tahap 3: lafaz kanonik tidak berubah. Konteks Arafah dan bukti penilaian ditambahkan; tidak menerbitkan teks kedua yang identik atau menerapkan hitungan khusus Arafah.",
+            "status_verifikasi": "terverifikasi"
+          }
+        },
+        {
+          "url": "https://sunnah.com/abudawud:5077",
+          "type": "policy_hold_after_expanded_review",
+          "catatan": "Dasar sahih pagi–petang tetap diakui; konteks Arafah yang ikut disajikan memiliki konflik derajat dan cakupan penguat, sehingga entri sementara ditahan. Seluruh isian wajib Indonesia tersedia, namun penyelesaian substansi belum lulus. Ditahan menurut kebijakan pengguna; bukan persetujuan atau takhrij mandiri lengkap.",
+          "rujukan": [
+            {
+              "url": "https://sunnah.com/abudawud:5077",
+              "catatan": "Dasar pagi–petang sahih tersendiri; tidak dipindahkan pelemahan Arafah."
+            },
+            {
+              "url": "https://sunnah.com/muslim:597a",
+              "catatan": "Konteks sahih sesudah salat berbeda."
+            },
+            {
+              "url": "https://sunnah.com/tirmidhi:3585",
+              "catatan": "Daif Darussalam bersama hasan gharib dan kritik Hammad pada halaman."
+            },
+            {
+              "url": "https://dorar.net/h/kC5Kkeav?osoul=1",
+              "catatan": "Hasan lighayrihi dengan keterangan mursal; petikan berbagi jalur dan komentar gharib dalam edisi lain."
+            }
+          ],
+          "penelaah": "Codex — telaah berbantuan AI",
+          "keputusan": "draf/ditahan; kelompok B; tidak direkomendasikan publikasi",
+          "review_batch": "expanded02-published-policy-review-20261102",
+          "reviewed_date": "2026-11-02"
+        },
+        {
+          "url": "https://binwahaf.com/ar/audio-book-lesson/1132/",
+          "type": "previous_editorial_state",
+          "catatan": "Arsip sebelum pelengkapan bab 27 pada 5 November 2026; bukan keputusan saat ini.",
+          "previous_editorial_state": {
+            "status": "draf",
+            "status_verifikasi": "ditahan",
+            "sumber": {
+              "url": "https://sunnah.com/abudawud:5077",
+              "kitab": "Sunan Abu Dawud",
+              "nomor": "5077",
+              "catatan": "Penahanan 2 November 2026 menggantikan keputusan tayang sebelumnya. Dasar sahih pagi–petang tetap diakui; konteks Arafah yang ikut disajikan memiliki konflik derajat dan cakupan penguat, sehingga entri sementara ditahan.",
+              "derajat": "Dasar pagi–petang sahih Al-Albani (5077); konteks Arafah diperselisihkan: hasan/hasan lighayrihi dan daif Darussalam; ditahan",
+              "kitab_en": "Sunan Abi Dawud",
+              "nomor_en": "5077",
+              "catatan_en": "Held on 2 November 2026, superseding the earlier publication decision. Positive assessments remain recorded; unresolved attribution, route or context scope must be reviewed before explicit reapproval.",
+              "derajat_en": "Morning-evening basis sahih (al-Albani, 5077); Arafah context disputed: hasan/hasan through support and Darussalam weak; held"
+            },
+            "konteks": "Lafaz tahlil memiliki dasar sahih tersendiri pada Abu Dawud 5077 untuk pagi–petang serta Muslim 597a sesudah salat. Dasar-dasar itu tidak dinilai lemah pada telaah ini. Entri juga memuat konteks Arafah dari Tirmidzi 3585: hasan gharib pada halaman Sunnah, daif Darussalam, dan kritik Hammad tidak kuat; Dorar menukil hasan lighayrihi Al-Albani 2531 disertai keterangan mursal. Kedua kitab yang ditampilkan Dorar berbagi Hammad–Amr–ayahnya–kakeknya; banyak kitab tidak menyelesaikan kritik. Karena konteks Arafah yang diperselisihkan masih bagian penyajian, seluruh entri sementara ditarik ke draf/ditahan 2 November 2026 menurut kebijakan. Ini bukan vonis bahwa tahlil atau riwayat pagi–petang dhaif. Pemisahan cakupan harus selesai dan mendapat persetujuan ulang sebelum tayang.",
+            "konteks_en": "The tahlil has separate sound bases in Abi Dawud 5077 for morning-evening and Muslim 597a after prayer; this review does not grade those bases weak. The entry also presents an Arafah context from Tirmidhi 3585, with hasan gharib on Sunnah, Darussalam weak and criticism of Hammad, alongside al-Albani's hasan-through-support 2531 with a mursal qualification quoted by Dorar. The two displayed books share Hammad–Amr–his father–his grandfather. Because this unresolved context remains in the presentation, the whole entry is temporarily returned to a held draft on 2 November 2026 under the policy. This is not a weak grading of tahlil or its morning-evening reports. Scope separation and explicit reapproval are required before release.",
+            "catatan_telaah": "Keputusan 2 November 2026 — Codex, telaah berbantuan AI: ditarik dari disetujui/terverifikasi menjadi draf/ditahan. Dasar sahih pagi–petang tetap diakui; konteks Arafah yang ikut disajikan memiliki konflik derajat dan cakupan penguat, sehingga entri sementara ditahan. Penilaian positif tidak dihapus; bukan vonis bahwa semua versi dhaif atau palsu. Arab, arti, transliterasi dan jadwal tersimpan dipertahankan. Tuntaskan sumber, jalur, cakupan varian dan seluruh bacaan, lalu minta persetujuan eksplisit sebelum tayang ulang. Keputusan lama diarsipkan dan tidak lagi berlaku.",
+            "ditelaah_pada": "2026-11-02 00:45:13.457763+00"
+          }
+        },
+        {
+          "url": "https://binwahaf.com/ar/audio-book-lesson/1132/",
+          "catatan": "Hisn 92: lafaz dan varian waktu diperiksa; jumlah 10; cakupan pagi/petang menurut jadwal. Terjemahan dan transliterasi disusun/ditelaah DOA-AI dengan bantuan AI, bukan disalin dari terjemahan situs."
         }
       ],
-      "ditelaah_pada": "2026-10-16 07:46:52.729682+00",
+      "status_verifikasi": "terverifikasi",
+      "jenis_materi": "dzikir",
+      "sumber_asal": "https://binwahaf.com/ar/audio-book-lesson/1132/",
+      "diambil_pada": "2026-11-05",
+      "butuh_terjemahan_id": false,
       "duplicate_of": null
     },
     {
       "id": "dzikir-pagi-21",
-      "arab": "سُبْحَانَ اللَّهِ وَبِحَمْدِهِ، عَدَدَ خَلْقِهِ، وَرِضَا نَفْسِهِ، وَزِنَةَ عَرْشِهِ، وَمِدَادَ كَلِمَاتِهِ",
-      "arti": "Mahasuci Allah, aku memuji-Nya sebanyak makhluk-Nya, sejauh kerelaan-Nya, seberat timbangan Arsy-Nya, dan sebanyak tinta tulisan kalimat-Nya.",
+      "judul": "Tasbih sebanyak ciptaan-Nya",
+      "judul_en": "Glorification as numerous as His creation",
+      "situasi": "Dzikir pagi",
+      "situasi_en": "Remembrance in the morning",
       "tags": [
         "subhanallah",
         "dzikir-pujian",
@@ -86,51 +183,78 @@
         "dzikir-pagi",
         "bangun-tidur",
         "dzikir",
-        "pagi"
+        "pagi",
+        "morning"
       ],
-      "judul": "Tasbih sebanyak ciptaan-Nya",
-      "status": "disetujui",
-      "sumber": {
-        "kitab": "Sahih Muslim",
-        "kitab_en": "Sahih Muslim",
-        "nomor": "2726a",
-        "nomor_en": "2726a",
-        "derajat": "Sahih",
-        "derajat_en": "Sahih",
-        "url": "https://sunnah.com/muslim:2726a",
-        "catatan": "Lafaz dan konteks dicocokkan dengan rujukan. Transliterasi merupakan bantuan baca, bukan pengganti tajwid.",
-        "catatan_en": "Wording and context checked against the reference. Transliteration is a reading aid, not a substitute for tajwid."
-      },
-      "arti_en": "Glory be to Allah, and praise Him — as many times as His creation, as much as pleases Him, as heavy as His Throne, and as the ink of His words.",
-      "konteks": "Dibaca tiga kali pada pagi hari dalam riwayat Juwairiyah. Riwayat tidak menetapkannya sebagai bacaan tiga kali khusus petang.",
-      "situasi": "Tasbih sebanyak ciptaan-Nya",
-      "judul_en": "Glorification as numerous as His creation",
-      "created_at": "2026-10-13T10:57:35.746312+00:00",
-      "konteks_en": "Recited three times in the morning in Juwayriyah’s report. This report does not prescribe a threefold evening recitation.",
-      "situasi_en": "Glorification as numerous as His creation",
-      "updated_at": "2026-10-13T14:51:23.044828+00:00",
-      "sumber_asal": "https://github.com/kanglerian/api-dzikir-pagi-petang (dzikr.json, MIT)",
-      "diambil_pada": "2026-10-13",
-      "ditelaah_oleh": "Codex — telaah berbantuan AI",
+      "arab": "سُبْحَانَ اللَّهِ وَبِحَمْدِهِ، عَدَدَ خَلْقِهِ، وَرِضَا نَفْسِهِ، وَزِنَةَ عَرْشِهِ، وَمِدَادَ كَلِمَاتِهِ",
       "transliterasi": "subḥāna Allāhi wabiḥamdihi, ‘adada khalqihi, wariḍā nafsihi, wazinata ‘arsyihi, wamidāda kalimātihi",
-      "catatan_telaah": "Telaah berbantuan AI: sumber, penilaian riwayat, kesesuaian lafaz dan dua bahasa diperiksa; konteks dibatasi sesuai riwayat. ",
       "transliterasi_en": "subḥāna Allāhi wabiḥamdihi, ʿadada khalqihi, wariḍā nafsihi, wazinata ʿarshihi, wamidāda kalimātihi",
-      "butuh_terjemahan_id": false,
-      "status_verifikasi": "terverifikasi",
-      "jenis_materi": "dzikir",
-      "duplicate_of": null,
-      "ditelaah_pada": "2026-10-13T16:55:20.303354+00:00",
+      "arti": "Mahasuci Allah, aku memuji-Nya sebanyak makhluk-Nya, sejauh kerelaan-Nya, seberat timbangan Arsy-Nya, dan sebanyak tinta tulisan kalimat-Nya.",
+      "arti_en": "Glory be to Allah, and praise Him — as many times as His creation, as much as pleases Him, as heavy as His Throne, and as the ink of His words.",
+      "sumber": {
+        "url": "https://sunnah.com/muslim:2726a",
+        "kitab": "Sahih Muslim",
+        "nomor": "2726a",
+        "catatan": "Lafaz dan konteks dicocokkan dengan rujukan. Transliterasi merupakan bantuan baca, bukan pengganti tajwid.",
+        "derajat": "Sahih",
+        "kitab_en": "Sahih Muslim",
+        "nomor_en": "2726a",
+        "catatan_en": "Wording and context checked against the reference. Transliteration is a reading aid, not a substitute for tajwid.",
+        "derajat_en": "Sahih"
+      },
+      "konteks": "Dibaca tiga kali pada pagi hari dalam riwayat Juwairiyah. Riwayat tidak menetapkannya sebagai bacaan tiga kali khusus petang.",
+      "konteks_en": "Recited three times in the morning in Juwayriyah’s report. This report does not prescribe a threefold evening recitation.",
+      "status": "disetujui",
+      "catatan_telaah": "Telaah berbantuan AI, 5 November 2026: dicocokkan dengan bab 27, Hisn 94, pada situs resmi penulis. Lafaz/tasykil, transliterasi ID–EN, arti, situasi, konteks, waktu dan hitungan ditelaah. Disetujui untuk publikasi sesuai permintaan eksplisit pengguna 5 November 2026 untuk melengkapi bab ini dan deploy. Status editorial bukan penilaian sahih baru atau sertifikasi ulama; perbedaan derajat tetap ditampilkan. Keputusan lama diarsipkan dalam bukti telaah.",
+      "ditelaah_oleh": "Codex — telaah berbantuan AI",
+      "ditelaah_pada": "2026-11-05T03:18:10.476913+00:00",
       "bukti_telaah": [
         {
           "url": "https://sunnah.com/muslim:2726a",
           "catatan": "Sahih; Dibaca pada pagi. Jumlah pada jadwal mengikuti rujukan yang disebutkan, tanpa menjanjikan hasil duniawi di luar riwayat. "
+        },
+        {
+          "url": "https://binwahaf.com/ar/audio-book-lesson/1134/",
+          "type": "previous_editorial_state",
+          "catatan": "Arsip sebelum pelengkapan bab 27 pada 5 November 2026; bukan keputusan saat ini.",
+          "previous_editorial_state": {
+            "status": "disetujui",
+            "status_verifikasi": "terverifikasi",
+            "sumber": {
+              "url": "https://sunnah.com/muslim:2726a",
+              "kitab": "Sahih Muslim",
+              "nomor": "2726a",
+              "catatan": "Lafaz dan konteks dicocokkan dengan rujukan. Transliterasi merupakan bantuan baca, bukan pengganti tajwid.",
+              "derajat": "Sahih",
+              "kitab_en": "Sahih Muslim",
+              "nomor_en": "2726a",
+              "catatan_en": "Wording and context checked against the reference. Transliteration is a reading aid, not a substitute for tajwid.",
+              "derajat_en": "Sahih"
+            },
+            "konteks": "Dibaca tiga kali pada pagi hari dalam riwayat Juwairiyah. Riwayat tidak menetapkannya sebagai bacaan tiga kali khusus petang.",
+            "konteks_en": "Recited three times in the morning in Juwayriyah’s report. This report does not prescribe a threefold evening recitation.",
+            "catatan_telaah": "Telaah berbantuan AI: sumber, penilaian riwayat, kesesuaian lafaz dan dua bahasa diperiksa; konteks dibatasi sesuai riwayat. ",
+            "ditelaah_pada": "2026-10-13 16:55:20.303354+00"
+          }
+        },
+        {
+          "url": "https://binwahaf.com/ar/audio-book-lesson/1134/",
+          "catatan": "Hisn 94: lafaz dan varian waktu diperiksa; jumlah 3; cakupan pagi/petang menurut jadwal. Terjemahan dan transliterasi disusun/ditelaah DOA-AI dengan bantuan AI, bukan disalin dari terjemahan situs."
         }
-      ]
+      ],
+      "status_verifikasi": "terverifikasi",
+      "jenis_materi": "dzikir",
+      "sumber_asal": "https://binwahaf.com/ar/audio-book-lesson/1134/",
+      "diambil_pada": "2026-11-05",
+      "butuh_terjemahan_id": false,
+      "duplicate_of": null
     },
     {
       "id": "dzikir-pagi-22",
-      "arab": "أَعُوذُ بِكَلِمَاتِ اللَّهِ التَّامَّاتِ مِنْ شَرِّ مَا خَلَقَ",
-      "arti": "Aku berlindung dengan kalimat-kalimat Allah yang sempurna dari kejahatan makhluk yang diciptakan-Nya.",
+      "judul": "Perlindungan dengan kalimat Allah",
+      "judul_en": "Protection through Allah’s words",
+      "situasi": "Dzikir petang",
+      "situasi_en": "Remembrance in the evening",
       "tags": [
         "doa-perlindungan",
         "berlindung",
@@ -142,51 +266,78 @@
         "bangun-tidur",
         "makhluk",
         "dzikir",
-        "petang"
+        "petang",
+        "evening"
       ],
-      "judul": "Perlindungan dengan kalimat Allah",
-      "status": "disetujui",
-      "sumber": {
-        "kitab": "Hisn al-Muslim",
-        "kitab_en": "Hisn al-Muslim",
-        "nomor": "97",
-        "nomor_en": "97",
-        "derajat": "Sahih (al-Albani, rujukan Hisn)",
-        "derajat_en": "Sahih (al-Albani, as cited in Hisn)",
-        "url": "https://sunnah.com/hisn/98",
-        "catatan": "Lafaz dan konteks dicocokkan dengan rujukan. Transliterasi merupakan bantuan baca, bukan pengganti tajwid.",
-        "catatan_en": "Wording and context checked against the reference. Transliteration is a reading aid, not a substitute for tajwid."
-      },
-      "arti_en": "I seek refuge in the perfect words of Allah from the evil of what He has created.",
-      "konteks": "Jadwal petang memakai tiga kali menurut Hisn al-Muslim 97 (halaman Sunnah 98); perlindungan pada petang juga terdapat pada Muslim 2709. Label pagi pada data asal dikoreksi.",
-      "situasi": "Perlindungan dengan kalimat Allah",
-      "judul_en": "Protection through Allah’s words",
-      "created_at": "2026-10-13T10:57:35.746312+00:00",
-      "konteks_en": "The evening schedule uses three repetitions as cited in Hisn al-Muslim 97 (Sunnah page 98); evening protection also occurs in Muslim 2709. The imported morning label is corrected.",
-      "situasi_en": "Protection through Allah’s words",
-      "updated_at": "2026-10-13T14:51:23.044828+00:00",
-      "sumber_asal": "https://github.com/kanglerian/api-dzikir-pagi-petang (dzikr.json, MIT)",
-      "diambil_pada": "2026-10-13",
-      "ditelaah_oleh": "Codex — telaah berbantuan AI",
+      "arab": "أَعُوذُ بِكَلِمَاتِ اللَّهِ التَّامَّاتِ مِنْ شَرِّ مَا خَلَقَ",
       "transliterasi": "a‘ūżu bikalimāti Allāhi al-tāmmāti min syarri mā khalaqa",
-      "catatan_telaah": "Telaah berbantuan AI: sumber, penilaian riwayat, kesesuaian lafaz dan dua bahasa diperiksa; konteks dibatasi sesuai riwayat. ",
       "transliterasi_en": "aʿūdhu bikalimāti Allāhi al-tāmmāti min sharri mā khalaqa",
-      "butuh_terjemahan_id": false,
-      "status_verifikasi": "terverifikasi",
-      "jenis_materi": "dzikir",
-      "duplicate_of": null,
-      "ditelaah_pada": "2026-10-13T16:55:20.303354+00:00",
+      "arti": "Aku berlindung dengan kalimat-kalimat Allah yang sempurna dari kejahatan makhluk yang diciptakan-Nya.",
+      "arti_en": "I seek refuge in the perfect words of Allah from the evil of what He has created.",
+      "sumber": {
+        "url": "https://sunnah.com/hisn/98",
+        "kitab": "Hisn al-Muslim",
+        "nomor": "97",
+        "catatan": "Lafaz dan konteks dicocokkan dengan rujukan. Transliterasi merupakan bantuan baca, bukan pengganti tajwid.",
+        "derajat": "Sahih (al-Albani, rujukan Hisn)",
+        "kitab_en": "Hisn al-Muslim",
+        "nomor_en": "97",
+        "catatan_en": "Wording and context checked against the reference. Transliteration is a reading aid, not a substitute for tajwid.",
+        "derajat_en": "Sahih (al-Albani, as cited in Hisn)"
+      },
+      "konteks": "Jadwal petang memakai tiga kali menurut Hisn al-Muslim 97 (halaman Sunnah 98); perlindungan pada petang juga terdapat pada Muslim 2709. Label pagi pada data asal dikoreksi.",
+      "konteks_en": "The evening schedule uses three repetitions as cited in Hisn al-Muslim 97 (Sunnah page 98); evening protection also occurs in Muslim 2709. The imported morning label is corrected.",
+      "status": "disetujui",
+      "catatan_telaah": "Telaah berbantuan AI, 5 November 2026: dicocokkan dengan bab 27, Hisn 97, pada situs resmi penulis. Lafaz/tasykil, transliterasi ID–EN, arti, situasi, konteks, waktu dan hitungan ditelaah. Disetujui untuk publikasi sesuai permintaan eksplisit pengguna 5 November 2026 untuk melengkapi bab ini dan deploy. Status editorial bukan penilaian sahih baru atau sertifikasi ulama; perbedaan derajat tetap ditampilkan. Keputusan lama diarsipkan dalam bukti telaah.",
+      "ditelaah_oleh": "Codex — telaah berbantuan AI",
+      "ditelaah_pada": "2026-11-05T03:18:10.476913+00:00",
       "bukti_telaah": [
         {
           "url": "https://sunnah.com/hisn/98",
           "catatan": "Sahih (al-Albani, rujukan Hisn); Dibaca pada petang. Jumlah pada jadwal mengikuti rujukan yang disebutkan, tanpa menjanjikan hasil duniawi di luar riwayat. "
+        },
+        {
+          "url": "https://binwahaf.com/ar/audio-book-lesson/1137/",
+          "type": "previous_editorial_state",
+          "catatan": "Arsip sebelum pelengkapan bab 27 pada 5 November 2026; bukan keputusan saat ini.",
+          "previous_editorial_state": {
+            "status": "disetujui",
+            "status_verifikasi": "terverifikasi",
+            "sumber": {
+              "url": "https://sunnah.com/hisn/98",
+              "kitab": "Hisn al-Muslim",
+              "nomor": "97",
+              "catatan": "Lafaz dan konteks dicocokkan dengan rujukan. Transliterasi merupakan bantuan baca, bukan pengganti tajwid.",
+              "derajat": "Sahih (al-Albani, rujukan Hisn)",
+              "kitab_en": "Hisn al-Muslim",
+              "nomor_en": "97",
+              "catatan_en": "Wording and context checked against the reference. Transliteration is a reading aid, not a substitute for tajwid.",
+              "derajat_en": "Sahih (al-Albani, as cited in Hisn)"
+            },
+            "konteks": "Jadwal petang memakai tiga kali menurut Hisn al-Muslim 97 (halaman Sunnah 98); perlindungan pada petang juga terdapat pada Muslim 2709. Label pagi pada data asal dikoreksi.",
+            "konteks_en": "The evening schedule uses three repetitions as cited in Hisn al-Muslim 97 (Sunnah page 98); evening protection also occurs in Muslim 2709. The imported morning label is corrected.",
+            "catatan_telaah": "Telaah berbantuan AI: sumber, penilaian riwayat, kesesuaian lafaz dan dua bahasa diperiksa; konteks dibatasi sesuai riwayat. ",
+            "ditelaah_pada": "2026-10-13 16:55:20.303354+00"
+          }
+        },
+        {
+          "url": "https://binwahaf.com/ar/audio-book-lesson/1137/",
+          "catatan": "Hisn 97: lafaz dan varian waktu diperiksa; jumlah 3; cakupan pagi/petang menurut jadwal. Terjemahan dan transliterasi disusun/ditelaah DOA-AI dengan bantuan AI, bukan disalin dari terjemahan situs."
         }
-      ]
+      ],
+      "status_verifikasi": "terverifikasi",
+      "jenis_materi": "dzikir",
+      "sumber_asal": "https://binwahaf.com/ar/audio-book-lesson/1137/",
+      "diambil_pada": "2026-11-05",
+      "butuh_terjemahan_id": false,
+      "duplicate_of": null
     },
     {
       "id": "dzikir-pagi-23",
-      "arab": "سُبْحَانَ اللَّهِ وَبِحَمْدِهِ",
-      "arti": "Mahasuci Allah, aku memuji-Nya.",
+      "judul": "Tasbih dan tahmid",
+      "judul_en": "Glorification and praise",
+      "situasi": "Dzikir pagi dan petang",
+      "situasi_en": "Remembrance in the morning and evening",
       "tags": [
         "subhanallah",
         "memulai-hari",
@@ -199,51 +350,79 @@
         "bangun-tidur",
         "dzikir",
         "pagi",
-        "petang"
+        "petang",
+        "morning",
+        "evening"
       ],
-      "judul": "Tasbih dan tahmid",
-      "status": "disetujui",
-      "sumber": {
-        "kitab": "Sahih Muslim",
-        "kitab_en": "Sahih Muslim",
-        "nomor": "2692",
-        "nomor_en": "2692",
-        "derajat": "Sahih",
-        "derajat_en": "Sahih",
-        "url": "https://sunnah.com/muslim:2692",
-        "catatan": "Lafaz dan konteks dicocokkan dengan rujukan. Transliterasi merupakan bantuan baca, bukan pengganti tajwid.",
-        "catatan_en": "Wording and context checked against the reference. Transliteration is a reading aid, not a substitute for tajwid."
-      },
-      "arti_en": "Glory be to Allah, and praise Him.",
-      "konteks": "Dibaca pada pagi dan petang. Jumlah pada jadwal mengikuti rujukan yang disebutkan, tanpa menjanjikan hasil duniawi di luar riwayat.",
-      "situasi": "Tasbih dan tahmid",
-      "judul_en": "Glorification and praise",
-      "created_at": "2026-10-13T10:57:35.746312+00:00",
-      "konteks_en": "Recited in the morning and evening. The scheduled repetition follows the cited reference; no worldly outcomes beyond the report are promised.",
-      "situasi_en": "Glorification and praise",
-      "updated_at": "2026-10-13T14:51:23.044828+00:00",
-      "sumber_asal": "https://github.com/kanglerian/api-dzikir-pagi-petang (dzikr.json, MIT)",
-      "diambil_pada": "2026-10-13",
-      "ditelaah_oleh": "Codex — telaah berbantuan AI",
+      "arab": "سُبْحَانَ اللَّهِ وَبِحَمْدِهِ",
       "transliterasi": "subḥāna Allāhi wabiḥamdihi",
-      "catatan_telaah": "Telaah berbantuan AI: sumber, penilaian riwayat, kesesuaian lafaz dan dua bahasa diperiksa; konteks dibatasi sesuai riwayat. ",
       "transliterasi_en": "subḥāna Allāhi wabiḥamdihi",
-      "butuh_terjemahan_id": false,
-      "status_verifikasi": "terverifikasi",
-      "jenis_materi": "dzikir",
-      "duplicate_of": null,
-      "ditelaah_pada": "2026-10-13T16:55:20.303354+00:00",
+      "arti": "Mahasuci Allah, aku memuji-Nya.",
+      "arti_en": "Glory be to Allah, and praise Him.",
+      "sumber": {
+        "url": "https://sunnah.com/muslim:2692",
+        "kitab": "Sahih Muslim",
+        "nomor": "2692",
+        "catatan": "Lafaz dan konteks dicocokkan dengan rujukan. Transliterasi merupakan bantuan baca, bukan pengganti tajwid.",
+        "derajat": "Sahih",
+        "kitab_en": "Sahih Muslim",
+        "nomor_en": "2692",
+        "catatan_en": "Wording and context checked against the reference. Transliteration is a reading aid, not a substitute for tajwid.",
+        "derajat_en": "Sahih"
+      },
+      "konteks": "Dibaca pada pagi dan petang. Jumlah pada jadwal mengikuti rujukan yang disebutkan, tanpa menjanjikan hasil duniawi di luar riwayat.",
+      "konteks_en": "Recited in the morning and evening. The scheduled repetition follows the cited reference; no worldly outcomes beyond the report are promised.",
+      "status": "disetujui",
+      "catatan_telaah": "Telaah berbantuan AI, 5 November 2026: dicocokkan dengan bab 27, Hisn 91, pada situs resmi penulis. Lafaz/tasykil, transliterasi ID–EN, arti, situasi, konteks, waktu dan hitungan ditelaah. Disetujui untuk publikasi sesuai permintaan eksplisit pengguna 5 November 2026 untuk melengkapi bab ini dan deploy. Status editorial bukan penilaian sahih baru atau sertifikasi ulama; perbedaan derajat tetap ditampilkan. Keputusan lama diarsipkan dalam bukti telaah.",
+      "ditelaah_oleh": "Codex — telaah berbantuan AI",
+      "ditelaah_pada": "2026-11-05T03:18:10.476913+00:00",
       "bukti_telaah": [
         {
           "url": "https://sunnah.com/muslim:2692",
           "catatan": "Sahih; Dibaca pada pagi dan petang. Jumlah pada jadwal mengikuti rujukan yang disebutkan, tanpa menjanjikan hasil duniawi di luar riwayat. "
+        },
+        {
+          "url": "https://binwahaf.com/ar/audio-book-lesson/1131/",
+          "type": "previous_editorial_state",
+          "catatan": "Arsip sebelum pelengkapan bab 27 pada 5 November 2026; bukan keputusan saat ini.",
+          "previous_editorial_state": {
+            "status": "disetujui",
+            "status_verifikasi": "terverifikasi",
+            "sumber": {
+              "url": "https://sunnah.com/muslim:2692",
+              "kitab": "Sahih Muslim",
+              "nomor": "2692",
+              "catatan": "Lafaz dan konteks dicocokkan dengan rujukan. Transliterasi merupakan bantuan baca, bukan pengganti tajwid.",
+              "derajat": "Sahih",
+              "kitab_en": "Sahih Muslim",
+              "nomor_en": "2692",
+              "catatan_en": "Wording and context checked against the reference. Transliteration is a reading aid, not a substitute for tajwid.",
+              "derajat_en": "Sahih"
+            },
+            "konteks": "Dibaca pada pagi dan petang. Jumlah pada jadwal mengikuti rujukan yang disebutkan, tanpa menjanjikan hasil duniawi di luar riwayat.",
+            "konteks_en": "Recited in the morning and evening. The scheduled repetition follows the cited reference; no worldly outcomes beyond the report are promised.",
+            "catatan_telaah": "Telaah berbantuan AI: sumber, penilaian riwayat, kesesuaian lafaz dan dua bahasa diperiksa; konteks dibatasi sesuai riwayat. ",
+            "ditelaah_pada": "2026-10-13 16:55:20.303354+00"
+          }
+        },
+        {
+          "url": "https://binwahaf.com/ar/audio-book-lesson/1131/",
+          "catatan": "Hisn 91: lafaz dan varian waktu diperiksa; jumlah 100; cakupan pagi/petang menurut jadwal. Terjemahan dan transliterasi disusun/ditelaah DOA-AI dengan bantuan AI, bukan disalin dari terjemahan situs."
         }
-      ]
+      ],
+      "status_verifikasi": "terverifikasi",
+      "jenis_materi": "dzikir",
+      "sumber_asal": "https://binwahaf.com/ar/audio-book-lesson/1131/",
+      "diambil_pada": "2026-11-05",
+      "butuh_terjemahan_id": false,
+      "duplicate_of": null
     },
     {
       "id": "dzikir-pagi-24",
-      "arab": "أَسْتَغْفِرُ اللَّهَ وَأَتُوبُ إِلَيْهِ",
-      "arti": "Aku memohon ampun kepada Allah dan bertaubat kepada-Nya.",
+      "judul": "Istigfar dan tobat sepanjang hari",
+      "judul_en": "Seeking forgiveness throughout the day",
+      "situasi": "Dzikir sepanjang hari; dapat dimulai pagi",
+      "situasi_en": "Remembrance throughout the day; may begin in the morning",
       "tags": [
         "memohon-ampun",
         "taubat",
@@ -254,40 +433,32 @@
         "dosa",
         "dzikir-pagi",
         "bangun-tidur",
-        "dzikir"
+        "dzikir",
+        "pagi",
+        "morning"
       ],
-      "judul": "Istigfar dan tobat sepanjang hari",
-      "status": "disetujui",
-      "sumber": {
-        "kitab": "Sahih al-Bukhari",
-        "kitab_en": "Sahih al-Bukhari",
-        "nomor": "6307",
-        "nomor_en": "6307",
-        "derajat": "Sahih",
-        "derajat_en": "Sahih",
-        "url": "https://sunnah.com/bukhari:6307",
-        "catatan": "Lafaz dan konteks dicocokkan dengan rujukan. Transliterasi merupakan bantuan baca, bukan pengganti tajwid.",
-        "catatan_en": "Wording and context checked against the reference. Transliteration is a reading aid, not a substitute for tajwid."
-      },
-      "arti_en": "I seek Allah's forgiveness, and I turn to Him in repentance.",
-      "konteks": "Istigfar sepanjang hari. Al-Bukhari 6307 menyebut lebih dari tujuh puluh kali sehari; Muslim 2702b menyebut tobat seratus kali sehari. Tidak dijadikan hitungan seratus khusus pagi.",
-      "situasi": "Istigfar dan tobat sepanjang hari",
-      "judul_en": "Seeking forgiveness throughout the day",
-      "created_at": "2026-10-13T10:57:35.746312+00:00",
-      "konteks_en": "Seeking forgiveness throughout the day. Bukhari 6307 mentions more than seventy times daily, and Muslim 2702b mentions repentance a hundred times daily. A morning-only hundredfold count is not assigned.",
-      "situasi_en": "Seeking forgiveness throughout the day",
-      "updated_at": "2026-10-13T14:51:23.044828+00:00",
-      "sumber_asal": "https://github.com/kanglerian/api-dzikir-pagi-petang (dzikr.json, MIT)",
-      "diambil_pada": "2026-10-13",
-      "ditelaah_oleh": "Codex — telaah berbantuan AI",
+      "arab": "أَسْتَغْفِرُ اللَّهَ وَأَتُوبُ إِلَيْهِ",
       "transliterasi": "astaghfiru Allāha wa’atūbu ilaihi",
-      "catatan_telaah": "Telaah berbantuan AI: sumber, penilaian riwayat, kesesuaian lafaz dan dua bahasa diperiksa; konteks dibatasi sesuai riwayat. ",
       "transliterasi_en": "astaghfiru Allāha waʾatūbu ilayhi",
-      "butuh_terjemahan_id": false,
-      "status_verifikasi": "terverifikasi",
-      "jenis_materi": "dzikir",
-      "duplicate_of": null,
-      "ditelaah_pada": "2026-10-13T16:55:20.303354+00:00",
+      "arti": "Aku memohon ampun kepada Allah dan bertaubat kepada-Nya.",
+      "arti_en": "I seek Allah's forgiveness, and I turn to Him in repentance.",
+      "sumber": {
+        "url": "https://sunnah.com/bukhari:6307",
+        "kitab": "Sahih al-Bukhari",
+        "nomor": "Bukhari 6307; Muslim 2702; Hisn 96",
+        "catatan": "Lafaz dan konteks dicocokkan dengan rujukan. Transliterasi merupakan bantuan baca, bukan pengganti tajwid.",
+        "derajat": "Sahih",
+        "kitab_en": "Sahih al-Bukhari",
+        "nomor_en": "Bukhari 6307; Muslim 2702; Hisn 96",
+        "catatan_en": "Wording and context checked against the reference. Transliteration is a reading aid, not a substitute for tajwid.",
+        "derajat_en": "Sahih"
+      },
+      "konteks": "Istigfar seratus kali sepanjang hari menurut Muslim 2702; Bukhari 6307 menyebut lebih dari tujuh puluh. Hisn 96 memuatnya dalam bab pagi–petang dengan keterangan sehari. Kartu ditempatkan pada sesi pagi sebagai pengingat target harian; bukan seratus pada setiap sesi atau batas waktu khusus pagi.",
+      "konteks_en": "Seeking forgiveness one hundred times throughout the day according to Muslim 2702; Bukhari 6307 mentions more than seventy. Hisn 96 includes it in the morning/evening chapter while specifying a daily count. This card appears in the morning as a daily reminder, not a hundred in each session or an exclusively morning practice.",
+      "status": "disetujui",
+      "catatan_telaah": "Telaah berbantuan AI, 5 November 2026: dicocokkan dengan bab 27, Hisn 96, pada situs resmi penulis. Lafaz/tasykil, transliterasi ID–EN, arti, situasi, konteks, waktu dan hitungan ditelaah. Disetujui untuk publikasi sesuai permintaan eksplisit pengguna 5 November 2026 untuk melengkapi bab ini dan deploy. Status editorial bukan penilaian sahih baru atau sertifikasi ulama; perbedaan derajat tetap ditampilkan. Keputusan lama diarsipkan dalam bukti telaah.",
+      "ditelaah_oleh": "Codex — telaah berbantuan AI",
+      "ditelaah_pada": "2026-11-05T03:18:10.476913+00:00",
       "bukti_telaah": [
         {
           "url": "https://sunnah.com/bukhari:6307",
@@ -296,8 +467,42 @@
         {
           "url": "https://sunnah.com/muslim:2702b",
           "catatan": "Istigfar sepanjang hari. Al-Bukhari 6307 menyebut lebih dari tujuh puluh kali sehari; Muslim 2702b menyebut tobat seratus kali sehari. Tidak dijadikan hitungan seratus khusus pagi."
+        },
+        {
+          "url": "https://binwahaf.com/ar/audio-book-lesson/1136/",
+          "type": "previous_editorial_state",
+          "catatan": "Arsip sebelum pelengkapan bab 27 pada 5 November 2026; bukan keputusan saat ini.",
+          "previous_editorial_state": {
+            "status": "disetujui",
+            "status_verifikasi": "terverifikasi",
+            "sumber": {
+              "url": "https://sunnah.com/bukhari:6307",
+              "kitab": "Sahih al-Bukhari",
+              "nomor": "6307",
+              "catatan": "Lafaz dan konteks dicocokkan dengan rujukan. Transliterasi merupakan bantuan baca, bukan pengganti tajwid.",
+              "derajat": "Sahih",
+              "kitab_en": "Sahih al-Bukhari",
+              "nomor_en": "6307",
+              "catatan_en": "Wording and context checked against the reference. Transliteration is a reading aid, not a substitute for tajwid.",
+              "derajat_en": "Sahih"
+            },
+            "konteks": "Istigfar sepanjang hari. Al-Bukhari 6307 menyebut lebih dari tujuh puluh kali sehari; Muslim 2702b menyebut tobat seratus kali sehari. Tidak dijadikan hitungan seratus khusus pagi.",
+            "konteks_en": "Seeking forgiveness throughout the day. Bukhari 6307 mentions more than seventy times daily, and Muslim 2702b mentions repentance a hundred times daily. A morning-only hundredfold count is not assigned.",
+            "catatan_telaah": "Telaah berbantuan AI: sumber, penilaian riwayat, kesesuaian lafaz dan dua bahasa diperiksa; konteks dibatasi sesuai riwayat. ",
+            "ditelaah_pada": "2026-10-13 16:55:20.303354+00"
+          }
+        },
+        {
+          "url": "https://binwahaf.com/ar/audio-book-lesson/1136/",
+          "catatan": "Hisn 96: lafaz dan varian waktu diperiksa; jumlah 100; cakupan sehari. Terjemahan dan transliterasi disusun/ditelaah DOA-AI dengan bantuan AI, bukan disalin dari terjemahan situs."
         }
-      ]
+      ],
+      "status_verifikasi": "terverifikasi",
+      "jenis_materi": "dzikir",
+      "sumber_asal": "https://binwahaf.com/ar/audio-book-lesson/1136/",
+      "diambil_pada": "2026-11-05",
+      "butuh_terjemahan_id": false,
+      "duplicate_of": null
     }
   ]
 }

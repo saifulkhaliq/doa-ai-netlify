@@ -1,0 +1,397 @@
+{
+  "doa": [
+    {
+      "id": "dzikir-pagi-18",
+      "judul": "Doa Memasuki Waktu Pagi",
+      "judul_en": "A Prayer upon Entering the Morning",
+      "situasi": "Dzikir pagi",
+      "situasi_en": "Remembrance in the morning",
+      "tags": [
+        "kerajaan-allah",
+        "berlindung",
+        "memulai-hari",
+        "kebaikan-hari",
+        "hisn-al-muslim",
+        "doa-pagi",
+        "memasuki-pagi",
+        "dzikir-pagi",
+        "bangun-tidur",
+        "dzikir",
+        "pagi",
+        "morning"
+      ],
+      "arab": "أَصْبَحْنَا وَأَصْبَحَ الْمُلْكُ لِلَّهِ رَبِّ الْعَالَمِينَ، اللَّهُمَّ إِنِّي أَسْأَلُكَ خَيْرَ هَذَا الْيَوْمِ، فَتْحَهُ، وَنَصْرَهُ، وَنُورَهُ، وَبَرَكَتَهُ، وَهُدَاهُ، وَأَعُوذُ بِكَ مِنْ شَرِّ مَا فِيهِ وَشَرِّ مَا بَعْدَهُ",
+      "transliterasi": "aṣbaḥnā wa’aṣbaḥa al-mulku lillāhi rabbi al-‘ālamīna, Allāhumma innī as’aluka khaira hāżā al-yaumi, fatḥahu, wanaṣrahu, wanūrahu, wabarakatahu, wahudāhu, wa’a‘ūżu bika min syarri mā fīhi wasyarri mā ba‘dahu",
+      "transliterasi_en": "aṣbaḥnā waʾaṣbaḥa al-mulku lillāhi rabbi al-ʿālamīna, Allāhumma innī asʾaluka khayra hādhā al-yawmi, fatḥahu, wanaṣrahu, wanūrahu, wabarakatahu, wahudāhu, waʾaʿūdhu bika min sharri mā fīhi washarri mā baʿdahu",
+      "arti": "Kami memasuki pagi, dan seluruh kekuasaan adalah milik Allah, Tuhan seluruh alam. Ya Allah, aku memohon kepada-Mu kebaikan hari ini: kemenangan, pertolongan, cahaya, keberkahan, dan petunjuknya. Aku berlindung kepada-Mu dari keburukan di dalamnya dan keburukan sesudahnya.",
+      "arti_en": "We have entered the morning, and all sovereignty belongs to Allah, Lord of all worlds. O Allah, I ask You for the good of this day: its victory, aid, light, blessing, and guidance. I seek refuge in You from the evil within it and the evil that follows it.",
+      "sumber": {
+        "url": "https://binwahaf.com/ar/audio-book-lesson/1129/",
+        "kitab": "Hisn al-Muslim; rujukan dan penilaian pembanding",
+        "nomor": "Abu Dawud 5084 (sanad 5083); Thabarani 3453; Hisn 89; Zad Al-Maad 2/340 dan 2/273 menurut pembanding; Adh-Dhaifah 5606",
+        "catatan": "Lafaz mengikuti Hisn 89. Penghasanan lama al-Albani tidak menghapus penilaian lemahnya yang lebih kemudian.",
+        "derajat": "Diperselisihkan: daif Al-Albani (5606); sanad hasan Al-Arnauth; kritik Al-Mundziri pada Muhammad bin Ismail dan ayahnya",
+        "kitab_en": "Hisn al-Muslim; comparative references and assessments",
+        "nomor_en": "Abu Dawud 5084 (chain 5083); Tabarani 3453; Hisn 89; Zad al-Maad 2/340 and 2/273 by comparison; al-Daifah 5606",
+        "catatan_en": "Wording follows Hisn 89. Al-Albani’s earlier hasan assessment does not erase his later weak assessment.",
+        "derajat_en": "Disputed: weak al-Albani (5606); hasan chain al-Arnaut; al-Mundhiri criticizes Muhammad ibn Ismail and his father"
+      },
+      "konteks": "Memohon kebaikan hari pada pagi. Lafaz dan padanan petang tercantum dalam Hisn 89 pada situs resmi. Halaman itu mengutip penghasanan lama al-Albani (Sahih al-Jami 352); penilaian daif pada Abu Dawud 5084 dan Adh-Dhaifah 5606 tetap dicatat, bersama penilaian sanad hasan al-Arnauth pada telaah terdahulu. Ini riwayat yang diperselisihkan. Ditampilkan satu kali, bukan hitungan khusus dari matan.",
+      "konteks_en": "Asking for the good of the day in the morning. Hisn 89 on the official site supplies the wording and evening adaptation. It cites al-Albani’s earlier hasan assessment (Sahih al-Jami 352); his weak assessment in Abu Dawud 5084 and al-Daifah 5606 remains recorded, alongside al-Arnaut’s hasan-chain assessment documented in earlier review. The grading is disputed. Displayed once, not a special count prescribed in the text.",
+      "status": "disetujui",
+      "catatan_telaah": "Telaah berbantuan AI, 5 November 2026: dicocokkan dengan bab 27, Hisn 89, pada situs resmi penulis. Lafaz/tasykil, transliterasi ID–EN, arti, situasi, konteks, waktu dan hitungan ditelaah. Disetujui untuk publikasi sesuai permintaan eksplisit pengguna 5 November 2026 untuk melengkapi bab ini dan deploy. Status editorial bukan penilaian sahih baru atau sertifikasi ulama; perbedaan derajat tetap ditampilkan. Keputusan lama diarsipkan dalam bukti telaah.",
+      "ditelaah_oleh": "Codex — telaah berbantuan AI",
+      "ditelaah_pada": "2026-11-05T03:18:10.476913+00:00",
+      "bukti_telaah": [
+        {
+          "url": "https://sunnah.com/abudawud:5084",
+          "catatan": "Lafaz dan label daif al-Albani."
+        },
+        {
+          "url": "https://www.muslim-library.com/dl/books/arabic_sharh_hisn_almuslim_min_adhkar_alkitab_wa_alsunnah.pdf",
+          "catatan": "Syarh Hisn, bagian bacaan 89, hlm. cetak 176: penghasanan Syuaib dan Abdulqadir al-Arnauth; label daif al-Albani."
+        },
+        {
+          "url": "https://files.zadapps.info/almunajjid.com/attachment/books/maany-azkar-munajjid.pdf",
+          "catatan": "Ma‘ani al-Adzkar hlm. 87: penghasanan Sahih al-Jami 352 lalu pelemahan pada Daif Abi Dawud dan al-Silsilah al-Daifah 5606."
+        },
+        {
+          "url": "https://sunnah.com/hisn:89",
+          "catatan": "Tahap 5: dibandingkan ulang dengan Abu Dawud 5084 dan Hisn 89. Lafaz pagi cocok setelah mengabaikan harakat dan tanda baca; bentuk petang tercantum dalam Hisn dan riwayat memerintahkan padanannya pada petang. Label daif al-Albani pada Abu Dawud dan catatan sanad hasan pada Hisn tetap dibedakan. Belum ada dasar baru untuk mengubah keputusan publikasi; tetap draf di luar jadwal."
+        },
+        {
+          "group": "B",
+          "scope": "Perbandingan sumber, matan dan cakupan penilaian; bukan persetujuan atau publikasi",
+          "decision": "ditahan",
+          "reviewer": "Codex — telaah berbantuan AI",
+          "reviewed_at": "2026-11-01",
+          "review_batch": "corpus-daily-sleep-refuge-followup-20261101",
+          "previous_attribution_review_state": {
+            "sumber": {
+              "url": "https://sunnah.com/abudawud:5084",
+              "kitab": "Sunan Abu Dawud; Hisn al-Muslim",
+              "nomor": "5084; Hisn 89",
+              "catatan": "Penghasanan lama al-Albani tidak diperlakukan sebagai keputusan akhirnya. Tetap draf sambil mempertahankan riwayat dan penilaian pembanding.",
+              "derajat": "Daif (al-Albani); sanad hasan (Syuaib dan Abdulqadir al-Arnauth)",
+              "kitab_en": "Sunan Abi Dawud; Hisn al-Muslim",
+              "nomor_en": "5084; Hisn 89",
+              "catatan_en": "Al-Albani’s earlier hasan grading is not presented as his final decision. Kept in draft while preserving the report and comparative gradings.",
+              "derajat_en": "Weak (al-Albani); hasan chain (Shuayb and Abd al-Qadir al-Arnaut)"
+            },
+            "konteks": "Riwayat Abu Dawud 5084 tetap ditahan dari jadwal publik. Hisn 89 mengutip penghasanan sanad oleh Syuaib dan Abdulqadir al-Arnauth dalam tahkik Zad al-Maad 2/273. Penghasanan al-Albani dalam Sahih al-Jami 352 tidak boleh dipakai sendirian: Ma‘ani al-Adzkar hlm. 87 mencatat bahwa ia kemudian melemahkannya dalam Daif Abi Dawud dan al-Silsilah al-Daifah 5606. Perbedaan antarpenilai dan perubahan penilaian seorang penilai dibedakan. Lafaz umum yang maknanya baik tidak otomatis membuktikan pengkhususan waktu.",
+            "konteks_en": "Abu Dawud 5084 remains withheld from the public schedule. Hisn 89 cites a hasan chain grading by Shuayb and Abd al-Qadir al-Arnaut in their edition of Zad al-Maad 2/273. Al-Albani’s hasan grading in Sahih al-Jami 352 must not stand alone: Ma‘ani al-Adhkar p. 87 records his later weakening in Daif Abi Dawud and al-Silsilah al-Daifah 5606. Disagreement between scholars is distinguished from one scholar revising a grading. A sound general meaning does not itself establish a special time for recitation.",
+            "ditelaah_oleh": "Codex — telaah berbantuan AI",
+            "ditelaah_pada": "2026-10-16 12:29:29.314072+00",
+            "catatan_telaah": "Tahap 3: tetap ditahan; atribusi penghasanan diperinci dan perubahan penilaian al-Albani dicatat. Terjemahan fath diperbaiki, tanpa menyisipkan kata rahmat yang tidak terdapat dalam lafaz. Tahap 5: dibandingkan ulang dengan Abu Dawud 5084 dan Hisn 89. Lafaz pagi cocok setelah mengabaikan harakat dan tanda baca; bentuk petang tercantum dalam Hisn dan riwayat memerintahkan padanannya pada petang. Label daif al-Albani pada Abu Dawud dan catatan sanad hasan pada Hisn tetap dibedakan. Belum ada dasar baru untuk mengubah keputusan publikasi; tetap draf di luar jadwal."
+          }
+        },
+        {
+          "url": "https://sunnah.com/abudawud:5084",
+          "catatan": "Formula pagi, perintah padanan petang dan daif Al-Albani; sanad merujuk halaman sebelumnya.",
+          "reviewer": "Codex — telaah berbantuan AI",
+          "accessed_at": "2026-11-01",
+          "review_batch": "corpus-daily-sleep-refuge-followup-20261101"
+        },
+        {
+          "url": "https://sunnah.com/abudawud:5083",
+          "catatan": "Rangkaian sanad yang dirujuk 5084 diperiksa; matan 5083 berbeda dan tidak digabung.",
+          "reviewer": "Codex — telaah berbantuan AI",
+          "accessed_at": "2026-11-01",
+          "review_batch": "corpus-daily-sleep-refuge-followup-20261101"
+        },
+        {
+          "url": "https://dorar.net/h/B3OEVkIv?osoul=1",
+          "catatan": "Daif Al-Albani 5606; petikan Thabarani 3453 berbagi sanad dan menambah ma qablahu.",
+          "reviewer": "Codex — telaah berbantuan AI",
+          "accessed_at": "2026-11-01",
+          "review_batch": "corpus-daily-sleep-refuge-followup-20261101"
+        },
+        {
+          "url": "https://dorar.net/h/dGFR5byf?osoul=1",
+          "catatan": "Hasan sanad Syuaib Al-Arnauth, Zad Al-Maad 2/340; dibedakan dari halaman 2/273 pada rujukan Hisn.",
+          "reviewer": "Codex — telaah berbantuan AI",
+          "accessed_at": "2026-11-01",
+          "review_batch": "corpus-daily-sleep-refuge-followup-20261101"
+        },
+        {
+          "url": "https://dorar.net/h/fJrXfQxt?osoul=1",
+          "catatan": "Al-Mundziri Mukhtashar 3/402 mengkritik Muhammad bin Ismail bin Ayyasy dan ayahnya; bukan vonis mandiri baru.",
+          "reviewer": "Codex — telaah berbantuan AI",
+          "accessed_at": "2026-11-01",
+          "review_batch": "corpus-daily-sleep-refuge-followup-20261101"
+        },
+        {
+          "url": "https://sunnah.com/hisn:89",
+          "catatan": "Hisn menampilkan hasan dan petunjuk adaptasi petang; tidak mengatasi konflik penilaian.",
+          "reviewer": "Codex — telaah berbantuan AI",
+          "accessed_at": "2026-11-01",
+          "review_batch": "corpus-daily-sleep-refuge-followup-20261101"
+        },
+        {
+          "url": "https://files.zadapps.info/almunajjid.com/attachment/books/maany-azkar-munajjid.pdf",
+          "catatan": "Teks hlm.87 mencatat penghasanan lama Al-Albani 352 kemudian pelemahan 5606. Perubahan seorang penilai dibedakan dari perbedaan antarpenilai.",
+          "reviewer": "Codex — telaah berbantuan AI",
+          "accessed_at": "2026-11-01",
+          "review_batch": "corpus-daily-sleep-refuge-followup-20261101"
+        },
+        {
+          "url": "https://binwahaf.com/ar/audio-book-lesson/1129/",
+          "type": "previous_editorial_state",
+          "catatan": "Arsip sebelum pelengkapan bab 27 pada 5 November 2026; bukan keputusan saat ini.",
+          "previous_editorial_state": {
+            "status": "draf",
+            "status_verifikasi": "ditahan",
+            "sumber": {
+              "url": "https://sunnah.com/abudawud:5084",
+              "kitab": "Zikir pagi — Abu Dawud dan perbandingan tahqiq",
+              "nomor": "Abu Dawud 5084 (sanad 5083); Thabarani 3453; Hisn 89; Zad Al-Maad 2/340 dan 2/273 menurut pembanding; Adh-Dhaifah 5606",
+              "catatan": "Telaah lanjutan 1 November 2026: rujukan, varian dan batas penilaian diperjelas; tetap draf/ditahan. Riwayat metadata sebelumnya disimpan pada bukti telaah.",
+              "derajat": "Diperselisihkan: daif Al-Albani (5606); sanad hasan Al-Arnauth; kritik Al-Mundziri pada Muhammad bin Ismail dan ayahnya",
+              "kitab_en": "Morning remembrance — Abu Dawud and editorial comparisons",
+              "nomor_en": "Abu Dawud 5084 (chain 5083); Tabarani 3453; Hisn 89; Zad al-Maad 2/340 and 2/273 by comparison; al-Daifah 5606",
+              "catatan_en": "Follow-up review, 1 November 2026: references, versions and assessment scope clarified; retained as draft/held. Previous metadata archived in review evidence.",
+              "derajat_en": "Disputed: weak al-Albani (5606); hasan chain al-Arnaut; al-Mundhiri criticizes Muhammad ibn Ismail and his father"
+            },
+            "konteks": "Draf pagi memuat redaksi yang ditemukan pada Abu Dawud. Abu Dawud 5084 menyambung sanad 5083 dengan keterangan sanad yang sama; petikan lengkap melalui Muhammad bin Ismail–ayahnya–Dhamdham–Syuraih–Abu Malik. Thabarani 3453 tetap berbagi rangkaian itu dan menambah perlindungan dari keburukan sebelumnya; tambahan tidak disisipkan ke draf. Al-Mundziri mengkritik Muhammad bin Ismail bin Ayyasy dan ayahnya (Mukhtashar 3/402). Dorar menukil sanad hasan Syuaib Al-Arnauth, Zad Al-Maad 2/340; catatan lama Syarh Hisn menisbatkan penghasanan kepada Syuaib dan Abdulqadir pada 2/273, sehingga nomor edisi tidak disamakan. Hisn 89 menampilkan hasan dan petunjuk bentuk petang. Ma’ani Al-Adzkar hlm. 87 mencatat penghasanan lama Al-Albani 352 lalu pelemahan 5606; label daif Abu Dawud serta Adh-Dhaifah 5606 tetap dicatat. Perubahan penilaian satu penilai dibedakan dari perselisihan antarpenilai. Tetap draf/ditahan; waktu, varian dan cakupan penguat belum disahkan.",
+            "konteks_en": "The morning draft follows the inspected Abu Dawud wording. Abu Dawud 5084 inherits 5083's chain; the expanded extract passes through Muhammad ibn Ismail, his father, Damdam, Shurayh and Abu Malik. Tabarani 3453 shares that route and adds protection from preceding evil; that addition is not inserted into the draft. Al-Mundhiri criticizes Muhammad ibn Ismail ibn Ayyash and his father (Mukhtasar 3/402). Dorar quotes al-Arnaut's hasan chain, Zad al-Maad 2/340; earlier Sharh Hisn notes attribute authentication to Shuayb and Abd al-Qadir at 2/273, so edition pages are distinguished. Hisn 89 gives hasan and an evening adaptation. Maani al-Adhkar p.87 records al-Albani's earlier hasan 352 and later weak 5606; the weak Abu Dawud and al-Daifah 5606 assessments are preserved. One scholar's revised assessment is distinguished from disagreement among scholars. Retain draft/held pending timing, versions and supporting scope.",
+            "catatan_telaah": "Tahap 3: tetap ditahan; atribusi penghasanan diperinci dan perubahan penilaian al-Albani dicatat. Terjemahan fath diperbaiki, tanpa menyisipkan kata rahmat yang tidak terdapat dalam lafaz. Tahap 5: dibandingkan ulang dengan Abu Dawud 5084 dan Hisn 89. Lafaz pagi cocok setelah mengabaikan harakat dan tanda baca; bentuk petang tercantum dalam Hisn dan riwayat memerintahkan padanannya pada petang. Label daif al-Albani pada Abu Dawud dan catatan sanad hasan pada Hisn tetap dibedakan. Belum ada dasar baru untuk mengubah keputusan publikasi; tetap draf di luar jadwal.\n\nTelaah lanjutan 1 November 2026 — Codex, telaah berbantuan AI: Draf pagi memuat redaksi yang ditemukan pada Abu Dawud. Abu Dawud 5084 menyambung sanad 5083 dengan keterangan sanad yang sama; petikan lengkap melalui Muhammad bin Ismail–ayahnya–Dhamdham–Syuraih–Abu Malik. Thabarani 3453 tetap berbagi rangkaian itu dan menambah perlindungan dari keburukan sebelumnya; tambahan tidak disisipkan ke draf. Al-Mundziri mengkritik Muhammad bin Ismail bin Ayyasy dan ayahnya (Mukhtashar 3/402). Dorar menukil sanad hasan Syuaib Al-Arnauth, Zad Al-Maad 2/340; catatan lama Syarh Hisn menisbatkan penghasanan kepada Syuaib dan Abdulqadir pada 2/273, sehingga nomor edisi tidak disamakan. Hisn 89 menampilkan hasan dan petunjuk bentuk petang. Ma’ani Al-Adzkar hlm. 87 mencatat penghasanan lama Al-Albani 352 lalu pelemahan 5606; label daif Abu Dawud serta Adh-Dhaifah 5606 tetap dicatat. Perubahan penilaian satu penilai dibedakan dari perselisihan antarpenilai. Tetap draf/ditahan; waktu, varian dan cakupan penguat belum disahkan. Field Indonesia terisi; pemeriksaan penuh tasykil, arti dan transliterasi belum dinyatakan lulus. Bukan persetujuan tayang.",
+            "ditelaah_pada": "2026-11-01 15:43:35.128581+00"
+          }
+        },
+        {
+          "url": "https://binwahaf.com/ar/audio-book-lesson/1129/",
+          "catatan": "Hisn 89: lafaz dan varian waktu diperiksa; jumlah 1; cakupan pagi/petang menurut jadwal. Terjemahan dan transliterasi disusun/ditelaah DOA-AI dengan bantuan AI, bukan disalin dari terjemahan situs."
+        }
+      ],
+      "status_verifikasi": "terverifikasi",
+      "jenis_materi": "dzikir",
+      "sumber_asal": "https://binwahaf.com/ar/audio-book-lesson/1129/",
+      "diambil_pada": "2026-11-05",
+      "butuh_terjemahan_id": false,
+      "duplicate_of": null
+    },
+    {
+      "id": "dzikir-petang-20",
+      "judul": "Doa Memohon Kebaikan Malam",
+      "judul_en": "A Prayer Asking for the Good of the Night",
+      "situasi": "Dzikir petang",
+      "situasi_en": "Remembrance in the evening",
+      "tags": [
+        "gelap",
+        "rahmat",
+        "cahaya",
+        "berkah",
+        "tidur",
+        "hisn-al-muslim",
+        "kebaikan-malam",
+        "pertolongan",
+        "takut",
+        "perlindungan-malam",
+        "dzikir",
+        "ketenangan",
+        "malam",
+        "hidayah",
+        "petang",
+        "evening"
+      ],
+      "arab": "أَمْسَيْنَا وَأَمْسَى الْمُلْكُ لِلَّهِ رَبِّ الْعَالَمِينَ، اللَّهُمَّ إِنِّي أَسْأَلُكَ خَيْرَ هَذِهِ اللَّيْلَةِ: فَتْحَهَا، وَنَصْرَهَا، وَنُورَهَا، وَبَرَكَتَهَا، وَهُدَاهَا، وَأَعُوذُ بِكَ مِنْ شَرِّ مَا فِيهَا وَشَرِّ مَا بَعْدَهَا",
+      "transliterasi": "amsainā wa’amsā al-mulku lillāhi rabbi al-‘ālamīna, Allāhumma innī as’aluka khaira hāżihi al-lailati: fatḥahā, wanaṣrahā, wanūrahā, wabarakatahā, wahudāhā, wa’a‘ūżu bika min syarri mā fīhā wasyarri mā ba‘dahā",
+      "transliterasi_en": "amsaynā waʾamsā al-mulku lillāhi rabbi al-ʿālamīna, Allāhumma innī asʾaluka khayra hādhihi al-laylati: fatḥahā, wanaṣrahā, wanūrahā, wabarakatahā, wahudāhā, waʾaʿūdhu bika min sharri mā fīhā washarri mā baʿdahā",
+      "arti": "Kami memasuki petang, dan seluruh kekuasaan adalah milik Allah, Tuhan seluruh alam. Ya Allah, aku memohon kepada-Mu kebaikan malam ini: kemenangan, pertolongan, cahaya, keberkahan, dan petunjuknya. Aku berlindung kepada-Mu dari keburukan di dalamnya dan keburukan sesudahnya.",
+      "arti_en": "We have entered the evening, and all sovereignty belongs to Allah, Lord of all worlds. O Allah, I ask You for the good of this night: its victory, aid, light, blessing, and guidance. I seek refuge in You from the evil within it and the evil that follows it.",
+      "sumber": {
+        "url": "https://binwahaf.com/ar/audio-book-lesson/1129/",
+        "kitab": "Hisn al-Muslim; rujukan dan penilaian pembanding",
+        "nomor": "Abu Dawud 5084 (sanad 5083); Thabarani 3453; Hisn 89; Zad Al-Maad 2/340 dan 2/273 menurut pembanding; Adh-Dhaifah 5606",
+        "catatan": "Lafaz mengikuti Hisn 89. Penghasanan lama al-Albani tidak menghapus penilaian lemahnya yang lebih kemudian.",
+        "derajat": "Diperselisihkan: daif Al-Albani (5606); sanad hasan Al-Arnauth; kritik Al-Mundziri pada Muhammad bin Ismail dan ayahnya",
+        "kitab_en": "Hisn al-Muslim; comparative references and assessments",
+        "nomor_en": "Abu Dawud 5084 (chain 5083); Tabarani 3453; Hisn 89; Zad al-Maad 2/340 and 2/273 by comparison; al-Daifah 5606",
+        "catatan_en": "Wording follows Hisn 89. Al-Albani’s earlier hasan assessment does not erase his later weak assessment.",
+        "derajat_en": "Disputed: weak al-Albani (5606); hasan chain al-Arnaut; al-Mundhiri criticizes Muhammad ibn Ismail and his father"
+      },
+      "konteks": "Memohon kebaikan malam pada petang. Lafaz dan padanan petang tercantum dalam Hisn 89 pada situs resmi. Halaman itu mengutip penghasanan lama al-Albani (Sahih al-Jami 352); penilaian daif pada Abu Dawud 5084 dan Adh-Dhaifah 5606 tetap dicatat, bersama penilaian sanad hasan al-Arnauth pada telaah terdahulu. Ini riwayat yang diperselisihkan. Ditampilkan satu kali, bukan hitungan khusus dari matan.",
+      "konteks_en": "Asking for the good of the night in the evening. Hisn 89 on the official site supplies the wording and evening adaptation. It cites al-Albani’s earlier hasan assessment (Sahih al-Jami 352); his weak assessment in Abu Dawud 5084 and al-Daifah 5606 remains recorded, alongside al-Arnaut’s hasan-chain assessment documented in earlier review. The grading is disputed. Displayed once, not a special count prescribed in the text.",
+      "status": "disetujui",
+      "catatan_telaah": "Telaah berbantuan AI, 5 November 2026: dicocokkan dengan bab 27, Hisn 89, pada situs resmi penulis. Lafaz/tasykil, transliterasi ID–EN, arti, situasi, konteks, waktu dan hitungan ditelaah. Disetujui untuk publikasi sesuai permintaan eksplisit pengguna 5 November 2026 untuk melengkapi bab ini dan deploy. Status editorial bukan penilaian sahih baru atau sertifikasi ulama; perbedaan derajat tetap ditampilkan. Keputusan lama diarsipkan dalam bukti telaah.",
+      "ditelaah_oleh": "Codex — telaah berbantuan AI",
+      "ditelaah_pada": "2026-11-05T03:18:10.476913+00:00",
+      "bukti_telaah": [
+        {
+          "url": "https://sunnah.com/abudawud:5084",
+          "catatan": "Lafaz dan label daif al-Albani."
+        },
+        {
+          "url": "https://www.muslim-library.com/dl/books/arabic_sharh_hisn_almuslim_min_adhkar_alkitab_wa_alsunnah.pdf",
+          "catatan": "Syarh Hisn, bagian bacaan 89, hlm. cetak 176: penghasanan Syuaib dan Abdulqadir al-Arnauth; label daif al-Albani."
+        },
+        {
+          "url": "https://files.zadapps.info/almunajjid.com/attachment/books/maany-azkar-munajjid.pdf",
+          "catatan": "Ma‘ani al-Adzkar hlm. 87: penghasanan Sahih al-Jami 352 lalu pelemahan pada Daif Abi Dawud dan al-Silsilah al-Daifah 5606."
+        },
+        {
+          "url": "https://sunnah.com/hisn:89",
+          "catatan": "Tahap 5: dibandingkan ulang dengan Abu Dawud 5084 dan Hisn 89. Lafaz pagi cocok setelah mengabaikan harakat dan tanda baca; bentuk petang tercantum dalam Hisn dan riwayat memerintahkan padanannya pada petang. Label daif al-Albani pada Abu Dawud dan catatan sanad hasan pada Hisn tetap dibedakan. Belum ada dasar baru untuk mengubah keputusan publikasi; tetap draf di luar jadwal."
+        },
+        {
+          "group": "B",
+          "scope": "Perbandingan sumber, matan dan cakupan penilaian; bukan persetujuan atau publikasi",
+          "decision": "ditahan",
+          "reviewer": "Codex — telaah berbantuan AI",
+          "reviewed_at": "2026-11-01",
+          "review_batch": "corpus-daily-sleep-refuge-followup-20261101",
+          "previous_attribution_review_state": {
+            "sumber": {
+              "url": "https://sunnah.com/abudawud:5084",
+              "kitab": "Sunan Abu Dawud; Hisn al-Muslim",
+              "nomor": "5084; Hisn 89",
+              "catatan": "Penghasanan lama al-Albani tidak diperlakukan sebagai keputusan akhirnya. Tetap draf sambil mempertahankan riwayat dan penilaian pembanding.",
+              "derajat": "Daif (al-Albani); sanad hasan (Syuaib dan Abdulqadir al-Arnauth)",
+              "kitab_en": "Sunan Abi Dawud; Hisn al-Muslim",
+              "nomor_en": "5084; Hisn 89",
+              "catatan_en": "Al-Albani’s earlier hasan grading is not presented as his final decision. Kept in draft while preserving the report and comparative gradings.",
+              "derajat_en": "Weak (al-Albani); hasan chain (Shuayb and Abd al-Qadir al-Arnaut)"
+            },
+            "konteks": "Riwayat Abu Dawud 5084 tetap ditahan dari jadwal publik. Hisn 89 mengutip penghasanan sanad oleh Syuaib dan Abdulqadir al-Arnauth dalam tahkik Zad al-Maad 2/273. Penghasanan al-Albani dalam Sahih al-Jami 352 tidak boleh dipakai sendirian: Ma‘ani al-Adzkar hlm. 87 mencatat bahwa ia kemudian melemahkannya dalam Daif Abi Dawud dan al-Silsilah al-Daifah 5606. Perbedaan antarpenilai dan perubahan penilaian seorang penilai dibedakan. Lafaz umum yang maknanya baik tidak otomatis membuktikan pengkhususan waktu.",
+            "konteks_en": "Abu Dawud 5084 remains withheld from the public schedule. Hisn 89 cites a hasan chain grading by Shuayb and Abd al-Qadir al-Arnaut in their edition of Zad al-Maad 2/273. Al-Albani’s hasan grading in Sahih al-Jami 352 must not stand alone: Ma‘ani al-Adhkar p. 87 records his later weakening in Daif Abi Dawud and al-Silsilah al-Daifah 5606. Disagreement between scholars is distinguished from one scholar revising a grading. A sound general meaning does not itself establish a special time for recitation.",
+            "ditelaah_oleh": "Codex — telaah berbantuan AI",
+            "ditelaah_pada": "2026-10-16 12:29:29.314072+00",
+            "catatan_telaah": "Tahap 3: tetap ditahan; atribusi penghasanan diperinci dan perubahan penilaian al-Albani dicatat. Terjemahan fath diperbaiki, tanpa menyisipkan kata rahmat yang tidak terdapat dalam lafaz. Tahap 5: dibandingkan ulang dengan Abu Dawud 5084 dan Hisn 89. Lafaz pagi cocok setelah mengabaikan harakat dan tanda baca; bentuk petang tercantum dalam Hisn dan riwayat memerintahkan padanannya pada petang. Label daif al-Albani pada Abu Dawud dan catatan sanad hasan pada Hisn tetap dibedakan. Belum ada dasar baru untuk mengubah keputusan publikasi; tetap draf di luar jadwal."
+          }
+        },
+        {
+          "url": "https://sunnah.com/abudawud:5084",
+          "catatan": "Formula pagi, perintah padanan petang dan daif Al-Albani; sanad merujuk halaman sebelumnya.",
+          "reviewer": "Codex — telaah berbantuan AI",
+          "accessed_at": "2026-11-01",
+          "review_batch": "corpus-daily-sleep-refuge-followup-20261101"
+        },
+        {
+          "url": "https://sunnah.com/abudawud:5083",
+          "catatan": "Rangkaian sanad yang dirujuk 5084 diperiksa; matan 5083 berbeda dan tidak digabung.",
+          "reviewer": "Codex — telaah berbantuan AI",
+          "accessed_at": "2026-11-01",
+          "review_batch": "corpus-daily-sleep-refuge-followup-20261101"
+        },
+        {
+          "url": "https://dorar.net/h/B3OEVkIv?osoul=1",
+          "catatan": "Daif Al-Albani 5606; petikan Thabarani 3453 berbagi sanad dan menambah ma qablahu.",
+          "reviewer": "Codex — telaah berbantuan AI",
+          "accessed_at": "2026-11-01",
+          "review_batch": "corpus-daily-sleep-refuge-followup-20261101"
+        },
+        {
+          "url": "https://dorar.net/h/dGFR5byf?osoul=1",
+          "catatan": "Hasan sanad Syuaib Al-Arnauth, Zad Al-Maad 2/340; dibedakan dari halaman 2/273 pada rujukan Hisn.",
+          "reviewer": "Codex — telaah berbantuan AI",
+          "accessed_at": "2026-11-01",
+          "review_batch": "corpus-daily-sleep-refuge-followup-20261101"
+        },
+        {
+          "url": "https://dorar.net/h/fJrXfQxt?osoul=1",
+          "catatan": "Al-Mundziri Mukhtashar 3/402 mengkritik Muhammad bin Ismail bin Ayyasy dan ayahnya; bukan vonis mandiri baru.",
+          "reviewer": "Codex — telaah berbantuan AI",
+          "accessed_at": "2026-11-01",
+          "review_batch": "corpus-daily-sleep-refuge-followup-20261101"
+        },
+        {
+          "url": "https://sunnah.com/hisn:89",
+          "catatan": "Hisn menampilkan hasan dan petunjuk adaptasi petang; tidak mengatasi konflik penilaian.",
+          "reviewer": "Codex — telaah berbantuan AI",
+          "accessed_at": "2026-11-01",
+          "review_batch": "corpus-daily-sleep-refuge-followup-20261101"
+        },
+        {
+          "url": "https://files.zadapps.info/almunajjid.com/attachment/books/maany-azkar-munajjid.pdf",
+          "catatan": "Teks hlm.87 mencatat penghasanan lama Al-Albani 352 kemudian pelemahan 5606. Perubahan seorang penilai dibedakan dari perbedaan antarpenilai.",
+          "reviewer": "Codex — telaah berbantuan AI",
+          "accessed_at": "2026-11-01",
+          "review_batch": "corpus-daily-sleep-refuge-followup-20261101"
+        },
+        {
+          "url": "https://binwahaf.com/ar/audio-book-lesson/1129/",
+          "type": "previous_editorial_state",
+          "catatan": "Arsip sebelum pelengkapan bab 27 pada 5 November 2026; bukan keputusan saat ini.",
+          "previous_editorial_state": {
+            "status": "draf",
+            "status_verifikasi": "ditahan",
+            "sumber": {
+              "url": "https://sunnah.com/abudawud:5084",
+              "kitab": "Zikir petang — perintah padanan petang dan perbandingan tahqiq",
+              "nomor": "Abu Dawud 5084 (sanad 5083); Thabarani 3453; Hisn 89; Zad Al-Maad 2/340 dan 2/273 menurut pembanding; Adh-Dhaifah 5606",
+              "catatan": "Telaah lanjutan 1 November 2026: rujukan, varian dan batas penilaian diperjelas; tetap draf/ditahan. Riwayat metadata sebelumnya disimpan pada bukti telaah.",
+              "derajat": "Diperselisihkan: daif Al-Albani (5606); sanad hasan Al-Arnauth; kritik Al-Mundziri pada Muhammad bin Ismail dan ayahnya",
+              "kitab_en": "Evening remembrance — evening adaptation and editorial comparisons",
+              "nomor_en": "Abu Dawud 5084 (chain 5083); Tabarani 3453; Hisn 89; Zad al-Maad 2/340 and 2/273 by comparison; al-Daifah 5606",
+              "catatan_en": "Follow-up review, 1 November 2026: references, versions and assessment scope clarified; retained as draft/held. Previous metadata archived in review evidence.",
+              "derajat_en": "Disputed: weak al-Albani (5606); hasan chain al-Arnaut; al-Mundhiri criticizes Muhammad ibn Ismail and his father"
+            },
+            "konteks": "Abu Dawud mengeja formula pagi dan memerintahkan padanannya pada petang; bukan mengeja seluruh formula malam draf. Bentuk petang juga ditunjukkan Hisn 89. Abu Dawud 5084 menyambung sanad 5083 dengan keterangan sanad yang sama; petikan lengkap melalui Muhammad bin Ismail–ayahnya–Dhamdham–Syuraih–Abu Malik. Thabarani 3453 tetap berbagi rangkaian itu dan menambah perlindungan dari keburukan sebelumnya; tambahan tidak disisipkan ke draf. Al-Mundziri mengkritik Muhammad bin Ismail bin Ayyasy dan ayahnya (Mukhtashar 3/402). Dorar menukil sanad hasan Syuaib Al-Arnauth, Zad Al-Maad 2/340; catatan lama Syarh Hisn menisbatkan penghasanan kepada Syuaib dan Abdulqadir pada 2/273, sehingga nomor edisi tidak disamakan. Hisn 89 menampilkan hasan dan petunjuk bentuk petang. Ma’ani Al-Adzkar hlm. 87 mencatat penghasanan lama Al-Albani 352 lalu pelemahan 5606; label daif Abu Dawud serta Adh-Dhaifah 5606 tetap dicatat. Perubahan penilaian satu penilai dibedakan dari perselisihan antarpenilai. Tetap draf/ditahan; waktu, varian dan cakupan penguat belum disahkan.",
+            "konteks_en": "Abu Dawud spells out the morning formula and instructs its evening counterpart, rather than spelling out every word of the night draft. Hisn 89 also indicates evening adaptation. Abu Dawud 5084 inherits 5083's chain; the expanded extract passes through Muhammad ibn Ismail, his father, Damdam, Shurayh and Abu Malik. Tabarani 3453 shares that route and adds protection from preceding evil; that addition is not inserted into the draft. Al-Mundhiri criticizes Muhammad ibn Ismail ibn Ayyash and his father (Mukhtasar 3/402). Dorar quotes al-Arnaut's hasan chain, Zad al-Maad 2/340; earlier Sharh Hisn notes attribute authentication to Shuayb and Abd al-Qadir at 2/273, so edition pages are distinguished. Hisn 89 gives hasan and an evening adaptation. Maani al-Adhkar p.87 records al-Albani's earlier hasan 352 and later weak 5606; the weak Abu Dawud and al-Daifah 5606 assessments are preserved. One scholar's revised assessment is distinguished from disagreement among scholars. Retain draft/held pending timing, versions and supporting scope.",
+            "catatan_telaah": "Tahap 3: tetap ditahan; atribusi penghasanan diperinci dan perubahan penilaian al-Albani dicatat. Terjemahan fath diperbaiki, tanpa menyisipkan kata rahmat yang tidak terdapat dalam lafaz. Tahap 5: dibandingkan ulang dengan Abu Dawud 5084 dan Hisn 89. Lafaz pagi cocok setelah mengabaikan harakat dan tanda baca; bentuk petang tercantum dalam Hisn dan riwayat memerintahkan padanannya pada petang. Label daif al-Albani pada Abu Dawud dan catatan sanad hasan pada Hisn tetap dibedakan. Belum ada dasar baru untuk mengubah keputusan publikasi; tetap draf di luar jadwal.\n\nTelaah lanjutan 1 November 2026 — Codex, telaah berbantuan AI: Abu Dawud mengeja formula pagi dan memerintahkan padanannya pada petang; bukan mengeja seluruh formula malam draf. Bentuk petang juga ditunjukkan Hisn 89. Abu Dawud 5084 menyambung sanad 5083 dengan keterangan sanad yang sama; petikan lengkap melalui Muhammad bin Ismail–ayahnya–Dhamdham–Syuraih–Abu Malik. Thabarani 3453 tetap berbagi rangkaian itu dan menambah perlindungan dari keburukan sebelumnya; tambahan tidak disisipkan ke draf. Al-Mundziri mengkritik Muhammad bin Ismail bin Ayyasy dan ayahnya (Mukhtashar 3/402). Dorar menukil sanad hasan Syuaib Al-Arnauth, Zad Al-Maad 2/340; catatan lama Syarh Hisn menisbatkan penghasanan kepada Syuaib dan Abdulqadir pada 2/273, sehingga nomor edisi tidak disamakan. Hisn 89 menampilkan hasan dan petunjuk bentuk petang. Ma’ani Al-Adzkar hlm. 87 mencatat penghasanan lama Al-Albani 352 lalu pelemahan 5606; label daif Abu Dawud serta Adh-Dhaifah 5606 tetap dicatat. Perubahan penilaian satu penilai dibedakan dari perselisihan antarpenilai. Tetap draf/ditahan; waktu, varian dan cakupan penguat belum disahkan. Field Indonesia terisi; pemeriksaan penuh tasykil, arti dan transliterasi belum dinyatakan lulus. Bukan persetujuan tayang.",
+            "ditelaah_pada": "2026-11-01 15:43:35.128581+00"
+          }
+        },
+        {
+          "url": "https://binwahaf.com/ar/audio-book-lesson/1129/",
+          "catatan": "Hisn 89: lafaz dan varian waktu diperiksa; jumlah 1; cakupan pagi/petang menurut jadwal. Terjemahan dan transliterasi disusun/ditelaah DOA-AI dengan bantuan AI, bukan disalin dari terjemahan situs."
+        }
+      ],
+      "status_verifikasi": "terverifikasi",
+      "jenis_materi": "dzikir",
+      "sumber_asal": "https://binwahaf.com/ar/audio-book-lesson/1129/",
+      "diambil_pada": "2026-11-05",
+      "butuh_terjemahan_id": false,
+      "duplicate_of": null
+    },
+    {
+      "id": "hisn-93-tahlil-100",
+      "judul": "Tahlil seratus kali sehari",
+      "judul_en": "Tahlil one hundred times a day",
+      "situasi": "Dzikir sepanjang hari; dapat dimulai pagi",
+      "situasi_en": "Remembrance throughout the day; may begin in the morning",
+      "tags": [
+        "dzikir",
+        "pagi",
+        "tauhid",
+        "tahlil",
+        "morning",
+        "daily",
+        "remembrance",
+        "hisn-al-muslim"
+      ],
+      "arab": "لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ",
+      "transliterasi": "lā ilāha illā Allāhu waḥdahu lā syarīka lahu, lahu al-mulku walahu al-ḥamdu wahuwa ‘alā kulli syai’in qadīrun",
+      "transliterasi_en": "lā ilāha illā Allāhu waḥdahu lā sharīka lahu, lahu al-mulku walahu al-ḥamdu wahuwa ʿalā kulli shayʾin qadīrun",
+      "arti": "Tidak ada Ilah yang berhak diibadahi dengan benar selain Allah semata, tidak ada sekutu bagi-Nya. Bagi-Nya kerajaan dan segala pujian. Dia-lah yang berkuasa atas segala sesuatu.",
+      "arti_en": "None has the right to be worshipped but Allah alone, with no partner. To Him belongs sovereignty and all praise, and He has power over all things.",
+      "sumber": {
+        "kitab": "Sahih al-Bukhari; Sahih Muslim; Hisn al-Muslim",
+        "kitab_en": "Sahih al-Bukhari; Sahih Muslim; Hisn al-Muslim",
+        "nomor": "3293; 2691; Hisn 93",
+        "nomor_en": "3293; 2691; Hisn 93",
+        "url": "https://sunnah.com/bukhari:3293",
+        "derajat": "Sahih",
+        "derajat_en": "Sahih"
+      },
+      "konteks": "Seratus kali dalam sehari menurut Bukhari 3293 dan Muslim 2691; Hisn 93 menempatkannya pada pagi. Lafaznya sama dengan Hisn 92, tetapi hitungan dan rujukan amalannya berbeda sehingga memakai kartu dan penghitung tersendiri. Tidak menetapkan kewajiban menambahkan kedua hitungan.",
+      "konteks_en": "One hundred times in a day according to Bukhari 3293 and Muslim 2691; Hisn 93 places it in the morning. Its wording matches Hisn 92, but its practice and count have a separate reference and counter. This does not impose a duty to add both counts.",
+      "status": "disetujui",
+      "catatan_telaah": "Telaah berbantuan AI, 5 November 2026: dicocokkan dengan bab 27, Hisn 93, pada situs resmi penulis. Lafaz/tasykil, transliterasi ID–EN, arti, situasi, konteks, waktu dan hitungan ditelaah. Disetujui untuk publikasi sesuai permintaan eksplisit pengguna 5 November 2026 untuk melengkapi bab ini dan deploy. Status editorial bukan penilaian sahih baru atau sertifikasi ulama; perbedaan derajat tetap ditampilkan. Keputusan lama diarsipkan dalam bukti telaah.",
+      "ditelaah_oleh": "Codex — telaah berbantuan AI",
+      "ditelaah_pada": "2026-11-05T03:18:10.476913+00:00",
+      "bukti_telaah": [
+        {
+          "url": "https://binwahaf.com/ar/audio-book-lesson/1133/",
+          "catatan": "Hisn 93: lafaz dan varian waktu diperiksa; jumlah 100; cakupan sehari. Terjemahan dan transliterasi disusun/ditelaah DOA-AI dengan bantuan AI, bukan disalin dari terjemahan situs."
+        }
+      ],
+      "status_verifikasi": "terverifikasi",
+      "jenis_materi": "dzikir",
+      "sumber_asal": "https://binwahaf.com/ar/audio-book-lesson/1133/",
+      "diambil_pada": "2026-11-05",
+      "butuh_terjemahan_id": false,
+      "duplicate_of": null
+    }
+  ]
+}

@@ -3,8 +3,10 @@
   "doa": [
     {
       "id": "dzikir-pagi-4",
-      "arab": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ\nقُلْ أَعُوذُ بِرَبِّ ٱلْفَلَقِ\nمِن شَرِّ مَا خَلَقَ\nوَمِن شَرِّ غَاسِقٍ إِذَا وَقَبَ\nوَمِن شَرِّ ٱلنَّفَّٰثَٰتِ فِى ٱلْعُقَدِ\nوَمِن شَرِّ حَاسِدٍ إِذَا حَسَدَ",
-      "arti": "Dengan nama Allah Yang Maha Pengasih, Maha Penyayang. Katakanlah: 'Aku berlindung kepada Rabb Yang Menguasai subuh, dari kejahatan makhluk-Nya, dan dari kejahatan malam apabila telah gelap gulita, dan dari kejahatan (wanita-wanita) tukang sihir yang meniup pada buhul-buhul (talinya), dan dari kejahatan orang dengki bila ia dengki.'",
+      "judul": "Surat Al-Falaq",
+      "judul_en": "Surah al-Falaq",
+      "situasi": "Dzikir pagi dan petang",
+      "situasi_en": "Remembrance in the morning and evening",
       "tags": [
         "berlindung",
         "perlindungan",
@@ -17,40 +19,32 @@
         "dzikir",
         "surat-al-falaq",
         "pagi",
-        "petang"
+        "petang",
+        "morning",
+        "evening"
       ],
-      "judul": "Surat Al-Falaq",
-      "status": "disetujui",
-      "sumber": {
-        "kitab": "Hisn al-Muslim",
-        "kitab_en": "Hisn al-Muslim",
-        "nomor": "Surat Al-Falaq: 1-5; Abu Dawud 5082",
-        "nomor_en": "Surah al-Falaq: 1-5; Abu Dawud 5082",
-        "derajat": "Al-Qur’an; hasan (al-Albani, Abu Dawud 5082)",
-        "derajat_en": "Quran; hasan (al-Albani, Abu Dawud 5082)",
-        "url": "https://sunnah.com/hisn/77",
-        "catatan": "Teks Arab kanonik: Tanzil Project (tanzil.net), dipertahankan apa adanya. Abu Dawud 5082: ketiga surat dibaca masing-masing tiga kali pagi dan petang.",
-        "catatan_en": "Canonical Arabic: Tanzil Project (tanzil.net), retained unchanged. Abu Dawud 5082: each of the three surahs is recited three times each morning and evening."
-      },
-      "arti_en": "In the name of Allah, the Most Compassionate, the Most Merciful. Say: 'I seek refuge with the Lord of the dawn, from the evil of what He has created, and from the evil of the night when it grows dark, and from the evil of those who blow on knots, and from the evil of the envious when he envies.'",
-      "konteks": "Bacaan dzikir pagi dan petang berupa ayat/surat lengkap. Tidak dipotong hanya menjadi permohonan karena dalil pengamalannya berkaitan dengan bacaan lengkap.",
-      "situasi": "Surat Al-Falaq",
-      "judul_en": "Surah al-Falaq",
-      "created_at": "2026-10-13T10:57:35.746312+00:00",
-      "konteks_en": "Morning and evening dhikr consisting of the complete verse/surah. It is not reduced to a prayer excerpt because its practice evidence concerns the full recitation.",
-      "situasi_en": "Surah al-Falaq",
-      "updated_at": "2026-10-13T14:51:23.044828+00:00",
-      "sumber_asal": "https://github.com/kanglerian/api-dzikir-pagi-petang (dzikr.json, MIT)",
-      "diambil_pada": "2026-10-13",
-      "ditelaah_oleh": "Codex — telaah berbantuan AI",
+      "arab": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ\nقُلْ أَعُوذُ بِرَبِّ ٱلْفَلَقِ\nمِن شَرِّ مَا خَلَقَ\nوَمِن شَرِّ غَاسِقٍ إِذَا وَقَبَ\nوَمِن شَرِّ ٱلنَّفَّٰثَٰتِ فِى ٱلْعُقَدِ\nوَمِن شَرِّ حَاسِدٍ إِذَا حَسَدَ",
       "transliterasi": "bismi Allāhi al-raḥmāni al-raḥīmi qul a‘ūżu birabbi al-falaqi min syarri mā khalaqa wamin syarri ghāsiqin iżā waqaba wamin syarri al-naffāṡāti fī al-‘uqadi wamin syarri ḥāsidin iżā ḥasada",
-      "catatan_telaah": "Telaah berbantuan AI: sumber, penilaian riwayat, kesesuaian lafaz dan dua bahasa diperiksa; konteks dibatasi sesuai riwayat. ",
       "transliterasi_en": "bismi Allāhi al-raḥmāni al-raḥīmi qul aʿūdhu birabbi al-falaqi min sharri mā khalaqa wamin sharri ghāsiqin idhā waqaba wamin sharri al-naffāthāti fī al-ʿuqadi wamin sharri ḥāsidin idhā ḥasada",
-      "butuh_terjemahan_id": false,
-      "status_verifikasi": "terverifikasi",
-      "jenis_materi": "dzikir",
-      "duplicate_of": null,
-      "ditelaah_pada": "2026-10-13T16:55:20.303354+00:00",
+      "arti": "Dengan nama Allah Yang Maha Pengasih, Maha Penyayang. Katakanlah: 'Aku berlindung kepada Rabb Yang Menguasai subuh, dari kejahatan makhluk-Nya, dan dari kejahatan malam apabila telah gelap gulita, dan dari kejahatan (wanita-wanita) tukang sihir yang meniup pada buhul-buhul (talinya), dan dari kejahatan orang dengki bila ia dengki.'",
+      "arti_en": "In the name of Allah, the Most Compassionate, the Most Merciful. Say: 'I seek refuge with the Lord of the dawn, from the evil of what He has created, and from the evil of the night when it grows dark, and from the evil of those who blow on knots, and from the evil of the envious when he envies.'",
+      "sumber": {
+        "url": "https://sunnah.com/hisn/77",
+        "kitab": "Hisn al-Muslim",
+        "nomor": "Surat Al-Falaq: 1-5; Abu Dawud 5082",
+        "catatan": "Teks Arab kanonik: Tanzil Project (tanzil.net), dipertahankan apa adanya. Abu Dawud 5082: ketiga surat dibaca masing-masing tiga kali pagi dan petang.",
+        "derajat": "Al-Qur’an; hasan (al-Albani, Abu Dawud 5082)",
+        "kitab_en": "Hisn al-Muslim",
+        "nomor_en": "Surah al-Falaq: 1-5; Abu Dawud 5082",
+        "catatan_en": "Canonical Arabic: Tanzil Project (tanzil.net), retained unchanged. Abu Dawud 5082: each of the three surahs is recited three times each morning and evening.",
+        "derajat_en": "Quran; hasan (al-Albani, Abu Dawud 5082)"
+      },
+      "konteks": "Bacaan dzikir pagi dan petang berupa ayat/surat lengkap. Tidak dipotong hanya menjadi permohonan karena dalil pengamalannya berkaitan dengan bacaan lengkap.",
+      "konteks_en": "Morning and evening dhikr consisting of the complete verse/surah. It is not reduced to a prayer excerpt because its practice evidence concerns the full recitation.",
+      "status": "disetujui",
+      "catatan_telaah": "Telaah berbantuan AI, 5 November 2026: dicocokkan dengan bab 27, Hisn 76, pada situs resmi penulis. Lafaz/tasykil, transliterasi ID–EN, arti, situasi, konteks, waktu dan hitungan ditelaah. Disetujui untuk publikasi sesuai permintaan eksplisit pengguna 5 November 2026 untuk melengkapi bab ini dan deploy. Status editorial bukan penilaian sahih baru atau sertifikasi ulama; perbedaan derajat tetap ditampilkan. Keputusan lama diarsipkan dalam bukti telaah.",
+      "ditelaah_oleh": "Codex — telaah berbantuan AI",
+      "ditelaah_pada": "2026-11-05T03:18:10.476913+00:00",
       "bukti_telaah": [
         {
           "url": "https://sunnah.com/hisn/77",
@@ -67,13 +61,49 @@
         {
           "url": "https://sunnah.com/abudawud:5082",
           "catatan": "Hasan (al-Albani); tiga kali pagi dan petang."
+        },
+        {
+          "url": "https://binwahaf.com/ar/audio-book-lesson/1116/",
+          "type": "previous_editorial_state",
+          "catatan": "Arsip sebelum pelengkapan bab 27 pada 5 November 2026; bukan keputusan saat ini.",
+          "previous_editorial_state": {
+            "status": "disetujui",
+            "status_verifikasi": "terverifikasi",
+            "sumber": {
+              "url": "https://sunnah.com/hisn/77",
+              "kitab": "Hisn al-Muslim",
+              "nomor": "Surat Al-Falaq: 1-5; Abu Dawud 5082",
+              "catatan": "Teks Arab kanonik: Tanzil Project (tanzil.net), dipertahankan apa adanya. Abu Dawud 5082: ketiga surat dibaca masing-masing tiga kali pagi dan petang.",
+              "derajat": "Al-Qur’an; hasan (al-Albani, Abu Dawud 5082)",
+              "kitab_en": "Hisn al-Muslim",
+              "nomor_en": "Surah al-Falaq: 1-5; Abu Dawud 5082",
+              "catatan_en": "Canonical Arabic: Tanzil Project (tanzil.net), retained unchanged. Abu Dawud 5082: each of the three surahs is recited three times each morning and evening.",
+              "derajat_en": "Quran; hasan (al-Albani, Abu Dawud 5082)"
+            },
+            "konteks": "Bacaan dzikir pagi dan petang berupa ayat/surat lengkap. Tidak dipotong hanya menjadi permohonan karena dalil pengamalannya berkaitan dengan bacaan lengkap.",
+            "konteks_en": "Morning and evening dhikr consisting of the complete verse/surah. It is not reduced to a prayer excerpt because its practice evidence concerns the full recitation.",
+            "catatan_telaah": "Telaah berbantuan AI: sumber, penilaian riwayat, kesesuaian lafaz dan dua bahasa diperiksa; konteks dibatasi sesuai riwayat. ",
+            "ditelaah_pada": "2026-10-13 16:55:20.303354+00"
+          }
+        },
+        {
+          "url": "https://binwahaf.com/ar/audio-book-lesson/1116/",
+          "catatan": "Hisn 76: lafaz dan varian waktu diperiksa; jumlah 3; cakupan pagi/petang menurut jadwal. Terjemahan dan transliterasi disusun/ditelaah DOA-AI dengan bantuan AI, bukan disalin dari terjemahan situs."
         }
-      ]
+      ],
+      "status_verifikasi": "terverifikasi",
+      "jenis_materi": "dzikir",
+      "sumber_asal": "https://binwahaf.com/ar/audio-book-lesson/1116/",
+      "diambil_pada": "2026-11-05",
+      "butuh_terjemahan_id": false,
+      "duplicate_of": null
     },
     {
       "id": "dzikir-pagi-5",
-      "arab": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ\nقُلْ أَعُوذُ بِرَبِّ ٱلنَّاسِ\nمَلِكِ ٱلنَّاسِ\nإِلَٰهِ ٱلنَّاسِ\nمِن شَرِّ ٱلْوَسْوَاسِ ٱلْخَنَّاسِ\nٱلَّذِى يُوَسْوِسُ فِى صُدُورِ ٱلنَّاسِ\nمِنَ ٱلْجِنَّةِ وَٱلنَّاسِ",
-      "arti": "Dengan nama Allah Yang Maha Pengasih, Maha Penyayang. Katakanlah: 'Aku berlindung kepada Rabb manusia. Raja manusia. Sembahan manusia. Dari kejahatan (bisikan) syaitan yang bersembunyi, yang membisikkan (kejahatan) ke dalam dada manusia, dari (golongan) jin dan manusia.'",
+      "judul": "Surat An-Nas",
+      "judul_en": "Surah an-Nas",
+      "situasi": "Dzikir pagi dan petang",
+      "situasi_en": "Remembrance in the morning and evening",
       "tags": [
         "berlindung",
         "perlindungan",
@@ -86,40 +116,32 @@
         "bangun-tidur",
         "dzikir",
         "pagi",
-        "petang"
+        "petang",
+        "morning",
+        "evening"
       ],
-      "judul": "Surat An-Nas",
-      "status": "disetujui",
-      "sumber": {
-        "kitab": "Hisn al-Muslim",
-        "kitab_en": "Hisn al-Muslim",
-        "nomor": "Surat An-Nas: 1-6; Abu Dawud 5082",
-        "nomor_en": "Surah an-Nas: 1-6; Abu Dawud 5082",
-        "derajat": "Al-Qur’an; hasan (al-Albani, Abu Dawud 5082)",
-        "derajat_en": "Quran; hasan (al-Albani, Abu Dawud 5082)",
-        "url": "https://sunnah.com/hisn/77",
-        "catatan": "Teks Arab kanonik: Tanzil Project (tanzil.net), dipertahankan apa adanya. Abu Dawud 5082: ketiga surat dibaca masing-masing tiga kali pagi dan petang.",
-        "catatan_en": "Canonical Arabic: Tanzil Project (tanzil.net), retained unchanged. Abu Dawud 5082: each of the three surahs is recited three times each morning and evening."
-      },
-      "arti_en": "In the name of Allah, the Most Compassionate, the Most Merciful. Say: 'I seek refuge with the Lord of mankind, the King of mankind, the God of mankind, from the evil of the lurking whisperer, who whispers into the breasts of mankind — from among the jinn and mankind.'",
-      "konteks": "Bacaan dzikir pagi dan petang berupa ayat/surat lengkap. Tidak dipotong hanya menjadi permohonan karena dalil pengamalannya berkaitan dengan bacaan lengkap.",
-      "situasi": "Surat An-Nas",
-      "judul_en": "Surah an-Nas",
-      "created_at": "2026-10-13T10:57:35.746312+00:00",
-      "konteks_en": "Morning and evening dhikr consisting of the complete verse/surah. It is not reduced to a prayer excerpt because its practice evidence concerns the full recitation.",
-      "situasi_en": "Surah an-Nas",
-      "updated_at": "2026-10-13T14:51:23.044828+00:00",
-      "sumber_asal": "https://github.com/kanglerian/api-dzikir-pagi-petang (dzikr.json, MIT)",
-      "diambil_pada": "2026-10-13",
-      "ditelaah_oleh": "Codex — telaah berbantuan AI",
+      "arab": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ\nقُلْ أَعُوذُ بِرَبِّ ٱلنَّاسِ\nمَلِكِ ٱلنَّاسِ\nإِلَٰهِ ٱلنَّاسِ\nمِن شَرِّ ٱلْوَسْوَاسِ ٱلْخَنَّاسِ\nٱلَّذِى يُوَسْوِسُ فِى صُدُورِ ٱلنَّاسِ\nمِنَ ٱلْجِنَّةِ وَٱلنَّاسِ",
       "transliterasi": "bismi Allāhi al-raḥmāni al-raḥīmi qul a‘ūżu birabbi al-nāsi maliki al-nāsi ilāhi al-nāsi min syarri al-waswāsi al-khannāsi al-lażī yuwaswisu fī ṣudūri al-nāsi mina al-jinnati wa-al-nāsi",
-      "catatan_telaah": "Telaah berbantuan AI: sumber, penilaian riwayat, kesesuaian lafaz dan dua bahasa diperiksa; konteks dibatasi sesuai riwayat. ",
       "transliterasi_en": "bismi Allāhi al-raḥmāni al-raḥīmi qul aʿūdhu birabbi al-nāsi maliki al-nāsi ilāhi al-nāsi min sharri al-waswāsi al-khannāsi al-ladhī yuwaswisu fī ṣudūri al-nāsi mina al-jinnati wa-al-nāsi",
-      "butuh_terjemahan_id": false,
-      "status_verifikasi": "terverifikasi",
-      "jenis_materi": "dzikir",
-      "duplicate_of": null,
-      "ditelaah_pada": "2026-10-13T16:55:20.303354+00:00",
+      "arti": "Dengan nama Allah Yang Maha Pengasih, Maha Penyayang. Katakanlah: 'Aku berlindung kepada Rabb manusia. Raja manusia. Sembahan manusia. Dari kejahatan (bisikan) syaitan yang bersembunyi, yang membisikkan (kejahatan) ke dalam dada manusia, dari (golongan) jin dan manusia.'",
+      "arti_en": "In the name of Allah, the Most Compassionate, the Most Merciful. Say: 'I seek refuge with the Lord of mankind, the King of mankind, the God of mankind, from the evil of the lurking whisperer, who whispers into the breasts of mankind — from among the jinn and mankind.'",
+      "sumber": {
+        "url": "https://sunnah.com/hisn/77",
+        "kitab": "Hisn al-Muslim",
+        "nomor": "Surat An-Nas: 1-6; Abu Dawud 5082",
+        "catatan": "Teks Arab kanonik: Tanzil Project (tanzil.net), dipertahankan apa adanya. Abu Dawud 5082: ketiga surat dibaca masing-masing tiga kali pagi dan petang.",
+        "derajat": "Al-Qur’an; hasan (al-Albani, Abu Dawud 5082)",
+        "kitab_en": "Hisn al-Muslim",
+        "nomor_en": "Surah an-Nas: 1-6; Abu Dawud 5082",
+        "catatan_en": "Canonical Arabic: Tanzil Project (tanzil.net), retained unchanged. Abu Dawud 5082: each of the three surahs is recited three times each morning and evening.",
+        "derajat_en": "Quran; hasan (al-Albani, Abu Dawud 5082)"
+      },
+      "konteks": "Bacaan dzikir pagi dan petang berupa ayat/surat lengkap. Tidak dipotong hanya menjadi permohonan karena dalil pengamalannya berkaitan dengan bacaan lengkap.",
+      "konteks_en": "Morning and evening dhikr consisting of the complete verse/surah. It is not reduced to a prayer excerpt because its practice evidence concerns the full recitation.",
+      "status": "disetujui",
+      "catatan_telaah": "Telaah berbantuan AI, 5 November 2026: dicocokkan dengan bab 27, Hisn 76, pada situs resmi penulis. Lafaz/tasykil, transliterasi ID–EN, arti, situasi, konteks, waktu dan hitungan ditelaah. Disetujui untuk publikasi sesuai permintaan eksplisit pengguna 5 November 2026 untuk melengkapi bab ini dan deploy. Status editorial bukan penilaian sahih baru atau sertifikasi ulama; perbedaan derajat tetap ditampilkan. Keputusan lama diarsipkan dalam bukti telaah.",
+      "ditelaah_oleh": "Codex — telaah berbantuan AI",
+      "ditelaah_pada": "2026-11-05T03:18:10.476913+00:00",
       "bukti_telaah": [
         {
           "url": "https://sunnah.com/hisn/77",
@@ -136,8 +158,42 @@
         {
           "url": "https://sunnah.com/abudawud:5082",
           "catatan": "Hasan (al-Albani); tiga kali pagi dan petang."
+        },
+        {
+          "url": "https://binwahaf.com/ar/audio-book-lesson/1116/",
+          "type": "previous_editorial_state",
+          "catatan": "Arsip sebelum pelengkapan bab 27 pada 5 November 2026; bukan keputusan saat ini.",
+          "previous_editorial_state": {
+            "status": "disetujui",
+            "status_verifikasi": "terverifikasi",
+            "sumber": {
+              "url": "https://sunnah.com/hisn/77",
+              "kitab": "Hisn al-Muslim",
+              "nomor": "Surat An-Nas: 1-6; Abu Dawud 5082",
+              "catatan": "Teks Arab kanonik: Tanzil Project (tanzil.net), dipertahankan apa adanya. Abu Dawud 5082: ketiga surat dibaca masing-masing tiga kali pagi dan petang.",
+              "derajat": "Al-Qur’an; hasan (al-Albani, Abu Dawud 5082)",
+              "kitab_en": "Hisn al-Muslim",
+              "nomor_en": "Surah an-Nas: 1-6; Abu Dawud 5082",
+              "catatan_en": "Canonical Arabic: Tanzil Project (tanzil.net), retained unchanged. Abu Dawud 5082: each of the three surahs is recited three times each morning and evening.",
+              "derajat_en": "Quran; hasan (al-Albani, Abu Dawud 5082)"
+            },
+            "konteks": "Bacaan dzikir pagi dan petang berupa ayat/surat lengkap. Tidak dipotong hanya menjadi permohonan karena dalil pengamalannya berkaitan dengan bacaan lengkap.",
+            "konteks_en": "Morning and evening dhikr consisting of the complete verse/surah. It is not reduced to a prayer excerpt because its practice evidence concerns the full recitation.",
+            "catatan_telaah": "Telaah berbantuan AI: sumber, penilaian riwayat, kesesuaian lafaz dan dua bahasa diperiksa; konteks dibatasi sesuai riwayat.  Pemeriksaan akhir: vokal akhir transliterasi diselaraskan dengan harakat teks kanonik.",
+            "ditelaah_pada": "2026-10-13 22:21:32.357177+00"
+          }
+        },
+        {
+          "url": "https://binwahaf.com/ar/audio-book-lesson/1116/",
+          "catatan": "Hisn 76: lafaz dan varian waktu diperiksa; jumlah 3; cakupan pagi/petang menurut jadwal. Terjemahan dan transliterasi disusun/ditelaah DOA-AI dengan bantuan AI, bukan disalin dari terjemahan situs."
         }
-      ]
+      ],
+      "status_verifikasi": "terverifikasi",
+      "jenis_materi": "dzikir",
+      "sumber_asal": "https://binwahaf.com/ar/audio-book-lesson/1116/",
+      "diambil_pada": "2026-11-05",
+      "butuh_terjemahan_id": false,
+      "duplicate_of": null
     }
   ]
 }

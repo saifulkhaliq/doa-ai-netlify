@@ -124,7 +124,7 @@ assert.equal(routeLocale('/tadabur/duas-258'), 'id');
   assert(reasoning.max_completion_tokens >= 4096);
   assert(!('max_tokens' in reasoning) && !('temperature' in reasoning));
   assert('max_tokens' in modelParameters('generic-model'));
-  assert.equal(corpus.length, 139);
+  assert.equal(corpus.length, 142);
   const readings = await getReadingSummaries();
   assert.equal(readings.length, 49);
   assert.equal(readings.filter(e => e.category === 'tilawah').length, 2);
@@ -163,13 +163,35 @@ assert.equal(routeLocale('/tadabur/duas-258'), 'id');
   assert.equal(normalizeCorpusEntry({ ...sample, duplicate_of: 'other' }).status, 'draf');
   assert.equal(normalizeCorpusEntry({ ...sample, status_verifikasi: 'ditahan' }).status, 'draf');
   const morning = await getDzikirTayang('pagi'), evening = await getDzikirTayang('petang');
-  assert.equal(morning.length, 19); assert.equal(evening.length, 19);
-  assert.equal(morning.filter(e => e.bersama).length, 13);
+  assert.equal(morning.length, 25); assert.equal(evening.length, 22);
+  assert.equal(morning.filter(e => e.bersama).length, 15);
   assert(morning.every(e => e.id !== 'dzikir-pagi-22'));
   assert(evening.some(e => e.id === 'dzikir-pagi-22' && e.pengulangan === 3));
-  assert(!morning.some(e => e.id === 'dzikir-pagi-24'));
-  assert(!morning.some(e => ['dzikir-pagi-19','dzikir-pagi-26'].includes(e.id)));
-  assert(!evening.some(e => ['dzikir-pagi-19','dzikir-pagi-26'].includes(e.id)));
+  assert(morning.some(e => e.id === 'dzikir-pagi-24' && e.pengulangan === 100));
+  assert(!evening.some(e => e.id === 'dzikir-pagi-24'), 'Daily istighfar must not become a second daily quota');
+  for (const list of [morning, evening]) {
+    assert(list.some(e => e.id === 'dzikir-pagi-19' && e.pengulangan === 7));
+    assert(list.some(e => e.id === 'dzikir-pagi-26' && e.pengulangan === 10));
+    assert(list.some(e => e.id === 'dzikir-pagi-20' && e.pengulangan === 10));
+  }
+  assert(morning.some(e => e.id === 'hisn-93-tahlil-100' && e.pengulangan === 100));
+  assert(morning.some(e => e.id === 'doa-menuntut-ilmu' && e.pengulangan === 1));
+  assert(!evening.some(e => ['hisn-93-tahlil-100','doa-menuntut-ilmu','dzikir-pagi-21'].includes(e.id)));
+  const chapter = require('../data/dhikr-source-manifest.json');
+  assert.deepEqual(chapter.items.map(e => e.hisn), Array.from({length:24}, (_, i) => i + 75));
+  for (const source of chapter.items) for (const id of source.entry_ids) {
+    assert([...morning, ...evening].some(e => e.id === id), `Missing Hisn ${source.hisn}: ${id}`);
+  }
+  for (const list of [morning, evening]) {
+    assert.deepEqual(list.map(e => e.urutan), Array.from({length:list.length}, (_, i) => i + 1));
+    for (const e of list) assert.deepEqual(publicationIssues(e), []);
+  }
+  assert(corpus.find(e => e.id === 'dzikir-pagi-19').sumber.derajat.includes('maudhu'));
+  assert(corpus.find(e => e.id === 'dzikir-pagi-26').sumber.derajat.includes('daif'));
+  assert(corpus.find(e => e.id === 'dzikir-pagi-11').arab.endsWith('إِلَى مُسْلِمٍ'));
+  // Existing language-neutral IDs still restore the same reading/count after the list expands.
+  const existing = {id:'dzikir-pagi-10',index:8};
+  assert.equal(morning[dhikrIndex(morning, existing)].id, existing.id);
   assert(evening.some(e => e.id === 'dzikir-petang-16' && e.pengulangan === 1));
   assert(morning.some(e => e.id === 'dzikir-pagi-16' && e.pengulangan === 4));
   assert(evening.some(e => e.id === 'dzikir-petang-17' && e.pengulangan === 4));
@@ -177,7 +199,9 @@ assert.equal(routeLocale('/tadabur/duas-258'), 'id');
   assert(evening.some(e => e.id === 'dzikir-petang-18' && e.pengulangan === 1));
   assert(corpus.find(e => e.id === 'dzikir-pagi-16').arab.includes('وَحْدَكَ'));
   assert(!corpus.find(e => e.id === 'dzikir-pagi-16').arab.includes('وَحْدَهُ'));
-  assert(!corpus.some(e => ['duas-375', 'dzikir-pagi-18', 'dzikir-petang-20'].includes(e.id)));
+  assert(!corpus.some(e => e.id === 'duas-375'));
+  assert(morning.some(e => e.id === 'dzikir-pagi-18'));
+  assert(evening.some(e => e.id === 'dzikir-petang-20'));
   assert((await retrieve('selesai wudu memohon tobat dan kesucian', 12)).some(e => e.entry.id === 'duas-158'));
   // A comparative Arafah route does not lift this entry's explicit morning/evening limit.
   assert(!(await retrieve('tahlil hari arafah wukuf', 12)).some(e => e.entry.id === 'dzikir-pagi-20'));
@@ -275,8 +299,8 @@ assert.equal(routeLocale('/tadabur/duas-258'), 'id');
     semanticCalls++;
     const request = JSON.parse(options.body);
     const catalog = JSON.parse(request.messages[1].content).kandidat;
-    assert.equal(catalog.length, 139);
-    assert(!catalog.some(e => e.jenis === 'ayat_renungan' || ['dzikir-pagi-18','dzikir-petang-20'].includes(e.id)));
+    assert.equal(catalog.length, 142);
+    assert(!catalog.some(e => e.jenis === 'ayat_renungan'));
     assert(catalog.every(e => e.makna && e.konteks));
     assert.equal(JSON.parse(request.messages[2].content).situasi, 'zxqvvv');
     return Response.json({ choices: [{ message: { content: JSON.stringify({ tidak_cocok: false, pilihan: [{id:sample.id, arab:'fabricated', arti:'fabricated', sumber:{url:'https://fake.invalid'}}] }) } }] });
@@ -359,7 +383,7 @@ assert.equal(routeLocale('/tadabur/duas-258'), 'id');
   }
   assert.equal((await dhikr(new NextRequest('http://localhost/api/dzikir?jenis=invalid'))).status, 400);
   assert.equal((await collection(new NextRequest('http://localhost/api/koleksi?ids=bad%22id'))).status, 400);
-  const unavailable = await collection(new NextRequest('http://localhost/api/koleksi?ids=dzikir-pagi-18,duas-375'));
+  const unavailable = await collection(new NextRequest('http://localhost/api/koleksi?ids=duas-375'));
   assert.deepEqual((await unavailable.json()).hasil, []);
   const readingCollection = await collection(new NextRequest('http://localhost/api/koleksi?ids=duas-258,quran-dua-13-28'));
   assert.deepEqual((await readingCollection.json()).hasil, []);

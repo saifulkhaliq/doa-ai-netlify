@@ -3,8 +3,10 @@
   "doa": [
     {
       "id": "dzikir-pagi-7",
-      "arab": "اللَّهُمَّ بِكَ أَصْبَحْنَا، وَبِكَ أَمْسَيْنَا، وَبِكَ نَحْيَا، وَبِكَ نَمُوتُ وَإِلَيْكَ النُّشُورُ",
-      "arti": "Ya Allah, dengan rahmat dan pertolongan-Mu kami memasuki waktu pagi, dan dengan rahmat dan pertolongan-Mu kami memasuki waktu sore. Dengan rahmat dan pertolongan-Mu kami hidup dan dengan kehendak-Mu kami mati. Dan kepada-Mu kebangkitan (bagi semua makhluk).",
+      "judul": "Memasuki pagi dengan pertolongan Allah",
+      "judul_en": "Entering morning with Allah’s help",
+      "situasi": "Dzikir pagi",
+      "situasi_en": "Remembrance in the morning",
       "tags": [
         "memulai-hari",
         "hisn-al-muslim",
@@ -16,10 +18,14 @@
         "bangun-tidur",
         "dzikir",
         "hidup-mati",
-        "pagi"
+        "pagi",
+        "morning"
       ],
-      "judul": "Memasuki pagi dengan pertolongan Allah",
-      "status": "disetujui",
+      "arab": "اللَّهُمَّ بِكَ أَصْبَحْنَا، وَبِكَ أَمْسَيْنَا، وَبِكَ نَحْيَا، وَبِكَ نَمُوتُ وَإِلَيْكَ النُّشُورُ",
+      "transliterasi": "Allāhumma bika aṣbaḥnā, wabika amsainā, wabika naḥyā, wabika namūtu wa’ilaika al-nusyūru",
+      "transliterasi_en": "Allāhumma bika aṣbaḥnā, wabika amsaynā, wabika naḥyā, wabika namūtu waʾilayka al-nushūru",
+      "arti": "Ya Allah, dengan rahmat dan pertolongan-Mu kami memasuki waktu pagi, dan dengan rahmat dan pertolongan-Mu kami memasuki waktu sore. Dengan rahmat dan pertolongan-Mu kami hidup dan dengan kehendak-Mu kami mati. Dan kepada-Mu kebangkitan (bagi semua makhluk).",
+      "arti_en": "O Allah, by Your mercy and Your aid we enter the morning, and by Your mercy and Your aid we enter the evening. By Your mercy and Your aid we live, and by Your will we die, and to You is the resurrection.",
       "sumber": {
         "url": "https://sunnah.com/hisn:78",
         "kitab": "Hisn al-Muslim",
@@ -31,25 +37,12 @@
         "catatan_en": "Wording follows Hisn 78: al-nushur in the morning and al-masir in the evening. The checked Abu Dawud 5068 and al-Tirmidhi 3391 versions differ in their endings; these variants are documented separately.",
         "derajat_en": "Sahih (al-Albani, as cited in Hisn)"
       },
-      "arti_en": "O Allah, by Your mercy and Your aid we enter the morning, and by Your mercy and Your aid we enter the evening. By Your mercy and Your aid we live, and by Your will we die, and to You is the resurrection.",
       "konteks": "Dibaca pada pagi dengan penutup tentang kebangkitan menurut Hisn 78. Jadwal menampilkan satu pembacaan; rujukan ini tidak menetapkan pengulangan khusus.",
-      "situasi": "Memasuki pagi dengan pertolongan Allah",
-      "judul_en": "Entering morning with Allah’s help",
-      "created_at": "2026-10-13T10:57:35.746312+00:00",
       "konteks_en": "Recited in the morning with the ending about resurrection according to Hisn 78. The schedule presents one recitation; this reference assigns no special repeated count.",
-      "situasi_en": "Entering morning with Allah’s help",
-      "updated_at": "2026-10-16 13:56:15.071127+00",
-      "sumber_asal": "https://github.com/kanglerian/api-dzikir-pagi-petang (dzikr.json, MIT)",
-      "diambil_pada": "2026-10-13",
+      "status": "disetujui",
+      "catatan_telaah": "Telaah berbantuan AI, 5 November 2026: dicocokkan dengan bab 27, Hisn 78, pada situs resmi penulis. Lafaz/tasykil, transliterasi ID–EN, arti, situasi, konteks, waktu dan hitungan ditelaah. Disetujui untuk publikasi sesuai permintaan eksplisit pengguna 5 November 2026 untuk melengkapi bab ini dan deploy. Status editorial bukan penilaian sahih baru atau sertifikasi ulama; perbedaan derajat tetap ditampilkan. Keputusan lama diarsipkan dalam bukti telaah.",
       "ditelaah_oleh": "Codex — telaah berbantuan AI",
-      "transliterasi": "Allāhumma bika aṣbaḥnā, wabika amsainā, wabika naḥyā, wabika namūtu wa’ilaika al-nusyūru",
-      "catatan_telaah": "Telaah berbantuan AI: sumber, penilaian riwayat, kesesuaian lafaz dan dua bahasa diperiksa; konteks dibatasi sesuai riwayat. Tahap 9: Hisn 78: pagi berakhir an-nusyur, sesuai Abu Dawud 5068 untuk lafaz pagi. Tirmidzi 3391 pada halaman yang diperiksa menampilkan penutup berbeda; varian tidak dicampur. Tampil sekali, bukan hitungan berulang khusus.",
-      "transliterasi_en": "Allāhumma bika aṣbaḥnā, wabika amsaynā, wabika naḥyā, wabika namūtu waʾilayka al-nushūru",
-      "butuh_terjemahan_id": false,
-      "status_verifikasi": "terverifikasi",
-      "jenis_materi": "dzikir",
-      "duplicate_of": null,
-      "ditelaah_pada": "2026-10-16 13:55:35.686913+00",
+      "ditelaah_pada": "2026-11-05T03:18:10.476913+00:00",
       "bukti_telaah": [
         {
           "url": "https://sunnah.com/hisn/79",
@@ -66,13 +59,49 @@
         {
           "url": "https://sunnah.com/tirmidhi:3391",
           "catatan": "Tahap 9: Hisn 78: pagi berakhir an-nusyur, sesuai Abu Dawud 5068 untuk lafaz pagi. Tirmidzi 3391 pada halaman yang diperiksa menampilkan penutup berbeda; varian tidak dicampur. Tampil sekali, bukan hitungan berulang khusus."
+        },
+        {
+          "url": "https://binwahaf.com/ar/audio-book-lesson/1118/",
+          "type": "previous_editorial_state",
+          "catatan": "Arsip sebelum pelengkapan bab 27 pada 5 November 2026; bukan keputusan saat ini.",
+          "previous_editorial_state": {
+            "status": "disetujui",
+            "status_verifikasi": "terverifikasi",
+            "sumber": {
+              "url": "https://sunnah.com/hisn:78",
+              "kitab": "Hisn al-Muslim",
+              "nomor": "78",
+              "catatan": "Lafaz mengikuti Hisn 78: an-nusyur pada pagi, al-masir pada petang. Penutup pada Abu Dawud 5068 dan Tirmidzi 3391 yang diperiksa berbeda; varian ditampilkan terpisah dalam bukti telaah.",
+              "derajat": "Sahih (al-Albani, dalam rujukan Hisn)",
+              "kitab_en": "Hisn al-Muslim",
+              "nomor_en": "78",
+              "catatan_en": "Wording follows Hisn 78: al-nushur in the morning and al-masir in the evening. The checked Abu Dawud 5068 and al-Tirmidhi 3391 versions differ in their endings; these variants are documented separately.",
+              "derajat_en": "Sahih (al-Albani, as cited in Hisn)"
+            },
+            "konteks": "Dibaca pada pagi dengan penutup tentang kebangkitan menurut Hisn 78. Jadwal menampilkan satu pembacaan; rujukan ini tidak menetapkan pengulangan khusus.",
+            "konteks_en": "Recited in the morning with the ending about resurrection according to Hisn 78. The schedule presents one recitation; this reference assigns no special repeated count.",
+            "catatan_telaah": "Telaah berbantuan AI: sumber, penilaian riwayat, kesesuaian lafaz dan dua bahasa diperiksa; konteks dibatasi sesuai riwayat. Tahap 9: Hisn 78: pagi berakhir an-nusyur, sesuai Abu Dawud 5068 untuk lafaz pagi. Tirmidzi 3391 pada halaman yang diperiksa menampilkan penutup berbeda; varian tidak dicampur. Tampil sekali, bukan hitungan berulang khusus.",
+            "ditelaah_pada": "2026-10-16 13:55:35.686913+00"
+          }
+        },
+        {
+          "url": "https://binwahaf.com/ar/audio-book-lesson/1118/",
+          "catatan": "Hisn 78: lafaz dan varian waktu diperiksa; jumlah 1; cakupan pagi/petang menurut jadwal. Terjemahan dan transliterasi disusun/ditelaah DOA-AI dengan bantuan AI, bukan disalin dari terjemahan situs."
         }
-      ]
+      ],
+      "status_verifikasi": "terverifikasi",
+      "jenis_materi": "dzikir",
+      "sumber_asal": "https://binwahaf.com/ar/audio-book-lesson/1118/",
+      "diambil_pada": "2026-11-05",
+      "butuh_terjemahan_id": false,
+      "duplicate_of": null
     },
     {
       "id": "dzikir-pagi-8",
-      "arab": "اللَّهُمَّ أَنْتَ رَبِّي لَا إِلَهَ إِلَّا أَنْتَ، خَلَقْتَنِي وَأَنَا عَبْدُكَ، وَأَنَا عَلَى عَهْدِكَ وَوَعْدِكَ مَا اسْتَطَعْتُ، أَعُوذُ بِكَ مِنْ شَرِّ مَا صَنَعْتُ، أَبُوءُ لَكَ بِنِعْمَتِكَ عَلَيَّ، وَأَبُوءُ لَكَ بِذَنْبِي فَاغْفِرْ لِي فَإِنَّهُ لَا يَغْفِرُ الذُّنُوبَ إِلَّا أَنْتَ",
-      "arti": "Ya Allah, Engkaulah Tuhanku; tiada yang berhak disembah selain Engkau. Engkau menciptakanku dan aku hamba-Mu. Aku berpegang pada perjanjian dan janji-Mu sejauh kemampuanku. Aku berlindung kepada-Mu dari keburukan yang telah kuperbuat. Aku mengakui nikmat-Mu kepadaku dan mengakui dosaku di hadapan-Mu. Maka ampunilah aku, karena tiada yang dapat mengampuni dosa selain Engkau.",
+      "judul": "Sayyidul Istigfar",
+      "judul_en": "The foremost prayer for forgiveness",
+      "situasi": "Dzikir pagi dan petang",
+      "situasi_en": "Remembrance in the morning and evening",
       "tags": [
         "taubat",
         "ampunan",
@@ -85,40 +114,32 @@
         "dzikir",
         "sayyidul-istighfar",
         "pagi",
-        "petang"
+        "petang",
+        "morning",
+        "evening"
       ],
-      "judul": "Sayyidul Istigfar",
-      "status": "disetujui",
-      "sumber": {
-        "kitab": "Sahih al-Bukhari",
-        "kitab_en": "Sahih al-Bukhari",
-        "nomor": "6306",
-        "nomor_en": "6306",
-        "derajat": "Sahih",
-        "derajat_en": "Sahih",
-        "url": "https://sunnah.com/bukhari:6306",
-        "catatan": "Lafaz dan konteks dicocokkan dengan rujukan. Transliterasi merupakan bantuan baca, bukan pengganti tajwid.",
-        "catatan_en": "Wording and context checked against the reference. Transliteration is a reading aid, not a substitute for tajwid."
-      },
-      "arti_en": "O Allah, You are my Lord; none deserves worship but You. You created me and I am Your servant. I hold to Your covenant and promise as far as I am able. I seek refuge in You from the evil I have done. I acknowledge Your blessings upon me and admit my sins before You. Forgive me, for none forgives sins but You.",
-      "konteks": "Sayyidul Istigfar dalam Bukhari 6306 dibaca pada siang atau malam dengan keyakinan terhadap isinya. Jadwal pagi-petang menampilkan satu pembacaan; matan tidak menetapkan hitungan berulang khusus. Keutamaannya tidak dipisahkan dari syarat keyakinan yang disebut riwayat.",
-      "situasi": "Sayyidul Istigfar",
-      "judul_en": "The foremost prayer for forgiveness",
-      "created_at": "2026-10-13T10:57:35.746312+00:00",
-      "konteks_en": "In Bukhari 6306, this foremost prayer for forgiveness is recited during the day or night with conviction in its meaning. The morning/evening schedule presents one recitation; the report assigns no special repeated count. Its stated virtue is kept together with the condition of conviction.",
-      "situasi_en": "The foremost prayer for forgiveness",
-      "updated_at": "2026-10-16 13:56:15.071127+00",
-      "sumber_asal": "https://github.com/kanglerian/api-dzikir-pagi-petang (dzikr.json, MIT)",
-      "diambil_pada": "2026-10-13",
-      "ditelaah_oleh": "Codex — telaah berbantuan AI",
+      "arab": "اللَّهُمَّ أَنْتَ رَبِّي لَا إِلَهَ إِلَّا أَنْتَ، خَلَقْتَنِي وَأَنَا عَبْدُكَ، وَأَنَا عَلَى عَهْدِكَ وَوَعْدِكَ مَا اسْتَطَعْتُ، أَعُوذُ بِكَ مِنْ شَرِّ مَا صَنَعْتُ، أَبُوءُ لَكَ بِنِعْمَتِكَ عَلَيَّ، وَأَبُوءُ لَكَ بِذَنْبِي فَاغْفِرْ لِي فَإِنَّهُ لَا يَغْفِرُ الذُّنُوبَ إِلَّا أَنْتَ",
       "transliterasi": "Allāhumma anta rabbī lā ilāha illā anta, khalaqtanī wa’anā ‘abduka, wa’anā ‘alā ‘ahdika wawa‘dika mā istaṭa‘tu, a‘ūżu bika min syarri mā ṣana‘tu, abū’u laka bini‘matika ‘alayya, wa’abū’u laka biżanbī faghfir lī fa’innahu lā yaghfiru al-żunūba illā anta",
-      "catatan_telaah": "Telaah berbantuan AI: sumber, penilaian riwayat, kesesuaian lafaz dan dua bahasa diperiksa; konteks dibatasi sesuai riwayat.  Pemeriksaan akhir lafaz dan terjemahan diperbarui. Tahap 9: Bukhari 6306: lafaz dan dua bahasa sesuai. Keutamaan menyebut keyakinan saat membaca pada siang/malam, bukan hitungan mekanis. Jadwal tampil sekali tanpa mengklaim angka khusus satu dari matan.",
       "transliterasi_en": "Allāhumma anta rabbī lā ilāha illā anta, khalaqtanī waʾanā ʿabduka, waʾanā ʿalā ʿahdika wawaʿdika mā istaṭaʿtu, aʿūdhu bika min sharri mā ṣanaʿtu, abūʾu laka biniʿmatika ʿalayya, waʾabūʾu laka bidhanbī faghfir lī faʾinnahu lā yaghfiru al-dhunūba illā anta",
-      "butuh_terjemahan_id": false,
-      "status_verifikasi": "terverifikasi",
-      "jenis_materi": "dzikir",
-      "duplicate_of": null,
-      "ditelaah_pada": "2026-10-16 13:55:35.686913+00",
+      "arti": "Ya Allah, Engkaulah Tuhanku; tiada yang berhak disembah selain Engkau. Engkau menciptakanku dan aku hamba-Mu. Aku berpegang pada perjanjian dan janji-Mu sejauh kemampuanku. Aku berlindung kepada-Mu dari keburukan yang telah kuperbuat. Aku mengakui nikmat-Mu kepadaku dan mengakui dosaku di hadapan-Mu. Maka ampunilah aku, karena tiada yang dapat mengampuni dosa selain Engkau.",
+      "arti_en": "O Allah, You are my Lord; none deserves worship but You. You created me and I am Your servant. I hold to Your covenant and promise as far as I am able. I seek refuge in You from the evil I have done. I acknowledge Your blessings upon me and admit my sins before You. Forgive me, for none forgives sins but You.",
+      "sumber": {
+        "url": "https://sunnah.com/bukhari:6306",
+        "kitab": "Sahih al-Bukhari",
+        "nomor": "6306",
+        "catatan": "Lafaz dan konteks dicocokkan dengan rujukan. Transliterasi merupakan bantuan baca, bukan pengganti tajwid.",
+        "derajat": "Sahih",
+        "kitab_en": "Sahih al-Bukhari",
+        "nomor_en": "6306",
+        "catatan_en": "Wording and context checked against the reference. Transliteration is a reading aid, not a substitute for tajwid.",
+        "derajat_en": "Sahih"
+      },
+      "konteks": "Sayyidul Istigfar dalam Bukhari 6306 dibaca pada siang atau malam dengan keyakinan terhadap isinya. Jadwal pagi-petang menampilkan satu pembacaan; matan tidak menetapkan hitungan berulang khusus. Keutamaannya tidak dipisahkan dari syarat keyakinan yang disebut riwayat.",
+      "konteks_en": "In Bukhari 6306, this foremost prayer for forgiveness is recited during the day or night with conviction in its meaning. The morning/evening schedule presents one recitation; the report assigns no special repeated count. Its stated virtue is kept together with the condition of conviction.",
+      "status": "disetujui",
+      "catatan_telaah": "Telaah berbantuan AI, 5 November 2026: dicocokkan dengan bab 27, Hisn 79, pada situs resmi penulis. Lafaz/tasykil, transliterasi ID–EN, arti, situasi, konteks, waktu dan hitungan ditelaah. Disetujui untuk publikasi sesuai permintaan eksplisit pengguna 5 November 2026 untuk melengkapi bab ini dan deploy. Status editorial bukan penilaian sahih baru atau sertifikasi ulama; perbedaan derajat tetap ditampilkan. Keputusan lama diarsipkan dalam bukti telaah.",
+      "ditelaah_oleh": "Codex — telaah berbantuan AI",
+      "ditelaah_pada": "2026-11-05T03:18:10.476913+00:00",
       "bukti_telaah": [
         {
           "url": "https://sunnah.com/bukhari:6306",
@@ -127,13 +148,49 @@
         {
           "url": "https://sunnah.com/bukhari:6306",
           "catatan": "Tahap 9: Bukhari 6306: lafaz dan dua bahasa sesuai. Keutamaan menyebut keyakinan saat membaca pada siang/malam, bukan hitungan mekanis. Jadwal tampil sekali tanpa mengklaim angka khusus satu dari matan."
+        },
+        {
+          "url": "https://binwahaf.com/ar/audio-book-lesson/1119/",
+          "type": "previous_editorial_state",
+          "catatan": "Arsip sebelum pelengkapan bab 27 pada 5 November 2026; bukan keputusan saat ini.",
+          "previous_editorial_state": {
+            "status": "disetujui",
+            "status_verifikasi": "terverifikasi",
+            "sumber": {
+              "url": "https://sunnah.com/bukhari:6306",
+              "kitab": "Sahih al-Bukhari",
+              "nomor": "6306",
+              "catatan": "Lafaz dan konteks dicocokkan dengan rujukan. Transliterasi merupakan bantuan baca, bukan pengganti tajwid.",
+              "derajat": "Sahih",
+              "kitab_en": "Sahih al-Bukhari",
+              "nomor_en": "6306",
+              "catatan_en": "Wording and context checked against the reference. Transliteration is a reading aid, not a substitute for tajwid.",
+              "derajat_en": "Sahih"
+            },
+            "konteks": "Sayyidul Istigfar dalam Bukhari 6306 dibaca pada siang atau malam dengan keyakinan terhadap isinya. Jadwal pagi-petang menampilkan satu pembacaan; matan tidak menetapkan hitungan berulang khusus. Keutamaannya tidak dipisahkan dari syarat keyakinan yang disebut riwayat.",
+            "konteks_en": "In Bukhari 6306, this foremost prayer for forgiveness is recited during the day or night with conviction in its meaning. The morning/evening schedule presents one recitation; the report assigns no special repeated count. Its stated virtue is kept together with the condition of conviction.",
+            "catatan_telaah": "Telaah berbantuan AI: sumber, penilaian riwayat, kesesuaian lafaz dan dua bahasa diperiksa; konteks dibatasi sesuai riwayat.  Pemeriksaan akhir lafaz dan terjemahan diperbarui. Tahap 9: Bukhari 6306: lafaz dan dua bahasa sesuai. Keutamaan menyebut keyakinan saat membaca pada siang/malam, bukan hitungan mekanis. Jadwal tampil sekali tanpa mengklaim angka khusus satu dari matan.",
+            "ditelaah_pada": "2026-10-16 13:55:35.686913+00"
+          }
+        },
+        {
+          "url": "https://binwahaf.com/ar/audio-book-lesson/1119/",
+          "catatan": "Hisn 79: lafaz dan varian waktu diperiksa; jumlah 1; cakupan pagi/petang menurut jadwal. Terjemahan dan transliterasi disusun/ditelaah DOA-AI dengan bantuan AI, bukan disalin dari terjemahan situs."
         }
-      ]
+      ],
+      "status_verifikasi": "terverifikasi",
+      "jenis_materi": "dzikir",
+      "sumber_asal": "https://binwahaf.com/ar/audio-book-lesson/1119/",
+      "diambil_pada": "2026-11-05",
+      "butuh_terjemahan_id": false,
+      "duplicate_of": null
     },
     {
       "id": "dzikir-pagi-9",
-      "arab": "اللَّهُمَّ عَافِنِي فِي بَدَنِي، اللَّهُمَّ عَافِنِي فِي سَمْعِي، اللَّهُمَّ عَافِنِي فِي بَصَرِي، لَا إِلَهَ إِلَّا أَنْتَ. اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْكُفْرِ وَالْفَقْرِ، اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ عَذَابِ الْقَبْرِ، لَا إِلَهَ إِلَّا أَنْتَ",
-      "arti": "Ya Allah, karuniakan kesehatan pada tubuhku, pendengaranku, dan penglihatanku. Tiada yang berhak disembah selain Engkau. Ya Allah, aku berlindung kepada-Mu dari kekufuran dan kemiskinan. Ya Allah, aku berlindung kepada-Mu dari azab kubur. Tiada yang berhak disembah selain Engkau.",
+      "judul": "Memohon kesehatan dan perlindungan",
+      "judul_en": "Asking for well-being and protection",
+      "situasi": "Dzikir pagi dan petang",
+      "situasi_en": "Remembrance in the morning and evening",
       "tags": [
         "tubuh-sehat",
         "pendengaran",
@@ -150,40 +207,32 @@
         "takut",
         "dzikir",
         "pagi",
-        "petang"
+        "petang",
+        "morning",
+        "evening"
       ],
-      "judul": "Memohon kesehatan dan perlindungan",
-      "status": "disetujui",
-      "sumber": {
-        "kitab": "Sunan Abu Dawud",
-        "kitab_en": "Sunan Abi Dawud",
-        "nomor": "5090",
-        "nomor_en": "5090",
-        "derajat": "Hasan sanadnya (al-Albani)",
-        "derajat_en": "Hasan chain (al-Albani)",
-        "url": "https://sunnah.com/abudawud:5090",
-        "catatan": "Lafaz dan konteks dicocokkan dengan rujukan. Transliterasi merupakan bantuan baca, bukan pengganti tajwid.",
-        "catatan_en": "Wording and context checked against the reference. Transliteration is a reading aid, not a substitute for tajwid."
-      },
-      "arti_en": "O Allah, grant well-being to my body, my hearing and my sight. None deserves worship but You. O Allah, I seek refuge in You from disbelief and poverty. O Allah, I seek refuge in You from the punishment of the grave. None deserves worship but You.",
-      "konteks": "Dibaca tiga kali pada pagi dan tiga kali pada petang menurut Abu Dawud 5090. Rangkaian memohon afiat serta perlindungan dari kekufuran, kemiskinan dan azab kubur sama-sama disebut dalam riwayat.",
-      "situasi": "Memohon kesehatan dan perlindungan",
-      "judul_en": "Asking for well-being and protection",
-      "created_at": "2026-10-13T10:57:35.746312+00:00",
-      "konteks_en": "Recited three times in the morning and three times in the evening according to Abu Dawud 5090. The report includes both the requests for well-being and refuge from disbelief, poverty and the punishment of the grave.",
-      "situasi_en": "Asking for well-being and protection",
-      "updated_at": "2026-10-16 13:56:15.071127+00",
-      "sumber_asal": "https://github.com/kanglerian/api-dzikir-pagi-petang (dzikr.json, MIT)",
-      "diambil_pada": "2026-10-13",
-      "ditelaah_oleh": "Codex — telaah berbantuan AI",
+      "arab": "اللَّهُمَّ عَافِنِي فِي بَدَنِي، اللَّهُمَّ عَافِنِي فِي سَمْعِي، اللَّهُمَّ عَافِنِي فِي بَصَرِي، لَا إِلَهَ إِلَّا أَنْتَ. اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْكُفْرِ وَالْفَقْرِ، اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ عَذَابِ الْقَبْرِ، لَا إِلَهَ إِلَّا أَنْتَ",
       "transliterasi": "Allāhumma ‘āfinī fī badanī, Allāhumma ‘āfinī fī sam‘ī, Allāhumma ‘āfinī fī baṣarī, lā ilāha illā anta. Allāhumma innī a‘ūżu bika mina al-kufri wa-al-faqri, Allāhumma innī a‘ūżu bika min ‘ażābi al-qabri, lā ilāha illā anta",
-      "catatan_telaah": "Telaah berbantuan AI: sumber, penilaian riwayat, kesesuaian lafaz dan dua bahasa diperiksa; konteks dibatasi sesuai riwayat.  Pemeriksaan akhir lafaz dan terjemahan diperbarui. Tahap 9: Abu Dawud 5090: dua rangkaian permohonan dan tiga kali pagi serta petang sesuai. Hasan sanadnya al-Albani dipertahankan; tidak disederhanakan menjadi sahih.",
       "transliterasi_en": "Allāhumma ʿāfinī fī badanī, Allāhumma ʿāfinī fī samʿī, Allāhumma ʿāfinī fī baṣarī, lā ilāha illā anta. Allāhumma innī aʿūdhu bika mina al-kufri wa-al-faqri, Allāhumma innī aʿūdhu bika min ʿadhābi al-qabri, lā ilāha illā anta",
-      "butuh_terjemahan_id": false,
-      "status_verifikasi": "terverifikasi",
-      "jenis_materi": "dzikir",
-      "duplicate_of": null,
-      "ditelaah_pada": "2026-10-16 13:55:35.686913+00",
+      "arti": "Ya Allah, karuniakan kesehatan pada tubuhku, pendengaranku, dan penglihatanku. Tiada yang berhak disembah selain Engkau. Ya Allah, aku berlindung kepada-Mu dari kekufuran dan kemiskinan. Ya Allah, aku berlindung kepada-Mu dari azab kubur. Tiada yang berhak disembah selain Engkau.",
+      "arti_en": "O Allah, grant well-being to my body, my hearing and my sight. None deserves worship but You. O Allah, I seek refuge in You from disbelief and poverty. O Allah, I seek refuge in You from the punishment of the grave. None deserves worship but You.",
+      "sumber": {
+        "url": "https://sunnah.com/abudawud:5090",
+        "kitab": "Sunan Abu Dawud",
+        "nomor": "5090",
+        "catatan": "Lafaz dan konteks dicocokkan dengan rujukan. Transliterasi merupakan bantuan baca, bukan pengganti tajwid.",
+        "derajat": "Hasan sanadnya (al-Albani)",
+        "kitab_en": "Sunan Abi Dawud",
+        "nomor_en": "5090",
+        "catatan_en": "Wording and context checked against the reference. Transliteration is a reading aid, not a substitute for tajwid.",
+        "derajat_en": "Hasan chain (al-Albani)"
+      },
+      "konteks": "Dibaca tiga kali pada pagi dan tiga kali pada petang menurut Abu Dawud 5090. Rangkaian memohon afiat serta perlindungan dari kekufuran, kemiskinan dan azab kubur sama-sama disebut dalam riwayat.",
+      "konteks_en": "Recited three times in the morning and three times in the evening according to Abu Dawud 5090. The report includes both the requests for well-being and refuge from disbelief, poverty and the punishment of the grave.",
+      "status": "disetujui",
+      "catatan_telaah": "Telaah berbantuan AI, 5 November 2026: dicocokkan dengan bab 27, Hisn 82, pada situs resmi penulis. Lafaz/tasykil, transliterasi ID–EN, arti, situasi, konteks, waktu dan hitungan ditelaah. Disetujui untuk publikasi sesuai permintaan eksplisit pengguna 5 November 2026 untuk melengkapi bab ini dan deploy. Status editorial bukan penilaian sahih baru atau sertifikasi ulama; perbedaan derajat tetap ditampilkan. Keputusan lama diarsipkan dalam bukti telaah.",
+      "ditelaah_oleh": "Codex — telaah berbantuan AI",
+      "ditelaah_pada": "2026-11-05T03:18:10.476913+00:00",
       "bukti_telaah": [
         {
           "url": "https://sunnah.com/abudawud:5090",
@@ -192,13 +241,49 @@
         {
           "url": "https://sunnah.com/abudawud:5090",
           "catatan": "Tahap 9: Abu Dawud 5090: dua rangkaian permohonan dan tiga kali pagi serta petang sesuai. Hasan sanadnya al-Albani dipertahankan; tidak disederhanakan menjadi sahih."
+        },
+        {
+          "url": "https://binwahaf.com/ar/audio-book-lesson/1122/",
+          "type": "previous_editorial_state",
+          "catatan": "Arsip sebelum pelengkapan bab 27 pada 5 November 2026; bukan keputusan saat ini.",
+          "previous_editorial_state": {
+            "status": "disetujui",
+            "status_verifikasi": "terverifikasi",
+            "sumber": {
+              "url": "https://sunnah.com/abudawud:5090",
+              "kitab": "Sunan Abu Dawud",
+              "nomor": "5090",
+              "catatan": "Lafaz dan konteks dicocokkan dengan rujukan. Transliterasi merupakan bantuan baca, bukan pengganti tajwid.",
+              "derajat": "Hasan sanadnya (al-Albani)",
+              "kitab_en": "Sunan Abi Dawud",
+              "nomor_en": "5090",
+              "catatan_en": "Wording and context checked against the reference. Transliteration is a reading aid, not a substitute for tajwid.",
+              "derajat_en": "Hasan chain (al-Albani)"
+            },
+            "konteks": "Dibaca tiga kali pada pagi dan tiga kali pada petang menurut Abu Dawud 5090. Rangkaian memohon afiat serta perlindungan dari kekufuran, kemiskinan dan azab kubur sama-sama disebut dalam riwayat.",
+            "konteks_en": "Recited three times in the morning and three times in the evening according to Abu Dawud 5090. The report includes both the requests for well-being and refuge from disbelief, poverty and the punishment of the grave.",
+            "catatan_telaah": "Telaah berbantuan AI: sumber, penilaian riwayat, kesesuaian lafaz dan dua bahasa diperiksa; konteks dibatasi sesuai riwayat.  Pemeriksaan akhir lafaz dan terjemahan diperbarui. Tahap 9: Abu Dawud 5090: dua rangkaian permohonan dan tiga kali pagi serta petang sesuai. Hasan sanadnya al-Albani dipertahankan; tidak disederhanakan menjadi sahih.",
+            "ditelaah_pada": "2026-10-16 13:55:35.686913+00"
+          }
+        },
+        {
+          "url": "https://binwahaf.com/ar/audio-book-lesson/1122/",
+          "catatan": "Hisn 82: lafaz dan varian waktu diperiksa; jumlah 3; cakupan pagi/petang menurut jadwal. Terjemahan dan transliterasi disusun/ditelaah DOA-AI dengan bantuan AI, bukan disalin dari terjemahan situs."
         }
-      ]
+      ],
+      "status_verifikasi": "terverifikasi",
+      "jenis_materi": "dzikir",
+      "sumber_asal": "https://binwahaf.com/ar/audio-book-lesson/1122/",
+      "diambil_pada": "2026-11-05",
+      "butuh_terjemahan_id": false,
+      "duplicate_of": null
     },
     {
       "id": "dzikir-pagi-10",
-      "arab": "اللَّهُمَّ إِنِّي أَسْأَلُكَ الْعَفْوَ وَالْعَافِيَةَ فِي الدُّنْيَا وَالْآخِرَةِ، اللَّهُمَّ إِنِّي أَسْأَلُكَ الْعَفْوَ وَالْعَافِيَةَ فِي دِينِي وَدُنْيَايَ وَأَهْلِي وَمَالِي، اللَّهُمَّ اسْتُرْ عَوْرَاتِي وَآمِنْ رَوْعَاتِي، اللَّهُمَّ احْفَظْنِي مِنْ بَيْنِ يَدَيَّ، وَمِنْ خَلْفِي، وَعَنْ يَمِينِي، وَعَنْ شِمَالِي، وَمِنْ فَوْقِي، وَأَعُوذُ بِعَظَمَتِكَ أَنْ أُغْتَالَ مِنْ تَحْتِي",
-      "arti": "Ya Allah, aku memohon pemaafan dan keselamatan di dunia dan akhirat. Aku memohon pemaafan dan keselamatan dalam agamaku, kehidupan duniaku, keluargaku, dan hartaku. Tutupilah aibku dan tenteramkanlah rasa takutku. Lindungilah aku dari depan, belakang, kanan, kiri, dan dari atasku. Aku berlindung dengan keagungan-Mu agar tidak dibinasakan dari bawahku.",
+      "judul": "Memohon keselamatan dunia dan akhirat",
+      "judul_en": "Asking for well-being in this life and the next",
+      "situasi": "Dzikir pagi dan petang",
+      "situasi_en": "Remembrance in the morning and evening",
       "tags": [
         "kesehatan",
         "dunia-akhirat",
@@ -211,10 +296,15 @@
         "bangun-tidur",
         "dzikir",
         "pagi",
-        "petang"
+        "petang",
+        "morning",
+        "evening"
       ],
-      "judul": "Memohon keselamatan dunia dan akhirat",
-      "status": "disetujui",
+      "arab": "اللَّهُمَّ إِنِّي أَسْأَلُكَ الْعَفْوَ وَالْعَافِيَةَ فِي الدُّنْيَا وَالْآخِرَةِ، اللَّهُمَّ إِنِّي أَسْأَلُكَ الْعَفْوَ وَالْعَافِيَةَ فِي دِينِي وَدُنْيَايَ وَأَهْلِي وَمَالِي، اللَّهُمَّ اسْتُرْ عَوْرَاتِي وَآمِنْ رَوْعَاتِي، اللَّهُمَّ احْفَظْنِي مِنْ بَيْنِ يَدَيَّ، وَمِنْ خَلْفِي، وَعَنْ يَمِينِي، وَعَنْ شِمَالِي، وَمِنْ فَوْقِي، وَأَعُوذُ بِعَظَمَتِكَ أَنْ أُغْتَالَ مِنْ تَحْتِي",
+      "transliterasi": "Allāhumma innī as’aluka al-‘afwa wa-al-‘āfiyata fī al-dunyā wa-al-’ākhirati, Allāhumma innī as’aluka al-‘afwa wa-al-‘āfiyata fī dīnī wadunyāya wa’ahlī wamālī, Allāhumma ustur ‘aurātī wa’āmin rau‘ātī, Allāhumma iḥfaẓnī min baini yadayya, wamin khalfī, wa‘an yamīnī, wa‘an syimālī, wamin fauqī, wa’a‘ūżu bi‘aẓamatika an ughtāla min taḥtī",
+      "transliterasi_en": "Allāhumma innī asʾaluka al-ʿafwa wa-al-ʿāfiyata fī al-dunyā wa-al-ʾākhirati, Allāhumma innī asʾaluka al-ʿafwa wa-al-ʿāfiyata fī dīnī wadunyāya waʾahlī wamālī, Allāhumma ustur ʿawrātī waʾāmin rawʿātī, Allāhumma iḥfaẓnī min bayni yadayya, wamin khalfī, waʿan yamīnī, waʿan shimālī, wamin fawqī, waʾaʿūdhu biʿaẓamatika an ughtāla min taḥtī",
+      "arti": "Ya Allah, aku memohon pemaafan dan keselamatan di dunia dan akhirat. Aku memohon pemaafan dan keselamatan dalam agamaku, kehidupan duniaku, keluargaku, dan hartaku. Tutupilah aibku dan tenteramkanlah rasa takutku. Lindungilah aku dari depan, belakang, kanan, kiri, dan dari atasku. Aku berlindung dengan keagungan-Mu agar tidak dibinasakan dari bawahku.",
+      "arti_en": "O Allah, I ask for pardon and well-being in this life and the next, in my faith, worldly affairs, family and property. Cover my faults and calm my fears. Protect me from in front, behind, right, left and above. I seek refuge in Your greatness from being destroyed from beneath me.",
       "sumber": {
         "url": "https://sunnah.com/hisn:84",
         "kitab": "Hisn al-Muslim; Sunan Abu Dawud; Sunan Ibnu Majah",
@@ -226,25 +316,12 @@
         "catatan_en": "The full wording follows Hisn 84. Abu Dawud 5074 lacks al-afwa in the first opening; Ibn Majah 3871 lacks bi-azamatika at the ending. Both are underlying reports, rather than claims that every word is identical.",
         "derajat_en": "Underlying reports: sahih (al-Albani, Abu Dawud 5074; Darussalam, Ibn Majah 3871)"
       },
-      "arti_en": "O Allah, I ask for pardon and well-being in this life and the next, in my faith, worldly affairs, family and property. Cover my faults and calm my fears. Protect me from in front, behind, right, left and above. I seek refuge in Your greatness from being destroyed from beneath me.",
       "konteks": "Dibaca pada pagi dan petang. Susunan yang ditampilkan mengikuti Hisn 84, dengan varian pada Abu Dawud 5074 dan Ibnu Majah 3871 dicatat dalam sumber. Jadwal menampilkan satu pembacaan; kedua matan tidak menetapkan pengulangan khusus.",
-      "situasi": "Memohon keselamatan dunia dan akhirat",
-      "judul_en": "Asking for well-being in this life and the next",
-      "created_at": "2026-10-13T10:57:35.746312+00:00",
       "konteks_en": "Recited in the morning and evening. The displayed form follows Hisn 84, with variants in Abu Dawud 5074 and Ibn Majah 3871 documented in the source notes. The schedule presents one recitation; neither report assigns a special repeated count.",
-      "situasi_en": "Asking for well-being in this life and the next",
-      "updated_at": "2026-10-16 13:56:15.071127+00",
-      "sumber_asal": "https://github.com/kanglerian/api-dzikir-pagi-petang (dzikr.json, MIT)",
-      "diambil_pada": "2026-10-13",
+      "status": "disetujui",
+      "catatan_telaah": "Telaah berbantuan AI, 5 November 2026: dicocokkan dengan bab 27, Hisn 84, pada situs resmi penulis. Lafaz/tasykil, transliterasi ID–EN, arti, situasi, konteks, waktu dan hitungan ditelaah. Disetujui untuk publikasi sesuai permintaan eksplisit pengguna 5 November 2026 untuk melengkapi bab ini dan deploy. Status editorial bukan penilaian sahih baru atau sertifikasi ulama; perbedaan derajat tetap ditampilkan. Keputusan lama diarsipkan dalam bukti telaah.",
       "ditelaah_oleh": "Codex — telaah berbantuan AI",
-      "transliterasi": "Allāhumma innī as’aluka al-‘afwa wa-al-‘āfiyata fī al-dunyā wa-al-’ākhirati, Allāhumma innī as’aluka al-‘afwa wa-al-‘āfiyata fī dīnī wadunyāya wa’ahlī wamālī, Allāhumma ustur ‘aurātī wa’āmin rau‘ātī, Allāhumma iḥfaẓnī min baini yadayya, wamin khalfī, wa‘an yamīnī, wa‘an syimālī, wamin fauqī, wa’a‘ūżu bi‘aẓamatika an ughtāla min taḥtī",
-      "catatan_telaah": "Telaah berbantuan AI: sumber, penilaian riwayat, kesesuaian lafaz dan dua bahasa diperiksa; konteks dibatasi sesuai riwayat. Tahap 9: Lafaz lengkap mengikuti Hisn 84. Abu Dawud 5074 tidak memuat al-afwa pada pembukaan pertama; Ibnu Majah 3871 memuatnya tetapi tidak bi-azamatika pada penutup. Pemetaan varian dicatat, bukan diatribusikan verbatim seluruhnya ke satu matan. Rujukan penuh Hisn dan dua riwayat dasar dibedakan; tampil sekali tanpa hitungan berulang khusus.",
-      "transliterasi_en": "Allāhumma innī asʾaluka al-ʿafwa wa-al-ʿāfiyata fī al-dunyā wa-al-ʾākhirati, Allāhumma innī asʾaluka al-ʿafwa wa-al-ʿāfiyata fī dīnī wadunyāya waʾahlī wamālī, Allāhumma ustur ʿawrātī waʾāmin rawʿātī, Allāhumma iḥfaẓnī min bayni yadayya, wamin khalfī, waʿan yamīnī, waʿan shimālī, wamin fawqī, waʾaʿūdhu biʿaẓamatika an ughtāla min taḥtī",
-      "butuh_terjemahan_id": false,
-      "status_verifikasi": "terverifikasi",
-      "jenis_materi": "dzikir",
-      "duplicate_of": null,
-      "ditelaah_pada": "2026-10-16 13:55:35.686913+00",
+      "ditelaah_pada": "2026-11-05T03:18:10.476913+00:00",
       "bukti_telaah": [
         {
           "url": "https://sunnah.com/abudawud:5074",
@@ -261,8 +338,42 @@
         {
           "url": "https://sunnah.com/ibnmajah:3871",
           "catatan": "Tahap 9: Lafaz lengkap mengikuti Hisn 84. Abu Dawud 5074 tidak memuat al-afwa pada pembukaan pertama; Ibnu Majah 3871 memuatnya tetapi tidak bi-azamatika pada penutup. Pemetaan varian dicatat, bukan diatribusikan verbatim seluruhnya ke satu matan. Rujukan penuh Hisn dan dua riwayat dasar dibedakan; tampil sekali tanpa hitungan berulang khusus."
+        },
+        {
+          "url": "https://binwahaf.com/ar/audio-book-lesson/1124/",
+          "type": "previous_editorial_state",
+          "catatan": "Arsip sebelum pelengkapan bab 27 pada 5 November 2026; bukan keputusan saat ini.",
+          "previous_editorial_state": {
+            "status": "disetujui",
+            "status_verifikasi": "terverifikasi",
+            "sumber": {
+              "url": "https://sunnah.com/hisn:84",
+              "kitab": "Hisn al-Muslim; Sunan Abu Dawud; Sunan Ibnu Majah",
+              "nomor": "Hisn 84; Abu Dawud 5074; Ibnu Majah 3871",
+              "catatan": "Lafaz lengkap mengikuti Hisn 84. Abu Dawud 5074 tidak memuat al-afwa pada pembukaan pertama; Ibnu Majah 3871 tidak memuat bi-azamatika pada penutup. Keduanya menjadi riwayat dasar, bukan klaim setiap lafaz identik.",
+              "derajat": "Riwayat dasar: sahih (al-Albani, Abu Dawud 5074; Darussalam, Ibnu Majah 3871)",
+              "kitab_en": "Hisn al-Muslim; Sunan Abi Dawud; Sunan Ibn Majah",
+              "nomor_en": "Hisn 84; Abu Dawud 5074; Ibn Majah 3871",
+              "catatan_en": "The full wording follows Hisn 84. Abu Dawud 5074 lacks al-afwa in the first opening; Ibn Majah 3871 lacks bi-azamatika at the ending. Both are underlying reports, rather than claims that every word is identical.",
+              "derajat_en": "Underlying reports: sahih (al-Albani, Abu Dawud 5074; Darussalam, Ibn Majah 3871)"
+            },
+            "konteks": "Dibaca pada pagi dan petang. Susunan yang ditampilkan mengikuti Hisn 84, dengan varian pada Abu Dawud 5074 dan Ibnu Majah 3871 dicatat dalam sumber. Jadwal menampilkan satu pembacaan; kedua matan tidak menetapkan pengulangan khusus.",
+            "konteks_en": "Recited in the morning and evening. The displayed form follows Hisn 84, with variants in Abu Dawud 5074 and Ibn Majah 3871 documented in the source notes. The schedule presents one recitation; neither report assigns a special repeated count.",
+            "catatan_telaah": "Telaah berbantuan AI: sumber, penilaian riwayat, kesesuaian lafaz dan dua bahasa diperiksa; konteks dibatasi sesuai riwayat. Tahap 9: Lafaz lengkap mengikuti Hisn 84. Abu Dawud 5074 tidak memuat al-afwa pada pembukaan pertama; Ibnu Majah 3871 memuatnya tetapi tidak bi-azamatika pada penutup. Pemetaan varian dicatat, bukan diatribusikan verbatim seluruhnya ke satu matan. Rujukan penuh Hisn dan dua riwayat dasar dibedakan; tampil sekali tanpa hitungan berulang khusus.",
+            "ditelaah_pada": "2026-10-16 13:55:35.686913+00"
+          }
+        },
+        {
+          "url": "https://binwahaf.com/ar/audio-book-lesson/1124/",
+          "catatan": "Hisn 84: lafaz dan varian waktu diperiksa; jumlah 1; cakupan pagi/petang menurut jadwal. Terjemahan dan transliterasi disusun/ditelaah DOA-AI dengan bantuan AI, bukan disalin dari terjemahan situs."
         }
-      ]
+      ],
+      "status_verifikasi": "terverifikasi",
+      "jenis_materi": "dzikir",
+      "sumber_asal": "https://binwahaf.com/ar/audio-book-lesson/1124/",
+      "diambil_pada": "2026-11-05",
+      "butuh_terjemahan_id": false,
+      "duplicate_of": null
     }
   ]
 }

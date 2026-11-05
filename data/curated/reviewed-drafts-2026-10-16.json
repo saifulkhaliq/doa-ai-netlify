@@ -69,8 +69,8 @@
       "id": "dzikir-pagi-16",
       "judul": "Persaksian Tauhid di Waktu Pagi",
       "judul_en": "The Morning Testimony of Divine Unity",
-      "situasi": "Persaksian Tauhid di Waktu Pagi",
-      "situasi_en": "The Morning Testimony of Divine Unity",
+      "situasi": "Dzikir pagi",
+      "situasi_en": "Remembrance in the morning",
       "tags": [
         "dzikir-pagi",
         "persaksian",
@@ -79,7 +79,10 @@
         "arsy",
         "testimony",
         "morning",
-        "remembrance"
+        "remembrance",
+        "dzikir",
+        "hisn-al-muslim",
+        "pagi"
       ],
       "arab": "اللَّهُمَّ إِنِّي أَصْبَحْتُ أُشْهِدُكَ وَأُشْهِدُ حَمَلَةَ عَرْشِكَ، وَمَلَائِكَتَكَ وَجَمِيعَ خَلْقِكَ، أَنَّكَ أَنْتَ اللَّهُ لَا إِلَهَ إِلَّا أَنْتَ وَحْدَكَ لَا شَرِيكَ لَكَ، وَأَنَّ مُحَمَّدًا عَبْدُكَ وَرَسُولُكَ",
       "transliterasi": "Allāhumma innī aṣbaḥtu usyhiduka wa’usyhidu ḥamalata ‘arsyika, wamalā’ikataka wajamī‘a khalqika, annaka anta Allāhu lā ilāha illā anta waḥdaka lā syarīka laka, wa’anna muḥammadan ‘abduka warasūluka",
@@ -87,28 +90,22 @@
       "arti": "Ya Allah, pada pagi ini aku menjadikan Engkau, para pemikul Arasy-Mu, para malaikat-Mu, dan seluruh makhluk-Mu sebagai saksi bahwa Engkaulah Allah. Tidak ada tuhan yang berhak disembah selain Engkau semata, tanpa sekutu bagi-Mu, dan Muhammad adalah hamba serta utusan-Mu.",
       "arti_en": "O Allah, this morning I call You, the bearers of Your Throne, Your angels, and all Your creation to witness that You are Allah. None deserves worship but You alone, with no partner, and Muhammad is Your servant and Messenger.",
       "sumber": {
-        "url": "https://sunnah.com/hisn/81",
-        "kitab": "Hisn al-Muslim; Sunan Abu Dawud",
+        "url": "https://binwahaf.com/ar/audio-book-lesson/1120/",
+        "kitab": "Hisn al-Muslim; rujukan dan penilaian pembanding",
         "nomor": "80; Abu Dawud 5069",
-        "catatan": "Lafaz dari Hisn 80; empat kali mengikuti Ibnu Baz. Penilaian daif atas jalur Abu Dawud dicatat, tanpa menjanjikan hasil otomatis kepada pembaca.",
+        "catatan": "Empat kali dan varian pagi–petang mengikuti Hisn 80. Persetujuan editorial tidak berarti kesepakatan ulama atas sanad.",
         "derajat": "Hasan (Ibnu Baz); daif (al-Albani, jalur Abu Dawud)",
-        "kitab_en": "Hisn al-Muslim; Sunan Abi Dawud",
+        "kitab_en": "Hisn al-Muslim; comparative references and assessments",
         "nomor_en": "80; Abu Dawud 5069",
-        "catatan_en": "Wording from Hisn 80; four repetitions follow Ibn Baz. The weak grading of the Abu Dawud route is retained, without promising an automatic outcome.",
+        "catatan_en": "Four repetitions and morning/evening variants follow Hisn 80. Editorial approval does not mean scholarly consensus on the chain.",
         "derajat_en": "Hasan (Ibn Baz); weak (al-Albani, Abu Dawud route)"
       },
-      "konteks": "Persaksian tauhid pada waktu pagi, dibaca empat kali mengikuti penilaian hasan Ibnu Baz dalam Tuhfat al-Akhyar dan fatwa resminya no. 9399. Al-Albani menilai jalur Abu Dawud 5069 daif; perbedaan ini dipertahankan secara terbuka. Lafaz mengikuti Hisn 80, termasuk waḥdaka dan varian amsaytu ketika petang. Penilaian terverifikasi berarti lafaz dan atribusi penilaian telah diperiksa, bukan kesepakatan seluruh ulama.",
-      "konteks_en": "A testimony of faith in the morning, recited four times following Ibn Baz’s hasan grading in Tuhfat al-Akhyar and his official fatwa no. 9399. Al-Albani grades the Abu Dawud 5069 route weak; this disagreement remains explicit. The wording follows Hisn 80, including waḥdaka and the evening variant amsaytu. Verified means the wording and grading attribution were checked, not that all scholars agree.",
+      "konteks": "Persaksian tauhid pada pagi, empat kali menurut Hisn 80 pada situs resmi penulis. Sumber mengutip penghasanan Ibnu Baz, Tuhfat al-Akhyar hlm. 23; al-Albani menilai jalur Abu Dawud 5069 daif. Perbedaan penilaian ini tetap berlaku. Lafaz dan varian waktu mengikuti Hisn; tidak menjanjikan keselamatan otomatis.",
+      "konteks_en": "A testimony of faith in the morning, four times according to Hisn 80 on the author’s official site. It cites Ibn Baz’s hasan assessment in Tuhfat al-Akhyar p.23; al-Albani grades the Abu Dawud 5069 route weak. This disagreement remains. Wording and time variants follow Hisn; no automatic outcome is promised.",
       "status": "disetujui",
-      "catatan_telaah": "Tahap 3: diterbitkan mengikuti penilaian hasan Ibnu Baz yang terkonfirmasi pada fatwa resmi. Lafaz, transliterasi, dan arti diselaraskan; waḥdahu pada entri pagi dikoreksi menjadi waḥdaka. Perbedaan dengan al-Albani dinyatakan jelas.",
+      "catatan_telaah": "Telaah berbantuan AI, 5 November 2026: dicocokkan dengan bab 27, Hisn 80, pada situs resmi penulis. Lafaz/tasykil, transliterasi ID–EN, arti, situasi, konteks, waktu dan hitungan ditelaah. Disetujui untuk publikasi sesuai permintaan eksplisit pengguna 5 November 2026 untuk melengkapi bab ini dan deploy. Status editorial bukan penilaian sahih baru atau sertifikasi ulama; perbedaan derajat tetap ditampilkan. Keputusan lama diarsipkan dalam bukti telaah.",
       "ditelaah_oleh": "Codex — telaah berbantuan AI",
-      "sumber_asal": "https://github.com/kanglerian/api-dzikir-pagi-petang (dzikr.json, MIT)",
-      "diambil_pada": "2026-10-13",
-      "butuh_terjemahan_id": false,
-      "created_at": "2026-10-13 10:57:35.746312+00",
-      "updated_at": "2026-10-16 07:50:39.928109+00",
-      "jenis_materi": "dzikir",
-      "status_verifikasi": "terverifikasi",
+      "ditelaah_pada": "2026-11-05T03:18:10.476913+00:00",
       "bukti_telaah": [
         {
           "url": "https://binbaz.org.sa/fatwas/9399/دعاء-الصباح-والمساء-للعتق-من-النار",
@@ -121,17 +118,87 @@
         {
           "url": "https://sunnah.com/abudawud:5069",
           "catatan": "Jalur Abu Dawud dinilai daif oleh al-Albani; tidak disembunyikan dalam publikasi."
+        },
+        {
+          "date": "2026-10-31",
+          "type": "publication_policy_hold",
+          "catatan": "31 Oktober 2026: ditahan sesuai instruksi pengguna agar riwayat berstatus dhaif tidak dipublikasikan. Penilaian lemah atau perbedaan penilaian yang tercatat belum diselesaikan; label doa umum tidak dipakai untuk melewati aturan ini. Teks dan penilaian sumber dipertahankan.",
+          "catatan_en": "Held under the user’s no-weak-report publication rule. Recorded weak or conflicting assessments remain unresolved; relabelling a weak narration as a general prayer does not bypass this rule. Source text and assessments are preserved.",
+          "instruction": "Jangan publish yang berstatus dhaif"
+        },
+        {
+          "url": "https://sunnah.com/hisn/81",
+          "type": "previous_historical_decision_state",
+          "sumber": {
+            "url": "https://sunnah.com/hisn/81",
+            "kitab": "Hisn al-Muslim; Sunan Abu Dawud",
+            "nomor": "80; Abu Dawud 5069",
+            "catatan": "Lafaz dari Hisn 80; empat kali mengikuti Ibnu Baz. Penilaian daif atas jalur Abu Dawud dicatat, tanpa menjanjikan hasil otomatis kepada pembaca.",
+            "derajat": "Hasan (Ibnu Baz); daif (al-Albani, jalur Abu Dawud)",
+            "kitab_en": "Hisn al-Muslim; Sunan Abi Dawud",
+            "nomor_en": "80; Abu Dawud 5069",
+            "catatan_en": "Wording from Hisn 80; four repetitions follow Ibn Baz. The weak grading of the Abu Dawud route is retained, without promising an automatic outcome.",
+            "derajat_en": "Hasan (Ibn Baz); weak (al-Albani, Abu Dawud route)"
+          },
+          "konteks": "Persaksian tauhid pada waktu pagi, dibaca empat kali mengikuti penilaian hasan Ibnu Baz dalam Tuhfat al-Akhyar dan fatwa resminya no. 9399. Al-Albani menilai jalur Abu Dawud 5069 daif; perbedaan ini dipertahankan secara terbuka. Lafaz mengikuti Hisn 80, termasuk waḥdaka dan varian amsaytu ketika petang. Penilaian terverifikasi berarti lafaz dan atribusi penilaian telah diperiksa, bukan kesepakatan seluruh ulama.",
+          "konteks_en": "A testimony of faith in the morning, recited four times following Ibn Baz’s hasan grading in Tuhfat al-Akhyar and his official fatwa no. 9399. Al-Albani grades the Abu Dawud 5069 route weak; this disagreement remains explicit. The wording follows Hisn 80, including waḥdaka and the evening variant amsaytu. Verified means the wording and grading attribution were checked, not that all scholars agree.",
+          "review_batch": "corpus-historical-decision-clarification-20261101",
+          "ditelaah_oleh": "DOA-AI — telaah berbantuan AI",
+          "ditelaah_pada": "2026-10-31 09:29:34.987536+00",
+          "catatan_telaah": "Tahap 3: diterbitkan mengikuti penilaian hasan Ibnu Baz yang terkonfirmasi pada fatwa resmi. Lafaz, transliterasi, dan arti diselaraskan; waḥdahu pada entri pagi dikoreksi menjadi waḥdaka. Perbedaan dengan al-Albani dinyatakan jelas. 31 Oktober 2026: ditahan sesuai instruksi pengguna agar riwayat berstatus dhaif tidak dipublikasikan. Penilaian lemah atau perbedaan penilaian yang tercatat belum diselesaikan; label doa umum tidak dipakai untuk melewati aturan ini. Teks dan penilaian sumber dipertahankan.",
+          "status_verifikasi": "ditahan",
+          "previous_updated_at": "2026-10-31 09:29:34.987536+00"
+        },
+        {
+          "url": "https://github.com/saifulkhaliq/doa-ai-netlify/blob/main/docs/korpus-workflow.md",
+          "date": "2026-11-01",
+          "type": "current_policy_clarification",
+          "catatan": "Klarifikasi 1 November 2026: keputusan saat ini tetap draf/ditahan. Penilaian lemah atau perbedaan penilaian yang tercatat belum diselesaikan. Frasa diterbitkan, publikasi mengikuti, atau terverifikasi pada riwayat telaah lama adalah keputusan historis yang telah digantikan oleh penahanan 31 Oktober 2026. Konteks dua bahasa dan catatan sumber kini diberi batas historis yang jelas; penilaian ulama dan semua teks inti dipertahankan. Ini klarifikasi editorial, bukan takhrij baru. Codex — telaah berbantuan AI; tanpa persetujuan publikasi.",
+          "catatan_en": "The recorded weak assessment or grading disagreement remains unresolved. Earlier publication statements are explicitly historical. This is an editorial clarification, not fresh chain research. Current status remains held as draft under the user's policy.",
+          "review_batch": "corpus-historical-decision-clarification-20261101"
+        },
+        {
+          "url": "https://binwahaf.com/ar/audio-book-lesson/1120/",
+          "type": "previous_editorial_state",
+          "catatan": "Arsip sebelum pelengkapan bab 27 pada 5 November 2026; bukan keputusan saat ini.",
+          "previous_editorial_state": {
+            "status": "draf",
+            "status_verifikasi": "ditahan",
+            "sumber": {
+              "url": "https://sunnah.com/hisn/81",
+              "kitab": "Hisn al-Muslim; Sunan Abu Dawud",
+              "nomor": "80; Abu Dawud 5069",
+              "catatan": "Keputusan kini: draf/ditahan. Catatan sumber historis: Lafaz dari Hisn 80; empat kali mengikuti Ibnu Baz. Penilaian daif atas jalur Abu Dawud dicatat, tanpa menjanjikan hasil otomatis kepada pembaca.",
+              "derajat": "Hasan (Ibnu Baz); daif (al-Albani, jalur Abu Dawud)",
+              "kitab_en": "Hisn al-Muslim; Sunan Abi Dawud",
+              "nomor_en": "80; Abu Dawud 5069",
+              "catatan_en": "Current decision: held as draft. Historical source note: Wording from Hisn 80; four repetitions follow Ibn Baz. The weak grading of the Abu Dawud route is retained, without promising an automatic outcome.",
+              "derajat_en": "Hasan (Ibn Baz); weak (al-Albani, Abu Dawud route)"
+            },
+            "konteks": "Keputusan saat ini (1 November 2026): tetap draf/ditahan. Penilaian lemah atau perbedaan penilaian yang tercatat belum diselesaikan. Uraian berikut bersifat historis; pernyataan publikasi/verifikasi di dalamnya bukan keputusan yang berlaku sekarang: Persaksian tauhid pada waktu pagi, dibaca empat kali mengikuti penilaian hasan Ibnu Baz dalam Tuhfat al-Akhyar dan fatwa resminya no. 9399. Al-Albani menilai jalur Abu Dawud 5069 daif; perbedaan ini dipertahankan secara terbuka. Lafaz mengikuti Hisn 80, termasuk waḥdaka dan varian amsaytu ketika petang. Penilaian terverifikasi berarti lafaz dan atribusi penilaian telah diperiksa, bukan kesepakatan seluruh ulama.",
+            "konteks_en": "Current decision (1 November 2026): held as draft. The recorded weak assessment or grading disagreement remains unresolved. The following account is historical; its publication/verification statements are not the current decision: A testimony of faith in the morning, recited four times following Ibn Baz’s hasan grading in Tuhfat al-Akhyar and his official fatwa no. 9399. Al-Albani grades the Abu Dawud 5069 route weak; this disagreement remains explicit. The wording follows Hisn 80, including waḥdaka and the evening variant amsaytu. Verified means the wording and grading attribution were checked, not that all scholars agree.",
+            "catatan_telaah": "Tahap 3: diterbitkan mengikuti penilaian hasan Ibnu Baz yang terkonfirmasi pada fatwa resmi. Lafaz, transliterasi, dan arti diselaraskan; waḥdahu pada entri pagi dikoreksi menjadi waḥdaka. Perbedaan dengan al-Albani dinyatakan jelas. 31 Oktober 2026: ditahan sesuai instruksi pengguna agar riwayat berstatus dhaif tidak dipublikasikan. Penilaian lemah atau perbedaan penilaian yang tercatat belum diselesaikan; label doa umum tidak dipakai untuk melewati aturan ini. Teks dan penilaian sumber dipertahankan.\n\nKlarifikasi 1 November 2026: keputusan saat ini tetap draf/ditahan. Penilaian lemah atau perbedaan penilaian yang tercatat belum diselesaikan. Frasa diterbitkan, publikasi mengikuti, atau terverifikasi pada riwayat telaah lama adalah keputusan historis yang telah digantikan oleh penahanan 31 Oktober 2026. Konteks dua bahasa dan catatan sumber kini diberi batas historis yang jelas; penilaian ulama dan semua teks inti dipertahankan. Ini klarifikasi editorial, bukan takhrij baru. Codex — telaah berbantuan AI; tanpa persetujuan publikasi.",
+            "ditelaah_pada": "2026-11-01 12:26:48.396095+00"
+          }
+        },
+        {
+          "url": "https://binwahaf.com/ar/audio-book-lesson/1120/",
+          "catatan": "Hisn 80: lafaz dan varian waktu diperiksa; jumlah 4; cakupan pagi/petang menurut jadwal. Terjemahan dan transliterasi disusun/ditelaah DOA-AI dengan bantuan AI, bukan disalin dari terjemahan situs."
         }
       ],
-      "ditelaah_pada": "2026-10-16 07:46:52.729682+00",
+      "status_verifikasi": "terverifikasi",
+      "jenis_materi": "dzikir",
+      "sumber_asal": "https://binwahaf.com/ar/audio-book-lesson/1120/",
+      "diambil_pada": "2026-11-05",
+      "butuh_terjemahan_id": false,
       "duplicate_of": null
     },
     {
       "id": "dzikir-pagi-17",
       "judul": "Pengakuan Nikmat di Waktu Pagi",
       "judul_en": "Acknowledging Blessings in the Morning",
-      "situasi": "Pengakuan Nikmat di Waktu Pagi",
-      "situasi_en": "Acknowledging Blessings in the Morning",
+      "situasi": "Dzikir pagi",
+      "situasi_en": "Remembrance in the morning",
       "tags": [
         "dzikir-pagi",
         "syukur",
@@ -139,7 +206,10 @@
         "tauhid",
         "gratitude",
         "blessings",
-        "morning"
+        "morning",
+        "dzikir",
+        "hisn-al-muslim",
+        "pagi"
       ],
       "arab": "اللَّهُمَّ مَا أَصْبَحَ بِي مِنْ نِعْمَةٍ أَوْ بِأَحَدٍ مِنْ خَلْقِكَ فَمِنْكَ وَحْدَكَ لَا شَرِيكَ لَكَ، فَلَكَ الْحَمْدُ وَلَكَ الشُّكْرُ",
       "transliterasi": "Allāhumma mā aṣbaḥa bī min ni‘matin au bi’aḥadin min khalqika faminka waḥdaka lā syarīka laka, falaka al-ḥamdu walaka al-syukru",
@@ -147,28 +217,22 @@
       "arti": "Ya Allah, nikmat apa pun yang kuterima atau diterima siapa pun di antara makhluk-Mu pada pagi ini berasal dari-Mu semata, tanpa sekutu bagi-Mu. Milik-Mu segala puji dan bagi-Mu segala syukur.",
       "arti_en": "O Allah, whatever blessing I or any of Your creation have received this morning comes from You alone, with no partner. All praise and thanks belong to You.",
       "sumber": {
-        "url": "https://sunnah.com/hisn/82",
-        "kitab": "Hisn al-Muslim; Tuhfat al-Akhyar",
+        "url": "https://binwahaf.com/ar/audio-book-lesson/1121/",
+        "kitab": "Hisn al-Muslim; rujukan dan penilaian pembanding",
         "nomor": "81; Abu Dawud 5073",
-        "catatan": "Lafaz dan varian petang: Hisn 81. Ibnu Baz menghasankan sanad; perbedaan penilaian al-Albani dijelaskan pada konteks.",
+        "catatan": "Hisn 81 menjadi sumber lafaz dan varian waktu; perbedaan derajat dicatat terbuka.",
         "derajat": "Hasan (Ibnu Baz); daif (al-Albani)",
-        "kitab_en": "Hisn al-Muslim; Tuhfat al-Akhyar",
+        "kitab_en": "Hisn al-Muslim; comparative references and assessments",
         "nomor_en": "81; Abu Dawud 5073",
-        "catatan_en": "Wording and evening variant: Hisn 81. Ibn Baz grades the chain hasan; al-Albani’s differing grading is explained in context.",
+        "catatan_en": "Hisn 81 supplies the wording and time variants; the grading disagreement remains explicit.",
         "derajat_en": "Hasan (Ibn Baz); weak (al-Albani)"
       },
-      "konteks": "Pengakuan bahwa seluruh nikmat berasal dari Allah pada waktu pagi. Publikasi mengikuti penilaian hasan Ibnu Baz dalam Tuhfat al-Akhyar, sebagaimana dirujuk Hisn 81. Al-Albani menilai riwayat ini daif; pendapat itu tetap dicatat. Lafaz yang mencakup makhluk lain dan varian petang mengikuti Hisn 81 serta Tuhfat al-Akhyar; bukan klaim redaksi persis Abu Dawud 5073 pada semua edisi. Tidak ada hitungan tambahan atau jaminan bahwa tanggung jawab syukur dalam perilaku telah gugur.",
-      "konteks_en": "An acknowledgement in the morning that every blessing comes from Allah. Publication follows Ibn Baz’s hasan grading in Tuhfat al-Akhyar, as referenced in Hisn 81. Al-Albani grades the report weak; that view is retained. The wording including other creatures and the evening variant follow Hisn 81 and Tuhfat al-Akhyar, rather than claiming to reproduce Abu Dawud 5073 verbatim in every edition. No additional count is prescribed and no claim is made that practical duties of gratitude have ended.",
+      "konteks": "Pengakuan nikmat pada pagi, mengikuti Hisn 81. Situs resmi mengutip penghasanan Ibnu Baz, Tuhfat al-Akhyar hlm. 24; al-Albani menilai riwayat Abu Dawud 5073 daif. Lafaz yang mencakup makhluk lain dan bentuk petang mengikuti kompilasi Hisn, bukan klaim setiap edisi Abu Dawud berlafaz identik. Ditampilkan satu kali; tidak ada hitungan khusus tambahan.",
+      "konteks_en": "Acknowledging blessings in the morning, following Hisn 81. The official site cites Ibn Baz’s hasan assessment in Tuhfat al-Akhyar p.24; al-Albani grades Abu Dawud 5073 weak. Wording including other creatures and the evening form follows Hisn, without claiming every Abu Dawud edition is identical. Displayed once, without an additional prescribed count.",
       "status": "disetujui",
-      "catatan_telaah": "Tahap 3: diterbitkan mengikuti penilaian hasan Ibnu Baz yang dicatat dengan sumbernya. Arti dibersihkan dari tambahan dalam kurung; lafaz Hisn tidak dinisbatkan sebagai kutipan persis setiap edisi Abu Dawud.",
+      "catatan_telaah": "Telaah berbantuan AI, 5 November 2026: dicocokkan dengan bab 27, Hisn 81, pada situs resmi penulis. Lafaz/tasykil, transliterasi ID–EN, arti, situasi, konteks, waktu dan hitungan ditelaah. Disetujui untuk publikasi sesuai permintaan eksplisit pengguna 5 November 2026 untuk melengkapi bab ini dan deploy. Status editorial bukan penilaian sahih baru atau sertifikasi ulama; perbedaan derajat tetap ditampilkan. Keputusan lama diarsipkan dalam bukti telaah.",
       "ditelaah_oleh": "Codex — telaah berbantuan AI",
-      "sumber_asal": "https://github.com/kanglerian/api-dzikir-pagi-petang (dzikr.json, MIT)",
-      "diambil_pada": "2026-10-13",
-      "butuh_terjemahan_id": false,
-      "created_at": "2026-10-13 10:57:35.746312+00",
-      "updated_at": "2026-10-16 07:50:39.928109+00",
-      "jenis_materi": "dzikir",
-      "status_verifikasi": "terverifikasi",
+      "ditelaah_pada": "2026-11-05T03:18:10.476913+00:00",
       "bukti_telaah": [
         {
           "url": "https://binwahaf.com/ar/audio-book-lesson/1121/",
@@ -181,17 +245,87 @@
         {
           "url": "https://sunnah.com/abudawud:5073",
           "catatan": "Label daif al-Albani dan perbedaan lafaz dicatat terpisah."
+        },
+        {
+          "date": "2026-10-31",
+          "type": "publication_policy_hold",
+          "catatan": "31 Oktober 2026: ditahan sesuai instruksi pengguna agar riwayat berstatus dhaif tidak dipublikasikan. Penilaian lemah atau perbedaan penilaian yang tercatat belum diselesaikan; label doa umum tidak dipakai untuk melewati aturan ini. Teks dan penilaian sumber dipertahankan.",
+          "catatan_en": "Held under the user’s no-weak-report publication rule. Recorded weak or conflicting assessments remain unresolved; relabelling a weak narration as a general prayer does not bypass this rule. Source text and assessments are preserved.",
+          "instruction": "Jangan publish yang berstatus dhaif"
+        },
+        {
+          "url": "https://sunnah.com/hisn/82",
+          "type": "previous_historical_decision_state",
+          "sumber": {
+            "url": "https://sunnah.com/hisn/82",
+            "kitab": "Hisn al-Muslim; Tuhfat al-Akhyar",
+            "nomor": "81; Abu Dawud 5073",
+            "catatan": "Lafaz dan varian petang: Hisn 81. Ibnu Baz menghasankan sanad; perbedaan penilaian al-Albani dijelaskan pada konteks.",
+            "derajat": "Hasan (Ibnu Baz); daif (al-Albani)",
+            "kitab_en": "Hisn al-Muslim; Tuhfat al-Akhyar",
+            "nomor_en": "81; Abu Dawud 5073",
+            "catatan_en": "Wording and evening variant: Hisn 81. Ibn Baz grades the chain hasan; al-Albani’s differing grading is explained in context.",
+            "derajat_en": "Hasan (Ibn Baz); weak (al-Albani)"
+          },
+          "konteks": "Pengakuan bahwa seluruh nikmat berasal dari Allah pada waktu pagi. Publikasi mengikuti penilaian hasan Ibnu Baz dalam Tuhfat al-Akhyar, sebagaimana dirujuk Hisn 81. Al-Albani menilai riwayat ini daif; pendapat itu tetap dicatat. Lafaz yang mencakup makhluk lain dan varian petang mengikuti Hisn 81 serta Tuhfat al-Akhyar; bukan klaim redaksi persis Abu Dawud 5073 pada semua edisi. Tidak ada hitungan tambahan atau jaminan bahwa tanggung jawab syukur dalam perilaku telah gugur.",
+          "konteks_en": "An acknowledgement in the morning that every blessing comes from Allah. Publication follows Ibn Baz’s hasan grading in Tuhfat al-Akhyar, as referenced in Hisn 81. Al-Albani grades the report weak; that view is retained. The wording including other creatures and the evening variant follow Hisn 81 and Tuhfat al-Akhyar, rather than claiming to reproduce Abu Dawud 5073 verbatim in every edition. No additional count is prescribed and no claim is made that practical duties of gratitude have ended.",
+          "review_batch": "corpus-historical-decision-clarification-20261101",
+          "ditelaah_oleh": "DOA-AI — telaah berbantuan AI",
+          "ditelaah_pada": "2026-10-31 09:29:34.987536+00",
+          "catatan_telaah": "Tahap 3: diterbitkan mengikuti penilaian hasan Ibnu Baz yang dicatat dengan sumbernya. Arti dibersihkan dari tambahan dalam kurung; lafaz Hisn tidak dinisbatkan sebagai kutipan persis setiap edisi Abu Dawud. 31 Oktober 2026: ditahan sesuai instruksi pengguna agar riwayat berstatus dhaif tidak dipublikasikan. Penilaian lemah atau perbedaan penilaian yang tercatat belum diselesaikan; label doa umum tidak dipakai untuk melewati aturan ini. Teks dan penilaian sumber dipertahankan.",
+          "status_verifikasi": "ditahan",
+          "previous_updated_at": "2026-10-31 09:29:34.987536+00"
+        },
+        {
+          "url": "https://github.com/saifulkhaliq/doa-ai-netlify/blob/main/docs/korpus-workflow.md",
+          "date": "2026-11-01",
+          "type": "current_policy_clarification",
+          "catatan": "Klarifikasi 1 November 2026: keputusan saat ini tetap draf/ditahan. Penilaian lemah atau perbedaan penilaian yang tercatat belum diselesaikan. Frasa diterbitkan, publikasi mengikuti, atau terverifikasi pada riwayat telaah lama adalah keputusan historis yang telah digantikan oleh penahanan 31 Oktober 2026. Konteks dua bahasa dan catatan sumber kini diberi batas historis yang jelas; penilaian ulama dan semua teks inti dipertahankan. Ini klarifikasi editorial, bukan takhrij baru. Codex — telaah berbantuan AI; tanpa persetujuan publikasi.",
+          "catatan_en": "The recorded weak assessment or grading disagreement remains unresolved. Earlier publication statements are explicitly historical. This is an editorial clarification, not fresh chain research. Current status remains held as draft under the user's policy.",
+          "review_batch": "corpus-historical-decision-clarification-20261101"
+        },
+        {
+          "url": "https://binwahaf.com/ar/audio-book-lesson/1121/",
+          "type": "previous_editorial_state",
+          "catatan": "Arsip sebelum pelengkapan bab 27 pada 5 November 2026; bukan keputusan saat ini.",
+          "previous_editorial_state": {
+            "status": "draf",
+            "status_verifikasi": "ditahan",
+            "sumber": {
+              "url": "https://sunnah.com/hisn/82",
+              "kitab": "Hisn al-Muslim; Tuhfat al-Akhyar",
+              "nomor": "81; Abu Dawud 5073",
+              "catatan": "Keputusan kini: draf/ditahan. Catatan sumber historis: Lafaz dan varian petang: Hisn 81. Ibnu Baz menghasankan sanad; perbedaan penilaian al-Albani dijelaskan pada konteks.",
+              "derajat": "Hasan (Ibnu Baz); daif (al-Albani)",
+              "kitab_en": "Hisn al-Muslim; Tuhfat al-Akhyar",
+              "nomor_en": "81; Abu Dawud 5073",
+              "catatan_en": "Current decision: held as draft. Historical source note: Wording and evening variant: Hisn 81. Ibn Baz grades the chain hasan; al-Albani’s differing grading is explained in context.",
+              "derajat_en": "Hasan (Ibn Baz); weak (al-Albani)"
+            },
+            "konteks": "Keputusan saat ini (1 November 2026): tetap draf/ditahan. Penilaian lemah atau perbedaan penilaian yang tercatat belum diselesaikan. Uraian berikut bersifat historis; pernyataan publikasi/verifikasi di dalamnya bukan keputusan yang berlaku sekarang: Pengakuan bahwa seluruh nikmat berasal dari Allah pada waktu pagi. Publikasi mengikuti penilaian hasan Ibnu Baz dalam Tuhfat al-Akhyar, sebagaimana dirujuk Hisn 81. Al-Albani menilai riwayat ini daif; pendapat itu tetap dicatat. Lafaz yang mencakup makhluk lain dan varian petang mengikuti Hisn 81 serta Tuhfat al-Akhyar; bukan klaim redaksi persis Abu Dawud 5073 pada semua edisi. Tidak ada hitungan tambahan atau jaminan bahwa tanggung jawab syukur dalam perilaku telah gugur.",
+            "konteks_en": "Current decision (1 November 2026): held as draft. The recorded weak assessment or grading disagreement remains unresolved. The following account is historical; its publication/verification statements are not the current decision: An acknowledgement in the morning that every blessing comes from Allah. Publication follows Ibn Baz’s hasan grading in Tuhfat al-Akhyar, as referenced in Hisn 81. Al-Albani grades the report weak; that view is retained. The wording including other creatures and the evening variant follow Hisn 81 and Tuhfat al-Akhyar, rather than claiming to reproduce Abu Dawud 5073 verbatim in every edition. No additional count is prescribed and no claim is made that practical duties of gratitude have ended.",
+            "catatan_telaah": "Tahap 3: diterbitkan mengikuti penilaian hasan Ibnu Baz yang dicatat dengan sumbernya. Arti dibersihkan dari tambahan dalam kurung; lafaz Hisn tidak dinisbatkan sebagai kutipan persis setiap edisi Abu Dawud. 31 Oktober 2026: ditahan sesuai instruksi pengguna agar riwayat berstatus dhaif tidak dipublikasikan. Penilaian lemah atau perbedaan penilaian yang tercatat belum diselesaikan; label doa umum tidak dipakai untuk melewati aturan ini. Teks dan penilaian sumber dipertahankan.\n\nKlarifikasi 1 November 2026: keputusan saat ini tetap draf/ditahan. Penilaian lemah atau perbedaan penilaian yang tercatat belum diselesaikan. Frasa diterbitkan, publikasi mengikuti, atau terverifikasi pada riwayat telaah lama adalah keputusan historis yang telah digantikan oleh penahanan 31 Oktober 2026. Konteks dua bahasa dan catatan sumber kini diberi batas historis yang jelas; penilaian ulama dan semua teks inti dipertahankan. Ini klarifikasi editorial, bukan takhrij baru. Codex — telaah berbantuan AI; tanpa persetujuan publikasi.",
+            "ditelaah_pada": "2026-11-01 12:26:48.396095+00"
+          }
+        },
+        {
+          "url": "https://binwahaf.com/ar/audio-book-lesson/1121/",
+          "catatan": "Hisn 81: lafaz dan varian waktu diperiksa; jumlah 1; cakupan pagi/petang menurut jadwal. Terjemahan dan transliterasi disusun/ditelaah DOA-AI dengan bantuan AI, bukan disalin dari terjemahan situs."
         }
       ],
-      "ditelaah_pada": "2026-10-16 07:46:52.729682+00",
+      "status_verifikasi": "terverifikasi",
+      "jenis_materi": "dzikir",
+      "sumber_asal": "https://binwahaf.com/ar/audio-book-lesson/1121/",
+      "diambil_pada": "2026-11-05",
+      "butuh_terjemahan_id": false,
       "duplicate_of": null
     },
     {
       "id": "dzikir-petang-17",
       "judul": "Persaksian di Waktu Sore",
       "judul_en": "The Evening Testimony",
-      "situasi": "Persaksian di Waktu Sore",
-      "situasi_en": "The Evening Testimony",
+      "situasi": "Dzikir petang",
+      "situasi_en": "Remembrance in the evening",
       "tags": [
         "dzikir-petang",
         "persaksian",
@@ -200,7 +334,10 @@
         "arsy",
         "testimony",
         "evening",
-        "remembrance"
+        "remembrance",
+        "dzikir",
+        "hisn-al-muslim",
+        "petang"
       ],
       "arab": "اللَّهُمَّ إِنِّي أَمْسَيْتُ أُشْهِدُكَ وَأُشْهِدُ حَمَلَةَ عَرْشِكَ، وَمَلَائِكَتَكَ وَجَمِيعَ خَلْقِكَ، أَنَّكَ أَنْتَ اللَّهُ لَا إِلَهَ إِلَّا أَنْتَ وَحْدَكَ لَا شَرِيكَ لَكَ، وَأَنَّ مُحَمَّدًا عَبْدُكَ وَرَسُولُكَ",
       "transliterasi": "Allāhumma innī amsaitu usyhiduka wa’usyhidu ḥamalata ‘arsyika, wamalā’ikataka wajamī‘a khalqika, annaka anta Allāhu lā ilāha illā anta waḥdaka lā syarīka laka, wa’anna muḥammadan ‘abduka warasūluka",
@@ -208,28 +345,22 @@
       "arti": "Ya Allah, pada petang ini aku menjadikan Engkau, para pemikul Arasy-Mu, para malaikat-Mu, dan seluruh makhluk-Mu sebagai saksi bahwa Engkaulah Allah. Tidak ada tuhan yang berhak disembah selain Engkau semata, tanpa sekutu bagi-Mu, dan Muhammad adalah hamba serta utusan-Mu.",
       "arti_en": "O Allah, this evening I call You, the bearers of Your Throne, Your angels, and all Your creation to witness that You are Allah. None deserves worship but You alone, with no partner, and Muhammad is Your servant and Messenger.",
       "sumber": {
-        "url": "https://sunnah.com/hisn/81",
-        "kitab": "Hisn al-Muslim; Sunan Abu Dawud",
+        "url": "https://binwahaf.com/ar/audio-book-lesson/1120/",
+        "kitab": "Hisn al-Muslim; rujukan dan penilaian pembanding",
         "nomor": "80; Abu Dawud 5069",
-        "catatan": "Lafaz dari Hisn 80; empat kali mengikuti Ibnu Baz. Penilaian daif atas jalur Abu Dawud dicatat, tanpa menjanjikan hasil otomatis kepada pembaca.",
+        "catatan": "Empat kali dan varian pagi–petang mengikuti Hisn 80. Persetujuan editorial tidak berarti kesepakatan ulama atas sanad.",
         "derajat": "Hasan (Ibnu Baz); daif (al-Albani, jalur Abu Dawud)",
-        "kitab_en": "Hisn al-Muslim; Sunan Abi Dawud",
+        "kitab_en": "Hisn al-Muslim; comparative references and assessments",
         "nomor_en": "80; Abu Dawud 5069",
-        "catatan_en": "Wording from Hisn 80; four repetitions follow Ibn Baz. The weak grading of the Abu Dawud route is retained, without promising an automatic outcome.",
+        "catatan_en": "Four repetitions and morning/evening variants follow Hisn 80. Editorial approval does not mean scholarly consensus on the chain.",
         "derajat_en": "Hasan (Ibn Baz); weak (al-Albani, Abu Dawud route)"
       },
-      "konteks": "Persaksian tauhid pada waktu petang, dibaca empat kali mengikuti penilaian hasan Ibnu Baz dalam Tuhfat al-Akhyar dan fatwa resminya no. 9399. Al-Albani menilai jalur Abu Dawud 5069 daif; perbedaan ini dipertahankan secara terbuka. Lafaz mengikuti Hisn 80, termasuk waḥdaka dan varian amsaytu ketika petang. Penilaian terverifikasi berarti lafaz dan atribusi penilaian telah diperiksa, bukan kesepakatan seluruh ulama.",
-      "konteks_en": "A testimony of faith in the evening, recited four times following Ibn Baz’s hasan grading in Tuhfat al-Akhyar and his official fatwa no. 9399. Al-Albani grades the Abu Dawud 5069 route weak; this disagreement remains explicit. The wording follows Hisn 80, including waḥdaka and the evening variant amsaytu. Verified means the wording and grading attribution were checked, not that all scholars agree.",
+      "konteks": "Persaksian tauhid pada petang, empat kali menurut Hisn 80 pada situs resmi penulis. Sumber mengutip penghasanan Ibnu Baz, Tuhfat al-Akhyar hlm. 23; al-Albani menilai jalur Abu Dawud 5069 daif. Perbedaan penilaian ini tetap berlaku. Lafaz dan varian waktu mengikuti Hisn; tidak menjanjikan keselamatan otomatis.",
+      "konteks_en": "A testimony of faith in the evening, four times according to Hisn 80 on the author’s official site. It cites Ibn Baz’s hasan assessment in Tuhfat al-Akhyar p.23; al-Albani grades the Abu Dawud 5069 route weak. This disagreement remains. Wording and time variants follow Hisn; no automatic outcome is promised.",
       "status": "disetujui",
-      "catatan_telaah": "Tahap 3: diterbitkan mengikuti penilaian hasan Ibnu Baz yang terkonfirmasi pada fatwa resmi. Lafaz, transliterasi, dan arti diselaraskan; waḥdahu pada entri pagi dikoreksi menjadi waḥdaka. Perbedaan dengan al-Albani dinyatakan jelas.",
+      "catatan_telaah": "Telaah berbantuan AI, 5 November 2026: dicocokkan dengan bab 27, Hisn 80, pada situs resmi penulis. Lafaz/tasykil, transliterasi ID–EN, arti, situasi, konteks, waktu dan hitungan ditelaah. Disetujui untuk publikasi sesuai permintaan eksplisit pengguna 5 November 2026 untuk melengkapi bab ini dan deploy. Status editorial bukan penilaian sahih baru atau sertifikasi ulama; perbedaan derajat tetap ditampilkan. Keputusan lama diarsipkan dalam bukti telaah.",
       "ditelaah_oleh": "Codex — telaah berbantuan AI",
-      "sumber_asal": "https://github.com/kanglerian/api-dzikir-pagi-petang (dzikr.json, MIT)",
-      "diambil_pada": "2026-10-13",
-      "butuh_terjemahan_id": false,
-      "created_at": "2026-10-13 10:57:35.746312+00",
-      "updated_at": "2026-10-16 07:50:39.928109+00",
-      "jenis_materi": "dzikir",
-      "status_verifikasi": "terverifikasi",
+      "ditelaah_pada": "2026-11-05T03:18:10.476913+00:00",
       "bukti_telaah": [
         {
           "url": "https://binbaz.org.sa/fatwas/9399/دعاء-الصباح-والمساء-للعتق-من-النار",
@@ -242,17 +373,87 @@
         {
           "url": "https://sunnah.com/abudawud:5069",
           "catatan": "Jalur Abu Dawud dinilai daif oleh al-Albani; tidak disembunyikan dalam publikasi."
+        },
+        {
+          "date": "2026-10-31",
+          "type": "publication_policy_hold",
+          "catatan": "31 Oktober 2026: ditahan sesuai instruksi pengguna agar riwayat berstatus dhaif tidak dipublikasikan. Penilaian lemah atau perbedaan penilaian yang tercatat belum diselesaikan; label doa umum tidak dipakai untuk melewati aturan ini. Teks dan penilaian sumber dipertahankan.",
+          "catatan_en": "Held under the user’s no-weak-report publication rule. Recorded weak or conflicting assessments remain unresolved; relabelling a weak narration as a general prayer does not bypass this rule. Source text and assessments are preserved.",
+          "instruction": "Jangan publish yang berstatus dhaif"
+        },
+        {
+          "url": "https://sunnah.com/hisn/81",
+          "type": "previous_historical_decision_state",
+          "sumber": {
+            "url": "https://sunnah.com/hisn/81",
+            "kitab": "Hisn al-Muslim; Sunan Abu Dawud",
+            "nomor": "80; Abu Dawud 5069",
+            "catatan": "Lafaz dari Hisn 80; empat kali mengikuti Ibnu Baz. Penilaian daif atas jalur Abu Dawud dicatat, tanpa menjanjikan hasil otomatis kepada pembaca.",
+            "derajat": "Hasan (Ibnu Baz); daif (al-Albani, jalur Abu Dawud)",
+            "kitab_en": "Hisn al-Muslim; Sunan Abi Dawud",
+            "nomor_en": "80; Abu Dawud 5069",
+            "catatan_en": "Wording from Hisn 80; four repetitions follow Ibn Baz. The weak grading of the Abu Dawud route is retained, without promising an automatic outcome.",
+            "derajat_en": "Hasan (Ibn Baz); weak (al-Albani, Abu Dawud route)"
+          },
+          "konteks": "Persaksian tauhid pada waktu petang, dibaca empat kali mengikuti penilaian hasan Ibnu Baz dalam Tuhfat al-Akhyar dan fatwa resminya no. 9399. Al-Albani menilai jalur Abu Dawud 5069 daif; perbedaan ini dipertahankan secara terbuka. Lafaz mengikuti Hisn 80, termasuk waḥdaka dan varian amsaytu ketika petang. Penilaian terverifikasi berarti lafaz dan atribusi penilaian telah diperiksa, bukan kesepakatan seluruh ulama.",
+          "konteks_en": "A testimony of faith in the evening, recited four times following Ibn Baz’s hasan grading in Tuhfat al-Akhyar and his official fatwa no. 9399. Al-Albani grades the Abu Dawud 5069 route weak; this disagreement remains explicit. The wording follows Hisn 80, including waḥdaka and the evening variant amsaytu. Verified means the wording and grading attribution were checked, not that all scholars agree.",
+          "review_batch": "corpus-historical-decision-clarification-20261101",
+          "ditelaah_oleh": "DOA-AI — telaah berbantuan AI",
+          "ditelaah_pada": "2026-10-31 09:29:34.987536+00",
+          "catatan_telaah": "Tahap 3: diterbitkan mengikuti penilaian hasan Ibnu Baz yang terkonfirmasi pada fatwa resmi. Lafaz, transliterasi, dan arti diselaraskan; waḥdahu pada entri pagi dikoreksi menjadi waḥdaka. Perbedaan dengan al-Albani dinyatakan jelas. 31 Oktober 2026: ditahan sesuai instruksi pengguna agar riwayat berstatus dhaif tidak dipublikasikan. Penilaian lemah atau perbedaan penilaian yang tercatat belum diselesaikan; label doa umum tidak dipakai untuk melewati aturan ini. Teks dan penilaian sumber dipertahankan.",
+          "status_verifikasi": "ditahan",
+          "previous_updated_at": "2026-10-31 09:29:34.987536+00"
+        },
+        {
+          "url": "https://github.com/saifulkhaliq/doa-ai-netlify/blob/main/docs/korpus-workflow.md",
+          "date": "2026-11-01",
+          "type": "current_policy_clarification",
+          "catatan": "Klarifikasi 1 November 2026: keputusan saat ini tetap draf/ditahan. Penilaian lemah atau perbedaan penilaian yang tercatat belum diselesaikan. Frasa diterbitkan, publikasi mengikuti, atau terverifikasi pada riwayat telaah lama adalah keputusan historis yang telah digantikan oleh penahanan 31 Oktober 2026. Konteks dua bahasa dan catatan sumber kini diberi batas historis yang jelas; penilaian ulama dan semua teks inti dipertahankan. Ini klarifikasi editorial, bukan takhrij baru. Codex — telaah berbantuan AI; tanpa persetujuan publikasi.",
+          "catatan_en": "The recorded weak assessment or grading disagreement remains unresolved. Earlier publication statements are explicitly historical. This is an editorial clarification, not fresh chain research. Current status remains held as draft under the user's policy.",
+          "review_batch": "corpus-historical-decision-clarification-20261101"
+        },
+        {
+          "url": "https://binwahaf.com/ar/audio-book-lesson/1120/",
+          "type": "previous_editorial_state",
+          "catatan": "Arsip sebelum pelengkapan bab 27 pada 5 November 2026; bukan keputusan saat ini.",
+          "previous_editorial_state": {
+            "status": "draf",
+            "status_verifikasi": "ditahan",
+            "sumber": {
+              "url": "https://sunnah.com/hisn/81",
+              "kitab": "Hisn al-Muslim; Sunan Abu Dawud",
+              "nomor": "80; Abu Dawud 5069",
+              "catatan": "Keputusan kini: draf/ditahan. Catatan sumber historis: Lafaz dari Hisn 80; empat kali mengikuti Ibnu Baz. Penilaian daif atas jalur Abu Dawud dicatat, tanpa menjanjikan hasil otomatis kepada pembaca.",
+              "derajat": "Hasan (Ibnu Baz); daif (al-Albani, jalur Abu Dawud)",
+              "kitab_en": "Hisn al-Muslim; Sunan Abi Dawud",
+              "nomor_en": "80; Abu Dawud 5069",
+              "catatan_en": "Current decision: held as draft. Historical source note: Wording from Hisn 80; four repetitions follow Ibn Baz. The weak grading of the Abu Dawud route is retained, without promising an automatic outcome.",
+              "derajat_en": "Hasan (Ibn Baz); weak (al-Albani, Abu Dawud route)"
+            },
+            "konteks": "Keputusan saat ini (1 November 2026): tetap draf/ditahan. Penilaian lemah atau perbedaan penilaian yang tercatat belum diselesaikan. Uraian berikut bersifat historis; pernyataan publikasi/verifikasi di dalamnya bukan keputusan yang berlaku sekarang: Persaksian tauhid pada waktu petang, dibaca empat kali mengikuti penilaian hasan Ibnu Baz dalam Tuhfat al-Akhyar dan fatwa resminya no. 9399. Al-Albani menilai jalur Abu Dawud 5069 daif; perbedaan ini dipertahankan secara terbuka. Lafaz mengikuti Hisn 80, termasuk waḥdaka dan varian amsaytu ketika petang. Penilaian terverifikasi berarti lafaz dan atribusi penilaian telah diperiksa, bukan kesepakatan seluruh ulama.",
+            "konteks_en": "Current decision (1 November 2026): held as draft. The recorded weak assessment or grading disagreement remains unresolved. The following account is historical; its publication/verification statements are not the current decision: A testimony of faith in the evening, recited four times following Ibn Baz’s hasan grading in Tuhfat al-Akhyar and his official fatwa no. 9399. Al-Albani grades the Abu Dawud 5069 route weak; this disagreement remains explicit. The wording follows Hisn 80, including waḥdaka and the evening variant amsaytu. Verified means the wording and grading attribution were checked, not that all scholars agree.",
+            "catatan_telaah": "Tahap 3: diterbitkan mengikuti penilaian hasan Ibnu Baz yang terkonfirmasi pada fatwa resmi. Lafaz, transliterasi, dan arti diselaraskan; waḥdahu pada entri pagi dikoreksi menjadi waḥdaka. Perbedaan dengan al-Albani dinyatakan jelas. 31 Oktober 2026: ditahan sesuai instruksi pengguna agar riwayat berstatus dhaif tidak dipublikasikan. Penilaian lemah atau perbedaan penilaian yang tercatat belum diselesaikan; label doa umum tidak dipakai untuk melewati aturan ini. Teks dan penilaian sumber dipertahankan.\n\nKlarifikasi 1 November 2026: keputusan saat ini tetap draf/ditahan. Penilaian lemah atau perbedaan penilaian yang tercatat belum diselesaikan. Frasa diterbitkan, publikasi mengikuti, atau terverifikasi pada riwayat telaah lama adalah keputusan historis yang telah digantikan oleh penahanan 31 Oktober 2026. Konteks dua bahasa dan catatan sumber kini diberi batas historis yang jelas; penilaian ulama dan semua teks inti dipertahankan. Ini klarifikasi editorial, bukan takhrij baru. Codex — telaah berbantuan AI; tanpa persetujuan publikasi.",
+            "ditelaah_pada": "2026-11-01 12:26:48.396095+00"
+          }
+        },
+        {
+          "url": "https://binwahaf.com/ar/audio-book-lesson/1120/",
+          "catatan": "Hisn 80: lafaz dan varian waktu diperiksa; jumlah 4; cakupan pagi/petang menurut jadwal. Terjemahan dan transliterasi disusun/ditelaah DOA-AI dengan bantuan AI, bukan disalin dari terjemahan situs."
         }
       ],
-      "ditelaah_pada": "2026-10-16 07:46:52.729682+00",
+      "status_verifikasi": "terverifikasi",
+      "jenis_materi": "dzikir",
+      "sumber_asal": "https://binwahaf.com/ar/audio-book-lesson/1120/",
+      "diambil_pada": "2026-11-05",
+      "butuh_terjemahan_id": false,
       "duplicate_of": null
     },
     {
       "id": "dzikir-petang-18",
       "judul": "Pengakuan Nikmat di Waktu Sore",
       "judul_en": "Acknowledging Blessings in the Evening",
-      "situasi": "Pengakuan Nikmat di Waktu Sore",
-      "situasi_en": "Acknowledging Blessings in the Evening",
+      "situasi": "Dzikir petang",
+      "situasi_en": "Remembrance in the evening",
       "tags": [
         "dzikir-petang",
         "syukur",
@@ -260,7 +461,10 @@
         "tauhid",
         "gratitude",
         "blessings",
-        "evening"
+        "evening",
+        "dzikir",
+        "hisn-al-muslim",
+        "petang"
       ],
       "arab": "اللَّهُمَّ مَا أَمْسَى بِي مِنْ نِعْمَةٍ أَوْ بِأَحَدٍ مِنْ خَلْقِكَ فَمِنْكَ وَحْدَكَ لَا شَرِيكَ لَكَ، فَلَكَ الْحَمْدُ وَلَكَ الشُّكْرُ",
       "transliterasi": "Allāhumma mā amsā bī min ni‘matin au bi’aḥadin min khalqika faminka waḥdaka lā syarīka laka, falaka al-ḥamdu walaka al-syukru",
@@ -268,28 +472,22 @@
       "arti": "Ya Allah, nikmat apa pun yang kuterima atau diterima siapa pun di antara makhluk-Mu pada petang ini berasal dari-Mu semata, tanpa sekutu bagi-Mu. Milik-Mu segala puji dan bagi-Mu segala syukur.",
       "arti_en": "O Allah, whatever blessing I or any of Your creation have received this evening comes from You alone, with no partner. All praise and thanks belong to You.",
       "sumber": {
-        "url": "https://sunnah.com/hisn/82",
-        "kitab": "Hisn al-Muslim; Tuhfat al-Akhyar",
+        "url": "https://binwahaf.com/ar/audio-book-lesson/1121/",
+        "kitab": "Hisn al-Muslim; rujukan dan penilaian pembanding",
         "nomor": "81; Abu Dawud 5073",
-        "catatan": "Lafaz dan varian petang: Hisn 81. Ibnu Baz menghasankan sanad; perbedaan penilaian al-Albani dijelaskan pada konteks.",
+        "catatan": "Hisn 81 menjadi sumber lafaz dan varian waktu; perbedaan derajat dicatat terbuka.",
         "derajat": "Hasan (Ibnu Baz); daif (al-Albani)",
-        "kitab_en": "Hisn al-Muslim; Tuhfat al-Akhyar",
+        "kitab_en": "Hisn al-Muslim; comparative references and assessments",
         "nomor_en": "81; Abu Dawud 5073",
-        "catatan_en": "Wording and evening variant: Hisn 81. Ibn Baz grades the chain hasan; al-Albani’s differing grading is explained in context.",
+        "catatan_en": "Hisn 81 supplies the wording and time variants; the grading disagreement remains explicit.",
         "derajat_en": "Hasan (Ibn Baz); weak (al-Albani)"
       },
-      "konteks": "Pengakuan bahwa seluruh nikmat berasal dari Allah pada waktu petang. Publikasi mengikuti penilaian hasan Ibnu Baz dalam Tuhfat al-Akhyar, sebagaimana dirujuk Hisn 81. Al-Albani menilai riwayat ini daif; pendapat itu tetap dicatat. Lafaz yang mencakup makhluk lain dan varian petang mengikuti Hisn 81 serta Tuhfat al-Akhyar; bukan klaim redaksi persis Abu Dawud 5073 pada semua edisi. Tidak ada hitungan tambahan atau jaminan bahwa tanggung jawab syukur dalam perilaku telah gugur.",
-      "konteks_en": "An acknowledgement in the evening that every blessing comes from Allah. Publication follows Ibn Baz’s hasan grading in Tuhfat al-Akhyar, as referenced in Hisn 81. Al-Albani grades the report weak; that view is retained. The wording including other creatures and the evening variant follow Hisn 81 and Tuhfat al-Akhyar, rather than claiming to reproduce Abu Dawud 5073 verbatim in every edition. No additional count is prescribed and no claim is made that practical duties of gratitude have ended.",
+      "konteks": "Pengakuan nikmat pada petang, mengikuti Hisn 81. Situs resmi mengutip penghasanan Ibnu Baz, Tuhfat al-Akhyar hlm. 24; al-Albani menilai riwayat Abu Dawud 5073 daif. Lafaz yang mencakup makhluk lain dan bentuk petang mengikuti kompilasi Hisn, bukan klaim setiap edisi Abu Dawud berlafaz identik. Ditampilkan satu kali; tidak ada hitungan khusus tambahan.",
+      "konteks_en": "Acknowledging blessings in the evening, following Hisn 81. The official site cites Ibn Baz’s hasan assessment in Tuhfat al-Akhyar p.24; al-Albani grades Abu Dawud 5073 weak. Wording including other creatures and the evening form follows Hisn, without claiming every Abu Dawud edition is identical. Displayed once, without an additional prescribed count.",
       "status": "disetujui",
-      "catatan_telaah": "Tahap 3: diterbitkan mengikuti penilaian hasan Ibnu Baz yang dicatat dengan sumbernya. Arti dibersihkan dari tambahan dalam kurung; lafaz Hisn tidak dinisbatkan sebagai kutipan persis setiap edisi Abu Dawud.",
+      "catatan_telaah": "Telaah berbantuan AI, 5 November 2026: dicocokkan dengan bab 27, Hisn 81, pada situs resmi penulis. Lafaz/tasykil, transliterasi ID–EN, arti, situasi, konteks, waktu dan hitungan ditelaah. Disetujui untuk publikasi sesuai permintaan eksplisit pengguna 5 November 2026 untuk melengkapi bab ini dan deploy. Status editorial bukan penilaian sahih baru atau sertifikasi ulama; perbedaan derajat tetap ditampilkan. Keputusan lama diarsipkan dalam bukti telaah.",
       "ditelaah_oleh": "Codex — telaah berbantuan AI",
-      "sumber_asal": "https://github.com/kanglerian/api-dzikir-pagi-petang (dzikr.json, MIT)",
-      "diambil_pada": "2026-10-13",
-      "butuh_terjemahan_id": false,
-      "created_at": "2026-10-13 10:57:35.746312+00",
-      "updated_at": "2026-10-16 07:50:39.928109+00",
-      "jenis_materi": "dzikir",
-      "status_verifikasi": "terverifikasi",
+      "ditelaah_pada": "2026-11-05T03:18:10.476913+00:00",
       "bukti_telaah": [
         {
           "url": "https://binwahaf.com/ar/audio-book-lesson/1121/",
@@ -302,9 +500,79 @@
         {
           "url": "https://sunnah.com/abudawud:5073",
           "catatan": "Label daif al-Albani dan perbedaan lafaz dicatat terpisah."
+        },
+        {
+          "date": "2026-10-31",
+          "type": "publication_policy_hold",
+          "catatan": "31 Oktober 2026: ditahan sesuai instruksi pengguna agar riwayat berstatus dhaif tidak dipublikasikan. Penilaian lemah atau perbedaan penilaian yang tercatat belum diselesaikan; label doa umum tidak dipakai untuk melewati aturan ini. Teks dan penilaian sumber dipertahankan.",
+          "catatan_en": "Held under the user’s no-weak-report publication rule. Recorded weak or conflicting assessments remain unresolved; relabelling a weak narration as a general prayer does not bypass this rule. Source text and assessments are preserved.",
+          "instruction": "Jangan publish yang berstatus dhaif"
+        },
+        {
+          "url": "https://sunnah.com/hisn/82",
+          "type": "previous_historical_decision_state",
+          "sumber": {
+            "url": "https://sunnah.com/hisn/82",
+            "kitab": "Hisn al-Muslim; Tuhfat al-Akhyar",
+            "nomor": "81; Abu Dawud 5073",
+            "catatan": "Lafaz dan varian petang: Hisn 81. Ibnu Baz menghasankan sanad; perbedaan penilaian al-Albani dijelaskan pada konteks.",
+            "derajat": "Hasan (Ibnu Baz); daif (al-Albani)",
+            "kitab_en": "Hisn al-Muslim; Tuhfat al-Akhyar",
+            "nomor_en": "81; Abu Dawud 5073",
+            "catatan_en": "Wording and evening variant: Hisn 81. Ibn Baz grades the chain hasan; al-Albani’s differing grading is explained in context.",
+            "derajat_en": "Hasan (Ibn Baz); weak (al-Albani)"
+          },
+          "konteks": "Pengakuan bahwa seluruh nikmat berasal dari Allah pada waktu petang. Publikasi mengikuti penilaian hasan Ibnu Baz dalam Tuhfat al-Akhyar, sebagaimana dirujuk Hisn 81. Al-Albani menilai riwayat ini daif; pendapat itu tetap dicatat. Lafaz yang mencakup makhluk lain dan varian petang mengikuti Hisn 81 serta Tuhfat al-Akhyar; bukan klaim redaksi persis Abu Dawud 5073 pada semua edisi. Tidak ada hitungan tambahan atau jaminan bahwa tanggung jawab syukur dalam perilaku telah gugur.",
+          "konteks_en": "An acknowledgement in the evening that every blessing comes from Allah. Publication follows Ibn Baz’s hasan grading in Tuhfat al-Akhyar, as referenced in Hisn 81. Al-Albani grades the report weak; that view is retained. The wording including other creatures and the evening variant follow Hisn 81 and Tuhfat al-Akhyar, rather than claiming to reproduce Abu Dawud 5073 verbatim in every edition. No additional count is prescribed and no claim is made that practical duties of gratitude have ended.",
+          "review_batch": "corpus-historical-decision-clarification-20261101",
+          "ditelaah_oleh": "DOA-AI — telaah berbantuan AI",
+          "ditelaah_pada": "2026-10-31 09:29:34.987536+00",
+          "catatan_telaah": "Tahap 3: diterbitkan mengikuti penilaian hasan Ibnu Baz yang dicatat dengan sumbernya. Arti dibersihkan dari tambahan dalam kurung; lafaz Hisn tidak dinisbatkan sebagai kutipan persis setiap edisi Abu Dawud. 31 Oktober 2026: ditahan sesuai instruksi pengguna agar riwayat berstatus dhaif tidak dipublikasikan. Penilaian lemah atau perbedaan penilaian yang tercatat belum diselesaikan; label doa umum tidak dipakai untuk melewati aturan ini. Teks dan penilaian sumber dipertahankan.",
+          "status_verifikasi": "ditahan",
+          "previous_updated_at": "2026-10-31 09:29:34.987536+00"
+        },
+        {
+          "url": "https://github.com/saifulkhaliq/doa-ai-netlify/blob/main/docs/korpus-workflow.md",
+          "date": "2026-11-01",
+          "type": "current_policy_clarification",
+          "catatan": "Klarifikasi 1 November 2026: keputusan saat ini tetap draf/ditahan. Penilaian lemah atau perbedaan penilaian yang tercatat belum diselesaikan. Frasa diterbitkan, publikasi mengikuti, atau terverifikasi pada riwayat telaah lama adalah keputusan historis yang telah digantikan oleh penahanan 31 Oktober 2026. Konteks dua bahasa dan catatan sumber kini diberi batas historis yang jelas; penilaian ulama dan semua teks inti dipertahankan. Ini klarifikasi editorial, bukan takhrij baru. Codex — telaah berbantuan AI; tanpa persetujuan publikasi.",
+          "catatan_en": "The recorded weak assessment or grading disagreement remains unresolved. Earlier publication statements are explicitly historical. This is an editorial clarification, not fresh chain research. Current status remains held as draft under the user's policy.",
+          "review_batch": "corpus-historical-decision-clarification-20261101"
+        },
+        {
+          "url": "https://binwahaf.com/ar/audio-book-lesson/1121/",
+          "type": "previous_editorial_state",
+          "catatan": "Arsip sebelum pelengkapan bab 27 pada 5 November 2026; bukan keputusan saat ini.",
+          "previous_editorial_state": {
+            "status": "draf",
+            "status_verifikasi": "ditahan",
+            "sumber": {
+              "url": "https://sunnah.com/hisn/82",
+              "kitab": "Hisn al-Muslim; Tuhfat al-Akhyar",
+              "nomor": "81; Abu Dawud 5073",
+              "catatan": "Keputusan kini: draf/ditahan. Catatan sumber historis: Lafaz dan varian petang: Hisn 81. Ibnu Baz menghasankan sanad; perbedaan penilaian al-Albani dijelaskan pada konteks.",
+              "derajat": "Hasan (Ibnu Baz); daif (al-Albani)",
+              "kitab_en": "Hisn al-Muslim; Tuhfat al-Akhyar",
+              "nomor_en": "81; Abu Dawud 5073",
+              "catatan_en": "Current decision: held as draft. Historical source note: Wording and evening variant: Hisn 81. Ibn Baz grades the chain hasan; al-Albani’s differing grading is explained in context.",
+              "derajat_en": "Hasan (Ibn Baz); weak (al-Albani)"
+            },
+            "konteks": "Keputusan saat ini (1 November 2026): tetap draf/ditahan. Penilaian lemah atau perbedaan penilaian yang tercatat belum diselesaikan. Uraian berikut bersifat historis; pernyataan publikasi/verifikasi di dalamnya bukan keputusan yang berlaku sekarang: Pengakuan bahwa seluruh nikmat berasal dari Allah pada waktu petang. Publikasi mengikuti penilaian hasan Ibnu Baz dalam Tuhfat al-Akhyar, sebagaimana dirujuk Hisn 81. Al-Albani menilai riwayat ini daif; pendapat itu tetap dicatat. Lafaz yang mencakup makhluk lain dan varian petang mengikuti Hisn 81 serta Tuhfat al-Akhyar; bukan klaim redaksi persis Abu Dawud 5073 pada semua edisi. Tidak ada hitungan tambahan atau jaminan bahwa tanggung jawab syukur dalam perilaku telah gugur.",
+            "konteks_en": "Current decision (1 November 2026): held as draft. The recorded weak assessment or grading disagreement remains unresolved. The following account is historical; its publication/verification statements are not the current decision: An acknowledgement in the evening that every blessing comes from Allah. Publication follows Ibn Baz’s hasan grading in Tuhfat al-Akhyar, as referenced in Hisn 81. Al-Albani grades the report weak; that view is retained. The wording including other creatures and the evening variant follow Hisn 81 and Tuhfat al-Akhyar, rather than claiming to reproduce Abu Dawud 5073 verbatim in every edition. No additional count is prescribed and no claim is made that practical duties of gratitude have ended.",
+            "catatan_telaah": "Tahap 3: diterbitkan mengikuti penilaian hasan Ibnu Baz yang dicatat dengan sumbernya. Arti dibersihkan dari tambahan dalam kurung; lafaz Hisn tidak dinisbatkan sebagai kutipan persis setiap edisi Abu Dawud. 31 Oktober 2026: ditahan sesuai instruksi pengguna agar riwayat berstatus dhaif tidak dipublikasikan. Penilaian lemah atau perbedaan penilaian yang tercatat belum diselesaikan; label doa umum tidak dipakai untuk melewati aturan ini. Teks dan penilaian sumber dipertahankan.\n\nKlarifikasi 1 November 2026: keputusan saat ini tetap draf/ditahan. Penilaian lemah atau perbedaan penilaian yang tercatat belum diselesaikan. Frasa diterbitkan, publikasi mengikuti, atau terverifikasi pada riwayat telaah lama adalah keputusan historis yang telah digantikan oleh penahanan 31 Oktober 2026. Konteks dua bahasa dan catatan sumber kini diberi batas historis yang jelas; penilaian ulama dan semua teks inti dipertahankan. Ini klarifikasi editorial, bukan takhrij baru. Codex — telaah berbantuan AI; tanpa persetujuan publikasi.",
+            "ditelaah_pada": "2026-11-01 12:26:48.396095+00"
+          }
+        },
+        {
+          "url": "https://binwahaf.com/ar/audio-book-lesson/1121/",
+          "catatan": "Hisn 81: lafaz dan varian waktu diperiksa; jumlah 1; cakupan pagi/petang menurut jadwal. Terjemahan dan transliterasi disusun/ditelaah DOA-AI dengan bantuan AI, bukan disalin dari terjemahan situs."
         }
       ],
-      "ditelaah_pada": "2026-10-16 07:46:52.729682+00",
+      "status_verifikasi": "terverifikasi",
+      "jenis_materi": "dzikir",
+      "sumber_asal": "https://binwahaf.com/ar/audio-book-lesson/1121/",
+      "diambil_pada": "2026-11-05",
+      "butuh_terjemahan_id": false,
       "duplicate_of": null
     }
   ]

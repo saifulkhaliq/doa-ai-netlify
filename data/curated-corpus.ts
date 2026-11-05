@@ -25,6 +25,7 @@ import hadith8 from './curated/hadith-08.json';
 import hadith9 from './curated/hadith-09.json';
 import reviewedDrafts from './curated/reviewed-drafts-2026-10-14.json';
 import reviewedStage3 from './curated/reviewed-drafts-2026-10-16.json';
+import hisn27Completion from './curated/hisn-27-completion-2026-11-05.json';
 const curatedCorpus = [...base, ...quran1.doa, ...quran2.doa, ...quran3.doa, ...quran4.doa, ...quran5.doa, ...quran6.doa, ...quran7.doa, ...quran8.doa, ...quran9.doa, ...quran10.doa, ...quran11.doa, ...quran12.doa, ...quran13.doa, ...quran14.doa, ...quran15.doa, ...hadith1.doa, ...hadith2.doa, ...hadith3.doa, ...hadith4.doa, ...hadith5.doa, ...hadith6.doa, ...hadith7.doa, ...hadith8.doa, ...hadith9.doa, ...reviewedDrafts.doa];
-const publishedCorpus = [...curatedCorpus, ...reviewedStage3.doa];
+const publishedCorpus = [...curatedCorpus, ...reviewedStage3.doa, ...hisn27Completion.doa];
 export default publishedCorpus;

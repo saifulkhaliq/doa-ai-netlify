@@ -253,7 +253,9 @@
       "id": "dzikir-pagi-11",
       "status": "disetujui",
       "kind": "hadith",
-      "arab_sha256": "dc2b12b783caefdd3d8526b13077e97748686ecabe1724fea9b4d6c8ce36932e"
+      "arab_sha256": "c3253a257bd7a2e1f8f1f7faa95fff263d53221df37bf80ca88218496140bf62",
+      "review_source": "https://binwahaf.com/ar/audio-book-lesson/1125/",
+      "review_date": "2026-11-05"
     },
     {
       "id": "dzikir-pagi-12",
@@ -293,9 +295,11 @@
     },
     {
       "id": "dzikir-pagi-18",
-      "status": "draf",
+      "status": "disetujui",
       "kind": "hadith",
-      "arab_sha256": "06a10fefacd2cc9646ace578264a59b0a220c711bc0f35bbb327f9d146629bb5"
+      "arab_sha256": "06a10fefacd2cc9646ace578264a59b0a220c711bc0f35bbb327f9d146629bb5",
+      "review_source": "https://binwahaf.com/ar/audio-book-lesson/1129/",
+      "review_date": "2026-11-05"
     },
     {
       "id": "dzikir-pagi-19",
@@ -447,9 +451,11 @@
     },
     {
       "id": "dzikir-petang-20",
-      "status": "draf",
+      "status": "disetujui",
       "kind": "hadith",
-      "arab_sha256": "726a611227cc314011d7628cf3cf516cae8c4304167ce9b91283b33c3b0bb333"
+      "arab_sha256": "726a611227cc314011d7628cf3cf516cae8c4304167ce9b91283b33c3b0bb333",
+      "review_source": "https://binwahaf.com/ar/audio-book-lesson/1129/",
+      "review_date": "2026-11-05"
     },
     {
       "id": "dzikir-petang-6",
@@ -2408,6 +2414,14 @@
           "basmala": true
         }
       ]
+    },
+    {
+      "id": "hisn-93-tahlil-100",
+      "kind": "hadith",
+      "status": "disetujui",
+      "arab_sha256": "743a0e56fc487b11a67a1235da8777b8bb952145a66f50457d68fbda7355f47b",
+      "review_source": "https://binwahaf.com/ar/audio-book-lesson/1133/",
+      "review_date": "2026-11-05"
     }
   ]
 }
