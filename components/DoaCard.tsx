@@ -4,7 +4,7 @@ import { prayerPath } from '@/lib/routes';
 import type { Locale } from '@/lib/i18n';
 import { STRINGS } from '@/lib/i18n';
 import SourceGrade from './SourceGrade';
-import QuranArabicText from './QuranArabicText';
+import PrayerArabic from './PrayerArabic';
 
 export interface Sumber {
   kitab: string;
@@ -63,9 +63,7 @@ export default function DoaCard({ doa, locale, onSave, saved, embedded = false, 
         </Link>
       )}
 
-      <p lang="ar" dir="rtl" className="arab text-[1.7rem] sm:text-4xl text-heading text-right mt-6">
-        <QuranArabicText id={doa.id} text={doa.arab} en={en} />
-      </p>
+      <PrayerArabic id={doa.id} text={doa.arab} en={en} className="text-[1.7rem] sm:text-4xl text-heading text-right mt-6" />
 
       <div className="mt-6 space-y-4 text-base leading-relaxed">
         <div>

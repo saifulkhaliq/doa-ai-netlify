@@ -38,6 +38,11 @@ button:disabled { cursor: not-allowed; }
 button, a { transition: background-color 160ms ease, color 160ms ease, border-color 160ms ease; }
 .arab, textarea[lang="ar"] { font-family: var(--font-hafs), var(--font-quran-fallback), "Traditional Arabic", serif; direction: rtl; unicode-bidi: isolate; font-weight: 400; font-style: normal; font-synthesis: none; letter-spacing: 0; line-height: 2.1; overflow-wrap: anywhere; color: var(--color-heading); text-wrap: wrap; }
 textarea[lang="ar"] { font-size: 1.65rem; }
+.arab-dotted-yeh { font-family: var(--font-quran-fallback), "Traditional Arabic", serif; }
+.prayer-annotation { color: inherit; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .3em; text-decoration-skip-ink: auto; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+.prayer-annotation-adapt { background: linear-gradient(to top, var(--color-accent-soft) 1.2em, transparent 1.2em); text-decoration-color: var(--color-accent); }
+.prayer-annotation-context { background: transparent; text-decoration-style: dotted; text-decoration-color: var(--color-muted); }
+.prayer-adaptation { margin-top: 1.5rem; padding: 1rem; border-inline-start: 3px solid var(--color-brand); border-radius: .5rem; background: var(--color-paper); font-size: .875rem; line-height: 1.75; }
 ::selection { background: var(--color-selection); color: var(--color-heading); }
 .skip-link { position: fixed; top: -100px; left: 1rem; z-index: 100; padding: .75rem 1rem; background: var(--color-surface); border-radius: .75rem; }
 .skip-link:focus { top: 1rem; }

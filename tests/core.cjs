@@ -46,6 +46,30 @@ for (let mark = 0x06D6; mark <= 0x06DC; mark++) {
 }
 assert.deepEqual(arabicDisplayRuns('يَـُٔودُهُۥ'), [{text:'يَـُٔودُهُۥ',waqf:false}]);
 
+// Dotted yeh is a font choice, never a substitution of Arabic characters.
+for (const text of ['يَا حَيُّ يَا قَيُّومُ', 'عَلَى حَيٍّ، لِيْ', 'يَـُٔودُهُۥ ۚ فِي', 'حَيُّ\nحَىُّ']) {
+  assert.equal(arabicDisplayRuns(text).map(r => r.text).join(''), text);
+}
+assert.deepEqual(arabicDisplayRuns('يَا حَيُّ يَا قَيُّومُ').filter(r => r.dottedYeh).map(r => r.text), ['حَيُّ']);
+assert.equal(arabicDisplayRuns('عَلَى حَىُّ يَـُٔودُهُۥ').some(r => r.dottedYeh), false);
+const { prayerAdaptation, adaptationRuns } = require('../lib/prayer-adaptations.ts');
+const adaptationNotes = require('../data/prayer-adaptations.json');
+const adaptationAudit = require('../data/prayer-adaptation-audit-2026-11-05.json');
+assert.equal(new Set(adaptationAudit.entries.map(e => e.id)).size, 491);
+for (const note of adaptationNotes) {
+  assert.equal(adaptationAudit.entries.find(e => e.id === note.id).status, 'disetujui');
+  for (const id of [note.id, ...note.aliases]) assert.equal(prayerAdaptation(id, note.arab), note);
+  assert.equal(prayerAdaptation(note.id, note.arab + ' '), undefined);
+  assert.equal(prayerAdaptation('unknown', note.arab), undefined);
+  assert.equal(adaptationRuns(note.arab, note.targets).map(r => r.text).join(''), note.arab);
+  assert.equal(arabicDisplayRuns(note.arab).map(r => r.text).join(''), note.arab);
+  for (const target of note.targets) assert.ok(adaptationRuns(note.arab, [target]).some(r => r.marked), note.id + ': ' + target);
+}
+assert.deepEqual(adaptationRuns('لَهُ نُزُلَهُ', ['لَهُ']).filter(r => r.marked).map(r => r.text), ['لَهُ']);
+const istikharaNote = adaptationNotes.find(n => n.legacy_id === 'equran-doa-226');
+assert.equal(adaptationRuns(istikharaNote.arab, istikharaNote.targets).filter(r => r.marked).length, 2);
+for (const passage of shortPassages) assert.equal(prayerAdaptation(passage.id, [passage.basmala, ...passage.verses.map(v => v.text)].join('\n')), undefined);
+
 delete process.env.SUPABASE_URL;
 delete process.env.SUPABASE_ANON_KEY;
 delete process.env.SUPABASE_SERVICE_ROLE_KEY;

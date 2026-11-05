@@ -1,4 +1,5 @@
 import { connection } from 'next/server';
+import ArabicText from './ArabicText';
 import { sbFetch, supabasePublicConfigured } from '@/lib/supabase';
 import type { Locale } from '@/lib/i18n';
 
@@ -38,7 +39,7 @@ export default async function HomeQuote({ locale }: { locale: Locale }) {
   return (
     <figure className="home-quote">
       <blockquote cite={quote.source_url}>
-        <p lang="ar" dir="rtl" className="arab">{quote.arabic}</p>
+        <p lang="ar" dir="rtl" className="arab"><ArabicText text={quote.arabic} /></p>
         <p className="home-quote-meaning">{en ? quote.meaning_en : quote.meaning_id}</p>
       </blockquote>
       <figcaption>

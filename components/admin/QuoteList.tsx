@@ -1,6 +1,7 @@
 'use client';
 
 import { useEffect, useState } from 'react';
+import ArabicText from '../ArabicText';
 
 const kinds = { quran: 'Al-Qur’an', hadith: 'Hadis', athar: 'Atsar', scholar: 'Ulama' };
 const grades: Record<string, string> = { quran: 'Al-Qur’an', sahih: 'Sahih', 'sahih-al-albani': 'Sahih menurut Al-Albani' };
@@ -127,7 +128,7 @@ export default function QuoteList() {
             </p>
             <h3 className="mt-1 font-semibold"><a href={quote.source_url} target="_blank" rel="noopener noreferrer" className="underline underline-offset-4">{quote.reference}</a></h3>
             {quote.kind !== 'quran' && <p className="mt-1 text-sm text-muted">{grades[quote.grade] ?? quote.grade}</p>}
-            <p lang="ar" dir="rtl" className="arab mt-4 text-2xl">{quote.arabic}</p>
+            <p lang="ar" dir="rtl" className="arab mt-4 text-2xl"><ArabicText text={quote.arabic} /></p>
             <p className="mt-3">{quote.meaning_id}</p>
             <p lang="en" className="mt-2 text-sm text-muted">{quote.meaning_en}</p>
             <p className="mt-4 border-t border-line pt-3 text-sm text-muted"><strong>Catatan telaah</strong> {quote.review_note}</p>

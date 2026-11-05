@@ -1,0 +1,811 @@
+[
+  {
+    "id": "doa-0359355e84642912",
+    "legacy_id": "scrape-doa-1fc0bc32859c",
+    "arab": "اللَّهُمَّ اهْدِ دَوْسًا وَائْتِ بِهِمْ",
+    "kind": "adapt",
+    "targets": [
+      "دَوْسًا",
+      "بِهِمْ"
+    ],
+    "note_id": "Daus adalah kabilah yang didoakan Nabi. Untuk doa pribadi memohon petunjuk, nama dapat disesuaikan dengan orang atau kelompok yang dituju. Kata “mereka” juga perlu sesuai penerimanya; permohonan “datangkanlah mereka” mengikuti maksud doa. Hasil penyesuaian bukan kutipan hadis verbatim.",
+    "note_en": "Daws is the tribe for whom the Prophet prayed. In a personal prayer for guidance, the name may be adapted to the person or group intended. “Them” must also match the recipient, and “bring them” should fit the intended prayer. Adapted wording is not a verbatim hadith quotation.",
+    "references": [
+      "https://sunnah.com/bukhari:2937"
+    ],
+    "aliases": [
+      "scrape-doa-1fc0bc32859c",
+      "doa-0359355e84642912eb496cb2bd4adc15"
+    ]
+  },
+  {
+    "id": "doa-2c4edd77abbee9a7",
+    "legacy_id": "equran-doa-216",
+    "arab": "اللَّهُمَّ رَبَّ السَّمَاوَاتِ السَّبْعِ، وَرَبَّ الْعَرْشِ الْعَظِيمِ، كُنْ لِي جَارًا مِنْ فُلاَنِ بْنِ فُلاَنٍ وَأَحْزَابِهِ مِنْ خَلاَئِقِكَ، أَنْ يَفْرُطَ عَلَيَّ أَحَدٌ مِنْهُمْ أَوْ يَطْغَى، عَزَّ جَارُكَ، وَجَلَّ ثَنَاؤُكَ، وَلا إِلَهَ إِلا أَنْتَ",
+    "kind": "adapt",
+    "targets": [
+      "فُلاَنِ بْنِ فُلاَنٍ",
+      "وَأَحْزَابِهِ"
+    ],
+    "note_id": "“Fulan bin fulan” adalah penanda nama orang yang dikhawatirkan menzalimi. Sebutkan orang yang dimaksud; tidak perlu mengarang nama ayah yang tidak diketahui. “Para pengikutnya” digunakan bila sesuai keadaan. Ini permohonan perlindungan dalam atsar Ibnu Masud.",
+    "note_en": "“So-and-so, son of so-and-so” is a placeholder for the person whose oppression is feared. Name the intended person; do not invent an unknown father’s name. “His followers” applies when relevant. This is a prayer for protection reported from Ibn Masud.",
+    "references": [
+      "https://sunnah.com/adab:707"
+    ],
+    "aliases": [
+      "equran-doa-216",
+      "doa-2c4edd77abbee9a7ffa93b6b951260c2"
+    ]
+  },
+  {
+    "id": "doa-09dd936f7c1d7744",
+    "legacy_id": "scrape-doa-89e5706a98e4",
+    "arab": "اللَّهُمَّ اشْفِ سَعْدًا وَأَتْمِمْ لَهُ هِجْرَتَهُ",
+    "kind": "adapt",
+    "targets": [
+      "سَعْدًا",
+      "لَهُ هِجْرَتَهُ"
+    ],
+    "note_id": "Nama Saad pada permohonan kesembuhan dapat disesuaikan dengan orang yang sakit dalam doa pribadi. Penutup tentang penyempurnaan hijrah berkaitan dengan keadaan Saad; jangan menganggapnya otomatis sesuai bagi setiap pasien. Nama dan kata ganti harus selaras.",
+    "note_en": "Sad’s name in the request for healing may be adapted to the sick person in a personal prayer. The ending about completing his migration belongs to Sad’s circumstances and does not automatically apply to every patient. Names and pronouns must agree.",
+    "references": [
+      "https://sunnah.com/bukhari:5659"
+    ],
+    "aliases": [
+      "scrape-doa-89e5706a98e4",
+      "doa-09dd936f7c1d774455de003d82c89fac"
+    ]
+  },
+  {
+    "id": "doa-a222fe542ec04c7d",
+    "legacy_id": "equran-doa-30",
+    "arab": "اللَّهُمَّ اغْفِرْ لأَبِي سَلَمَةَ وَارْفَعْ دَرَجَتَهُ فِي الْمَهْدِيِّينَ وَاخْلُفْهُ فِي عَقِبِهِ فِي الْغَابِرِينَ وَاغْفِرْ لَنَا وَلَهُ يَا رَبَّ الْعَالَمِينَ وَافْسَحْ لَهُ فِي قَبْرِهِ ‏.‏ وَنَوِّرْ لَهُ فِيهِ",
+    "kind": "adapt",
+    "targets": [
+      "لأَبِي سَلَمَةَ"
+    ],
+    "note_id": "Abu Salamah adalah orang yang wafat dalam riwayat. Saat mendoakan Muslim lain yang wafat, nama dapat diganti dengan nama yang dituju; seluruh kata ganti sesudahnya juga mengikuti orang tersebut.",
+    "note_en": "Abu Salamah is the deceased person in the narration. When praying for another deceased Muslim, the name may be replaced with theirs; the following pronouns must also agree.",
+    "references": [
+      "https://sunnah.com/muslim:920"
+    ],
+    "aliases": [
+      "equran-doa-30",
+      "doa-a222fe542ec04c7d426f554be0e32dba"
+    ]
+  },
+  {
+    "id": "doa-8c33f9b4f53edb9a",
+    "legacy_id": "equran-doa-226",
+    "arab": "اللَّهُمَّ إِنِّي أَسْتَخِيرُكَ بِعِلْمِكَ وَأَسْتَقْدِرُكَ بِقُدْرَتِكَ، وَأَسْأَلُكَ مِنْ فَضْلِكَ الْعَظِيمِ، فَإِنَّكَ تَقْدِرُ وَلاَ أَقْدِرُ وَتَعْلَمُ وَلاَ أَعْلَمُ وَأَنْتَ عَلاَّمُ الْغُيُوبِ، اللَّهُمَّ إِنْ كُنْتَ تَعْلَمُ أَنَّ هَذَا الأَمْرَ خَيْرٌ لِي فِي دِينِي وَمَعَاشِي وَعَاقِبَةِ أَمْرِي  فَاقْدُرْهُ لِي وَيَسِّرْهُ لِي ثُمَّ بَارِكْ لِي فِيهِ، وَإِنْ كُنْتَ تَعْلَمُ أَنَّ هَذَا الأَمْرَ شَرٌّ لِي فِي دِينِي وَمَعَاشِي وَعَاقِبَةِ أَمْرِي  فَاصْرِفْهُ عَنِّي وَاصْرِفْنِي عَنْهُ، وَاقْدُرْ لِي الْخَيْرَ حَيْثُ كَانَ ثُمَّ أَرْضِنِي بِهِ",
+    "kind": "adapt",
+    "targets": [
+      "هَذَا الأَمْرَ"
+    ],
+    "note_id": "“Urusan ini” menunjuk pilihan yang sedang dimohonkan petunjuknya. Riwayat menyebut agar pembaca menamai keperluannya; maksud yang sama berlaku pada kedua bagian, baik dan buruk. Sebutkan pilihan konkret yang dihadapi.",
+    "note_en": "“This matter” refers to the choice for which guidance is sought. The narration instructs the reader to name their need; the same matter is intended in both the good and harmful alternatives. Name the actual choice being considered.",
+    "references": [
+      "https://sunnah.com/bukhari:1166"
+    ],
+    "aliases": [
+      "equran-doa-226",
+      "doa-8c33f9b4f53edb9a5c6c7b450331d885"
+    ]
+  },
+  {
+    "id": "doa-0466210d730c4008",
+    "legacy_id": "scrape-doa-165e0b9b143a",
+    "arab": "بِاسْمِ اللَّهِ أَرْقِيكَ مِنْ كُلِّ شَىْءٍ يُؤْذِيكَ مِنْ شَرِّ كُلِّ نَفْسٍ أَوْ\n عَيْنِ حَاسِدٍ اللَّهُ يَشْفِيكَ بِاسْمِ اللَّهِ أَرْقِيكَ",
+    "kind": "adapt",
+    "targets": [
+      "أَرْقِيكَ",
+      "يُؤْذِيكَ",
+      "يَشْفِيكَ"
+    ],
+    "note_id": "Bentuk yang digarisbawahi menunjuk satu laki-laki. Dalam doa pribadi bagi perempuan atau beberapa orang, kata ganti dapat disesuaikan secara konsisten. Hasil penyesuaian dibedakan dari lafaz sumber.",
+    "note_en": "The underlined wording refers to one male recipient. In a personal prayer for a woman or several people, the pronouns may be adapted consistently. Adapted wording is distinct from the source text.",
+    "references": [
+      "https://sunnah.com/muslim:2186"
+    ],
+    "aliases": [
+      "scrape-doa-165e0b9b143a",
+      "doa-0466210d730c40080288411f505bd487"
+    ]
+  },
+  {
+    "id": "doa-183252c33f52c686",
+    "legacy_id": "equran-doa-191",
+    "arab": "جَزَاكَ اللَّهُ خَيْرًا",
+    "kind": "adapt",
+    "targets": [
+      "جَزَاكَ"
+    ],
+    "note_id": "Bentuk yang digarisbawahi menunjuk satu laki-laki. Dalam doa pribadi bagi perempuan atau beberapa orang, kata ganti dapat disesuaikan secara konsisten. Hasil penyesuaian dibedakan dari lafaz sumber.",
+    "note_en": "The underlined wording refers to one male recipient. In a personal prayer for a woman or several people, the pronouns may be adapted consistently. Adapted wording is distinct from the source text.",
+    "references": [
+      "https://sunnah.com/tirmidhi:2035"
+    ],
+    "aliases": [
+      "equran-doa-191",
+      "doa-183252c33f52c68672bc1e58ac0b822c"
+    ]
+  },
+  {
+    "id": "doa-2780bb4fdb44d760",
+    "legacy_id": "equran-doa-193",
+    "arab": "أَحَبَّكَ الَّذِيْ أَحْبَبْتَنِي لَهُ",
+    "kind": "adapt",
+    "targets": [
+      "أَحَبَّكَ",
+      "أَحْبَبْتَنِي"
+    ],
+    "note_id": "Bentuk yang digarisbawahi menunjuk satu laki-laki. Dalam doa pribadi bagi perempuan atau beberapa orang, kata ganti dapat disesuaikan secara konsisten. Hasil penyesuaian dibedakan dari lafaz sumber.",
+    "note_en": "The underlined wording refers to one male recipient. In a personal prayer for a woman or several people, the pronouns may be adapted consistently. Adapted wording is distinct from the source text.",
+    "references": [
+      "https://sunnah.com/abudawud:5125"
+    ],
+    "aliases": [
+      "equran-doa-193",
+      "doa-2780bb4fdb44d7603327b837526e6abd"
+    ]
+  },
+  {
+    "id": "doa-2fa8519a14c0d362",
+    "legacy_id": "equran-doa-45",
+    "arab": "بَارَكَ اللَّهُ لَكَ فِي أَهْلِكَ وَمَالِكَ إِنَّمَا    جَزَاءُ السَّلَفِ الْحَمْدُ وَالأَدَاءُ",
+    "kind": "adapt",
+    "targets": [
+      "لَكَ",
+      "أَهْلِكَ",
+      "وَمَالِكَ"
+    ],
+    "note_id": "Bentuk yang digarisbawahi menunjuk satu laki-laki. Dalam doa pribadi bagi perempuan atau beberapa orang, kata ganti dapat disesuaikan secara konsisten. Hasil penyesuaian dibedakan dari lafaz sumber.",
+    "note_en": "The underlined wording refers to one male recipient. In a personal prayer for a woman or several people, the pronouns may be adapted consistently. Adapted wording is distinct from the source text.",
+    "references": [
+      "https://sunnah.com/nasai:4683"
+    ],
+    "aliases": [
+      "equran-doa-45",
+      "doa-2fa8519a14c0d3624d1452ee166728ac"
+    ]
+  },
+  {
+    "id": "doa-550586bd9a0f4883",
+    "legacy_id": "equran-doa-44",
+    "arab": "بَارَكَ اللَّهُ لَكَ فِي أَهْلِكَ وَمَالِكَ",
+    "kind": "adapt",
+    "targets": [
+      "لَكَ",
+      "أَهْلِكَ",
+      "وَمَالِكَ"
+    ],
+    "note_id": "Bentuk yang digarisbawahi menunjuk satu laki-laki. Dalam doa pribadi bagi perempuan atau beberapa orang, kata ganti dapat disesuaikan secara konsisten. Hasil penyesuaian dibedakan dari lafaz sumber.",
+    "note_en": "The underlined wording refers to one male recipient. In a personal prayer for a woman or several people, the pronouns may be adapted consistently. Adapted wording is distinct from the source text.",
+    "references": [
+      "https://sunnah.com/bukhari:2049"
+    ],
+    "aliases": [
+      "equran-doa-44",
+      "doa-550586bd9a0f48831d40b4c55d89fb40"
+    ]
+  },
+  {
+    "id": "doa-84ccfc8abb015738",
+    "legacy_id": "scrape-doa-5afcf057045d",
+    "arab": "اللَّهُمَّ ارْزُقْهُ مَالاً وَوَلَدًا وَبَارِكْ لَهُ",
+    "kind": "adapt",
+    "targets": [
+      "ارْزُقْهُ",
+      "لَهُ"
+    ],
+    "note_id": "Bentuk yang digarisbawahi menunjuk satu laki-laki. Dalam doa pribadi bagi perempuan atau beberapa orang, kata ganti dapat disesuaikan secara konsisten. Hasil penyesuaian dibedakan dari lafaz sumber.",
+    "note_en": "The underlined wording refers to one male recipient. In a personal prayer for a woman or several people, the pronouns may be adapted consistently. Adapted wording is distinct from the source text.",
+    "references": [
+      "https://sunnah.com/bukhari:1982"
+    ],
+    "aliases": [
+      "scrape-doa-5afcf057045d",
+      "doa-84ccfc8abb01573850ab775a89f609b5"
+    ]
+  },
+  {
+    "id": "doa-9c3075c321abc938",
+    "legacy_id": "equran-doa-50",
+    "arab": "أَسْتَوْدِعُ اللَّهَ دِينَكَ وَأَمَانَتَكَ وَخَوَاتِيمَ عَمَلِكَ",
+    "kind": "adapt",
+    "targets": [
+      "دِينَكَ",
+      "وَأَمَانَتَكَ",
+      "عَمَلِكَ"
+    ],
+    "note_id": "Bentuk yang digarisbawahi menunjuk satu laki-laki. Dalam doa pribadi bagi perempuan atau beberapa orang, kata ganti dapat disesuaikan secara konsisten. Hasil penyesuaian dibedakan dari lafaz sumber.",
+    "note_en": "The underlined wording refers to one male recipient. In a personal prayer for a woman or several people, the pronouns may be adapted consistently. Adapted wording is distinct from the source text.",
+    "references": [
+      "https://sunnah.com/tirmidhi:3443"
+    ],
+    "aliases": [
+      "equran-doa-50",
+      "doa-9c3075c321abc9386d02c9f2f4fdd806"
+    ]
+  },
+  {
+    "id": "doa-b914397f71a0c787",
+    "legacy_id": "duas-445",
+    "arab": "اللَّهُمَّ اطْوِ لَهُ الْأَرْضَ، وَهَوِّنْ عَلَيْهِ السَّفَرَ",
+    "kind": "adapt",
+    "targets": [
+      "لَهُ",
+      "عَلَيْهِ"
+    ],
+    "note_id": "Bentuk yang digarisbawahi menunjuk satu laki-laki. Dalam doa pribadi bagi perempuan atau beberapa orang, kata ganti dapat disesuaikan secara konsisten. Hasil penyesuaian dibedakan dari lafaz sumber.",
+    "note_en": "The underlined wording refers to one male recipient. In a personal prayer for a woman or several people, the pronouns may be adapted consistently. Adapted wording is distinct from the source text.",
+    "references": [
+      "https://sunnah.com/tirmidhi:3445"
+    ],
+    "aliases": [
+      "duas-445",
+      "doa-b914397f71a0c787dc0a85b43c32b676"
+    ]
+  },
+  {
+    "id": "doa-ba9f8576a2d2f25b",
+    "legacy_id": "doa-kesembuhan",
+    "arab": "اللَّهُمَّ رَبَّ النَّاسِ أَذْهِبِ الْبَاسَ، اشْفِهِ وَأَنْتَ الشَّافِي، لَا شِفَاءَ إِلَّا شِفَاؤُكَ، شِفَاءً لَا يُغَادِرُ سَقَمًا",
+    "kind": "adapt",
+    "targets": [
+      "اشْفِهِ"
+    ],
+    "note_id": "Bentuk yang digarisbawahi menunjuk satu laki-laki. Dalam doa pribadi bagi perempuan atau beberapa orang, kata ganti dapat disesuaikan secara konsisten. Hasil penyesuaian dibedakan dari lafaz sumber.",
+    "note_en": "The underlined wording refers to one male recipient. In a personal prayer for a woman or several people, the pronouns may be adapted consistently. Adapted wording is distinct from the source text.",
+    "references": [
+      "https://sunnah.com/bukhari:5743"
+    ],
+    "aliases": [
+      "doa-kesembuhan",
+      "doa-ba9f8576a2d2f25ba8a7d4d5ef9464d1"
+    ]
+  },
+  {
+    "id": "doa-ce169f63ca98627a",
+    "legacy_id": "equran-doa-194",
+    "arab": "وَفِيكَ بَارَكَ اللَّهُ",
+    "kind": "adapt",
+    "targets": [
+      "وَفِيكَ"
+    ],
+    "note_id": "Bentuk yang digarisbawahi menunjuk satu laki-laki. Dalam doa pribadi bagi perempuan atau beberapa orang, kata ganti dapat disesuaikan secara konsisten. Hasil penyesuaian dibedakan dari lafaz sumber.",
+    "note_en": "The underlined wording refers to one male recipient. In a personal prayer for a woman or several people, the pronouns may be adapted consistently. Adapted wording is distinct from the source text.",
+    "references": [
+      "https://risala.prh.gov.sa/storage/contents/51/%D8%AD%D8%B5%D9%86%20%D8%A7%D9%84%D9%85%D8%B3%D9%84%D9%85%20-%20%D8%B9%D8%B1%D8%A8%D9%8A.pdf"
+    ],
+    "aliases": [
+      "equran-doa-194",
+      "doa-ce169f63ca98627aadf7c424b03a9bbe"
+    ]
+  },
+  {
+    "id": "doa-d237a9c258b25b81",
+    "legacy_id": "scrape-doa-4c40c1fd593b",
+    "arab": "اللَّهُمَّ فَقِّهْهُ فِي الدِّينِ",
+    "kind": "adapt",
+    "targets": [
+      "فَقِّهْهُ"
+    ],
+    "note_id": "Bentuk yang digarisbawahi menunjuk satu laki-laki. Dalam doa pribadi bagi perempuan atau beberapa orang, kata ganti dapat disesuaikan secara konsisten. Hasil penyesuaian dibedakan dari lafaz sumber.",
+    "note_en": "The underlined wording refers to one male recipient. In a personal prayer for a woman or several people, the pronouns may be adapted consistently. Adapted wording is distinct from the source text.",
+    "references": [
+      "https://sunnah.com/bukhari:143"
+    ],
+    "aliases": [
+      "scrape-doa-4c40c1fd593b",
+      "doa-d237a9c258b25b818e13bcb515cee905"
+    ]
+  },
+  {
+    "id": "doa-dffc55d0c7f30e21",
+    "legacy_id": "scrape-doa-5c6acb9890cf",
+    "arab": "اللَّهُمَّ أَكْثِرْ مَالَهُ وَوَلَدَهُ، وَبَارِكْ لَهُ فِيمَا أَعْطَيْتَهُ",
+    "kind": "adapt",
+    "targets": [
+      "مَالَهُ",
+      "وَوَلَدَهُ",
+      "لَهُ",
+      "أَعْطَيْتَهُ"
+    ],
+    "note_id": "Bentuk yang digarisbawahi menunjuk satu laki-laki. Dalam doa pribadi bagi perempuan atau beberapa orang, kata ganti dapat disesuaikan secara konsisten. Hasil penyesuaian dibedakan dari lafaz sumber.",
+    "note_en": "The underlined wording refers to one male recipient. In a personal prayer for a woman or several people, the pronouns may be adapted consistently. Adapted wording is distinct from the source text.",
+    "references": [
+      "https://sunnah.com/bukhari:6334"
+    ],
+    "aliases": [
+      "scrape-doa-5c6acb9890cf",
+      "doa-dffc55d0c7f30e2158cfd93214317193"
+    ]
+  },
+  {
+    "id": "doa-996fcd080a74684d",
+    "legacy_id": "equran-doa-22",
+    "arab": "بَارَكَ اللَّهُ لَكَ وَبَارَكَ عَلَيْكَ وَجَمَعَ بَيْنَكُمَا فِيْ خَيْرٍ",
+    "kind": "adapt",
+    "targets": [
+      "لَكَ",
+      "عَلَيْكَ",
+      "بَيْنَكُمَا"
+    ],
+    "note_id": "Pembuka menyapa satu mempelai laki-laki, sedangkan “kalian berdua” menunjuk pasangan pengantin. Jika menyapa mempelai perempuan, bentuk sapaan dapat disesuaikan; bagian yang menunjuk dua mempelai tetap bermakna dua orang.",
+    "note_en": "The opening addresses one male newlywed, while “the two of you” refers to the couple. The opening address may be adapted for a bride; the wording referring to the couple still means two people.",
+    "references": [
+      "https://sunnah.com/abudawud:2130"
+    ],
+    "aliases": [
+      "equran-doa-22",
+      "doa-996fcd080a74684d9b9fd3c7b7d5525f"
+    ]
+  },
+  {
+    "id": "doa-e484471c6b0f450a",
+    "legacy_id": "equran-doa-77",
+    "arab": "أُعِيذُكُمَا بِكَلِمَاتِ اللَّهِ التَّامَّةِ مِنْ كُلِّ شَيْطَانٍ وَهَامَّةٍ وَمِنْ كُلِّ عَيْنٍ لاَمَّةٍ",
+    "kind": "adapt",
+    "targets": [
+      "أُعِيذُكُمَا"
+    ],
+    "note_id": "Kata ini berarti “kumohonkan perlindungan bagi kalian berdua”, sesuai dua cucu Nabi dalam riwayat. Dalam doa bagi satu anak atau lebih dari dua anak, bentuk sapaan dapat disesuaikan dengan jumlah dan jenis kelamin penerima.",
+    "note_en": "This means “I seek protection for you both”, matching the Prophet’s two grandsons in the narration. For one child or more than two, the address may be adapted to the recipients’ number and gender.",
+    "references": [
+      "https://sunnah.com/tirmidhi:2060"
+    ],
+    "aliases": [
+      "equran-doa-77",
+      "doa-e484471c6b0f450a7423ee5006d85099"
+    ]
+  },
+  {
+    "id": "doa-1ed39ba262a002c5",
+    "legacy_id": "scrape-doa-8ec0471a20f9",
+    "arab": "اللَّهُمَّ اغْفِرْ لَهُ وَارْحَمْهُ وَعَافِهِ وَاعْفُ عَنْهُ وَأَكْرِمْ نُزُلَهُ وَوَسِّعْ مُدْخَلَهُ وَاغْسِلْهُ بِالْمَاءِ وَالثَّلْجِ وَالْبَرَدِ وَنَقِّهِ مِنَ الْخَطَايَا كَمَا نَقَّيْتَ الثَّوْبَ الأَبْيَضَ مِنَ الدَّنَسِ وَأَبْدِلْهُ دَارًا خَيْرًا مِنْ دَارِهِ وَأَهْلاً خَيْرًا مِنْ أَهْلِهِ وَزَوْجًا خَيْرًا مِنْ زَوْجِهِ وَأَدْخِلْهُ الْجَنَّةَ وَأَعِذْهُ مِنْ عَذَابِ الْقَبْرِ أَوْ مِنْ عَذَابِ النَّارِ",
+    "kind": "adapt",
+    "targets": [
+      "لَهُ",
+      "وَارْحَمْهُ",
+      "وَعَافِهِ",
+      "عَنْهُ",
+      "نُزُلَهُ",
+      "مُدْخَلَهُ",
+      "وَاغْسِلْهُ",
+      "وَنَقِّهِ",
+      "وَأَبْدِلْهُ",
+      "دَارِهِ",
+      "أَهْلِهِ",
+      "زَوْجِهِ",
+      "وَأَدْخِلْهُ",
+      "وَأَعِذْهُ"
+    ],
+    "note_id": "Kata ganti yang ditandai merujuk kepada orang yang wafat. Untuk jenazah perempuan, dua orang, atau beberapa orang, bentuknya dapat disesuaikan secara konsisten. Bagian doa yang berlaku umum tidak perlu diganti. Untuk permohonan tentang pasangan pada doa ini, ulama berbeda dalam penerapannya bagi perempuan; jangan menganggap semua bagian cukup diganti akhiran katanya.",
+    "note_en": "The marked pronouns refer to the deceased. They may be adapted consistently for a woman, two people, or several people. General portions of the prayer need no change. Scholars differ on applying the spouse clause to a woman; changing word endings alone does not resolve every clause.",
+    "references": [
+      "https://sunnah.com/muslim:963a",
+      "https://dorar.net/azkar/adhkar/468"
+    ],
+    "aliases": [
+      "scrape-doa-8ec0471a20f9",
+      "doa-1ed39ba262a002c52296e1afae9041e3"
+    ]
+  },
+  {
+    "id": "doa-89e62dd5adfd2a90",
+    "legacy_id": "duas-297",
+    "arab": "اللَّهُمَّ اغْفِرْ لِحَيِّنَا وَمَيِّتِنَا، وَشَاهِدِنَا وَغَائِبِنَا، وَصَغِيرِنَا وَكَبِيرِنَا، وَذَكَرِنَا وَأُنْثَانَا، اللَّهُمَّ مَنْ أَحْيَيْتَهُ مِنَّا فَأَحْيِهِ عَلَى الإِسْلامِ، وَمَنْ تَوَفَّيْتَهُ مِنَّا فَتَوَفَّهُ عَلَى الإِيمَانِ، اللَّهُمَّ لَا تَحْرِمْنَا أَجْرَهُ، وَلَا تُضِلَّنَا بَعْدَهُ",
+    "kind": "adapt",
+    "targets": [
+      "أَجْرَهُ",
+      "بَعْدَهُ"
+    ],
+    "note_id": "Kata ganti yang ditandai merujuk kepada orang yang wafat. Untuk jenazah perempuan, dua orang, atau beberapa orang, bentuknya dapat disesuaikan secara konsisten. Bagian doa yang berlaku umum tidak perlu diganti.",
+    "note_en": "The marked pronouns refer to the deceased. They may be adapted consistently for a woman, two people, or several people. General portions of the prayer need no change.",
+    "references": [
+      "https://sunnah.com/ibnmajah:1498",
+      "https://dorar.net/azkar/adhkar/468"
+    ],
+    "aliases": [
+      "duas-297",
+      "doa-89e62dd5adfd2a906d598a010694e29e"
+    ]
+  },
+  {
+    "id": "doa-f07e112cdd828e46",
+    "legacy_id": "equran-doa-33",
+    "arab": "اللَّهُمَّ اغْفِرْ لَهُ\nاللَّهُمَّ ثَبِّتْهُ",
+    "kind": "adapt",
+    "targets": [
+      "لَهُ",
+      "ثَبِّتْهُ"
+    ],
+    "note_id": "Kata ganti yang ditandai merujuk kepada orang yang wafat. Untuk jenazah perempuan, dua orang, atau beberapa orang, bentuknya dapat disesuaikan secara konsisten. Bagian doa yang berlaku umum tidak perlu diganti.",
+    "note_en": "The marked pronouns refer to the deceased. They may be adapted consistently for a woman, two people, or several people. General portions of the prayer need no change.",
+    "references": [
+      "https://sunnah.com/hisn:164",
+      "https://dorar.net/azkar/adhkar/468"
+    ],
+    "aliases": [
+      "equran-doa-33",
+      "doa-f07e112cdd828e46a47f60393e5f4780"
+    ]
+  },
+  {
+    "id": "doa-64d83cc687372089",
+    "legacy_id": "equran-doa-49",
+    "arab": "أَسْتَـوْدِعُكُـمُ اللَّهَ الَّذي لا تَضـيعُ وَدائِعُـه",
+    "kind": "adapt",
+    "targets": [
+      "أَسْتَـوْدِعُكُـمُ"
+    ],
+    "note_id": "Bentuk yang ditandai menunjuk beberapa orang. Dalam doa pribadi yang ditujukan khusus kepada satu orang atau dua orang, sapaan dapat disesuaikan. Bila yang dimaksud keluarga atau rombongan, bentuk jamak ini sudah sesuai.",
+    "note_en": "The marked wording refers to several people. In a personal prayer addressed specifically to one or two people, the address may be adapted. The plural already fits a household or group.",
+    "references": [
+      "https://sunnah.com/hisn:211"
+    ],
+    "aliases": [
+      "equran-doa-49",
+      "doa-64d83cc6873720897147d902b7b79432"
+    ]
+  },
+  {
+    "id": "doa-95ddf12a4c3e3ada",
+    "legacy_id": "scrape-doa-4c7b3e378529",
+    "arab": "اللَّهُمَّ بَارِكْ لَهُمْ فِي مَا رَزَقْتَهُمْ وَاغْفِرْ لَهُمْ وَارْحَمْهُمْ",
+    "kind": "adapt",
+    "targets": [
+      "لَهُمْ",
+      "رَزَقْتَهُمْ",
+      "وَارْحَمْهُمْ"
+    ],
+    "note_id": "Bentuk yang ditandai menunjuk beberapa orang. Dalam doa pribadi yang ditujukan khusus kepada satu orang atau dua orang, sapaan dapat disesuaikan. Bila yang dimaksud keluarga atau rombongan, bentuk jamak ini sudah sesuai.",
+    "note_en": "The marked wording refers to several people. In a personal prayer addressed specifically to one or two people, the address may be adapted. The plural already fits a household or group.",
+    "references": [
+      "https://sunnah.com/muslim:2042a"
+    ],
+    "aliases": [
+      "scrape-doa-4c7b3e378529",
+      "doa-95ddf12a4c3e3ada6115c0fae3ede7a4"
+    ]
+  },
+  {
+    "id": "doa-b34fa588545b03f1",
+    "legacy_id": "equran-doa-142",
+    "arab": "أَفْطَرَ عِنْدَكُمُ الصَّائِمُونَ وَأَكَلَ طَعَامَكُمُ الأَبْرَارُ وَصَلَّتْ عَلَيْكُمُ الْمَلاَئِكَةُ",
+    "kind": "adapt",
+    "targets": [
+      "عِنْدَكُمُ",
+      "طَعَامَكُمُ",
+      "عَلَيْكُمُ"
+    ],
+    "note_id": "Bentuk yang ditandai menunjuk beberapa orang. Dalam doa pribadi yang ditujukan khusus kepada satu orang atau dua orang, sapaan dapat disesuaikan. Bila yang dimaksud keluarga atau rombongan, bentuk jamak ini sudah sesuai.",
+    "note_en": "The marked wording refers to several people. In a personal prayer addressed specifically to one or two people, the address may be adapted. The plural already fits a household or group.",
+    "references": [
+      "https://sunnah.com/abudawud:3854"
+    ],
+    "aliases": [
+      "equran-doa-142",
+      "doa-b34fa588545b03f186ac92b219e54be6"
+    ]
+  },
+  {
+    "id": "doa-2afd0630d08334fa",
+    "legacy_id": "equran-doa-145",
+    "arab": "تَقَبَّلَ اللَّهُ مِنَّا وَمِنْكُمْ",
+    "kind": "adapt",
+    "targets": [
+      "وَمِنْكُمْ"
+    ],
+    "note_id": "Bentuk yang ditandai menunjuk beberapa orang. Dalam doa pribadi yang ditujukan khusus kepada satu orang atau dua orang, sapaan dapat disesuaikan. Bila yang dimaksud keluarga atau rombongan, bentuk jamak ini sudah sesuai.",
+    "note_en": "The marked wording refers to several people. In a personal prayer addressed specifically to one or two people, the address may be adapted. The plural already fits a household or group.",
+    "references": [
+      "https://islamweb.net/ar/library/content/130/79/%D8%A7%D9%84%D8%AA%D9%87%D9%86%D8%A6%D8%A9-%D8%A8%D8%A7%D9%84%D8%B9%D9%8A%D8%AF"
+    ],
+    "aliases": [
+      "equran-doa-145",
+      "doa-2afd0630d08334fa96f919e2e21701f1"
+    ]
+  },
+  {
+    "id": "doa-b88026ee6f4f1032",
+    "legacy_id": "equran-doa-54",
+    "arab": "اللَّهُمَّ رَبَّ السَّمَاوَاتِ السَّبْعِ وَمَا أَظْلَلْنَ، وَرَبَّ الْأَرَضِينَ وَمَا أَقْلَلْنَ، وَرَبَّ الشَّيَاطِينِ وَمَا أَضْلَلْنَ، وَرَبَّ الرِّيَاحِ وَمَا ذَرَيْنَ، فَإِنَّا نَسْأَلُكَ خَيْرَ هَذِهِ الْقَرْيَةِ، وَخَيْرَ أَهْلِهَا، وَنَعُوذُ بِكَ مِنْ شَرِّهَا وَشَرِّ أَهْلِهَا وَشَرِّ مَا فِيهَا",
+    "kind": "referent",
+    "targets": [
+      "هَذِهِ الْقَرْيَةِ"
+    ],
+    "note_id": "“Negeri ini” menunjuk tempat yang sedang dimasuki. Arahkan maksud doa kepada tempat tersebut; nama kota tidak harus disisipkan ke dalam lafaz.",
+    "note_en": "“This town” refers to the place being entered. Intend that place in the prayer; its name does not need to be inserted into the wording.",
+    "references": [
+      "https://sunna.alifta.gov.sa/BookToc/ViewMatnPage?bookId=11&mainId=29182"
+    ],
+    "aliases": [
+      "equran-doa-54",
+      "doa-b88026ee6f4f1032e2d25a996859a00c"
+    ]
+  },
+  {
+    "id": "doa-4a43e2f0a41c9251",
+    "legacy_id": "equran-doa-13",
+    "arab": "اللَّهُمَّ لَكَ الْحَمْدُ أَنْتَ كَسَوْتَنِيهِ أَسْأَلُكَ مِنْ خَيْرِهِ وَخَيْرِ مَا صُنِعَ لَهُ وَأَعُوذُ بِكَ مِنْ شَرِّهِ وَشَرِّ مَا صُنِعَ لَهُ",
+    "kind": "referent",
+    "targets": [
+      "كَسَوْتَنِيهِ"
+    ],
+    "note_id": "Kata “memakaikannya kepadaku” merujuk pakaian baru yang sedang dikenakan. Riwayat menyebut Nabi menamai pakaian itu, seperti baju atau serban. Nama pakaian bukan bagian kosong yang wajib ditambahkan ke teks doa ini.",
+    "note_en": "“Clothed me in it” refers to the new garment being worn. The narration describes the Prophet naming the garment, such as a shirt or turban. Its name is not a blank that must be inserted into this prayer.",
+    "references": [
+      "https://sunnah.com/abudawud:4020"
+    ],
+    "aliases": [
+      "equran-doa-13",
+      "doa-4a43e2f0a41c925154602078e911040e"
+    ]
+  },
+  {
+    "id": "doa-b72d0d924e7f9ff4",
+    "legacy_id": "equran-doa-186",
+    "arab": "اللَّهُمَّ إِنَّ الْعَيْشَ عَيْشُ الآخِرَهْ فَاغْفِرْ لِلأَنْصَارِ وَالْمُهَاجِرَهْ",
+    "kind": "adapt",
+    "targets": [
+      "لِلأَنْصَارِ وَالْمُهَاجِرَهْ"
+    ],
+    "note_id": "Ansar dan Muhajirin adalah dua kelompok sahabat dalam peristiwa riwayat. Tetap menyebut mereka berarti mendoakan mereka. Jika memohonkan ampunan bagi kelompok lain, sebutkan kelompok tersebut dalam doa pribadi dan bedakan redaksinya dari kutipan hadis.",
+    "note_en": "The Ansar and Muhajirun are the two groups of companions named in the report. Retaining their names means praying for them. To ask forgiveness for another group, name it in a personal prayer and distinguish the wording from the hadith quotation.",
+    "references": [
+      "https://sunnah.com/bukhari:2834"
+    ],
+    "aliases": [
+      "equran-doa-186",
+      "doa-b72d0d924e7f9ff421d4dfdfb3ac7536"
+    ]
+  },
+  {
+    "id": "doa-b9f11d10d7af453a",
+    "legacy_id": "scrape-doa-275ecb43d10a",
+    "arab": "اللَّهُمَّ اجْعَلْ رِزْقَ آلِ مُحَمَّدٍ قُوتًا",
+    "kind": "adapt",
+    "targets": [
+      "آلِ مُحَمَّدٍ"
+    ],
+    "note_id": "Nama ini menunjuk keluarga Nabi dalam permohonan kecukupan rezeki. Dalam doa pribadi dengan makna serupa, keluarga yang dituju dapat disebutkan. Ini tidak berlaku sebagai penggantian nama Muhammad pada selawat atau syahadat.",
+    "note_en": "This names the Prophet’s household in a request for sufficient provision. A personal prayer with the same meaning may name the intended family. This does not authorize replacing Muhammad’s name in blessings upon the Prophet or the testimony of faith.",
+    "references": [
+      "https://sunnah.com/muslim:1055"
+    ],
+    "aliases": [
+      "scrape-doa-275ecb43d10a",
+      "doa-b9f11d10d7af453a3d7e13e7bd54dff3"
+    ]
+  },
+  {
+    "id": "doa-dd7ca805844b9102",
+    "legacy_id": "equran-doa-146",
+    "arab": "بِاسْمِ اللَّهِ اللَّهُمَّ تَقَبَّلْ مِنْ مُحَمَّدٍ وَآلِ\n مُحَمَّدٍ وَمِنْ أُمَّةِ مُحَمَّدٍ",
+    "kind": "context",
+    "targets": [
+      "مُحَمَّدٍ",
+      "أُمَّةِ"
+    ],
+    "note_id": "Ini petikan tentang kurban Nabi bagi diri, keluarga, dan umat beliau. Saat berkurban sendiri, sebutkan pihak yang kurbannya dimohonkan penerimaan dalam doa pribadi. Jangan mengganti semua kemunculan “Muhammad” secara otomatis: “umat Muhammad” tetap menunjuk umat Nabi.",
+    "note_en": "This excerpt concerns the Prophet’s sacrifice for himself, his household, and his community. For your own sacrifice, a personal prayer may name those on whose behalf it is offered. Do not replace every occurrence of “Muhammad”: his community remains the Prophet’s community.",
+    "references": [
+      "https://sunnah.com/muslim:1967"
+    ],
+    "aliases": [
+      "equran-doa-146",
+      "doa-dd7ca805844b91026c88ab1de09c4015"
+    ]
+  },
+  {
+    "id": "doa-d9c857c9f0cb440a",
+    "legacy_id": "equran-doa-106",
+    "arab": "اللَّهُمَّ بَارِكْ لَنَا فِي ثَمَرِنَا وَبَارِكْ لَنَا فِي مَدِينَتِنَا وَبَارِكْ لَنَا فِي صَاعِنَا وَبَارِكْ لَنَا فِي مُدِّنَا",
+    "kind": "context",
+    "targets": [
+      "مَدِينَتِنَا",
+      "صَاعِنَا",
+      "مُدِّنَا"
+    ],
+    "note_id": "Dalam riwayat, kota ini adalah Madinah; sha’ dan mudd adalah takaran masyarakatnya. Doa pribadi dapat memohon keberkahan bagi kota dan penghidupan sendiri, tetapi nama takaran atau tempat lain bukan lafaz hadis yang sama.",
+    "note_en": "In the narration, the city is Madinah; sa‘ and mudd are its people’s measures. A personal prayer may ask for blessing in one’s own city and livelihood, but different measures or places are not the same hadith wording.",
+    "references": [
+      "https://sunnah.com/muslim:1373a"
+    ],
+    "aliases": [
+      "equran-doa-106",
+      "doa-d9c857c9f0cb440ab7340e3e0d428ab0"
+    ]
+  },
+  {
+    "id": "doa-ff34580786e3ace5",
+    "legacy_id": "equran-doa-31",
+    "arab": "إِنَّ لِلَّهِ مَا أَخَذَ وَلَهُ مَا أَعْطَى وَكُلٌّ عِنْدَهُ بِأَجَلٍ مُسَمًّى، فَلْتَصْبِرْ وَلْتَحْتَسِبْ",
+    "kind": "context",
+    "targets": [
+      "فَلْتَصْبِرْ وَلْتَحْتَسِبْ"
+    ],
+    "note_id": "Penutup berarti “hendaklah ia bersabar dan mengharap pahala”, yaitu pesan kepada putri Nabi melalui utusan. Ketika menghibur orang secara langsung, nasihat dapat disampaikan sesuai sapaan penerimanya. Teks sumber tetap berbentuk pesan tentang beliau.",
+    "note_en": "The ending means “let her be patient and seek reward”, a message sent to the Prophet’s daughter. When comforting someone directly, convey the advice in the appropriate form of address. The source retains the original indirect message.",
+    "references": [
+      "https://sunnah.com/bukhari:1284"
+    ],
+    "aliases": [
+      "equran-doa-31",
+      "doa-ff34580786e3ace5d96494279f9a1c66"
+    ]
+  },
+  {
+    "id": "doa-0c9aa2b0d609a4ed",
+    "legacy_id": "scrape-doa-ce39d530aa3b",
+    "arab": "اللَّهُمَّ مَنْ وَلِيَ مِنْ أَمْرِ أُمَّتِي شَيْئًا فَشَقَّ عَلَيْهِمْ فَاشْقُقْ عَلَيْهِ وَمَنْ وَلِيَ مِنْ أَمْرِ أُمَّتِي شَيْئًا فَرَفَقَ بِهِمْ فَارْفُقْ بِهِ",
+    "kind": "context",
+    "targets": [
+      "أُمَّتِي"
+    ],
+    "note_id": "“Umatku” adalah ucapan Nabi tentang umat beliau. Ini bukan bagian yang diganti menjadi pengikut atau bawahan pembaca.",
+    "note_en": "“My community” is the Prophet’s reference to his community. It is not a placeholder for the reader’s followers or subordinates.",
+    "references": [
+      "https://sunnah.com/muslim:1828a"
+    ],
+    "aliases": [
+      "scrape-doa-ce39d530aa3b",
+      "doa-0c9aa2b0d609a4ed623d872b06509de2"
+    ]
+  },
+  {
+    "id": "doa-1db97a38e9c0c68c",
+    "legacy_id": "scrape-doa-8fb2f9de54b5",
+    "arab": "اللَّهُمَّ ارْزُقْنِي شَهَادَةً فِي سَبِيلِكَ، وَاجْعَلْ مَوْتِي فِي بَلَدِ رَسُولِكَ",
+    "kind": "context",
+    "targets": [
+      "بَلَدِ رَسُولِكَ"
+    ],
+    "note_id": "“Kota Rasul-Mu” berarti Madinah dalam doa Umar. Ini bukan tempat kosong untuk nama kota lain; doa pribadi tentang tempat wafat dibedakan dari petikan atsar ini.",
+    "note_en": "“Your Messenger’s city” means Madinah in Umar’s prayer. It is not a blank for another city; a personal request about one’s place of death is distinct from this report.",
+    "references": [
+      "https://sunnah.com/bukhari:1890"
+    ],
+    "aliases": [
+      "scrape-doa-8fb2f9de54b5",
+      "doa-1db97a38e9c0c68ce42525726e1a3a29"
+    ]
+  },
+  {
+    "id": "doa-5b663a175263d9ad",
+    "legacy_id": "equran-doa-195",
+    "arab": "اللَّهُمَّ فَأَيُّمَا مُؤْمِنٍ سَبَبْتُهُ فَاجْعَلْ ذَلِكَ لَهُ قُرْبَةً إِلَيْكَ يَوْمَ الْقِيَامَةِ",
+    "kind": "context",
+    "targets": [
+      "سَبَبْتُهُ"
+    ],
+    "note_id": "Riwayat ini adalah doa Nabi dalam konteks khusus perkataan beliau terhadap seorang mukmin. Ini bukan rumus untuk membenarkan celaan pembaca atau menghapus kewajiban memperbaiki kesalahan terhadap orang lain.",
+    "note_en": "This is the Prophet’s prayer in the particular context of his words toward a believer. It is not a formula that justifies a reader’s insults or removes the duty to make amends.",
+    "references": [
+      "https://sunnah.com/bukhari:6361"
+    ],
+    "aliases": [
+      "equran-doa-195",
+      "doa-5b663a175263d9ad42034e6c18bcf795"
+    ]
+  },
+  {
+    "id": "doa-61e2645f8744558b",
+    "legacy_id": "scrape-doa-84cf10175b64",
+    "arab": "اللَّهُمَّ اشْدُدْ وَطْأَتَكَ عَلَى مُضَرَ، اللَّهُمَّ اجْعَلْهَا سِنِينَ كَسِنِي يُوسُفَ",
+    "kind": "context",
+    "targets": [
+      "مُضَرَ",
+      "يُوسُفَ"
+    ],
+    "note_id": "Mudhar adalah kabilah dalam peristiwa riwayat, sedangkan Yusuf merujuk masa paceklik dalam kisah Nabi Yusuf. Keduanya bukan penanda nama bebas; teks ini tidak disajikan sebagai pola mengganti nama untuk mencelakakan orang lain.",
+    "note_en": "Mudar is the tribe in the historical report; Yusuf refers to the famine in Prophet Yusuf’s story. Neither is a free-name placeholder; this text is not offered as a template for targeting other people.",
+    "references": [
+      "https://sunnah.com/bukhari:1006"
+    ],
+    "aliases": [
+      "scrape-doa-84cf10175b64",
+      "doa-61e2645f8744558b3399bf0ecd951724"
+    ]
+  },
+  {
+    "id": "doa-97bc1104ee905f75",
+    "legacy_id": "scrape-doa-2fe610cd0fa6",
+    "arab": "اللَّهُمَّ إِنَّا كُنَّا نَتَوَسَّلُ إِلَيْكَ بِنَبِيِّنَا فَتَسْقِينَا وَإِنَّا نَتَوَسَّلُ إِلَيْكَ بِعَمِّ نَبِيِّنَا فَاسْقِنَا",
+    "kind": "context",
+    "targets": [
+      "بِعَمِّ نَبِيِّنَا"
+    ],
+    "note_id": "“Paman Nabi kami” menunjuk Abbas yang diminta berdoa dalam peristiwa Umar memohon hujan. Ungkapan ini terikat pelaku dan keadaan riwayat, bukan nama pengganti bebas.",
+    "note_en": "“Our Prophet’s uncle” refers to Abbas, who was asked to pray when Umar sought rain. This wording belongs to the people and circumstances of the report, not a freely replaceable name.",
+    "references": [
+      "https://sunnah.com/bukhari:1010"
+    ],
+    "aliases": [
+      "scrape-doa-2fe610cd0fa6",
+      "doa-97bc1104ee905f7598ef90376c69cd50"
+    ]
+  },
+  {
+    "id": "doa-b5108c69242388fb",
+    "legacy_id": "equran-doa-75",
+    "arab": "اللهم اغفر ذنبه وطهر قلبه، وحصن فرجه",
+    "kind": "adapt",
+    "targets": [
+      "ذنبه",
+      "قلبه",
+      "فرجه"
+    ],
+    "note_id": "Kata ganti pada doa ini menunjuk pemuda yang dinasihati Nabi. Dalam doa pribadi bagi orang lain, kata gantinya dapat mengikuti orang yang dituju. Penyesuaian kepada diri sendiri atau perempuan dibedakan dari petikan riwayat.",
+    "note_en": "These pronouns refer to the young man whom the Prophet advised. In a personal prayer for someone else, they may follow the intended recipient. Adaptation for oneself or a woman is distinct from the narrated excerpt.",
+    "references": [
+      "https://sunnah.global/hadeeth/ar/show/66218"
+    ],
+    "aliases": [
+      "equran-doa-75",
+      "doa-b5108c69242388fb641536c8da41ee8f"
+    ]
+  },
+  {
+    "id": "doa-848ca1cd67b3d332",
+    "legacy_id": "equran-doa-23",
+    "arab": "اللَّهُمَّ إِنِّي أَسْأَلُكَ خَيْرَهَا وَخَيْرَ مَا جَبَلْتَهَا عَلَيْهِ وَأَعُوذُ بِكَ مِنْ شَرِّهَا وَمِنْ شَرِّ مَا جَبَلْتَهَا عَلَيْهِ",
+    "kind": "context",
+    "targets": [
+      "خَيْرَهَا",
+      "جَبَلْتَهَا",
+      "شَرِّهَا"
+    ],
+    "note_id": "Kata “dia” dalam riwayat ini menunjuk istri, bukan sapaan kepada Allah. Bila seorang istri memohon kebaikan suaminya, ia dapat menyampaikan permohonan serupa sebagai doa pribadi dengan kata ganti yang sesuai; itu bukan petikan identik dari riwayat ini.",
+    "note_en": "“Her” in this narration refers to the wife, not to Allah. A wife asking for goodness in her husband may express a similar request as a personal prayer with the appropriate pronouns; it is not an identical quotation of this narration.",
+    "references": [
+      "https://sunnah.com/abudawud:2160"
+    ],
+    "aliases": [
+      "equran-doa-23",
+      "doa-848ca1cd67b3d3324018890a13b4377d"
+    ]
+  },
+  {
+    "id": "doa-1a911847261c0773",
+    "legacy_id": "dzikir-pagi-8",
+    "arab": "اللَّهُمَّ أَنْتَ رَبِّي لَا إِلَهَ إِلَّا أَنْتَ، خَلَقْتَنِي وَأَنَا عَبْدُكَ، وَأَنَا عَلَى عَهْدِكَ وَوَعْدِكَ مَا اسْتَطَعْتُ، أَعُوذُ بِكَ مِنْ شَرِّ مَا صَنَعْتُ، أَبُوءُ لَكَ بِنِعْمَتِكَ عَلَيَّ، وَأَبُوءُ لَكَ بِذَنْبِي فَاغْفِرْ لِي فَإِنَّهُ لَا يَغْفِرُ الذُّنُوبَ إِلَّا أَنْتَ",
+    "kind": "adapt",
+    "targets": [
+      "عَبْدُكَ"
+    ],
+    "note_id": "“Hamba-Mu” di sini menyebut diri pembaca. Perempuan dapat memakai bentuk hamba perempuan sesuai penjelasan ulama tentang kata ganti dalam doa. Membaca bentuk riwayat juga memiliki penjelasan kebolehan karena perempuan termasuk hamba Allah; penyesuaian bukan kewajiban.",
+    "note_en": "“Your servant” here describes the person praying. A woman may use the feminine servant form, as scholars explain regarding pronouns in supplication. Retaining the narrated form is also accepted in scholarly guidance because women too are Allah’s servants; adaptation is not compulsory.",
+    "references": [
+      "https://sunnah.com/bukhari:6306",
+      "https://islamweb.net/ar/fatwa/print.php?id=45429",
+      "https://binbaz.org.sa/fatwas/7251/حكم-دعاء-المراة-بقولها-اللهم-اني-عبدك"
+    ],
+    "aliases": [
+      "dzikir-pagi-8",
+      "doa-1a911847261c07737b4828d5905ee940"
+    ]
+  },
+  {
+    "id": "doa-b9faa7a36c0688f5",
+    "legacy_id": "duas-172",
+    "arab": "وَجَّهْتُ وَجْهِيَ لِلَّذِي فَطَرَ السَّمَوَاتِ وَالأَرْضَ حَنِيفًا وَمَا أَنَا مِنَ الْمُشْرِكِينَ، إِنَّ صَلاتِي وَنُسُكِي وَمَحْيَايَ وَمَمَاتِي لِلهِ رَبِّ الْعَالَمِينَ، لَا شَرِيكَ لَهُ وَبِذَلِكَ أُمِرْتُ وَأَنَا مِنَ الْمُسْلِمِينَ اللَّهُمَّ أَنْتَ الْمَلِكُ لَا إِلَهَ إِلَّا أَنْتَ، أَنْتَ رَبِّي وَأَنَا عَبْدُكَ، ظَلَمْتُ نَفْسِي وَاعْتَرَفْتُ بِذَنْبِي فَاغْفِرْ لِي ذُنُوبِي جَمِيعًا إِنَّهُ لَا يَغْفِرُ الذُّنُوبَ إِلَّا أَنْتَ، وَاهْدِنِي لِأَحْسَنِ الأَخْلاقِ لَا يَهْدِي لِأَحْسَنِهَا إِلَّا أَنْتَ، وَاصْرِفْ عَنِّي سَيِّئَهَا لَا يَصْرِفُ عَنِّي سَيِّئَهَا إِلَّا أَنْتَ لَبَّيْكَ وَسَعْدَيْكَ، وَالْخَيْرُ كُلُّهُ فِي يَدَيْكَ وَالشَّرُّ لَيْسَ إِلَيْكَ، أَنَا بِكَ وَإِلَيْكَ، تَبَارَكْتَ وَتَعَالَيْتَ، أَسْتَغْفِرُكَ وَأَتُوْبُ إِلَيْكَ",
+    "kind": "adapt",
+    "targets": [
+      "عَبْدُكَ"
+    ],
+    "note_id": "“Hamba-Mu” di sini menyebut diri pembaca. Perempuan dapat memakai bentuk hamba perempuan sesuai penjelasan ulama tentang kata ganti dalam doa. Membaca bentuk riwayat juga memiliki penjelasan kebolehan karena perempuan termasuk hamba Allah; penyesuaian bukan kewajiban.",
+    "note_en": "“Your servant” here describes the person praying. A woman may use the feminine servant form, as scholars explain regarding pronouns in supplication. Retaining the narrated form is also accepted in scholarly guidance because women too are Allah’s servants; adaptation is not compulsory.",
+    "references": [
+      "https://sunnah.com/muslim:771a",
+      "https://islamweb.net/ar/fatwa/print.php?id=45429",
+      "https://binbaz.org.sa/fatwas/7251/حكم-دعاء-المراة-بقولها-اللهم-اني-عبدك"
+    ],
+    "aliases": [
+      "duas-172",
+      "doa-b9faa7a36c0688f59002e5ca09f36b58"
+    ]
+  }
+]
