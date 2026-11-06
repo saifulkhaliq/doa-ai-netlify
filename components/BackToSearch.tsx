@@ -47,8 +47,9 @@ export default function BackToSearch({ target, enabled, locale }: {
       block: 'start',
     });
   };
-  return <button type="button" className="back-to-search" aria-controls="search-panel" onClick={returnToSearch}>
+  const label = locale === 'en' ? 'Back to search' : 'Kembali ke pencarian';
+  return <button type="button" className="back-to-search" aria-label={label} aria-controls="search-panel" onClick={returnToSearch}>
     <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="m6 10 6-6 6 6M12 4v16" /></svg>
-    {locale === 'en' ? 'Back to search' : 'Kembali ke pencarian'}
+    <span className="back-to-search-label">{label}</span>
   </button>;
 }

@@ -10,6 +10,9 @@ Arahan pengguna, 6 November 2026 (Asia/Jakarta).
   tidak memunculkan tombol. Tidak tampil saat idle, loading, kosong atau error.
 - Teks ID: **Kembali ke pencarian**; EN: **Back to search**. Panah ke atas
   bersifat dekoratif. Ini tombol navigasi biasa, bukan alert/live announcement.
+- Penyempurnaan mobile: di bawah 768 px, tampilkan ikon saja dalam tombol
+  48 × 48 px. Mulai 768 px (tablet/desktop), tampilkan ikon beserta teks.
+  `aria-label` ID/EN tetap tersedia pada semua ukuran layar.
 - Posisi mengikuti safe area bawah dan batas konten desktop, target sentuh
   minimal 48 px, kontras gelap/terang, fokus keyboard terlihat. Header dan
   dialog tetap berada di atasnya. Ruang scroll bawah membantu fokus tetap terlihat.
