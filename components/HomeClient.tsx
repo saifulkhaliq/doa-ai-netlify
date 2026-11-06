@@ -10,12 +10,14 @@ import { useHomeSearch } from './HomeSearchContext';
 import { useCollectionIds } from './useCollectionIds';
 import DoaCard, { type PublicDoa } from '@/components/DoaCard';
 import { useLocale } from '@/components/LocaleContext';
+import BackToSearch from './BackToSearch';
 
 export default function HomeClient({ quote }: { quote: ReactNode }) {
   const { locale, t } = useLocale();
   const { situasi, setSituasi, status, hasil, pesan, peringatan, carikan, pendingResultsScroll, consumeResultsScroll } = useHomeSearch();
   const [preferences, setPreferences] = useStoredValue('doa-ai-home-reading-v1', readingDefaults, readingPreferences);
   const resultsSection = useRef<HTMLElement>(null);
+  const searchPanel = useRef<HTMLElement>(null);
 
   useEffect(() => {
     if (!pendingResultsScroll || status !== 'hasil' || hasil.length === 0) return;
@@ -38,6 +40,7 @@ export default function HomeClient({ quote }: { quote: ReactNode }) {
 
   return (
     <div className="home-page">
+      <BackToSearch target={searchPanel} enabled={status === 'hasil' && hasil.length > 0} locale={locale} />
       <SearchProgressDialog active={status === 'loading'} title={t.form_searching} description={t.form_searching_note} />
       <div className="home-opening">
         <section className="home-intro">
@@ -48,7 +51,7 @@ export default function HomeClient({ quote }: { quote: ReactNode }) {
           <p className="mt-5 text-muted leading-relaxed max-w-xl">{t.hero_sub}</p>
         </section>
 
-        <section className="search-panel" aria-labelledby="search-panel-label">
+        <section ref={searchPanel} id="search-panel" tabIndex={-1} className="search-panel" aria-labelledby="search-panel-label">
           <div className="search-panel-heading">
             <label id="search-panel-label" htmlFor="situasi">{t.form_label}</label>
           </div>

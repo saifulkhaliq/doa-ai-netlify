@@ -53,3 +53,9 @@ Checked means open; unchecked means closed, while the section heading remains
 visible. Clicking a section heading updates the same shared preference for all
 results. Verify Enter/Space, hidden-panel focus behavior, locale/reload persistence
 and exact Arabic. See [the corrected requirements](reader-accordion-and-transliteration-2026-11-05.md).
+
+Navigation refinement (2026-11-06): show BackToSearch only when results exist
+and the search panel has passed above the fixed header. Activation scrolls and
+focuses the panel without submitting or changing state. The shared Document
+wrapper renders the route's html lang and no-translate markers; do not split
+root layouts by language. See [the navigation guide](home-navigation-and-document-language-2026-11-06.md).

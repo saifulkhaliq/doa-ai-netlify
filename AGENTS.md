@@ -132,12 +132,26 @@ corpus convention, including sy/ż/ṡ/‘/’ versus sh/dh/th/ʿ/ʾ. See
 `docs/reader-accordion-and-transliteration-2026-11-05.md` for the corrected
 interaction requirements and public guide maintenance rules.
 
+User requirement (2026-11-06): show the floating BackToSearch navigation only
+when results exist and the search panel is entirely above the usable viewport.
+Return scroll/focus to the panel without submitting or resetting state. Respect
+reduced motion and safe areas. Keep ID/EN html lang correct in initial HTML and
+after navigation, plus translate=no/notranslate metadata. Preserve the shared
+root and Arabic lang/dir. SourceGrade uses modest 6 px corners and wraps full
+grading text. See `docs/home-navigation-and-document-language-2026-11-06.md`.
+
 User refinement (2026-11-05): adaptation-guide Arabic examples stay RTL but
 align left, with responsive 24–30 px type. Home checkbox labels are Transliterasi,
 Arti, Sumber, Info kapan dibaca (and concise EN equivalents); preserve keys/state.
 See `docs/ai-rate-limit-and-reading-guidance-2026-11-05.md`.
 
 ## AI request limits
+
+User decision (2026-11-06): the current 10/minute/IP limit is provisional,
+pending review. Follow `docs/ai-rate-limit-interim-decision-2026-11-06.md` for
+the 13–20 November review window, evidence required and candidate improvements.
+Do not treat proposed session limits, direct-search exemptions or budget caps
+as already approved implementation changes.
 
 All AI HTTP endpoints must use `enforceAiRateLimit` before corpus/provider work:
 10 valid requests per rolling 60 seconds per trusted connection IP, shared

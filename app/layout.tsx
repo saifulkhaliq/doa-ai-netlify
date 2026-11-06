@@ -5,6 +5,7 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import { HomeSearchProvider } from "@/components/HomeSearchContext";
 import { LocaleProvider } from "@/components/LocaleContext";
+import Document from "@/components/Document";
 
 const hafs = localFont({
   src: './fonts/kfgqpc-hafs-v018.ttf',
@@ -51,6 +52,7 @@ export const metadata: Metadata = {
   authors: [{ name: "DOA-AI" }],
   creator: "DOA-AI",
   robots: { index: true, follow: true },
+  other: { google: 'notranslate', googlebot: 'notranslate' },
   openGraph: {
     type: "website",
     locale: "id_ID",
@@ -78,7 +80,7 @@ const JSON_LD = {
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="id" className={`${hafs.variable} ${quranFallback.variable} ${body.variable}`}>
+    <Document className={`${hafs.variable} ${quranFallback.variable} ${body.variable}`}>
       <head>
         <script
           type="application/ld+json"
@@ -95,7 +97,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           </HomeSearchProvider>
         </LocaleProvider>
       </body>
-    </html>
+    </Document>
   );
 }
 

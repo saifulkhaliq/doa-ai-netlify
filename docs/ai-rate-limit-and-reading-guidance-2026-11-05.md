@@ -1,5 +1,8 @@
 # Kuota AI dan keterbacaan panduan penyesuaian
 
+Status kebijakan diperbarui 6 November 2026: **10/menit/IP adalah ketetapan
+sementara yang wajib di-review**. Lihat [keputusan dan kriteria review](ai-rate-limit-interim-decision-2026-11-06.md).
+
 Permintaan pengguna, 5 November 2026: contoh Arab pada panduan penyesuaian
 diratakan ke kiri tetapi tetap RTL, label checklist disingkat, serta semua
 endpoint AI dibatasi 10 permintaan per menit per IP.

@@ -25,6 +25,11 @@ surfaces, ruled indexes, contour decoration and moulded controls.
 Preserve search state, saved collections, reading progress, locale continuity,
 all Arabic text and reviewed verse boundaries.
 
+Reading refinement (2026-11-06): floating return-to-search uses a dark ink
+surface, paper text, a simple up arrow, safe-area spacing and a 48 px target.
+Long source-grade labels wrap in full with 6 px corners, not capsule ends.
+See `docs/home-navigation-and-document-language-2026-11-06.md`.
+
 ## Arabic rendering and contextual guidance
 
 Maintenance requirement, 2026-11-05: preserve the original Hafs 0.18 and Amiri
