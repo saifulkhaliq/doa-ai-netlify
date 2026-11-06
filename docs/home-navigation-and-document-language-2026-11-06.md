@@ -77,3 +77,10 @@ Ketetapan rate limit sementara dicatat terpisah di
   dan perpindahan bahasa saat/sesudah pencarian: lulus, tanpa page error.
 - Dzikir pagi halaman 5 dan hitungan, sesi petang dan filter bersama,
   pergantian ID/EN, reload, serta fallback saat storage ditolak: lulus.
+- Produksi: commit `980a45e`, deploy Netlify `6aed4ecf44dfefb43179f798`.
+  Pemeriksaan browser terhadap `https://doa.ai.id` lulus untuk HTML awal
+  tanpa JavaScript, bahasa/notranslate, tombol pada tiga lebar layar,
+  keyboard/fokus/reduced motion, derajat beberapa baris, state pencarian
+  saat/sesudah ganti bahasa, dan progres dzikir dengan/tanpa storage.
+  Pengujian scroll menunggu animasi gulir otomatis selesai sebelum mensimulasikan
+  gulir pengguna berikutnya agar dua gerakan tidak saling membatalkan.
