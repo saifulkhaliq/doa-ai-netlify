@@ -555,3 +555,32 @@ assert.equal(directoryPath('en', 'morning'), '/en/directory?category=morning');
 assert.equal(require('../lib/routes.ts').localizedPath('/indeks','en'), '/en/directory');
 assert.equal(require('../lib/routes.ts').routeLocale('/en/directory'), 'en');
 console.log('Prayer directory category coverage and keyword filters passed.');
+
+// Public directory URLs translate query keys and values without changing identity.
+const directoryUrls = require('../lib/directory-url.ts');
+for (const node of directoryNodes) {
+  assert.ok(directoryUrls.CATEGORY_SLUGS[node.id], node.id);
+  for (const locale of ['id', 'en']) {
+    const query = directoryUrls.directoryQuery(locale, node.id);
+    assert.equal(directoryUrls.categoryFromParams(new URLSearchParams(query)), node.id);
+    assert.ok(query.startsWith(locale === 'id' ? '?kategori=' : '?category='));
+    const switched = directoryUrls.localizedDirectorySearch(query, locale === 'id' ? 'en' : 'id');
+    assert.equal(directoryUrls.categoryFromParams(new URLSearchParams(switched)), node.id);
+  }
+}
+assert.equal(directoryUrls.localizedDirectorySearch('?category=parents', 'id'), '?kategori=orang-tua');
+assert.equal(directoryUrls.localizedDirectorySearch('?asal=daftar-doa&kategori=orang-tua', 'en'), '?source=directory&category=parents');
+assert.equal(directoryUrls.localizedDirectorySearch('?source=directory&category=parents&ref=share', 'id'), '?ref=share&asal=daftar-doa&kategori=orang-tua');
+assert.equal(directoryUrls.categoryFromParams(new URLSearchParams('?kategori=not-real')), '');
+assert.equal(directoryUrls.fromDirectory(new URLSearchParams('?source=https://example.com')), false);
+const directoryReview = require('../data/prayer-directory-review-2026-11-08.json');
+assert.equal(new Set(directoryReview.entries.map(entry => entry.id)).size, directoryReview.entries.length);
+for (const entry of directoryReview.entries) {
+  assert.ok(entry.categories.length > 0);
+  assert.ok(entry.categories.every(id => categoryTrail(id).length === 3), entry.id);
+  assert.ok(!entry.categories.includes('other'), entry.id);
+}
+const { reviewedPrayerCategories } = require('../lib/prayer-directory-review.ts');
+const changedReviewEntry = { ...shippedSeed[0], id: directoryReview.entries[0].id, tags: ['new-unknown-topic'], judul: 'Changed reviewed content' };
+assert.deepEqual(reviewedPrayerCategories(changedReviewEntry), ['other'], 'Changed editorial content must not inherit a stale review');
+console.log('PASS: localized category URLs, reviewed category manifest and stale-review fallback');

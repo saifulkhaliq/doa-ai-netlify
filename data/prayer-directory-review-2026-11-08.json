@@ -1,0 +1,3200 @@
+{
+  "reviewedOn": "2026-11-08",
+  "scope": "AI-assisted topical classification of existing published editorial content; not a new authenticity or hadith review.",
+  "fields": [
+    "judul",
+    "judul_en",
+    "situasi",
+    "situasi_en",
+    "tags",
+    "arti",
+    "arti_en",
+    "konteks",
+    "konteks_en",
+    "arab",
+    "sumber"
+  ],
+  "entries": [
+    {
+      "id": "doa-menuntut-ilmu",
+      "title": "Doa memohon ilmu yang bermanfaat",
+      "categories": [
+        "morning",
+        "learning",
+        "provision",
+        "deeds"
+      ],
+      "fingerprint": "0dbb374319ef731748a5327264cf797658aef8aa1765abbe14ce8f0f1ebcd94e"
+    },
+    {
+      "id": "doa-kecemasan",
+      "title": "Doa memohon perlindungan dari kecemasan dan kesedihan",
+      "categories": [
+        "anxiety",
+        "provision",
+        "protection"
+      ],
+      "fingerprint": "e6e94fe98b04d155935ff6b127b45dbbd7eae719fd59dd1cbf1a05c82d3855f4"
+    },
+    {
+      "id": "doa-kesembuhan",
+      "title": "Doa memohon kesembuhan",
+      "categories": [
+        "health",
+        "family"
+      ],
+      "fingerprint": "3be12e8aaca727898c6066bb3ccb5ce82b5c542d09953b411e200238e6156eb7"
+    },
+    {
+      "id": "doa-sebelum-tidur",
+      "title": "Doa sebelum tidur",
+      "categories": [
+        "sleep"
+      ],
+      "fingerprint": "30c246c9472dce79b9827cced8fe0a7fba2e25893275b8d9ec5e6b3e86cf5690"
+    },
+    {
+      "id": "doa-bangun-tidur",
+      "title": "Doa bangun tidur",
+      "categories": [
+        "sleep",
+        "gratitude"
+      ],
+      "fingerprint": "6edc07a5213512dbdc0644cb96ab74f25967371ef38bdd3a218116adadef8112"
+    },
+    {
+      "id": "doa-keluar-rumah",
+      "title": "Doa keluar rumah",
+      "categories": [
+        "home",
+        "patience",
+        "protection"
+      ],
+      "fingerprint": "0bbc6c3d6d6a648a9fa274aab81b874869a479b1f4782f1da58e82825b08952e"
+    },
+    {
+      "id": "duas-513",
+      "title": "Memohon pemaafan pada Lailatulqadar",
+      "categories": [
+        "ramadan",
+        "forgiveness"
+      ],
+      "fingerprint": "cadd566d621ab6151f6ceb9d754412b4c33dc68a6d8ef57ccde741441fe5027c"
+    },
+    {
+      "id": "duas-251",
+      "title": "Dzikir sebelum tidur",
+      "categories": [
+        "sleep"
+      ],
+      "fingerprint": "ea7f7878a2a24299af846042a31e176bc9d8e0db9fb4a077433b8f8df20caa5e"
+    },
+    {
+      "id": "duas-562",
+      "title": "Menyerahkan hidup dan wafat kepada Allah",
+      "categories": [
+        "loss",
+        "patience",
+        "anxiety"
+      ],
+      "fingerprint": "69366271894a17a08822a9adbcfae094c7fe79877f96b7a76117893f0d5fd6c7"
+    },
+    {
+      "id": "duas-297",
+      "title": "Doa untuk yang hidup dan yang wafat",
+      "categories": [
+        "loss",
+        "forgiveness",
+        "community"
+      ],
+      "fingerprint": "2ec57ebc25ea81b4bfc636656b61f02a2616ace7c5e5b1a449d829e96cb26eb8"
+    },
+    {
+      "id": "duas-378",
+      "title": "Menyebut nama Allah saat menyembelih kurban",
+      "categories": [
+        "eid",
+        "gratitude"
+      ],
+      "fingerprint": "6781145afed1c736d915a2c84a9d2ef4aca8b4a27098e7dde6acbd7d8d8b44fb"
+    },
+    {
+      "id": "duas-206",
+      "title": "Memohon ketakwaan, keridaan, dan keindahan iman",
+      "categories": [
+        "salah",
+        "guidance",
+        "deeds",
+        "patience"
+      ],
+      "fingerprint": "b90879168849f68c129f54f1f41562c26f7acc9c76fd8a7109ce3fb76c707d04"
+    },
+    {
+      "id": "duas-536",
+      "title": "Memohon amal baik dan cinta Allah",
+      "categories": [
+        "devotion",
+        "deeds"
+      ],
+      "fingerprint": "c3fe1d4ceeda62cc32382083c1bc27741395030cbc812471f3be392f63eebbee"
+    },
+    {
+      "id": "duas-539",
+      "title": "Permohonan saat memulai salat malam",
+      "categories": [
+        "salah",
+        "forgiveness",
+        "protection"
+      ],
+      "fingerprint": "5ab2cb26ca32d9e98851f4a26bff7769bcbbae1874a33e6c16a30669df715541"
+    },
+    {
+      "id": "duas-467",
+      "title": "Memohon ampunan dan akhir hidup yang baik",
+      "categories": [
+        "forgiveness",
+        "guidance",
+        "hereafter"
+      ],
+      "fingerprint": "c5b4f2eb4f2fe806c5f085e1e540df25d40b582cc75b64e7df9b9cf59bc8a2c0"
+    },
+    {
+      "id": "duas-164",
+      "title": "Ketika memasuki masjid",
+      "categories": [
+        "salah",
+        "protection"
+      ],
+      "fingerprint": "66c33d72818bc80f1da0d4e0454c3f3d7ff0baa777dc613515f99b58afe77576"
+    },
+    {
+      "id": "duas-585",
+      "title": "Perjalanan: perlindungan bagi diri dan keluarga",
+      "categories": [
+        "travel",
+        "family",
+        "protection"
+      ],
+      "fingerprint": "0c3ee05866bf20ce90944a8f8ab8041913103149e87e164e64d90b0964d10429"
+    },
+    {
+      "id": "duas-170",
+      "title": "Istiftah: memohon penyucian dosa",
+      "categories": [
+        "salah",
+        "forgiveness"
+      ],
+      "fingerprint": "53985dc44b0b067638382f532945a13075163aeea9bd4fc9fa9af2c3850d0b75"
+    },
+    {
+      "id": "duas-349",
+      "title": "Doa memulai perjalanan",
+      "categories": [
+        "travel"
+      ],
+      "fingerprint": "7d79d53be01ecc7201633eb236af2da05b9101400ffd2cd3dd044ce8dd51ab7f"
+    },
+    {
+      "id": "duas-445",
+      "title": "Mendoakan orang yang akan bepergian",
+      "categories": [
+        "travel",
+        "protection"
+      ],
+      "fingerprint": "8c60cdba3e08de2966501b1400c3680176548e1e7bfda4218f71acad8e469309"
+    },
+    {
+      "id": "duas-172",
+      "title": "Istiftah: penyerahan diri dan akhlak yang baik",
+      "categories": [
+        "salah",
+        "guidance",
+        "deeds"
+      ],
+      "fingerprint": "2e9fd6f531dfeab00e155e3a0b64eff41d011c9df9942e79d11bfb7ce5ff0d48"
+    },
+    {
+      "id": "duas-361",
+      "title": "Tambahan doa saat pulang dari perjalanan",
+      "categories": [
+        "travel",
+        "gratitude"
+      ],
+      "fingerprint": "9bce924afc4e80a5df477d656e6aebc31a36b3da924d7782dbe7ddac1065b42a"
+    },
+    {
+      "id": "duas-154",
+      "title": "Sebelum masuk toilet",
+      "categories": [
+        "hygiene",
+        "protection"
+      ],
+      "fingerprint": "8baed0ec3af8bb4caca95535a2f0a64467f2594767e2a180da9e036aca75d572"
+    },
+    {
+      "id": "duas-166",
+      "title": "Jawaban atas ajakan dalam azan",
+      "categories": [
+        "salah"
+      ],
+      "fingerprint": "5d722013d10683507090f7c6f706052feb8f46f40b5e8ec0974e6d39f638df27"
+    },
+    {
+      "id": "quran-dua-2-285",
+      "title": "Memohon ampun kepada Allah",
+      "categories": [
+        "forgiveness"
+      ],
+      "fingerprint": "beac638d0c2141d07a4ac0ed3be0d3d9818afa22c186316d28b1c8a4a135e86b"
+    },
+    {
+      "id": "quran-dua-2-250",
+      "title": "Kesabaran dan keteguhan saat menghadapi musuh",
+      "categories": [
+        "patience",
+        "protection",
+        "quran-accounts"
+      ],
+      "fingerprint": "a07dedac5575f32dd5670b8a3472a17315ea053d80a49614794e032c84dbc013"
+    },
+    {
+      "id": "quran-dua-5-83-84",
+      "title": "Iman dan menjadi saksi kebenaran",
+      "categories": [
+        "guidance"
+      ],
+      "fingerprint": "224da17fbbccc8f8215a3e9c22b96b9d55f1fc13d1eb720e7d2c2c893ba73eda"
+    },
+    {
+      "id": "quran-dua-1-1-7",
+      "title": "Memohon jalan yang lurus",
+      "categories": [
+        "guidance"
+      ],
+      "fingerprint": "2361463997b401c4a024a32a201d06ce2d740d9da9a34c8044774d7321415205"
+    },
+    {
+      "id": "quran-dua-18-10",
+      "title": "Rahmat dan petunjuk saat terdesak",
+      "categories": [
+        "guidance"
+      ],
+      "fingerprint": "26090336a1900c8d9b6c2b3fb3d842db68f9c748f91d33d26a6a2ba9c2d699d8"
+    },
+    {
+      "id": "quran-dua-28-24",
+      "title": "Memohon kebaikan dalam kebutuhan",
+      "categories": [
+        "provision"
+      ],
+      "fingerprint": "c88f0a7b4988cd6512fdc87a88c784669e979f93befa2918d8d99c2ac5b64601"
+    },
+    {
+      "id": "quran-dua-37-100",
+      "title": "Memohon anak yang saleh",
+      "categories": [
+        "children"
+      ],
+      "fingerprint": "170b9972f968ae663d3b1704ddca82dd0acb3a39ac37cd22175f037a22b44195"
+    },
+    {
+      "id": "quran-dua-17-24",
+      "title": "Kasih sayang bagi kedua orang tua",
+      "categories": [
+        "parents"
+      ],
+      "fingerprint": "93fe5c941eec5f4dc6f21c8ad7f91099f05fb96d74409908dea1339f83c6fc1c"
+    },
+    {
+      "id": "quran-dua-2-286",
+      "title": "Memohon keringanan dan ampunan",
+      "categories": [
+        "forgiveness"
+      ],
+      "fingerprint": "8bef4903df8fb5460a89866a7e94b65adf42da57e2152a18682c323f054d0c28"
+    },
+    {
+      "id": "quran-dua-2-201",
+      "title": "Kebaikan dunia dan akhirat",
+      "categories": [
+        "protection",
+        "deeds",
+        "hereafter"
+      ],
+      "fingerprint": "9890b9035c26d1a6f97a30d59838ef1b3966d35d9a3cecc0eec0dc77a5430fc0"
+    },
+    {
+      "id": "quran-dua-2-127-128",
+      "title": "Penerimaan amal dan ketundukan kepada Allah",
+      "categories": [
+        "deeds",
+        "children",
+        "quran-accounts"
+      ],
+      "fingerprint": "47fa7b9675d9dd2b6c5c9a3a055ef8a27cd2546215471b3abbf3d3b12e4ed107"
+    },
+    {
+      "id": "quran-dua-23-97-98",
+      "title": "Perlindungan dari godaan setan",
+      "categories": [
+        "protection"
+      ],
+      "fingerprint": "30d20c9641e4aa1095d442d3ddc2a23e6620f962c9455f2f61624efa5e65d30d"
+    },
+    {
+      "id": "quran-dua-46-15",
+      "title": "Syukur, amal saleh, dan kebaikan keturunan",
+      "categories": [
+        "gratitude",
+        "parents",
+        "children",
+        "deeds"
+      ],
+      "fingerprint": "82dec2f95fb5de470d6829ee9d0b72751e82ec65938d7064fdb7618a748d8a86"
+    },
+    {
+      "id": "quran-dua-7-23",
+      "title": "Mengakui dosa dan memohon rahmat",
+      "categories": [
+        "forgiveness"
+      ],
+      "fingerprint": "116101ad1ff3ccf496d89fa7b296e85d6fa7332684606a52fd094f6369e2387e"
+    },
+    {
+      "id": "quran-dua-40-7-9",
+      "title": "Ampunan dan surga bagi kaum beriman",
+      "categories": [
+        "forgiveness",
+        "community",
+        "hereafter"
+      ],
+      "fingerprint": "71aa73e4ce22ef73ffe57de3d8395486092032a876374985d72b23b753fb840c"
+    },
+    {
+      "id": "quran-dua-59-10",
+      "title": "Ampunan dan hati yang bebas kedengkian",
+      "categories": [
+        "forgiveness",
+        "community"
+      ],
+      "fingerprint": "f664e34ae3d637e4bee6735d8f225c11d246fd25a1f19a7d497ec025902942b6"
+    },
+    {
+      "id": "quran-dua-3-16",
+      "title": "Ampunan dan perlindungan dari neraka",
+      "categories": [
+        "forgiveness",
+        "guidance",
+        "hereafter"
+      ],
+      "fingerprint": "82165a9449f1b58ad5b693afc87345f916cf00332f055c5197d725ec6402ae0b"
+    },
+    {
+      "id": "quran-dua-3-8-9",
+      "title": "Keteguhan hati setelah mendapat hidayah",
+      "categories": [
+        "guidance"
+      ],
+      "fingerprint": "af2dfa9e2289fa71903b852cd858d6b61d15159a25d882fd585cbc4036f0b5c0"
+    },
+    {
+      "id": "quran-dua-38-41-44",
+      "title": "Keluhan Ayyub kepada Allah dalam penderitaan",
+      "categories": [
+        "health"
+      ],
+      "fingerprint": "1fba8415b67e2157b0b8b6424df1f3a06c3327ac38ee8017756e0dae1b8d98d9"
+    },
+    {
+      "id": "quran-dua-27-19",
+      "title": "Syukur dan amal yang diridhai",
+      "categories": [
+        "gratitude",
+        "parents",
+        "deeds",
+        "quran-accounts"
+      ],
+      "fingerprint": "b0aaabd75cd962b81dd3b0de48467e256a3eaa01465bdd728381e1387269cb2b"
+    },
+    {
+      "id": "quran-dua-10-85-86",
+      "title": "Perlindungan dari penindasan",
+      "categories": [
+        "protection",
+        "community"
+      ],
+      "fingerprint": "cdac1907381fe679cf421f8de83c1a7f2b47f70fa1d0d723ab8882d117b75bf0"
+    },
+    {
+      "id": "quran-dua-3-191-194",
+      "title": "Tadabbur, ampunan, dan keselamatan akhirat",
+      "categories": [
+        "forgiveness",
+        "guidance",
+        "hereafter"
+      ],
+      "fingerprint": "a58415494daba350f00fb032e8acba6d21b85f39661768749f8b9ff588af40a6"
+    },
+    {
+      "id": "quran-dua-14-37-38",
+      "title": "Doa Ibrahim bagi keluarga di Makkah",
+      "categories": [
+        "family",
+        "provision",
+        "salah",
+        "quran-accounts"
+      ],
+      "fingerprint": "6f3e14c517e4afa960586caffa16ce2e4773dcc97ccaa73460a1108b1f74592e"
+    },
+    {
+      "id": "quran-dua-25-74",
+      "title": "Keluarga yang menyejukkan hati",
+      "categories": [
+        "children"
+      ],
+      "fingerprint": "a2a6aeaed896b6e913ae69d1be2a01942733b67a60f74a125ea8182f091dbce1"
+    },
+    {
+      "id": "quran-dua-66-8",
+      "title": "Cahaya dan ampunan pada hari akhir",
+      "categories": [
+        "forgiveness",
+        "hereafter"
+      ],
+      "fingerprint": "5167cc8f21e538513e5a24b3e8f6d802fad0e0756aaf0d46aaa54e45e35f8a78"
+    },
+    {
+      "id": "quran-dua-20-25-28",
+      "title": "Kelapangan hati dan kejelasan bicara",
+      "categories": [
+        "decisions",
+        "learning",
+        "anxiety"
+      ],
+      "fingerprint": "da6feab01ba234203c8baa60bf49fc49e76adbae7daa7e740a519f088a5a5e4b"
+    },
+    {
+      "id": "quran-dua-7-89",
+      "title": "Keputusan yang benar dalam perselisihan",
+      "categories": [
+        "community"
+      ],
+      "fingerprint": "c22cea4400c9050c05072177164deb80f1681208428f8c2947165c471940902c"
+    },
+    {
+      "id": "quran-dua-60-4-5",
+      "title": "Tawakal dan perlindungan dari fitnah",
+      "categories": [
+        "forgiveness",
+        "patience"
+      ],
+      "fingerprint": "815c0d9df481ed4b20d430697d2cce2965a1141be2e181dcc253f5eb1897d290"
+    },
+    {
+      "id": "quran-dua-28-21",
+      "title": "Perlindungan dari orang zalim",
+      "categories": [
+        "protection",
+        "community"
+      ],
+      "fingerprint": "ab2c9781ee4059815e9544d6fd3981609c9b49eff4137d493fd6a508382a2f46"
+    },
+    {
+      "id": "quran-dua-14-40-41",
+      "title": "Istiqamah salat dan ampunan keluarga",
+      "categories": [
+        "salah",
+        "parents",
+        "family",
+        "forgiveness"
+      ],
+      "fingerprint": "8cceaba8710aa03818a7e87ff6410c3f3f1a7c40885b05e88b7b0eadb1e93f66"
+    },
+    {
+      "id": "quran-dua-23-118",
+      "title": "Memohon ampunan dan rahmat",
+      "categories": [
+        "forgiveness"
+      ],
+      "fingerprint": "2d8ca958cfef248db0710ba904074fcb21f1ecd76ccc6b4feffc19a12d8ce12a"
+    },
+    {
+      "id": "quran-dua-20-114",
+      "title": "Memohon tambahan ilmu",
+      "categories": [
+        "learning"
+      ],
+      "fingerprint": "1f4c472f9d65cc087ea9bcd1a99201c1d2ed5e3b3fa01346ab92ad86e9be1074"
+    },
+    {
+      "id": "quran-dua-25-65-66",
+      "title": "Keselamatan dari azab neraka",
+      "categories": [
+        "protection",
+        "hereafter"
+      ],
+      "fingerprint": "6fd78c35d7bb370a9f67dcb3ee8aa2411a9063e33d3c7d4388e15bbe4fca9f13"
+    },
+    {
+      "id": "quran-dua-21-87",
+      "title": "Doa Yunus: tauhid dan pengakuan salah",
+      "categories": [
+        "forgiveness",
+        "guidance"
+      ],
+      "fingerprint": "79680685ade84408f606fa509d2a85124a4721a40e4308021a9c9cd8bdd922d1"
+    },
+    {
+      "id": "quran-dua-28-22",
+      "title": "Petunjuk menuju jalan yang benar",
+      "categories": [
+        "guidance",
+        "decisions",
+        "quran-accounts"
+      ],
+      "fingerprint": "2ce343342d5bfe129487cced5a8363689461f158b6d174a50f282e793dd12521"
+    },
+    {
+      "id": "quran-dua-7-126",
+      "title": "Kesabaran dan wafat dalam keislaman",
+      "categories": [
+        "guidance",
+        "patience",
+        "hereafter"
+      ],
+      "fingerprint": "9750b15c251dc229853a127e0e66777167c9fda90cee2216150eabfd496d7548"
+    },
+    {
+      "id": "quran-dua-12-67",
+      "title": "Bertawakal sambil berikhtiar",
+      "categories": [
+        "patience",
+        "family",
+        "quran-accounts"
+      ],
+      "fingerprint": "9d0ed3a986d6051e2737673c31c0070e718bdd7841e130dc3b469b16be6d6a86"
+    },
+    {
+      "id": "quran-dua-3-52-53",
+      "title": "Kesaksian iman dan mengikuti rasul",
+      "categories": [
+        "guidance"
+      ],
+      "fingerprint": "daab5ae8a3db25a4f27f030aa43af2b6efb44e9295435ee40ad20331212eb981"
+    },
+    {
+      "id": "quran-dua-21-112",
+      "title": "Memohon keputusan yang adil",
+      "categories": [
+        "community"
+      ],
+      "fingerprint": "7e1bf8fbe32d03228447517bffba49c407a5666fa8fc8ac066f69c391225572f"
+    },
+    {
+      "id": "quran-dua-3-38",
+      "title": "Memohon keturunan yang baik",
+      "categories": [
+        "children"
+      ],
+      "fingerprint": "c76d919d937498dd3e28551bbdf5fe6d135eb2aa2e2a9733452cf16da736887d"
+    },
+    {
+      "id": "quran-dua-21-89",
+      "title": "Memohon keturunan dengan tawakal",
+      "categories": [
+        "patience",
+        "children"
+      ],
+      "fingerprint": "35075831ea4029c95f655d08d6b166c56f20635b8b88ff11829f14f810046c76"
+    },
+    {
+      "id": "quran-dua-5-118",
+      "title": "Menyerahkan keputusan kepada Allah",
+      "categories": [
+        "quran-accounts"
+      ],
+      "fingerprint": "f24e69bd62a6b6c4c65fab298c3e40d77061e06aea238421a96600d0e7bf76b8"
+    },
+    {
+      "id": "quran-dua-17-80",
+      "title": "Memohon jalan masuk dan keluar yang benar",
+      "categories": [
+        "decisions",
+        "guidance"
+      ],
+      "fingerprint": "c3b82e94e066f77e6ae9f880aeeefa5d3b5abc260509c28a78573cfd7d6df0a9"
+    },
+    {
+      "id": "quran-dua-5-25",
+      "title": "Memohon pemisahan dari pembangkangan",
+      "categories": [
+        "quran-accounts"
+      ],
+      "fingerprint": "750484a17345ecf7848685c4d4124ddc9104a1086ece943637ce5781ab543680"
+    },
+    {
+      "id": "quran-dua-28-17",
+      "title": "Tekad menjauhi bantuan kepada kejahatan",
+      "categories": [
+        "deeds",
+        "quran-accounts"
+      ],
+      "fingerprint": "43f3c562afe71b8b5e2b9d402bdc61727f6bcde1ab26035c37f357f485dd61d9"
+    },
+    {
+      "id": "quran-dua-28-16",
+      "title": "Mengakui kesalahan dan memohon ampun",
+      "categories": [
+        "forgiveness"
+      ],
+      "fingerprint": "469f5b2747481b77ea37325787dbceec0bbaf252d5d182614e4d0cf909c63431"
+    },
+    {
+      "id": "quran-dua-27-15",
+      "title": "Bersyukur atas ilmu dan karunia Allah",
+      "categories": [
+        "learning",
+        "gratitude",
+        "quran-accounts"
+      ],
+      "fingerprint": "8a3d57d589c7f598f929004ca02fe81c764f1671205f6ec6cd842fba6c49d407"
+    },
+    {
+      "id": "quran-dua-12-18",
+      "title": "Bersabar dan memohon pertolongan Allah",
+      "categories": [
+        "anxiety",
+        "patience",
+        "protection"
+      ],
+      "fingerprint": "dd5a1c60da82fe6936e5e30ea3c0e62cdcd3b1089f00a212e8a977b2c478a541"
+    },
+    {
+      "id": "quran-dua-11-41",
+      "title": "Dengan nama Allah saat berlayar",
+      "categories": [
+        "travel"
+      ],
+      "fingerprint": "b7f287ef98d04526d3df149f7142a1627c46dc311382c7a30c9702381708dedb"
+    },
+    {
+      "id": "quran-dua-11-88",
+      "title": "Mengakui pertolongan Allah dalam usaha",
+      "categories": [
+        "devotion",
+        "patience"
+      ],
+      "fingerprint": "8e6ab1a6eeda78deabf80c599bcbfc8dca6c671162c19ecec76ab260c986a74b"
+    },
+    {
+      "id": "quran-dua-19-4-5",
+      "title": "Harapan Zakaria akan keturunan",
+      "categories": [
+        "children",
+        "quran-accounts"
+      ],
+      "fingerprint": "80b885afd1352fd3d1ea001f7632960777ff0efecf6c6a13e61dbbdf5a3b8636"
+    },
+    {
+      "id": "quran-dua-11-47",
+      "title": "Memohon ampun atas permintaan tanpa ilmu",
+      "categories": [
+        "forgiveness",
+        "learning",
+        "quran-accounts"
+      ],
+      "fingerprint": "54e19eb9900c19d03d2292cfee9a04d9929c3f454429cb11228d7dcfeedc9d0a"
+    },
+    {
+      "id": "quran-dua-5-114",
+      "title": "Doa Isa memohon rezeki dari Allah",
+      "categories": [
+        "provision",
+        "quran-accounts"
+      ],
+      "fingerprint": "dc3f562179818cf26280cdaea85670e35c66879f733d31f265aa396369a3cc5e"
+    },
+    {
+      "id": "quran-dua-27-40",
+      "title": "Mengakui karunia sebagai ujian syukur",
+      "categories": [
+        "gratitude",
+        "quran-accounts"
+      ],
+      "fingerprint": "5d11c35df50861d43c5dafb9a3c32f3f67f1039876a794a03a6622ad874e354b"
+    },
+    {
+      "id": "quran-dua-26-169",
+      "title": "Keselamatan keluarga dari perbuatan buruk",
+      "categories": [
+        "family",
+        "protection",
+        "quran-accounts"
+      ],
+      "fingerprint": "93c0a7335869051b56764ab604032949455d3e464b6a9f5a2b85c098323c0566"
+    },
+    {
+      "id": "quran-dua-29-30",
+      "title": "Pertolongan menghadapi kerusakan",
+      "categories": [
+        "protection",
+        "quran-accounts"
+      ],
+      "fingerprint": "a7ed0ca6dfb6359406a562cadb0334b7e13febd84863cbcd1194e69b4aa9d444"
+    },
+    {
+      "id": "quran-dua-12-86",
+      "title": "Mengadukan kesedihan kepada Allah",
+      "categories": [
+        "anxiety",
+        "loss"
+      ],
+      "fingerprint": "10bbee09a7518d0134e1244f385f6630c29f03aa85f586b4696a068aee0225d0"
+    },
+    {
+      "id": "quran-dua-11-56",
+      "title": "Bertawakal kepada Allah",
+      "categories": [
+        "patience"
+      ],
+      "fingerprint": "b4044f5ca6503076df05b056851555db26fcf72e87a97b7a8742b01f049d1e25"
+    },
+    {
+      "id": "quran-dua-14-35-38",
+      "title": "Keamanan dan keteguhan tauhid keluarga",
+      "categories": [
+        "family",
+        "guidance",
+        "protection",
+        "quran-accounts"
+      ],
+      "fingerprint": "834920e18c6fe8242f80cca03ac4c4698f3bf8f6533b96eca250e335b4c754ca"
+    },
+    {
+      "id": "quran-dua-26-78-85",
+      "title": "Hikmah, nama baik, dan surga",
+      "categories": [
+        "hereafter",
+        "guidance",
+        "quran-accounts"
+      ],
+      "fingerprint": "6797dfaec130977cfbdc1231b9d8cbb4899cc1e240886e7d0fc6ef57d931b78f"
+    },
+    {
+      "id": "quran-dua-20-29-32",
+      "title": "Memohon pendamping dalam tugas",
+      "categories": [
+        "quran-accounts",
+        "learning"
+      ],
+      "fingerprint": "d3e70689ccefdc976b1eda29007a0bae9267ceaed8d2ef4dd4c5c7f19ab8258d"
+    },
+    {
+      "id": "quran-dua-7-151",
+      "title": "Ampunan dan rahmat bagi diri dan saudara",
+      "categories": [
+        "forgiveness",
+        "family",
+        "quran-accounts"
+      ],
+      "fingerprint": "0c0d0379bc6d6ee4ae8c7ba41ea10ed7924fcb6a420e23b04c00246fb8d10090"
+    },
+    {
+      "id": "quran-dua-2-127-129",
+      "title": "Doa Ibrahim dan Ismail di Baitullah",
+      "categories": [
+        "quran-accounts",
+        "deeds",
+        "children"
+      ],
+      "fingerprint": "ceb646ec496de59550b74904a588d4447f81e2c838164023afaf34ce86a12594"
+    },
+    {
+      "id": "quran-dua-19-7-15",
+      "title": "Permohonan tanda Nabi Zakaria",
+      "categories": [
+        "quran-accounts"
+      ],
+      "fingerprint": "a27dbf649a698da2c87152279dd4d0bece205e01e9c6302cc7093af56f9543a9"
+    },
+    {
+      "id": "quran-dua-12-101",
+      "title": "Memohon akhir hidup dalam keislaman",
+      "categories": [
+        "hereafter",
+        "gratitude",
+        "quran-accounts"
+      ],
+      "fingerprint": "248789949e78f4a072fa7d3daad7d3264e4e778b613dc9eefa2638cbcdf3bf82"
+    },
+    {
+      "id": "quran-dua-54-10",
+      "title": "Memohon pertolongan saat tak berdaya",
+      "categories": [
+        "protection"
+      ],
+      "fingerprint": "a60dd96d19670bb668b95608cd095a6bbd4fe4ed34725050c437b4bb9090378e"
+    },
+    {
+      "id": "quran-dua-71-28",
+      "title": "Ampunan bagi keluarga dan kaum beriman",
+      "categories": [
+        "forgiveness",
+        "parents",
+        "family",
+        "community",
+        "quran-accounts"
+      ],
+      "fingerprint": "7cf54470fbbf68b1db6ee4c17a91c8999ceeb0f201da7186dde1eb808f8c11f8"
+    },
+    {
+      "id": "quran-dua-21-83",
+      "title": "Memohon rahmat ketika sakit",
+      "categories": [
+        "health"
+      ],
+      "fingerprint": "cb30cdbb35027e0804074d615d1763e18a4a500534cbcca8fc45a9fe4dff3ccd"
+    },
+    {
+      "id": "quran-dua-7-155-156",
+      "title": "Ampunan, rahmat, dan kebaikan dua kehidupan",
+      "categories": [
+        "forgiveness",
+        "hereafter"
+      ],
+      "fingerprint": "3d49ca7b5a361fecbaf1ce8f1b86c7963d5224bd6b5da99e994672898d9963ef"
+    },
+    {
+      "id": "quran-dua-2-126",
+      "title": "Keamanan negeri dan rezeki penduduk",
+      "categories": [
+        "provision",
+        "community",
+        "quran-accounts"
+      ],
+      "fingerprint": "cebfd1863c287ff1a5811bdd096e4f52e5956b83968eefee6208a7d8e017a5e1"
+    },
+    {
+      "id": "quran-dua-23-28-29",
+      "title": "Syukur atas keselamatan dan tempat yang berkah",
+      "categories": [
+        "travel",
+        "gratitude",
+        "quran-accounts"
+      ],
+      "fingerprint": "37c96d870cdc524a111ede586b001a7b0d01f744ed6cea955bd0ccd6cc9b5748"
+    },
+    {
+      "id": "quran-dua-26-87-89",
+      "title": "Keselamatan pada hari kebangkitan",
+      "categories": [
+        "hereafter"
+      ],
+      "fingerprint": "a6f371375617184dde72f592d5b99e733df31fc1c7a02b9d90d76e3a57744911"
+    },
+    {
+      "id": "quran-dua-6-79",
+      "title": "Menghadapkan diri kepada Pencipta",
+      "categories": [
+        "guidance",
+        "devotion",
+        "quran-accounts"
+      ],
+      "fingerprint": "2d0c8dd5a180a698fda7b53d12bd394aae012d76089da6e986ec55d6752685ff"
+    },
+    {
+      "id": "quran-dua-2-155-156",
+      "title": "Menghadapi musibah dengan berserah diri",
+      "categories": [
+        "patience",
+        "loss"
+      ],
+      "fingerprint": "812c3d684b44040eaa0e2095d5d0c5e9cf204871c7b5f952303e087429e9732c"
+    },
+    {
+      "id": "quran-dua-7-54",
+      "title": "Memuji Allah Tuhan semesta alam",
+      "categories": [
+        "gratitude",
+        "guidance"
+      ],
+      "fingerprint": "9fae66dcec617602b344dd21b258f106e0d35386c30130a238f79eb74b7117b8"
+    },
+    {
+      "id": "quran-dua-66-11",
+      "title": "Rumah di surga dan keselamatan dari kezaliman",
+      "categories": [
+        "quran-accounts",
+        "hereafter",
+        "protection"
+      ],
+      "fingerprint": "a45dfc38b72adae839efc4a4d3dc8114a5f8bf40df767682dc79f44cd2ca5dd9"
+    },
+    {
+      "id": "quran-dua-18-24",
+      "title": "Memohon arah yang lebih tepat",
+      "categories": [
+        "guidance"
+      ],
+      "fingerprint": "e220aacfa1bc7c173039bdf002dc320905bdece83aa947dcd6c515b4ba5bc054"
+    },
+    {
+      "id": "quran-dua-26-80",
+      "title": "Mengakui Allah sebagai penyembuh",
+      "categories": [
+        "guidance",
+        "health"
+      ],
+      "fingerprint": "6979847434f38c7207a601db6d3a93b443f89757453221051178df46b28e331e"
+    },
+    {
+      "id": "quran-dua-3-26-27",
+      "title": "Mengakui kekuasaan dan rezeki Allah",
+      "categories": [
+        "provision",
+        "patience"
+      ],
+      "fingerprint": "569427f21b88f314c58726dd2e2b16a53e9ae45764ac4ecc95cf53f2df09d34b"
+    },
+    {
+      "id": "quran-dua-7-43",
+      "title": "Bersyukur atas petunjuk Allah",
+      "categories": [
+        "gratitude",
+        "guidance",
+        "quran-accounts"
+      ],
+      "fingerprint": "8efcb9b4b52fc0a097e3566aa0a73a64d04376c635143b68728aa6a1f1e2e00b"
+    },
+    {
+      "id": "quran-dua-2-285-286",
+      "title": "Ampunan, keringanan, dan pertolongan",
+      "categories": [
+        "forgiveness",
+        "protection"
+      ],
+      "fingerprint": "70d6dbb97f731a6a9e11f65ac4780e2d2ac8ba631708c8f62a749cf9411883af"
+    },
+    {
+      "id": "quran-dua-6-162",
+      "title": "Menyerahkan ibadah dan hidup kepada Allah",
+      "categories": [
+        "devotion"
+      ],
+      "fingerprint": "ba07bb9377582b0e655cb7251dfce76601ce03c9e6812c8163ede09fe01e2354"
+    },
+    {
+      "id": "quran-dua-43-13-14",
+      "title": "Syukur ketika menaiki kendaraan",
+      "categories": [
+        "travel",
+        "gratitude"
+      ],
+      "fingerprint": "8064328b12c1c12904174dc7b0a1432203fbc0e74ac65f4024ae1d58a17c2e2b"
+    },
+    {
+      "id": "quran-dua-2-32",
+      "title": "Mengakui keterbatasan ilmu",
+      "categories": [
+        "learning",
+        "quran-accounts"
+      ],
+      "fingerprint": "a7998d4a7caa7c7055008716e19de37f5a30beead4360158b4cf04f5553e67ca"
+    },
+    {
+      "id": "quran-dua-23-93-94",
+      "title": "Perlindungan dari azab bersama orang zalim",
+      "categories": [
+        "protection"
+      ],
+      "fingerprint": "3e102d7fb6c5ec22a82283c57c6a23cddabc7771566c8a72d8031d5b143c6a33"
+    },
+    {
+      "id": "dzikir-pagi-8",
+      "title": "Sayyidul Istigfar",
+      "categories": [
+        "morning",
+        "evening",
+        "forgiveness"
+      ],
+      "fingerprint": "ebb15db19a16187dbd22b430d087f25e684b7e5e7f1fc26306df45f986976fed"
+    },
+    {
+      "id": "dzikir-pagi-16",
+      "title": "Persaksian Tauhid di Waktu Pagi",
+      "categories": [
+        "morning",
+        "guidance"
+      ],
+      "fingerprint": "7422da777aa3d48df0eccc6680606f07b02564c8c1db1285f1fd48964c496694"
+    },
+    {
+      "id": "dzikir-pagi-12",
+      "title": "Bismillah: memohon perlindungan",
+      "categories": [
+        "morning",
+        "evening",
+        "protection"
+      ],
+      "fingerprint": "11b04ebf5a87719e2c6b1c242189f7516b740500a6d0caca6c811afe52faf68d"
+    },
+    {
+      "id": "dzikir-pagi-22",
+      "title": "Perlindungan dengan kalimat Allah",
+      "categories": [
+        "evening",
+        "protection"
+      ],
+      "fingerprint": "69c070fdd2513475cb5a8ce342126d06067786f20aa477b7437e6a8b8c4e40ed"
+    },
+    {
+      "id": "dzikir-pagi-4",
+      "title": "Surat Al-Falaq",
+      "categories": [
+        "morning",
+        "evening",
+        "protection"
+      ],
+      "fingerprint": "d8e352ba89860dd7cd828fbd4d1a240351eb04962056141bea7ba41c0a0e0a82"
+    },
+    {
+      "id": "dzikir-petang-6",
+      "title": "Memohon kebaikan malam",
+      "categories": [
+        "evening",
+        "gratitude",
+        "guidance",
+        "protection",
+        "deeds"
+      ],
+      "fingerprint": "143ccd9175c3cf04de52160edfb763a8b5efd6405e1eb0f15502bf4cd2fee6a5"
+    },
+    {
+      "id": "dzikir-pagi-15",
+      "title": "Pagi di atas fitrah Islam",
+      "categories": [
+        "morning",
+        "guidance"
+      ],
+      "fingerprint": "4bc44edcb5659b26b1507f99187370a67b1525859986c35c39be8ed2ba03ce5a"
+    },
+    {
+      "id": "dzikir-petang-20",
+      "title": "Doa Memohon Kebaikan Malam",
+      "categories": [
+        "evening",
+        "protection"
+      ],
+      "fingerprint": "64103b6f7a0d8e4da631d43f11558527fba73ce206532693d8b7138287e10efa"
+    },
+    {
+      "id": "dzikir-pagi-2",
+      "title": "Ayat Kursi",
+      "categories": [
+        "morning",
+        "evening",
+        "guidance",
+        "protection"
+      ],
+      "fingerprint": "15fc87e0b3d77848a0a9a529a3a681487bef5256a6ffbe8ec966992388cd80c0"
+    },
+    {
+      "id": "dzikir-pagi-3",
+      "title": "Surat Al-Ikhlas",
+      "categories": [
+        "morning",
+        "evening",
+        "guidance"
+      ],
+      "fingerprint": "e465925482d65a3c2ba365f3ddf22be2ab113dacbe4a83040a7b5b5296fb152c"
+    },
+    {
+      "id": "dzikir-pagi-20",
+      "title": "Tahlil dan pujian kepada Allah",
+      "categories": [
+        "morning",
+        "evening",
+        "gratitude",
+        "guidance"
+      ],
+      "fingerprint": "483f5e110f3b8655ca6d4b5f43730c79f872d5a520147f84c9fbb5dda0d46581"
+    },
+    {
+      "id": "dzikir-pagi-26",
+      "title": "Memohon salawat dan salam bagi Nabi",
+      "categories": [
+        "morning",
+        "evening",
+        "salawat"
+      ],
+      "fingerprint": "9cb6bc98a300e01a696b796e1dd9ab92e3d91592185ee8d062f3ccb45b6140ca"
+    },
+    {
+      "id": "dzikir-pagi-14",
+      "title": "Memohon agar seluruh urusan diperbaiki",
+      "categories": [
+        "morning",
+        "evening",
+        "patience",
+        "protection"
+      ],
+      "fingerprint": "28214fb63dcbbb8c18c39c0368432fefb2ece36c01b269cb6f4905dc841396d7"
+    },
+    {
+      "id": "dzikir-pagi-24",
+      "title": "Istigfar dan tobat sepanjang hari",
+      "categories": [
+        "morning",
+        "forgiveness"
+      ],
+      "fingerprint": "a99beaf2e5de8fb421f464a649db1e95719ec8ff912bd6ebc2b978c06018ee37"
+    },
+    {
+      "id": "dzikir-pagi-19",
+      "title": "Allah mencukupi: ikrar tawakal",
+      "categories": [
+        "morning",
+        "evening",
+        "patience",
+        "protection"
+      ],
+      "fingerprint": "0d434d6b40433ef6cef1a285525c6b94f5685ced0633ae92de3f311dcc51b57a"
+    },
+    {
+      "id": "dzikir-pagi-21",
+      "title": "Tasbih sebanyak ciptaan-Nya",
+      "categories": [
+        "morning",
+        "gratitude"
+      ],
+      "fingerprint": "b12f33f72a60ed37c8465902f2c24568d383cca2742293ebc2b2922790e1cf40"
+    },
+    {
+      "id": "dzikir-petang-7",
+      "title": "Memasuki petang dengan pertolongan Allah",
+      "categories": [
+        "evening",
+        "gratitude",
+        "patience",
+        "protection"
+      ],
+      "fingerprint": "ee5f11bc692231c1d21070f3ff89a2b08816972883ee6d58b970b4fef5b471a7"
+    },
+    {
+      "id": "dzikir-pagi-10",
+      "title": "Memohon keselamatan dunia dan akhirat",
+      "categories": [
+        "morning",
+        "evening",
+        "health",
+        "protection",
+        "hereafter"
+      ],
+      "fingerprint": "7464879361c4cf9fba9dd634a3e6611c530baee815cc94c17585c7f0e77c77db"
+    },
+    {
+      "id": "dzikir-pagi-5",
+      "title": "Surat An-Nas",
+      "categories": [
+        "morning",
+        "evening",
+        "protection"
+      ],
+      "fingerprint": "ee0ee1ebce5efd85cdec87c3b5d176da8b779d8e0cce934162b625351eee7d3d"
+    },
+    {
+      "id": "dzikir-pagi-9",
+      "title": "Memohon kesehatan dan perlindungan",
+      "categories": [
+        "morning",
+        "evening",
+        "health",
+        "protection"
+      ],
+      "fingerprint": "336cd303875450f979583cf78ed132cd308600640f80867ec0886118d9be49f4"
+    },
+    {
+      "id": "dzikir-petang-18",
+      "title": "Pengakuan Nikmat di Waktu Sore",
+      "categories": [
+        "evening",
+        "gratitude",
+        "guidance"
+      ],
+      "fingerprint": "6669c1f22634f0e0d92f5958103b9df4c55bf8aa0a35f2f98bdbfb1eac766e93"
+    },
+    {
+      "id": "dzikir-pagi-6",
+      "title": "Memohon kebaikan hari",
+      "categories": [
+        "morning",
+        "gratitude",
+        "guidance"
+      ],
+      "fingerprint": "c9c3fed0dad4d4c55c534491f3c08e84a27cd50a0cf9f0dd3333f6fdf4acaf27"
+    },
+    {
+      "id": "dzikir-pagi-7",
+      "title": "Memasuki pagi dengan pertolongan Allah",
+      "categories": [
+        "morning",
+        "protection"
+      ],
+      "fingerprint": "24872ea8ce162f7c2697759357dab3a2acd7b20af1411a801b64200d410a3fe1"
+    },
+    {
+      "id": "dzikir-petang-16",
+      "title": "Petang di atas fitrah Islam",
+      "categories": [
+        "evening",
+        "guidance"
+      ],
+      "fingerprint": "89ef0bf4f1e562d44848f1982f0e32eb3c9e3e151ac33545e4f809333b06befd"
+    },
+    {
+      "id": "dzikir-pagi-23",
+      "title": "Tasbih dan tahmid",
+      "categories": [
+        "morning",
+        "evening",
+        "gratitude"
+      ],
+      "fingerprint": "2c01a33ccdf04c02c41c5ab807d04e88ecbc4b49686ed43c82ef062fc277d56a"
+    },
+    {
+      "id": "dzikir-pagi-18",
+      "title": "Doa Memasuki Waktu Pagi",
+      "categories": [
+        "morning",
+        "protection"
+      ],
+      "fingerprint": "5ae371f9d76d9e18deab2b331120321cebf088afa29366308c72dc4c127e88f0"
+    },
+    {
+      "id": "dzikir-pagi-13",
+      "title": "Rida kepada Allah, Islam, dan Rasul-Nya",
+      "categories": [
+        "morning",
+        "evening",
+        "gratitude",
+        "guidance"
+      ],
+      "fingerprint": "91c5ed7e35e4d6c009fafe7cb3120c4833fc3706c66794081a9fe59e4c52e9f0"
+    },
+    {
+      "id": "dzikir-pagi-17",
+      "title": "Pengakuan Nikmat di Waktu Pagi",
+      "categories": [
+        "morning",
+        "gratitude",
+        "guidance"
+      ],
+      "fingerprint": "b41e0fac66dfca98d54215ac953df8dc4d3dba2136edca022d395038c744098b"
+    },
+    {
+      "id": "dzikir-petang-17",
+      "title": "Persaksian di Waktu Sore",
+      "categories": [
+        "evening",
+        "guidance"
+      ],
+      "fingerprint": "57e3d90941326934effcae98319ddde2f4b3dba142bdbc6aa0927a37af220313"
+    },
+    {
+      "id": "dzikir-pagi-11",
+      "title": "Perlindungan dari keburukan diri dan setan",
+      "categories": [
+        "morning",
+        "evening",
+        "protection"
+      ],
+      "fingerprint": "1cec1be578ad58340f8f67eb34a41dd529f1748eab918b3ed954ea3c9532df2e"
+    },
+    {
+      "id": "equran-doa-16",
+      "title": "Berlindung dari malas, takut, pikun, dan kikir",
+      "categories": [
+        "protection"
+      ],
+      "fingerprint": "0c3d60e4427114292763cc37733cf67cb3b9e96f65cd86c974104d47adbc3c52"
+    },
+    {
+      "id": "equran-doa-12",
+      "title": "Syukur ketika mengenakan pakaian",
+      "categories": [
+        "clothing",
+        "gratitude"
+      ],
+      "fingerprint": "697a8ce4543520996359d21b14d168a3cec55c6c29ded298b2ec3a4d1bd619cd"
+    },
+    {
+      "id": "equran-doa-20",
+      "title": "Hujan yang membawa manfaat",
+      "categories": [
+        "weather"
+      ],
+      "fingerprint": "64a93905531ca7f01a392741fbbca39602584989367cf05b6de11936fc51d13c"
+    },
+    {
+      "id": "equran-doa-13",
+      "title": "Memohon kebaikan pakaian baru",
+      "categories": [
+        "clothing",
+        "gratitude",
+        "protection"
+      ],
+      "fingerprint": "273b2867fdf87ae66048ec42a580a8a99b7d8ea1c27b7ab2fc55fca3a765f679"
+    },
+    {
+      "id": "equran-doa-1",
+      "title": "Menyerahkan diri sebelum terlelap",
+      "categories": [
+        "sleep"
+      ],
+      "fingerprint": "87f0378f6a758c80aeaf0b9c7a3a94b4fb6b6dce7e6b3f5c4a10a1764f34b94c"
+    },
+    {
+      "id": "equran-doa-11",
+      "title": "Persaksian iman sesudah wudu",
+      "categories": [
+        "ablution",
+        "guidance"
+      ],
+      "fingerprint": "b43dddc48a7363a247edc959f6a20f89bcf46e23b4823cd9e2686a22c829ea61"
+    },
+    {
+      "id": "equran-doa-5",
+      "title": "Dzikir ketika terjaga pada malam hari",
+      "categories": [
+        "sleep"
+      ],
+      "fingerprint": "12ff4df7ebaf7e7d1b62d7e7978100a1ddb418f5fda0304f8da18fbf6afb56d6"
+    },
+    {
+      "id": "equran-doa-7",
+      "title": "Syukur atas kehidupan yang dikembalikan",
+      "categories": [
+        "sleep"
+      ],
+      "fingerprint": "cfc7e282d5493d0a8dcd437575a3a200af6f4ec35ae1b525c7faa9bf6cf43e7e"
+    },
+    {
+      "id": "equran-doa-19",
+      "title": "Memohon hujan yang membawa kehidupan",
+      "categories": [
+        "weather"
+      ],
+      "fingerprint": "1d1d56c8ce3d52e5bb0aa986e131848fd3db341c80bf60507d00c5b3117f3fe0"
+    },
+    {
+      "id": "equran-doa-15",
+      "title": "Agar nikmat dan keselamatan tetap terjaga",
+      "categories": [
+        "protection"
+      ],
+      "fingerprint": "d3b961ae2215b3cec47ee11cc5bc0b30a9648c62f36956e7294ec95b584859ef"
+    },
+    {
+      "id": "equran-doa-17",
+      "title": "Menjaga tauhid dalam sadar dan lalai",
+      "categories": [
+        "guidance",
+        "forgiveness",
+        "protection"
+      ],
+      "fingerprint": "07c08897aa13a1b98bc7567defc1bcaff88bfee8d737eff70764626650588c07"
+    },
+    {
+      "id": "equran-doa-18",
+      "title": "Memohon kebaikan angin",
+      "categories": [
+        "weather",
+        "protection"
+      ],
+      "fingerprint": "2a6f490d238b03108bea7c59246ca3e95a481c71be9ef3ead346dcfa56b136f4"
+    },
+    {
+      "id": "equran-doa-36",
+      "title": "Memohon kemudahan dalam kesulitan",
+      "categories": [
+        "decisions"
+      ],
+      "fingerprint": "0d68183a35a667bde74d004c170f85f8a44d0de651dcf6349bf3f0d4d3b6e933"
+    },
+    {
+      "id": "equran-doa-32",
+      "title": "Ketika meletakkan jenazah di liang kubur",
+      "categories": [
+        "loss"
+      ],
+      "fingerprint": "1ac064fff42b1a64e1f0c016e25d993c7203c858e1073e380ec3c9a7f47f3ba1"
+    },
+    {
+      "id": "equran-doa-25",
+      "title": "Memohon perlindungan ketika tubuh terasa sakit",
+      "categories": [
+        "health"
+      ],
+      "fingerprint": "ae19cf1c0e49bbb7d19ca04fb160eb98f5759be5066552e9ca480151521335d6"
+    },
+    {
+      "id": "equran-doa-38",
+      "title": "Harapan di tengah musibah",
+      "categories": [
+        "loss",
+        "patience"
+      ],
+      "fingerprint": "06e1c08fdde680f5d22913dec329453c7bd1a57955405060ae073048d3303b73"
+    },
+    {
+      "id": "equran-doa-28",
+      "title": "Ampunan dan rahmat menjelang akhir hayat",
+      "categories": [
+        "loss",
+        "forgiveness",
+        "prophetic-reports"
+      ],
+      "fingerprint": "bac963c5f5e0263300d70582d8a123630e30372d1d412ce094a035914305106f"
+    },
+    {
+      "id": "equran-doa-23",
+      "title": "Memohon kebaikan pasangan",
+      "categories": [
+        "marriage"
+      ],
+      "fingerprint": "d2ba75277de148b9f74b4c15f3875016fa411fa9b1cec538a9e3dc1490245333"
+    },
+    {
+      "id": "equran-doa-22",
+      "title": "Berkah bagi pasangan pengantin",
+      "categories": [
+        "marriage",
+        "courtesy"
+      ],
+      "fingerprint": "ced6061f1b3b40188e61506a89178b3da89e5a0a2b3c8386607cbbe891e96631"
+    },
+    {
+      "id": "equran-doa-30",
+      "title": "Doa Nabi untuk Abu Salamah yang telah wafat",
+      "categories": [
+        "loss",
+        "prophetic-reports"
+      ],
+      "fingerprint": "549076f186ee359a104868b6f2a268849b0278aac6bd7a0a08fd381c57f16dbb"
+    },
+    {
+      "id": "equran-doa-40",
+      "title": "Memuji Allah dalam setiap keadaan",
+      "categories": [
+        "gratitude",
+        "courtesy"
+      ],
+      "fingerprint": "f7b0f56672f604895fbc6a7430ace2ff954e8d96b2433255b8ba2702d98381d6"
+    },
+    {
+      "id": "equran-doa-33",
+      "title": "Ampunan dan keteguhan bagi yang dimakamkan",
+      "categories": [
+        "loss",
+        "forgiveness"
+      ],
+      "fingerprint": "804ecdffce3ebdb51a4d8f10252bb0f9cba6cbc14ccfda369615fc049b719849"
+    },
+    {
+      "id": "equran-doa-24",
+      "title": "Perlindungan sebelum hubungan suami istri",
+      "categories": [
+        "marriage",
+        "children",
+        "protection"
+      ],
+      "fingerprint": "a95ac4e63bb4b54ddbf282965017394f8761d5db860cfbfd1b2ceece3fd2d51d"
+    },
+    {
+      "id": "equran-doa-34",
+      "title": "Salam dan doa ketika berziarah kubur",
+      "categories": [
+        "loss"
+      ],
+      "fingerprint": "d55e836b152094746f0269dbdda1d7fc29eb7a9da2bffc1ead438510f6f794fa"
+    },
+    {
+      "id": "equran-doa-31",
+      "title": "Menguatkan hati yang sedang berduka",
+      "categories": [
+        "loss",
+        "patience"
+      ],
+      "fingerprint": "6dee12e7a5dc5a20e1a35f9488052b0ec7660a5742e892125087f96f8da21734"
+    },
+    {
+      "id": "equran-doa-52",
+      "title": "Pujian menjelang subuh dalam perjalanan",
+      "categories": [
+        "travel",
+        "gratitude"
+      ],
+      "fingerprint": "0593413b83a514ce2862d621bc86e82fe5d3c61acb9607129a0c9bf2c2e476ed"
+    },
+    {
+      "id": "equran-doa-48",
+      "title": "Syukur dan ampunan saat naik kendaraan",
+      "categories": [
+        "travel",
+        "forgiveness",
+        "gratitude"
+      ],
+      "fingerprint": "b6fdd8d7817ce3ad2eee3bd82127c6eff259d8ac8aea5e5d9c5dc319a9ded0ce"
+    },
+    {
+      "id": "equran-doa-47",
+      "title": "Keteguhan, hati yang bersih, dan syukur",
+      "categories": [
+        "patience",
+        "gratitude",
+        "deeds"
+      ],
+      "fingerprint": "5e3a17af7e4e41825ae15e5953c939d1758d8c2317470f8a35265a9ee3fc31e4"
+    },
+    {
+      "id": "equran-doa-45",
+      "title": "Terima kasih ketika melunasi pinjaman",
+      "categories": [
+        "provision",
+        "courtesy"
+      ],
+      "fingerprint": "210e47e6788323bb97a9a9e37e6f96447066fba22d1161a76aa29be1d2c9ca57"
+    },
+    {
+      "id": "equran-doa-58",
+      "title": "Berlindung kepada Allah dari setan",
+      "categories": [
+        "protection",
+        "deeds"
+      ],
+      "fingerprint": "3e4696fdd51496002bc744716221ee9fb7a7ceb9cb2ebe35b57a9c3d63b95991"
+    },
+    {
+      "id": "equran-doa-44",
+      "title": "Berkah bagi keluarga dan harta pemberi",
+      "categories": [
+        "provision",
+        "family",
+        "courtesy",
+        "companion-reports"
+      ],
+      "fingerprint": "9a3b449701fab8fd12bb508ec4cd3e3b7dae4735c7592c330a7fd30e92f98fdb"
+    },
+    {
+      "id": "equran-doa-49",
+      "title": "Menitipkan orang tercinta kepada Allah",
+      "categories": [
+        "travel",
+        "family",
+        "protection"
+      ],
+      "fingerprint": "012ea85bfcaf18b4be6788c962e1837571cb4a3cc985eaad5d4d867060e1cc5b"
+    },
+    {
+      "id": "equran-doa-43",
+      "title": "Kecukupan dari rezeki yang halal",
+      "categories": [
+        "provision"
+      ],
+      "fingerprint": "2d31d0ce714074b7d64c5246524b8578046913cbc5a58a40611fb8ef17709644"
+    },
+    {
+      "id": "equran-doa-46",
+      "title": "Memohon keluasan karunia dan rahmat",
+      "categories": [
+        "provision"
+      ],
+      "fingerprint": "ef2169941a5d17be513edbd8296cca7af82dd7733c6a750d2dbb63f1829e742d"
+    },
+    {
+      "id": "equran-doa-50",
+      "title": "Menitipkan iman dan amanah seorang musafir",
+      "categories": [
+        "travel"
+      ],
+      "fingerprint": "11f2aabfdf0da6b9ce1dec17a3de9d833dfff78154360e455baf6a8d945364fd"
+    },
+    {
+      "id": "equran-doa-57",
+      "title": "Pujian ketika kembali dari perjalanan",
+      "categories": [
+        "travel",
+        "gratitude"
+      ],
+      "fingerprint": "cd2dc6c1e141e5a2b15c5d9559650df7d754e76aa38f352cb198b071beef68ca"
+    },
+    {
+      "id": "equran-doa-54",
+      "title": "Memohon kebaikan tempat yang dikunjungi",
+      "categories": [
+        "travel"
+      ],
+      "fingerprint": "dec4b46f1db8bc005731e9e5766c1c3c37a6b75d81d363ce9f4cf30da442995f"
+    },
+    {
+      "id": "equran-doa-60",
+      "title": "Memohon surga dan keselamatan dari neraka",
+      "categories": [
+        "salah",
+        "hereafter"
+      ],
+      "fingerprint": "2aa7b1809861a8c8f7fcc52694c5bda306fb738b9e8445462adde58298346560"
+    },
+    {
+      "id": "equran-doa-64",
+      "title": "Tuntunan menuju amal dan akhlak terbaik",
+      "categories": [
+        "salah",
+        "deeds"
+      ],
+      "fingerprint": "82cb330ab46d3e9c67a412a596adfb4cd9e56af1aac24dac232e79fba2b4873a"
+    },
+    {
+      "id": "equran-doa-84",
+      "title": "Ampunan dan langkah yang teguh",
+      "categories": [
+        "forgiveness",
+        "patience",
+        "protection",
+        "quran-accounts"
+      ],
+      "fingerprint": "a38ffb61f3ab6ac890d903384a5d2b0157892e3f733357b3408603892f20c50e"
+    },
+    {
+      "id": "equran-doa-65",
+      "title": "Perlindungan dari akhlak dan keinginan tercela",
+      "categories": [
+        "deeds",
+        "protection"
+      ],
+      "fingerprint": "f79ec98b2f374108b561587f623d8a9fed24d570a5d0046d09f8ce29bd37c5d6"
+    },
+    {
+      "id": "equran-doa-82",
+      "title": "Ampunan, rahmat, petunjuk, keselamatan, dan rezeki",
+      "categories": [
+        "forgiveness",
+        "guidance",
+        "health",
+        "provision"
+      ],
+      "fingerprint": "050cb9ff33422a546c766190f6065996a0efb3af5fb0ec36762d2cee1c14e1e3"
+    },
+    {
+      "id": "equran-doa-75",
+      "title": "Kesucian hati dan penjagaan kehormatan",
+      "categories": [
+        "deeds",
+        "forgiveness",
+        "prophetic-reports"
+      ],
+      "fingerprint": "62a36c108b8ed0c4a6a0885d611067d480e364639d5c78e5603a7f0338a6683a"
+    },
+    {
+      "id": "equran-doa-78",
+      "title": "Keteguhan hati dalam agama",
+      "categories": [
+        "guidance",
+        "patience"
+      ],
+      "fingerprint": "c78e4613dc2cfb69a7bed253c4c4c48c2f7ddc9318a01959ae39b631a3fa968d"
+    },
+    {
+      "id": "equran-doa-79",
+      "title": "Iman yang memohon ampunan dan rahmat",
+      "categories": [
+        "guidance",
+        "forgiveness"
+      ],
+      "fingerprint": "102625ac5db958148d8721265db22ca47e8b1467357c7700d463b889153a2b60"
+    },
+    {
+      "id": "equran-doa-83",
+      "title": "Memohon rahmat dan kecukupan hidup",
+      "categories": [
+        "forgiveness",
+        "health",
+        "provision"
+      ],
+      "fingerprint": "4612401230992025130eea44dd04d25bf24407172c26860650255e89c7f9560c"
+    },
+    {
+      "id": "equran-doa-85",
+      "title": "Ampunan yang meliputi seluruh kesalahan",
+      "categories": [
+        "forgiveness"
+      ],
+      "fingerprint": "297e9716541fc6515cb2c8b6317c648258f0cb10440b1372132d363f4cbfd1f5"
+    },
+    {
+      "id": "equran-doa-77",
+      "title": "Memohon perlindungan bagi dua anak",
+      "categories": [
+        "protection",
+        "children"
+      ],
+      "fingerprint": "de282462f64cde4dedf27186037d468a23c11d17544429e48cb4788aab74a813"
+    },
+    {
+      "id": "equran-doa-63",
+      "title": "Keindahan budi pekerti",
+      "categories": [
+        "deeds"
+      ],
+      "fingerprint": "fa562d437de8c9cee630e4c02013a79d4ce52e1e0d4041242912e9a595103481"
+    },
+    {
+      "id": "equran-doa-92",
+      "title": "Hati yang khusyuk dan ilmu yang bermanfaat",
+      "categories": [
+        "learning",
+        "devotion"
+      ],
+      "fingerprint": "73ab459719cb7fdbe76b75bdb00cf69eaa25c734e3a6aa44a4bca7237c0d00ba"
+    },
+    {
+      "id": "equran-doa-102",
+      "title": "Jiwa yang disucikan oleh Allah",
+      "categories": [
+        "deeds",
+        "devotion"
+      ],
+      "fingerprint": "69fe23db3f1464f494347d09c63bb94c555daaa0e8939b6849854587e0ce1be6"
+    },
+    {
+      "id": "equran-doa-93",
+      "title": "Perlindungan dari akhir yang mengerikan",
+      "categories": [
+        "protection",
+        "loss"
+      ],
+      "fingerprint": "ab1f1210e6e83f18f9b9fab2ce1ddc305f34eac10caf9e2dc57523cd6a1bf9b5"
+    },
+    {
+      "id": "equran-doa-98",
+      "title": "Pemahaman yang dalam tentang agama",
+      "categories": [
+        "learning"
+      ],
+      "fingerprint": "663f1de43e9eb6d18597baaf860b3add5a465861c209d6a3a0dce5d2f07f5a43"
+    },
+    {
+      "id": "equran-doa-97",
+      "title": "Memilih ilmu yang bermanfaat",
+      "categories": [
+        "learning"
+      ],
+      "fingerprint": "9cdfd9ba07e634e48ecce71ab0d38bc3db45833996dda6072b57956ca404e2df"
+    },
+    {
+      "id": "equran-doa-104",
+      "title": "Kebaikan agama, kehidupan, dan tempat kembali",
+      "categories": [
+        "devotion",
+        "deeds",
+        "hereafter"
+      ],
+      "fingerprint": "aca5d1f7ba8083f75d784de8167879a47c27a8a2bf2cccfd4a0fc8576f8fa17e"
+    },
+    {
+      "id": "equran-doa-110",
+      "title": "Cinta Allah dan amal yang mendekatkan",
+      "categories": [
+        "devotion",
+        "deeds"
+      ],
+      "fingerprint": "c768fefedd02019143e32449cf13c403a392bcc5dd84e598afc35ed9169b2a49"
+    },
+    {
+      "id": "equran-doa-101",
+      "title": "Petunjuk, takwa, kehormatan, dan kecukupan",
+      "categories": [
+        "guidance",
+        "deeds",
+        "provision"
+      ],
+      "fingerprint": "7c24d388a4d2d33dafd6b2762e6537bdf619305d81923ed78ac4706860a75d62"
+    },
+    {
+      "id": "equran-doa-106",
+      "title": "Berkah pada buah, kota, dan takaran rezeki",
+      "categories": [
+        "food",
+        "provision",
+        "community",
+        "prophetic-reports"
+      ],
+      "fingerprint": "61c500f4b53b80d1fcfd23dfb5793093e4ad9a765334e64333d5a0d647d9da49"
+    },
+    {
+      "id": "equran-doa-89",
+      "title": "Ampunan pada hari pembalasan",
+      "categories": [
+        "forgiveness",
+        "hereafter"
+      ],
+      "fingerprint": "7931fb68bece070e1df18e1d451d6b68937c3655a7c92f8a2d09b2da4890dad0"
+    },
+    {
+      "id": "equran-doa-118",
+      "title": "Petunjuk dan ketepatan langkah",
+      "categories": [
+        "guidance",
+        "decisions"
+      ],
+      "fingerprint": "23b3907beb7ad11779ecf4bcd5682842cf837d693a1fe4b886e9dcfb221cb320"
+    },
+    {
+      "id": "equran-doa-123",
+      "title": "Berpegang pada Islam hingga perjumpaan dengan Allah",
+      "categories": [
+        "guidance",
+        "patience",
+        "hereafter"
+      ],
+      "fingerprint": "50926131b05fa8b52720a5a23a3d9d12f780a085246efa7ea56fa75b71839847"
+    },
+    {
+      "id": "equran-doa-132",
+      "title": "Persaksian dan keridaan saat mendengar azan",
+      "categories": [
+        "salah",
+        "guidance"
+      ],
+      "fingerprint": "8e7b8ece20e6fdb9e0eafced24d43d2ac3198844934880fe49e4ecd331ff423b"
+    },
+    {
+      "id": "equran-doa-134",
+      "title": "Memohon kedudukan mulia bagi Nabi setelah azan",
+      "categories": [
+        "salah",
+        "salawat"
+      ],
+      "fingerprint": "c5432fc168d2d0873e08678456f7fdf3fbaba05451015455372958d21f7d8b77"
+    },
+    {
+      "id": "equran-doa-121",
+      "title": "Teguh dan menjadi pembawa petunjuk",
+      "categories": [
+        "guidance",
+        "patience"
+      ],
+      "fingerprint": "b3c8c4f0ab5793715f54be05d2770f335539dd5bfcdad441b5dd92b2570fe5e2"
+    },
+    {
+      "id": "equran-doa-141",
+      "title": "Syukur ketika berbuka puasa",
+      "categories": [
+        "ramadan",
+        "gratitude"
+      ],
+      "fingerprint": "6276787745262822a63cac5f30b5f0fb1ba6f702b2b3b2dba39bea224bdfea08"
+    },
+    {
+      "id": "equran-doa-125",
+      "title": "Hati yang cukup dan rezeki yang berkah",
+      "categories": [
+        "provision"
+      ],
+      "fingerprint": "423ad2163c2d8aeaa2255e143a0e05fc995d5493b5e0303d870e26173247c0fc"
+    },
+    {
+      "id": "equran-doa-140",
+      "title": "Doa bagi yang memberi makan dan minum",
+      "categories": [
+        "food",
+        "courtesy"
+      ],
+      "fingerprint": "9b6371ff38acfd24b5220ade7289954fe7b41c363dbd5a807202fbe08e49ab78"
+    },
+    {
+      "id": "equran-doa-124",
+      "title": "Iman yang menetap dan kenikmatan abadi",
+      "categories": [
+        "guidance",
+        "hereafter",
+        "companion-reports"
+      ],
+      "fingerprint": "b3eb2bdd358e0877c48e8b584eeb54604bae8f496f0832302848798bae43c532"
+    },
+    {
+      "id": "equran-doa-130",
+      "title": "Mengucap salam",
+      "categories": [
+        "courtesy"
+      ],
+      "fingerprint": "a9715aea653f3cf5486c64df1adedb39daa0f342648364b4d84d4c264d91380d"
+    },
+    {
+      "id": "equran-doa-136",
+      "title": "Menyebut nama Allah ketika terlupa sebelum makan",
+      "categories": [
+        "food"
+      ],
+      "fingerprint": "fc5a0454a2eba10d2d4a5fea411792f0905a4f967ffd4252890ccaa127aa8ea4"
+    },
+    {
+      "id": "equran-doa-122",
+      "title": "Iman, keyakinan, dan pemahaman yang bertambah",
+      "categories": [
+        "guidance",
+        "learning",
+        "companion-reports"
+      ],
+      "fingerprint": "7893a9c8b64f6dd155bb15770a6cddb8564cde51721a1047f2a78e229b9f4261"
+    },
+    {
+      "id": "equran-doa-139",
+      "title": "Syukur setelah menikmati makanan",
+      "categories": [
+        "food",
+        "gratitude"
+      ],
+      "fingerprint": "805b16289bee67747a3e1dae5c16d1ea3caf3a4ad0beae7694b72c17ae2174b0"
+    },
+    {
+      "id": "equran-doa-131",
+      "title": "Salam ketika memasuki rumah yang tidak berpenghuni",
+      "categories": [
+        "home",
+        "courtesy"
+      ],
+      "fingerprint": "b0142f9d608529b4daecc8be8b8ee84aa59c9085bc2eb95894a13d984dcf9854"
+    },
+    {
+      "id": "equran-doa-144",
+      "title": "Takbir hari tasyrik — atsar Ibnu Masud",
+      "categories": [
+        "eid",
+        "gratitude",
+        "companion-reports"
+      ],
+      "fingerprint": "7f8ac6550dcad36da3aa3c6e33f399ac32248a5240a8544fd0dba81c3261b05b"
+    },
+    {
+      "id": "equran-doa-155",
+      "title": "Perlindungan dari keburukan amal",
+      "categories": [
+        "protection",
+        "deeds"
+      ],
+      "fingerprint": "67c71e3c614210050db6347f57ef81558607345ae66ee33496e9d376f1df4955"
+    },
+    {
+      "id": "equran-doa-145",
+      "title": "Saling mendoakan penerimaan amal pada hari raya",
+      "categories": [
+        "eid",
+        "courtesy",
+        "deeds"
+      ],
+      "fingerprint": "256bb587b8b413bf4826cbd7207213b0cc0375ea6063dd78b34adffc5f7e93a1"
+    },
+    {
+      "id": "equran-doa-154",
+      "title": "Perlindungan dari kelemahan hati dan fitnah dunia",
+      "categories": [
+        "salah",
+        "protection"
+      ],
+      "fingerprint": "23c06166e3b804becf6beb645362ed0236f23ea062e892a467b96527518fc1e0"
+    },
+    {
+      "id": "equran-doa-149",
+      "title": "Perlindungan dari beratnya cobaan",
+      "categories": [
+        "protection",
+        "patience"
+      ],
+      "fingerprint": "cda8ea34df19ed8f454c1b4b067e7358ec7b8fccfed8a2acd80cb421eb4af958"
+    },
+    {
+      "id": "equran-doa-152",
+      "title": "Perlindungan dalam hidup, kematian, dan kubur",
+      "categories": [
+        "protection",
+        "hereafter"
+      ],
+      "fingerprint": "70100272ad1591e27b73ecf45942aa3d195be43f92405c178c04e1e229adcfca"
+    },
+    {
+      "id": "equran-doa-160",
+      "title": "Keselamatan dari neraka dan ujian harta",
+      "categories": [
+        "protection",
+        "hereafter",
+        "provision"
+      ],
+      "fingerprint": "449d9d751717033723adeac7c968b036fda1c7cc62bb3194660b58d0c487a796"
+    },
+    {
+      "id": "equran-doa-142",
+      "title": "Berkah bagi tuan rumah yang menjamu orang berpuasa",
+      "categories": [
+        "food",
+        "ramadan",
+        "courtesy"
+      ],
+      "fingerprint": "b357a883078dd848d65a7e2b12bd6acbf9aba8c71fc7d5ff1f3087665b42216f"
+    },
+    {
+      "id": "equran-doa-153",
+      "title": "Perlindungan dari dosa, utang, dan segala fitnah",
+      "categories": [
+        "protection",
+        "provision",
+        "hereafter"
+      ],
+      "fingerprint": "e933ed7760edcb3098cdb166592ff3cff44198684f8e2e89dd8dd12579da4702"
+    },
+    {
+      "id": "equran-doa-157",
+      "title": "Menjaga pendengaran, pandangan, lisan, dan hati",
+      "categories": [
+        "deeds",
+        "protection"
+      ],
+      "fingerprint": "43e489193e76810310b72381367f05ae76d6e6750074fe2e0b597693fbb946ed"
+    },
+    {
+      "id": "equran-doa-146",
+      "title": "Doa Nabi bagi diri, keluarga, dan umatnya ketika berkurban",
+      "categories": [
+        "eid",
+        "prophetic-reports"
+      ],
+      "fingerprint": "a43cec75f976e9f1e73c3af0cf5fbf6e872d0542719a1b9036996479718caf27"
+    },
+    {
+      "id": "equran-doa-147",
+      "title": "Melepaskan hati dari firasat sial",
+      "categories": [
+        "guidance",
+        "patience"
+      ],
+      "fingerprint": "2556e801fe85f7ffb709bc2b7e2300c2d006d853b59afb0b2c8be6f9c34d01ef"
+    },
+    {
+      "id": "equran-doa-165",
+      "title": "Perlindungan dari lapar dan khianat",
+      "categories": [
+        "protection",
+        "provision",
+        "deeds"
+      ],
+      "fingerprint": "60f92e199533ba1144bbd5b8e40b7d56f72695d13866a011ef59cf3662e98e5f"
+    },
+    {
+      "id": "equran-doa-162",
+      "title": "Perlindungan dari setan, bisa, dan pandangan buruk",
+      "categories": [
+        "children",
+        "protection"
+      ],
+      "fingerprint": "64d5d0b77a62e3e06c39e565d1e52f30e09900484c4102ea3e4571eaaa055e0a"
+    },
+    {
+      "id": "equran-doa-164",
+      "title": "Perlindungan dalam waktu dan pergaulan",
+      "categories": [
+        "protection",
+        "courtesy"
+      ],
+      "fingerprint": "c82d12cfac92b0b0fa2398a8f81393aba699bcf9bf1d8765459b539f9087c540"
+    },
+    {
+      "id": "equran-doa-185",
+      "title": "Mengakui kehendak Allah saat melihat kebaikan",
+      "categories": [
+        "gratitude",
+        "quran-accounts"
+      ],
+      "fingerprint": "8d6f03fda973493763110ab57a9cd2e08edbf92d7a806f811a6fb7460db2318b"
+    },
+    {
+      "id": "equran-doa-170",
+      "title": "Perlindungan dari kekurangan dan kezaliman",
+      "categories": [
+        "protection",
+        "community",
+        "provision"
+      ],
+      "fingerprint": "542ca866d97013d5428c0e1607ae3ecdc5adb3e070183b5c783da98db57a9282"
+    },
+    {
+      "id": "equran-doa-186",
+      "title": "Doa Nabi untuk Ansar dan Muhajirin saat penggalian Khandaq",
+      "categories": [
+        "prophetic-reports",
+        "community",
+        "hereafter"
+      ],
+      "fingerprint": "0c7acc61f3a8e15c4d52bd90440644a0d10fe90baaf05203e3549b37a000eb7a"
+    },
+    {
+      "id": "equran-doa-166",
+      "title": "Allah mencukupi dan kepada-Nya kami berserah",
+      "categories": [
+        "patience",
+        "hereafter"
+      ],
+      "fingerprint": "c2fd0dfa9d8b3108bcd2fd16bbe2ef0c638f9496c00416795baea5faefccc465"
+    },
+    {
+      "id": "equran-doa-169",
+      "title": "Perlindungan dari penyakit yang berat",
+      "categories": [
+        "health",
+        "protection"
+      ],
+      "fingerprint": "bd8178d7192670e9ffc141d09d2aac70fb15ddf4eeab0f0413516b5b4542cf71"
+    },
+    {
+      "id": "equran-doa-171",
+      "title": "Perlindungan dari fitnah dunia dan akhirat",
+      "categories": [
+        "protection",
+        "hereafter"
+      ],
+      "fingerprint": "49b960894dc0e1cf7d8d3040164826bc5f1d55387d5fc76f829e9c9c522b47b7"
+    },
+    {
+      "id": "equran-doa-178",
+      "title": "Seluruh kebaikan yang dimohon Nabi",
+      "categories": [
+        "deeds",
+        "hereafter"
+      ],
+      "fingerprint": "6a1e9a8bf5b453f1cc785af2cbce213f5e1e0d97744a3ff8f8e6ad26bad4cb6f"
+    },
+    {
+      "id": "equran-doa-191",
+      "title": "Membalas kebaikan dengan doa",
+      "categories": [
+        "courtesy"
+      ],
+      "fingerprint": "c6ff3e4e09640e8f786d94e8a0be33c6fccf69a51f1c40c4f4f9e6586a4ba743"
+    },
+    {
+      "id": "equran-doa-193",
+      "title": "Menjawab ungkapan cinta karena Allah",
+      "categories": [
+        "courtesy",
+        "devotion"
+      ],
+      "fingerprint": "62474d1db30919e648acf850217062a4d2d3a7a0e6fec89411422f58344e8540"
+    },
+    {
+      "id": "equran-doa-202",
+      "title": "Ampunan bagi diri yang banyak bersalah",
+      "categories": [
+        "salah",
+        "forgiveness"
+      ],
+      "fingerprint": "ee4e63a7bf757ff606b57215926cb43a25adca5d849dded8748db0ed1ce094b4"
+    },
+    {
+      "id": "equran-doa-195",
+      "title": "Doa Nabi bagi mukmin yang terkena celaan beliau",
+      "categories": [
+        "prophetic-reports"
+      ],
+      "fingerprint": "44f6d78a343b3397a9ef0651271e4182e25d034242c760825d5cdc72f6d2058e"
+    },
+    {
+      "id": "equran-doa-187",
+      "title": "Kehidupan sejati adalah kehidupan akhirat",
+      "categories": [
+        "hereafter"
+      ],
+      "fingerprint": "29ce08454b5bf616d4a84532d965c1ca0d8aeb84ea89263862b78cc4cbe7a17e"
+    },
+    {
+      "id": "equran-doa-190",
+      "title": "Memohon petunjuk bagi yang bersin",
+      "categories": [
+        "courtesy",
+        "guidance"
+      ],
+      "fingerprint": "c04552fe57ed110db0371c9e02d084722cd0bc145a83439fc8430c26a905c32a"
+    },
+    {
+      "id": "equran-doa-201",
+      "title": "Istigfar kepada Allah Yang Mahahidup",
+      "categories": [
+        "forgiveness"
+      ],
+      "fingerprint": "d4c7496be41fb00a862be20b4d79052155e39b301085f126900912220188ffc8"
+    },
+    {
+      "id": "equran-doa-208",
+      "title": "Empat kalimat pengagungan Allah",
+      "categories": [
+        "gratitude",
+        "guidance"
+      ],
+      "fingerprint": "c54558b5fb83ed9a4f3500d6af06bcc50a030041aec277fddc787715eb80fdd5"
+    },
+    {
+      "id": "equran-doa-199",
+      "title": "Jawaban singkat atas salam",
+      "categories": [
+        "courtesy"
+      ],
+      "fingerprint": "07428f8af85dd4e3e1175c2249aca066db11ff30e2fc9cffc048f9ff89d21435"
+    },
+    {
+      "id": "equran-doa-206",
+      "title": "Tasbih dan pujian kepada Yang Mahaagung",
+      "categories": [
+        "gratitude"
+      ],
+      "fingerprint": "5c2e284afae84dab26a6d86b83855fb700b1f73d7fc553c647a1b423ec2e47ae"
+    },
+    {
+      "id": "equran-doa-203",
+      "title": "Kembali kepada Allah dengan tobat",
+      "categories": [
+        "forgiveness"
+      ],
+      "fingerprint": "9cc47ba85adae559b788a68d0c59e6ef3294cf4bf4341ced05696473a348725c"
+    },
+    {
+      "id": "equran-doa-188",
+      "title": "Bertawasul dengan keesaan dan kesempurnaan Allah",
+      "categories": [
+        "guidance"
+      ],
+      "fingerprint": "591de1cda1e95cfbd7abb856d03dbab06846a22aa879acd4fdc9e87fb40c90e5"
+    },
+    {
+      "id": "equran-doa-194",
+      "title": "Membalas doa keberkahan — doa umum",
+      "categories": [
+        "courtesy"
+      ],
+      "fingerprint": "d217499a724183650e821b00d895bd369dcef86d9802acb1a8471e86116b77e5"
+    },
+    {
+      "id": "equran-doa-196",
+      "title": "Menjaga kerendahan hati ketika dipuji",
+      "categories": [
+        "deeds",
+        "courtesy"
+      ],
+      "fingerprint": "f4d4a1bb6cd9c67bf7f662a903dd0a541738aadee0f3418cd4de11fd01c6104b"
+    },
+    {
+      "id": "equran-doa-216",
+      "title": "Perlindungan dari kesewenang-wenangan penguasa",
+      "categories": [
+        "community",
+        "protection"
+      ],
+      "fingerprint": "d06d8f5de74755eb101e397fe39774fba8d9b8f592107367b47ccacc53a6d2d7"
+    },
+    {
+      "id": "equran-doa-223",
+      "title": "Petunjuk, keselamatan, dan keberkahan dalam qunut",
+      "categories": [
+        "salah",
+        "guidance",
+        "health"
+      ],
+      "fingerprint": "eaaddda6899be187f1a06178a014ac4af36e704b1d549fd03b5047848d038503"
+    },
+    {
+      "id": "equran-doa-214",
+      "title": "Istigfar dan tobat penutup pertemuan",
+      "categories": [
+        "gathering",
+        "forgiveness"
+      ],
+      "fingerprint": "4cab10f95684a4754f2f7fa33ace808fecfc4d0a930c9b660997038a3b89c49e"
+    },
+    {
+      "id": "equran-doa-213",
+      "title": "Takwa, keyakinan, dan penjagaan agama",
+      "categories": [
+        "gathering",
+        "guidance",
+        "protection"
+      ],
+      "fingerprint": "db4b9a7dad8fd8904438752a962dc8b80b9a541f1c26efcc88f761a01abb8763"
+    },
+    {
+      "id": "equran-doa-210",
+      "title": "Tasbih dan tahmid sebanyak ciptaan-Nya",
+      "categories": [
+        "gratitude"
+      ],
+      "fingerprint": "e159b07d063062347eadafeb6c0855550321a1480357b08c128980002a860c0f"
+    },
+    {
+      "id": "equran-doa-217",
+      "title": "Pertolongan menghadapi pasukan yang memusuhi",
+      "categories": [
+        "prophetic-reports",
+        "protection"
+      ],
+      "fingerprint": "0b28bf93c03de713e1ff78a5f762c598162fb77a20e8e1e3527f72d303c97cdb"
+    },
+    {
+      "id": "equran-doa-219",
+      "title": "Memohon kecukupan perlindungan Allah",
+      "categories": [
+        "protection",
+        "prophetic-reports"
+      ],
+      "fingerprint": "476d496b4116c5f07ee825cae15455fae0e668961f7c571c61e0ab8392d957c9"
+    },
+    {
+      "id": "equran-doa-226",
+      "title": "Memohon pilihan terbaik dalam istikharah",
+      "categories": [
+        "decisions",
+        "salah"
+      ],
+      "fingerprint": "af4134fea6252c9637beb1f27db09ef34a77eb3dd82a334326102a918048bfd1"
+    },
+    {
+      "id": "equran-doa-225",
+      "title": "Tasbih sesudah witir",
+      "categories": [
+        "salah",
+        "gratitude"
+      ],
+      "fingerprint": "709cd28cab3f644252a3464ad531ae6a4b858becd76c461058cd1052d3183574"
+    },
+    {
+      "id": "equran-doa-212",
+      "title": "Ampunan dalam pertemuan",
+      "categories": [
+        "gathering",
+        "forgiveness"
+      ],
+      "fingerprint": "ab65422864f33a187bfc635d972fa0032b254c72e6ea9c352fe27a5e696a398b"
+    },
+    {
+      "id": "equran-doa-215",
+      "title": "Perlindungan ketika menghadapi ancaman",
+      "categories": [
+        "protection"
+      ],
+      "fingerprint": "321cab9698411da958106c8e5ddd062dc599e29b66b3c5fe572a11c6aaba723f"
+    },
+    {
+      "id": "equran-doa-224",
+      "title": "Berlindung dengan keridaan dan pemaafan Allah",
+      "categories": [
+        "salah",
+        "forgiveness",
+        "protection"
+      ],
+      "fingerprint": "9835364155a776c58027ba71ed89e2703bc15f63a661c334e6f9c90b3e397bff"
+    },
+    {
+      "id": "equran-doa-211",
+      "title": "Khutbatul Hajat — pujian, syahadat, dan nasihat takwa",
+      "categories": [
+        "gathering",
+        "marriage",
+        "devotion"
+      ],
+      "fingerprint": "28724f16ce308c43fea8c2c84ef6b562a8dbc7a439eb58c619f2a5348ab8a7e9"
+    },
+    {
+      "id": "equran-doa-218",
+      "title": "Pertolongan dalam menghadapi musuh",
+      "categories": [
+        "prophetic-reports",
+        "protection"
+      ],
+      "fingerprint": "9c764e904dec4d997e3342339da2967eaddb5caf672d5add510d3ed99a16ce8c"
+    },
+    {
+      "id": "scrape-doa-1239da3babb5",
+      "title": "Pendengaran dan penglihatan yang terpelihara",
+      "categories": [
+        "health",
+        "community"
+      ],
+      "fingerprint": "5e8cc44c0e93f25914a1f1ce105045cd7ddd6f6a51472f70e441a29594aa3b74"
+    },
+    {
+      "id": "scrape-doa-9777373232b8",
+      "title": "Pujian ketika kesusahan menghimpit",
+      "categories": [
+        "anxiety",
+        "gratitude"
+      ],
+      "fingerprint": "72c6ff9a25db0148b1d4b4488ee00fc8c4c7ea857ef2cfb42e7e6914c1cb2401"
+    },
+    {
+      "id": "scrape-doa-cd559815e745",
+      "title": "Berserah dan berlindung dari kesesatan",
+      "categories": [
+        "guidance",
+        "patience",
+        "protection"
+      ],
+      "fingerprint": "fc186807c6f252e3b55824789b349c84a4c481a27ea6838ad7cd29ae0282b019"
+    },
+    {
+      "id": "scrape-doa-0706cd6c216f",
+      "title": "Keselamatan pada hari kebangkitan",
+      "categories": [
+        "sleep",
+        "hereafter"
+      ],
+      "fingerprint": "a2233d4cbc53d39d7281bb8df52fec0b74ea61dfb587f00fbbbc7bfac751bef5"
+    },
+    {
+      "id": "scrape-doa-9f0b8a3579e5",
+      "title": "Perlindungan dari utang dan tekanan musuh",
+      "categories": [
+        "provision",
+        "protection"
+      ],
+      "fingerprint": "727382a13223bbc1db79c747b6906760e11b264fc1dced8b20b7ce98a45f68c5"
+    },
+    {
+      "id": "scrape-doa-ebfac34d10f4",
+      "title": "Perlindungan dari dosa dan beban utang",
+      "categories": [
+        "salah",
+        "provision",
+        "protection"
+      ],
+      "fingerprint": "a6094dd8b20b641e4c4fb29894f1d2c7b335282f6413688405570ecff6d60805"
+    },
+    {
+      "id": "scrape-doa-eb9156d1566e",
+      "title": "Perlindungan dari tetangga yang buruk",
+      "categories": [
+        "courtesy",
+        "protection"
+      ],
+      "fingerprint": "34e3b54f1768f7d2878cf92aa62f4c941b687a51684d44f0ababe2de00b6252d"
+    },
+    {
+      "id": "scrape-doa-c6425e20f6b4",
+      "title": "Hati yang diarahkan kepada ketaatan",
+      "categories": [
+        "guidance",
+        "devotion"
+      ],
+      "fingerprint": "75fe66c2c01748c0c7fdf5f7abe2d959290d3db86fbdf1e126182f787b718946"
+    },
+    {
+      "id": "scrape-doa-09a353ba7adf",
+      "title": "Syukur atas makanan dan tempat bernaung",
+      "categories": [
+        "sleep",
+        "food",
+        "gratitude"
+      ],
+      "fingerprint": "551d8cee7e5859f1f3b467c8ce722899a2a5bc01a955409091c546b798918e83"
+    },
+    {
+      "id": "scrape-doa-781a78360f8f",
+      "title": "Berserah kepada Allah sebelum tidur",
+      "categories": [
+        "sleep"
+      ],
+      "fingerprint": "f137a1717f0c34777f54d096f4b121002437191055f0944906d2061f7f88725a"
+    },
+    {
+      "id": "scrape-doa-1af752bc4a7b",
+      "title": "Agar tidak bersama kaum yang zalim",
+      "categories": [
+        "hereafter",
+        "quran-accounts"
+      ],
+      "fingerprint": "dd0a06c396650589d764e7a05897c7ecd51f183b1508f9ff28ec52a6d8d7be00"
+    },
+    {
+      "id": "scrape-doa-92bc6dfb4e73",
+      "title": "Allah sumber keselamatan",
+      "categories": [
+        "salah",
+        "gratitude"
+      ],
+      "fingerprint": "df7451c6dd34ae1d247057e4190825ef0a6714c6128ed3c1fe377bd066f862ff"
+    },
+    {
+      "id": "scrape-doa-316af44f3226",
+      "title": "Memohon pemimpin yang baik — doa umum",
+      "categories": [
+        "community"
+      ],
+      "fingerprint": "a8dc3f2bb399802f0f322e3a85dbaeca7a0028ef87c480edbec7f2463ce8595a"
+    },
+    {
+      "id": "scrape-doa-9b380f1b5616",
+      "title": "Tasbih ketika mendengar guruh",
+      "categories": [
+        "weather",
+        "gratitude"
+      ],
+      "fingerprint": "89193b03501f39cd5a2df3d3ca1107e3ac4ac33631235d59b512ad1982c479b3"
+    },
+    {
+      "id": "scrape-doa-882fbfd427f4",
+      "title": "Pertolongan untuk berdzikir, bersyukur, dan beribadah",
+      "categories": [
+        "salah",
+        "gratitude",
+        "devotion"
+      ],
+      "fingerprint": "a93c2a0b6fede37070ad92a520a6f13a3e1f96f94c4aa969162fa634b6ebd602"
+    },
+    {
+      "id": "scrape-doa-53661e4fc44a",
+      "title": "Ampunan dan kerajaan dalam doa Sulaiman",
+      "categories": [
+        "quran-accounts",
+        "forgiveness"
+      ],
+      "fingerprint": "e3ef8c1fc9a460a808beba0ea9b0ae23eab3a30a66516c2386cf55365bf7f310"
+    },
+    {
+      "id": "scrape-doa-5afcf057045d",
+      "title": "Mendoakan berkah keluarga dan rezeki orang lain",
+      "categories": [
+        "family",
+        "provision",
+        "prophetic-reports"
+      ],
+      "fingerprint": "1e6028bfc24b75676e2147860ddd6d095464e990e48bae0f66b358a883e96f69"
+    },
+    {
+      "id": "scrape-doa-182af71a8270",
+      "title": "Pertolongan beribadah bagi kita bersama",
+      "categories": [
+        "devotion",
+        "gratitude"
+      ],
+      "fingerprint": "b22104440ceb2ce68dd47c3c41b203ab1a25531cd5cea7f3d0c566b869a92b7d"
+    },
+    {
+      "id": "scrape-doa-1f8de487ce2f",
+      "title": "Petunjuk ketika manusia berbeda tentang kebenaran",
+      "categories": [
+        "salah",
+        "guidance"
+      ],
+      "fingerprint": "cf223cf4d85a1f80418f3b32bbf04cb58a9476b17e3406f79b04c9cf6052ec8d"
+    },
+    {
+      "id": "scrape-doa-5c6acb9890cf",
+      "title": "Berkah atas harta dan keturunan",
+      "categories": [
+        "children",
+        "provision",
+        "prophetic-reports"
+      ],
+      "fingerprint": "fd7c457546ee45015590fb0e20504e80335b559352ebe4d4a6b01105fee8e2d6"
+    },
+    {
+      "id": "scrape-doa-73ef998c981f",
+      "title": "Memohon dengan pujian dan nama-nama Allah",
+      "categories": [
+        "gratitude"
+      ],
+      "fingerprint": "4a5750dbf13db5e5789701702015380f7daa43635038865a2a476e15ff69f425"
+    },
+    {
+      "id": "scrape-doa-f4d4b16611aa",
+      "title": "Pertolongan, syukur, dan hati yang kembali",
+      "categories": [
+        "gratitude",
+        "protection"
+      ],
+      "fingerprint": "22d2dd016dcaddfb5d93cdfccfb42bb705efe845011e7efe9c562fd2ece14cb4"
+    },
+    {
+      "id": "scrape-doa-83060337d5c2",
+      "title": "Doa Nabi pada hari Uhud ketika pasukan musyrik mundur",
+      "categories": [
+        "prophetic-reports"
+      ],
+      "fingerprint": "772a4e88ace9652c319340b801564cc434046f48cf395c52173bedbfe56b3506"
+    },
+    {
+      "id": "scrape-doa-92971200aa1b",
+      "title": "Penjagaan dalam Islam pada setiap keadaan",
+      "categories": [
+        "guidance",
+        "protection"
+      ],
+      "fingerprint": "04f03a0cb292de61ae194c3ae98eedb604ffcdf0a41a8e18a6e18631ce7e1cff"
+    },
+    {
+      "id": "scrape-doa-7b09dd9f8cb1",
+      "title": "Ketakwaan jiwa dan perlindungan dari keburukan batin",
+      "categories": [
+        "deeds",
+        "devotion",
+        "protection"
+      ],
+      "fingerprint": "a4272e3bbbf82c4c5aaae5adef84c58c5ff261097354d5aa086a1f92ec36ba65"
+    },
+    {
+      "id": "scrape-doa-0ac7adea8fe9",
+      "title": "Tauhid dan pengakuan atas pemberian Allah",
+      "categories": [
+        "salah",
+        "guidance",
+        "gratitude"
+      ],
+      "fingerprint": "8bf5f836331a14024525a9be07896e2a7963be011c17bfe45ab4d3d1eb2e1513"
+    },
+    {
+      "id": "scrape-doa-9800fab5b9f3",
+      "title": "Pembersihan dosa dan kejernihan hati",
+      "categories": [
+        "forgiveness",
+        "deeds"
+      ],
+      "fingerprint": "9d7f616b53032e2018a4c0e4fa3a8e0fda727620237299d75dcca9880c04fb8d"
+    },
+    {
+      "id": "scrape-doa-61ccb59d7821",
+      "title": "Berlindung kepada Allah dan memohon pelunasan utang",
+      "categories": [
+        "sleep",
+        "provision",
+        "protection"
+      ],
+      "fingerprint": "c074c73e7fb4fcb66b40b93099b3265a2f2bd59bd36158c4d8fc2d21cd12bcdf"
+    },
+    {
+      "id": "scrape-doa-4dae5a208103",
+      "title": "Memohon hujan turun di tempat yang bermanfaat",
+      "categories": [
+        "weather"
+      ],
+      "fingerprint": "162b322998c949fe6dbe6a1336c1a63f9ccd8dffa2c1af5e8a483be544e896af"
+    },
+    {
+      "id": "scrape-doa-1eb26a098a50",
+      "title": "Ampunan dengan menyebut keesaan Allah",
+      "categories": [
+        "salah",
+        "forgiveness",
+        "guidance"
+      ],
+      "fingerprint": "82d4c32fca46f6f7b37025db74fc4feed29156013748609ff7f9a7386e693016"
+    },
+    {
+      "id": "scrape-doa-69130621f3ac",
+      "title": "Cinta Allah, ampunan, dan keteguhan — doa umum penulis",
+      "categories": [
+        "devotion",
+        "forgiveness",
+        "patience"
+      ],
+      "fingerprint": "4b01560c645410b1a40452353b64b2b55b3050e81a59752354a63e9afbbce96f"
+    },
+    {
+      "id": "scrape-doa-fdaa008a995e",
+      "title": "Tauhid yang tulus setelah salat",
+      "categories": [
+        "salah",
+        "guidance"
+      ],
+      "fingerprint": "b541116e580d8a46502fc1dbcb58376e61efd7abce69261c04a7d96fdd7a2858"
+    },
+    {
+      "id": "scrape-doa-8831ee0f1bc2",
+      "title": "Pujian dan penyerahan diri dalam salat malam",
+      "categories": [
+        "salah",
+        "gratitude"
+      ],
+      "fingerprint": "a64f702b6b8f50ccf805467f225147349e159355fc8912d8323902613019a296"
+    },
+    {
+      "id": "scrape-doa-376f50d9b07f",
+      "title": "Memohon pertolongan berupa hujan",
+      "categories": [
+        "weather"
+      ],
+      "fingerprint": "48e9c342c90f463d96555a5f345539c3df7315f5d93429f52ca760de2f40bde8"
+    },
+    {
+      "id": "book-doa-27",
+      "title": "Cahaya pada hati dan seluruh arah kehidupan",
+      "categories": [
+        "salah",
+        "guidance"
+      ],
+      "fingerprint": "f9bc44dc94c37dd1ae346d098e7641b6cd38fd9dfdc6cbf6fd848da4e54f837d"
+    },
+    {
+      "id": "book-doa-5",
+      "title": "Perlindungan dari panas neraka dan azab kubur",
+      "categories": [
+        "hereafter",
+        "protection"
+      ],
+      "fingerprint": "5db1b5ef5673aa7467f5c647ea22614e45ab5fac3bde21c9860f63ac92235618"
+    },
+    {
+      "id": "book-doa-20",
+      "title": "Ampunan dan kebebasan dari belenggu",
+      "categories": [
+        "sleep",
+        "forgiveness"
+      ],
+      "fingerprint": "b88c15b01981224faef6f1aca9155b6692c08e94c8bfb7f0be09c14702dae23d"
+    },
+    {
+      "id": "book-doa-33",
+      "title": "Perlindungan dari kesesatan dan kezaliman",
+      "categories": [
+        "home",
+        "protection"
+      ],
+      "fingerprint": "b3d81404b1e282d3437239b332459dc2ed618d6f363c5a8cbb7f66a5c6fee576"
+    },
+    {
+      "id": "book-doa-15",
+      "title": "Ampunan bagi setiap dosa, besar dan kecil",
+      "categories": [
+        "salah",
+        "forgiveness"
+      ],
+      "fingerprint": "bf4c16623df936ef2c32b43c17a49a6f575b9d8902dca23d4ce236a8bfc8324c"
+    },
+    {
+      "id": "book-doa-16",
+      "title": "Penyucian dari dosa dan kesalahan",
+      "categories": [
+        "salah",
+        "forgiveness"
+      ],
+      "fingerprint": "a4eef578747fed90a883f97f6b60a1cd6b99da260056428532801284458c447c"
+    },
+    {
+      "id": "book-doa-58",
+      "title": "Agar terjaga dari kehinaan pada hari kiamat",
+      "categories": [
+        "hereafter"
+      ],
+      "fingerprint": "969790a135cd843617f70dd7897f332a2aed128b3f46b76d030dc4f88472baf5"
+    },
+    {
+      "id": "book-doa-68",
+      "title": "Menyerahkan seluruh urusan kepada rahmat Allah",
+      "categories": [
+        "anxiety",
+        "patience"
+      ],
+      "fingerprint": "38cde1406185b600360a72c8b0fb23019cb1cd552bdff13573e54b2163074584"
+    },
+    {
+      "id": "book-doa-77",
+      "title": "Perlindungan dari kelemahan, penyakit, dan kerusakan iman",
+      "categories": [
+        "health",
+        "guidance",
+        "protection"
+      ],
+      "fingerprint": "24e797422002857c88a7c27306fe1b57a317a67e54efc5715a6278492349bf07"
+    },
+    {
+      "id": "book-doa-74",
+      "title": "Pemaafan, afiat, dan keyakinan — redaksi adaptasi",
+      "categories": [
+        "health",
+        "forgiveness",
+        "guidance"
+      ],
+      "fingerprint": "6ac2415f06432b759b1059ed35e5d396ea622b5123767715856af62aefc2b636"
+    },
+    {
+      "id": "book-doa-55",
+      "title": "Perlindungan dari kesempitan dunia dan hari kiamat",
+      "categories": [
+        "salah",
+        "protection",
+        "hereafter"
+      ],
+      "fingerprint": "9bbd68a7e98a0174286ef96eaae7b4669ed4b5131f7d1be043438855008a4797"
+    },
+    {
+      "id": "book-doa-95",
+      "title": "Memohon pelindung dan penolong bagi yang tertindas",
+      "categories": [
+        "community",
+        "protection",
+        "quran-accounts"
+      ],
+      "fingerprint": "c4494a575a096ef1d91c5cb107c7cd6d00fe2d8a8f7f90c5339a90a4516bce61"
+    },
+    {
+      "id": "scrape-doa-ce39d530aa3b",
+      "title": "Doa Nabi tentang amanah mengurus umat",
+      "categories": [
+        "community",
+        "prophetic-reports"
+      ],
+      "fingerprint": "3470b279c2bbdd743ff744ee4acc72d44434bef3219287a99ac11ff6d3b3a419"
+    },
+    {
+      "id": "scrape-doa-3e51d4decfde",
+      "title": "Memohon kebaikan angin — riwayat Aisyah yang lengkap",
+      "categories": [
+        "weather",
+        "protection"
+      ],
+      "fingerprint": "d8f9208b814b840f89bdfd07b97e862611c45f3a30baf0d96fa6596cd59e434c"
+    },
+    {
+      "id": "scrape-doa-30389d2842db",
+      "title": "Ruqyah memohon kesembuhan dengan izin Allah",
+      "categories": [
+        "health"
+      ],
+      "fingerprint": "186b7cfec5d1d73d3c139302dbbce22bc3ef646ee634792b314888393df2208d"
+    },
+    {
+      "id": "scrape-doa-4c7b3e378529",
+      "title": "Berkah, ampunan, dan rahmat bagi pemberi jamuan",
+      "categories": [
+        "food",
+        "courtesy",
+        "forgiveness"
+      ],
+      "fingerprint": "bbab2295d25472d718d348efd7331daff6d8c9f8f8fb14c8b10004198728e32b"
+    },
+    {
+      "id": "scrape-doa-1fc0bc32859c",
+      "title": "Doa Nabi memohon petunjuk bagi Daus",
+      "categories": [
+        "prophetic-reports",
+        "guidance"
+      ],
+      "fingerprint": "cb7cce5d08e14f6fc82e517a58484bf5f8dd24650801634513a205af0adc520b"
+    },
+    {
+      "id": "scrape-doa-165e0b9b143a",
+      "title": "Ruqyah Jibril bagi Nabi",
+      "categories": [
+        "health",
+        "prophetic-reports"
+      ],
+      "fingerprint": "8d9397661b4a90f661f1d43f0b8bd1a42bf5cffe484316f3d02079bc83e3ee9a"
+    },
+    {
+      "id": "scrape-doa-f78fe4b71498",
+      "title": "Salawat Ibrahimiyah — riwayat Kaab bin Ujrah",
+      "categories": [
+        "salawat"
+      ],
+      "fingerprint": "9e95effa9d7fb9c6ca23b0a3c443ed83a6d663cd6c151452527c41d07e0e71e2"
+    },
+    {
+      "id": "scrape-doa-8fb2f9de54b5",
+      "title": "Doa Umar memohon syahid dan wafat di negeri Rasul",
+      "categories": [
+        "companion-reports",
+        "hereafter"
+      ],
+      "fingerprint": "a7135097c3e7c3c30b4c167dc2dd43ef92558dbbc0ed4b8273f7747f28c5c91c"
+    },
+    {
+      "id": "scrape-doa-2fe610cd0fa6",
+      "title": "Ucapan Umar saat istisqa bersama Al-Abbas",
+      "categories": [
+        "companion-reports",
+        "weather"
+      ],
+      "fingerprint": "05fd45fe52bb9407e070df59a1941183872af2ae3b3f8925e4f2cefc20f61e4c"
+    },
+    {
+      "id": "scrape-doa-275ecb43d10a",
+      "title": "Doa Nabi memohon kecukupan rezeki bagi keluarganya",
+      "categories": [
+        "prophetic-reports",
+        "provision",
+        "family"
+      ],
+      "fingerprint": "6b1d6067fbc3559d2dc623465f66c7f4a98ccb157a1ae47f9c3e172047598ab8"
+    },
+    {
+      "id": "scrape-doa-d0be13647868",
+      "title": "Tasbih dan ampunan dalam rukuk dan sujud",
+      "categories": [
+        "salah",
+        "gratitude",
+        "forgiveness"
+      ],
+      "fingerprint": "52047aeca0e475e8450da587c1063fd7332a7b0f8f68eaa4be999c106ec961dc"
+    },
+    {
+      "id": "scrape-doa-89e5706a98e4",
+      "title": "Doa Nabi bagi kesembuhan dan hijrah Saad",
+      "categories": [
+        "prophetic-reports",
+        "health"
+      ],
+      "fingerprint": "524217c128f22ff2f28dad695fc909de596d5656ce79bf23e491c9be8f7db348"
+    },
+    {
+      "id": "scrape-doa-6d1a796f102a",
+      "title": "Usia yang panjang dalam ketaatan",
+      "categories": [
+        "deeds",
+        "hereafter"
+      ],
+      "fingerprint": "23ea20ac44672aad3f75375250613a44f39620fd8e997b2a3958150274bb8518"
+    },
+    {
+      "id": "scrape-doa-c7f280136118",
+      "title": "Ketenangan hati dan tawakal",
+      "categories": [
+        "anxiety",
+        "patience"
+      ],
+      "fingerprint": "8ea8260db5a792956eed84af017f06ef7229df43c841f06d9e69a576998598e3"
+    },
+    {
+      "id": "scrape-doa-8569d39058f7",
+      "title": "Ampunan dan hati yang bersih",
+      "categories": [
+        "forgiveness"
+      ],
+      "fingerprint": "2e346fda8a612cae78b795a0a6bb44b2fa717e535ab46d51ee3b258826cb7460"
+    },
+    {
+      "id": "scrape-doa-8ec0471a20f9",
+      "title": "Doa jenazah riwayat Auf bin Malik",
+      "categories": [
+        "forgiveness",
+        "loss",
+        "hereafter"
+      ],
+      "fingerprint": "9b0053b5b3792a045dd72f257f1446d5ab76e308fa5a1465c27fbcebf3a3dae6"
+    },
+    {
+      "id": "scrape-doa-9a388105ddc7",
+      "title": "Memohon hujan yang menjadi kekuatan dan bekal hidup",
+      "categories": [
+        "weather"
+      ],
+      "fingerprint": "b0442de96e8a4066cf5bd3da729986129cf6dd25ecc3ef906db56447a4cd3c85"
+    },
+    {
+      "id": "scrape-doa-62bf7071a168",
+      "title": "Pujian setelah makan kepada Tuhan yang selalu kita butuhkan",
+      "categories": [
+        "food",
+        "gratitude"
+      ],
+      "fingerprint": "349371b73410cc6f1255d0d7cd9831b28bf31c13414b61cac7ad73520020dc9b"
+    },
+    {
+      "id": "scrape-doa-eb60694703be",
+      "title": "Perlindungan dalam salat dari fitnah, dosa, dan utang",
+      "categories": [
+        "provision",
+        "salah",
+        "protection"
+      ],
+      "fingerprint": "86c385709e415a0b9f9febc3a14673d4a30202766880861fc7da3dc39a9e2dcd"
+    },
+    {
+      "id": "scrape-doa-3915e4c91439",
+      "title": "Tauhid, takbir, dan pujian yang diajarkan kepada seorang Arab Badui",
+      "categories": [
+        "gratitude",
+        "guidance"
+      ],
+      "fingerprint": "5e57db86588e4af25096b4365ff4824a8bdad284d5543da02764d2ff70100437"
+    },
+    {
+      "id": "scrape-doa-b34380d11708",
+      "title": "Ampunan bagi kaum beriman, yang hidup dan yang telah wafat",
+      "categories": [
+        "community",
+        "forgiveness",
+        "loss"
+      ],
+      "fingerprint": "73115cf92d7266283dee5c7bf21b87048a92e752e98063988793acd5fb61bb75"
+    },
+    {
+      "id": "scrape-doa-eeea490fdaea",
+      "title": "Memohon beratnya kebaikan pada timbangan akhirat",
+      "categories": [
+        "deeds",
+        "hereafter"
+      ],
+      "fingerprint": "2c58ecaa0f498a69061ec682920c51ee1924f0e372282894a5b728257f5106fc"
+    },
+    {
+      "id": "scrape-doa-4c40c1fd593b",
+      "title": "Doa Nabi agar Ibnu Abbas memahami agama",
+      "categories": [
+        "prophetic-reports",
+        "learning"
+      ],
+      "fingerprint": "dc38c13c14229b682ecaac5412d14b15aef1fefd4c01980e40ddd8c790de959a"
+    },
+    {
+      "id": "quran-dua-14-39",
+      "title": "Syukur Ibrahim atas anak yang dianugerahkan pada usia senja",
+      "categories": [
+        "quran-accounts",
+        "children",
+        "gratitude"
+      ],
+      "fingerprint": "df3c66bcd4c58e361710f6a15c03c22ea89529703e6b834bf3bc754cafdd9262"
+    },
+    {
+      "id": "scrape-doa-5d9ffe5c63ff",
+      "title": "Pertolongan dalam ibadah dan keteguhan mengikuti Sunnah",
+      "categories": [
+        "devotion",
+        "gratitude",
+        "patience"
+      ],
+      "fingerprint": "079feb9590d5f926a0e48103f1b36faa2cdf9035df7da6f072cba7dcf0a6adee"
+    },
+    {
+      "id": "scrape-doa-f972bcc2902d",
+      "title": "Empat perlindungan setelah tasyahhud — riwayat Abu Hurairah",
+      "categories": [
+        "salah",
+        "protection",
+        "hereafter"
+      ],
+      "fingerprint": "bd709c7d7827faf552755a506765537f3dfd311ec9c802867cb63247068aa792"
+    },
+    {
+      "id": "scrape-doa-e604cd77d5d5",
+      "title": "Memohon perlindungan ketika awan muncul di ufuk",
+      "categories": [
+        "weather",
+        "protection"
+      ],
+      "fingerprint": "6161b161913c5225df85f7bf04bda78bdb21e5f42937d86cfc55efc479ebf21f"
+    },
+    {
+      "id": "scrape-doa-b182243e4f7f",
+      "title": "Petikan qunut menghadapi penghalang jalan Allah — atsar masa Umar",
+      "categories": [
+        "companion-reports",
+        "salah"
+      ],
+      "fingerprint": "5fcab42d102e281d94cfca584cbfa9753d94a3e8c1b3beddce58fe4377e22f68"
+    },
+    {
+      "id": "scrape-doa-a7fc42e10dd5",
+      "title": "Penghambaan dan pengharapan dalam qunut pada masa Umar",
+      "categories": [
+        "companion-reports",
+        "salah",
+        "ramadan"
+      ],
+      "fingerprint": "19c4ae64872042ef07e7ce7e9127ae7c65b351d85fd71b5f9f09ca4a2beb9fce"
+    },
+    {
+      "id": "scrape-doa-84cf10175b64",
+      "title": "Petikan doa Nabi terhadap penindas dari Mudhar",
+      "categories": [
+        "prophetic-reports"
+      ],
+      "fingerprint": "2b7e440a63169616ffdd562fb400f5daaca8a3e3fbb4d6d55ca327be3810d243"
+    },
+    {
+      "id": "scrape-doa-d7954d228915",
+      "title": "Pujian Ibnu Masud atas pemaafan Allah pada hari yang baru",
+      "categories": [
+        "morning",
+        "gratitude",
+        "companion-reports"
+      ],
+      "fingerprint": "4a9da7e3f10103918552375f8f0449962e0af0823a320837743cf443e278eae0"
+    },
+    {
+      "id": "scrape-doa-d3bd524004a8",
+      "title": "Memohon perlindungan dari setan dan mimpi yang buruk",
+      "categories": [
+        "sleep",
+        "protection"
+      ],
+      "fingerprint": "4caec118bdefa5c1e1718d7801259929849dbdf21538d10c83150cb895b76ee4"
+    },
+    {
+      "id": "scrape-doa-bc997384d6e9",
+      "title": "Kebaikan dunia dan akhirat — lafaz Allahumma Rabbana",
+      "categories": [
+        "deeds",
+        "hereafter"
+      ],
+      "fingerprint": "ed2231dc55c428edb244eb4fdd4ac37cf1707890605e9d4b1af37e4b67a5076f"
+    },
+    {
+      "id": "scrape-doa-ddde36dbeb42",
+      "title": "Memohon curahan hujan — lafaz Allahumma isqina",
+      "categories": [
+        "weather"
+      ],
+      "fingerprint": "12eef7f5b85fb6525ab61a5d7bbe9f1b9a94e26253b0726fce21760e21c07eef"
+    },
+    {
+      "id": "scrape-doa-7bc510ec47bd",
+      "title": "Empat tasbih dalam riwayat Juwairiyah",
+      "categories": [
+        "morning",
+        "gratitude"
+      ],
+      "fingerprint": "ce2d2e751f8858f6784370e8459c0b8442162a0d8ef65fa1e6c0f34e9d432643"
+    },
+    {
+      "id": "scrape-doa-a0da64cf7837",
+      "title": "Keteguhan hati bersama — adaptasi doa dalam bentuk jamak",
+      "categories": [
+        "guidance",
+        "patience"
+      ],
+      "fingerprint": "f2d807745527bd3c16faf5edadb8909cd4eb61a4d199ab16eec7bee6645f9e65"
+    },
+    {
+      "id": "scrape-doa-istighfar-salat-591",
+      "title": "Memohon ampun selepas salat",
+      "categories": [
+        "salah",
+        "forgiveness"
+      ],
+      "fingerprint": "16cc27559e2e5e81626e356053a8f86f2347851bf221b2d7a71797e26dd8c6ab"
+    },
+    {
+      "id": "scrape-doa-1a39dc9bbad7",
+      "title": "Tasbih, tahmid, dan takbir selepas salat",
+      "categories": [
+        "salah",
+        "gratitude"
+      ],
+      "fingerprint": "1eced2520a902c157f5153769aed0d3db7146025cd4f9d1d86465930e7ccb749"
+    },
+    {
+      "id": "hisn-93-tahlil-100",
+      "title": "Tahlil seratus kali sehari",
+      "categories": [
+        "morning",
+        "gratitude",
+        "guidance"
+      ],
+      "fingerprint": "bf2e9e3592fe98293989fa03dfc6a8ca7f02d92786a7871549aa46fabdde1d9b"
+    }
+  ]
+}

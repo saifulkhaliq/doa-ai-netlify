@@ -324,3 +324,14 @@ html:has(.back-to-search) { scroll-padding-bottom: 6rem; }
   .directory-search { padding: 1rem; }
 }
 @media (max-width: 380px) { .prayer-mega-grid { grid-template-columns: minmax(0, 1fr); } }
+.directory-breadcrumbs { margin-block: 1.25rem; font-size: .8125rem; overflow-wrap: anywhere; }
+.directory-breadcrumbs ol { display: flex; flex-wrap: wrap; gap: .4rem .6rem; align-items: baseline; }
+.directory-breadcrumbs li { display: inline-flex; gap: .6rem; align-items: baseline; min-width: 0; }
+.directory-breadcrumbs a { color: var(--color-accent); text-decoration: underline; text-underline-offset: .2em; }
+.directory-breadcrumbs [aria-current="page"] { font-weight: 600; color: var(--color-heading); }
+.directory-reader { padding-top: 1.5rem; }
+.directory-reader .directory-layout { padding-top: 0; }
+.directory-back { display: inline-flex; align-items: center; gap: .65rem; }
+.prayer-mega-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+@media (max-width: 1023px) { .prayer-mega-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 380px) { .prayer-mega-grid { grid-template-columns: minmax(0, 1fr); } }

@@ -180,3 +180,21 @@ and its ID/EN reader links. Drafts, held entries and duplicate aliases must not
 be exposed as additional published prayers. The header order is Home, Collection,
 Prayer directory, Dhikr, Readings, About; directory search help links to the
 localized homepage for AI search.
+
+
+User refinement (2026-11-08): all published directory categories were reviewed
+against their existing editorial content. Use the exact-content category manifest
+`data/prayer-directory-review-2026-11-08.json`, its fingerprint guard in
+`lib/prayer-directory-review.ts`, and `node scripts/audit-prayer-directory.cjs`
+when publishing or editing entries. A new/changed entry must remain visible via
+tag fallback, but requires renewed category review; never refresh fingerprints
+without reading the changed text, meaning, context and sources. Keep historical
+reports distinct from general-practice guidance. See the dated audit ledger
+`docs/prayer-directory-category-audit-2026-11-08.md` for all 347 decisions.
+Public directory query keys and values follow the language: `kategori=orang-tua`
+(ID) versus `category=parents` (EN); reader context is `asal=daftar-doa` versus
+`source=directory`. Internal category IDs remain locale-neutral. Accept old URLs,
+canonicalize their parameters, and retain reader context through canonical slug
+redirects and locale changes. Opening a directory result keeps the actual prayer
+deeplink plus shared sidebar, full breadcrumb and return link; preserve keyword
+input only in memory. Do not move home search or dhikr state into directory state.

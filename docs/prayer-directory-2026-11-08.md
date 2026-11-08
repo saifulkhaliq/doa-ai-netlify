@@ -86,3 +86,52 @@ an AI request. Desktop and mobile header order is Beranda, Koleksi, Daftar Doa,
 Dzikir, Tadabur, Tentang (with their English equivalents). ID/EN shortcuts and
 both navigation layouts were verified in the browser; scoped lint and
 TypeScript checks passed.
+
+
+## Category audit and reader refinement — 2026-11-08
+
+This refinement supersedes the earlier tag-only assignment and `?category=`
+convention for Indonesian URLs; earlier evidence above remains a historical log.
+
+- All 347 currently published non-duplicate prayers were read for topical
+  classification. 231 category assignments changed; all 116 former Other prayers
+  now have specific categories. Added daily activities, ablution, Eid, salawat,
+  social courtesy, and contextual historical reports. See the
+  [complete decision ledger](prayer-directory-category-audit-2026-11-08.md).
+- Exact reviewed assignments are server-only in the category manifest. A SHA-256
+  fingerprint covers the titles, situations, tags, meanings, contexts, Arabic and
+  source object. Changed/unreviewed entries remain discoverable through tag
+  fallback; the audit command reports that a renewed review is required. This
+  is not a frozen publication list: visibility still comes from the current
+  public corpus. No Arabic, translation, database record or source grading was
+  changed by this category audit.
+- Run `node scripts/audit-prayer-directory.cjs` after every publication/edit.
+  It reads the same public corpus as the site and exits nonzero for new/stale
+  category reviews, invalid leaf IDs or Other assignments. Read the changed
+  editorial material before recording new decisions/fingerprints. Existing
+  decision entries must not be silently updated just to make the audit pass.
+- The routes remain `/indeks` and `/en/directory`. Query keys and category values
+  are localized: `?kategori=hujan-angin-cuaca` versus `?category=weather`.
+  `lib/directory-url.ts` owns both directions and legacy-link compatibility;
+  unknown category values safely return to All prayers. Locale-neutral IDs
+  continue to identify categories in data and memory.
+- Directory results open the existing canonical `/doa/<slug>` or
+  `/en/prayers/<slug>` with `asal=daftar-doa` or `source=directory`. The server
+  preserves this context when redirecting legacy or other-language slugs.
+  A plain shared prayer URL continues to work as a standalone reading.
+- The contextual reader uses the same sidebar and renders Home > Directory >
+  main category > middle category > leaf category > prayer title. When opened
+  from a parent/All prayers it selects a matching reviewed leaf for the detailed
+  trail. The return control goes to the originating list category, never an
+  arbitrary external browser-history destination.
+- Directory keyword input is now in a small memory-only store shared by the
+  list, reader and locale routes. It is retained on normal return and language
+  changes; a full reload clears it. It never enters a URL, browser storage or
+  an AI request. HomeSearchProvider and dhikr progress remain separate.
+- Validation: public-corpus audit 347/347 reviewed, zero Other, zero issues;
+  core/home-language/rate-limit suites, TypeScript, scoped lint and production
+  build; browser legacy query redirect, all 347 result URLs in both languages,
+  menu/shortcut URLs, six breadcrumb levels, canonical prayer redirect, reload,
+  keyword-preserving return, ID/EN exact Arabic round-trip, mobile/sidebar
+  overflow at 375/768/1024/1440 px. Home draft locale retention and storage-denied
+  dhikr page-5/count retention were checked separately.

@@ -2,7 +2,8 @@
 
 import { createContext, useCallback, useContext, useEffect, useSyncExternalStore } from 'react';
 import { usePathname, useRouter } from 'next/navigation';
-import { localizedPath, routeLocale } from '@/lib/routes';
+import { localizedPath, routeLocale, ROUTES } from '@/lib/routes';
+import { fromDirectory, localizedDirectorySearch } from '@/lib/directory-url';
 import { useStoredValue } from './useStoredValue';
 import type { Locale } from '@/lib/i18n';
 import { STRINGS, type Strings } from '@/lib/i18n';
@@ -38,7 +39,10 @@ export function LocaleProvider({ children }: { children: React.ReactNode }) {
       document.cookie = `${KEY}=${l}; Path=/; Max-Age=31536000; SameSite=Lax${location.protocol === 'https:' ? '; Secure' : ''}`;
     } catch { /* In-session language switching still works without cookies. */ }
     const target = localizedPath(pathname, l);
-    if (target !== pathname) router.push(target + window.location.search + window.location.hash, { scroll: false });
+    const search = window.location.search;
+    const directory = pathname === ROUTES.directory.id || pathname === ROUTES.directory.en || fromDirectory(new URLSearchParams(search));
+    const localizedSearch = directory ? localizedDirectorySearch(search, l) : search;
+    if (target !== pathname) router.push(target + localizedSearch + window.location.hash, { scroll: false });
   }, [pathname, router, setStoredLocale]);
   const ready = useSyncExternalStore(() => () => {}, () => true, () => false);
   useEffect(() => { document.documentElement.lang = locale; }, [locale]);

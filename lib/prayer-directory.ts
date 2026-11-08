@@ -1,6 +1,7 @@
 import type { DoaEntry } from './corpus';
 import type { Locale } from './i18n';
 import { ROUTES } from './routes';
+import { categoryFromParams, directoryQuery } from './directory-url';
 
 export interface PrayerCategory {
   id: string;
@@ -18,49 +19,70 @@ export const PRAYER_CATEGORIES: PrayerCategory[] = [
     branch('daily-rhythm', 'Mengawali & menutup hari', 'Starting & ending the day', [
       leaf('morning', 'Pagi', 'Morning', ['pagi', 'morning']),
       leaf('evening', 'Petang', 'Evening', ['petang', 'evening']),
-      leaf('sleep', 'Tidur & terbangun', 'Sleep & waking', ['tidur', 'sebelum-tidur', 'terbangun', 'wake']),
+      leaf('sleep', 'Tidur & terbangun', 'Sleep & waking', ['tidur', 'sebelum-tidur', 'terbangun', 'wake', 'sleep', 'sleeping']),
     ]),
     branch('daily-activities', 'Aktivitas sehari-hari', 'Everyday activities', [
-      leaf('travel', 'Rumah & perjalanan', 'Home & travel', ['keluar rumah', 'perjalanan', 'safar', 'pulang']),
-      leaf('learning', 'Belajar & bekerja', 'Learning & work', ['ilmu', 'belajar', 'pekerjaan', 'tugas']),
-      leaf('provision', 'Rezeki & kecukupan', 'Provision & sufficiency', ['rezeki', 'utang', 'kemiskinan']),
+      leaf('home', 'Masuk & keluar rumah', 'Entering & leaving home', ['keluar rumah', 'masuk-rumah']),
+      leaf('travel', 'Perjalanan & kendaraan', 'Travel & transport', ['perjalanan', 'safar', 'pulang', 'travel', 'journey']),
+      leaf('food', 'Makan, minum & jamuan', 'Food, drink & hospitality', ['makan', 'makanan', 'minum', 'jamuan', 'food', 'meal', 'eating']),
+      leaf('clothing', 'Pakaian', 'Clothing', ['pakaian', 'clothing', 'dressed']),
+      leaf('hygiene', 'Kebersihan & toilet', 'Cleanliness & toilet', ['kamar-mandi', 'masuk-toilet', 'toilet']),
+      leaf('weather', 'Hujan, angin & cuaca', 'Rain, wind & weather', ['hujan', 'angin', 'guruh', 'istisqa', 'rain', 'wind', 'thunder']),
+      leaf('learning', 'Belajar & bekerja', 'Learning & work', ['ilmu', 'belajar', 'pekerjaan', 'knowledge', 'learning', 'work']),
+      leaf('provision', 'Rezeki & kecukupan', 'Provision & sufficiency', ['rezeki', 'utang', 'hutang', 'kemiskinan', 'provision', 'debt']),
     ]),
   ]),
   branch('worship', 'Ibadah & keimanan', 'Worship & faith', [
     branch('worship-practice', 'Salat & ibadah', 'Prayer & worship', [
-      leaf('salah', 'Salat, azan & masjid', 'Salah, adhan & mosque', ['shalat', 'salat', 'adzan', 'masjid']),
-      leaf('ramadan', 'Ramadan', 'Ramadan', ['ramadan', 'lailatul-qadar']),
+      leaf('salah', 'Salat, azan & masjid', 'Salah, adhan & mosque', ['shalat', 'salat', 'adzan', 'masjid', 'qunut', 'salah', 'adhan', 'mosque']),
+      leaf('ablution', 'Wudu', 'Ablution', ['wudhu', 'wudu', 'ablution']),
+      leaf('ramadan', 'Puasa & Ramadan', 'Fasting & Ramadan', ['ramadan', 'puasa', 'lailatul-qadar', 'fasting']),
+      leaf('eid', 'Hari raya & kurban', 'Eid & sacrifice', ['hari raya', 'tasyrik', 'kurban', 'eid', 'sacrifice']),
     ]),
     branch('worship-heart', 'Mendekat kepada Allah', 'Drawing closer to Allah', [
-      leaf('forgiveness', 'Tobat & ampunan', 'Repentance & forgiveness', ['ampunan', 'tobat', 'taubat', 'istighfar']),
-      leaf('gratitude', 'Syukur & pujian', 'Gratitude & praise', ['syukur', 'pujian', 'tasbih', 'tahlil']),
-      leaf('guidance', 'Iman & petunjuk', 'Faith & guidance', ['iman', 'tauhid', 'petunjuk', 'hidayah']),
+      leaf('forgiveness', 'Tobat & ampunan', 'Repentance & forgiveness', ['ampunan', 'tobat', 'taubat', 'istighfar', 'forgiveness', 'repentance']),
+      leaf('gratitude', 'Syukur & pujian', 'Gratitude & praise', ['syukur', 'pujian', 'tasbih', 'tahlil', 'gratitude', 'praise', 'glorification']),
+      leaf('salawat', 'Salawat kepada Nabi', 'Blessings upon the Prophet', ['salawat', 'salawat-nabi']),
+      leaf('devotion', 'Cinta Allah & ketaatan', 'Love of Allah & devotion', ['cinta Allah', 'love of Allah', 'ketaatan', 'ibadah', 'worship', 'obedience']),
+      leaf('guidance', 'Iman & petunjuk', 'Faith & guidance', ['iman', 'tauhid', 'petunjuk', 'hidayah', 'faith', 'guidance', 'islam']),
     ]),
   ]),
   branch('wellbeing', 'Diri & ketenangan', 'Wellbeing & peace', [
     branch('wellbeing-heart', 'Keadaan hati', 'Matters of the heart', [
-      leaf('anxiety', 'Cemas & sedih', 'Worry & sadness', ['cemas', 'sedih', 'kesedihan', 'duka', 'takut']),
-      leaf('patience', 'Sabar & tawakal', 'Patience & trust', ['sabar', 'tawakal', 'keteguhan']),
+      leaf('anxiety', 'Cemas & sedih', 'Worry & sadness', ['cemas', 'sedih', 'kesedihan', 'duka', 'takut', 'anxiety', 'grief', 'fear']),
+      leaf('decisions', 'Kesulitan & keputusan', 'Difficulties & decisions', ['kesulitan', 'istikharah', 'keputusan', 'decisions']),
+      leaf('patience', 'Sabar & tawakal', 'Patience & trust', ['sabar', 'tawakal', 'keteguhan', 'patience', 'trust', 'steadfastness']),
     ]),
     branch('wellbeing-safety', 'Kesehatan & perlindungan', 'Health & protection', [
-      leaf('health', 'Sakit & kesehatan', 'Illness & health', ['sakit', 'kesehatan', 'afiat', 'afiyah']),
-      leaf('protection', 'Keselamatan & pertolongan', 'Safety & help', ['perlindungan', 'keselamatan', 'pertolongan', 'berlindung']),
+      leaf('health', 'Sakit & kesehatan', 'Illness & health', ['sakit', 'kesehatan', 'afiat', 'afiyah', 'kesembuhan', 'healing', 'illness', 'health', 'illnesses']),
+      leaf('protection', 'Keselamatan & pertolongan', 'Safety & help', ['perlindungan', 'keselamatan', 'berlindung', 'protection', 'safety', 'refuge']),
     ]),
   ]),
   branch('relationships', 'Keluarga & sesama', 'Family & community', [
     branch('relationships-family', 'Orang-orang terdekat', 'Those closest to us', [
       leaf('parents', 'Orang tua', 'Parents', ['orangtua', 'parents']),
-      leaf('children', 'Pasangan & keturunan', 'Spouse & children', ['pasangan', 'keturunan', 'anak']),
+      leaf('marriage', 'Pernikahan & suami istri', 'Marriage & spouses', ['pernikahan', 'pasangan', 'marriage', 'spouse', 'newlyweds', 'intimacy']),
+      leaf('family', 'Keluarga', 'Family', ['keluarga', 'family']),
+      leaf('children', 'Anak & keturunan', 'Children & descendants', ['keturunan', 'anak', 'children', 'offspring', 'child']),
     ]),
     branch('relationships-community', 'Kehidupan bersama', 'Life together', [
-      leaf('community', 'Sesama & kaum beriman', 'Others & believers', ['kaum-beriman', 'saudara', 'keadilan', 'penindasan']),
-      leaf('loss', 'Kehilangan & kematian', 'Loss & death', ['kehilangan', 'kematian', 'jenazah', 'takziah']),
+      leaf('courtesy', 'Salam & adab pergaulan', 'Greetings & social courtesy', ['salam', 'bersin', 'balasan doa', 'greeting', 'sneezes']),
+      leaf('gathering', 'Pertemuan & khotbah', 'Gatherings & sermons', ['majelis', 'khotbah', 'gathering', 'sermon']),
+      leaf('community', 'Sesama & kaum beriman', 'Others & believers', ['kaum-beriman', 'saudara', 'keadilan', 'penindasan', 'kepemimpinan', 'leadership', 'oppression', 'believers']),
+      leaf('loss', 'Kehilangan & kematian', 'Loss & death', ['kehilangan', 'kematian', 'jenazah', 'takziah', 'musibah', 'loss', 'death', 'affliction']),
+    ]),
+  ]),
+  branch('history', 'Kisah & riwayat khusus', 'Accounts & specific reports', [
+    branch('history-reports', 'Memahami konteks riwayat', 'Understanding the reports', [
+      leaf('quran-accounts', 'Kisah dalam Al-Quran', 'Quran accounts', ['kisah', 'quran-account']),
+      leaf('prophetic-reports', 'Peristiwa pada masa Nabi', 'Events in the Prophet’s life', ['riwayat historis', 'historical narration']),
+      leaf('companion-reports', 'Peristiwa pada masa sahabat', 'Events in the Companions’ lives', ['companion-history']),
     ]),
   ]),
   branch('goodness', 'Kebaikan & akhirat', 'Goodness & the hereafter', [
     branch('goodness-life', 'Harapan & amal', 'Hope & deeds', [
-      leaf('deeds', 'Kebaikan & akhlak', 'Good deeds & character', ['kebaikan', 'amal', 'akhlak', 'ikhlas']),
-      leaf('hereafter', 'Akhirat & surga', 'Hereafter & paradise', ['akhirat', 'surga', 'husnul-khatimah']),
+      leaf('deeds', 'Kebaikan & akhlak', 'Good deeds & character', ['kebaikan', 'amal', 'akhlak', 'ikhlas', 'character', 'deeds', 'sincerity', 'good deeds']),
+      leaf('hereafter', 'Akhirat & surga', 'Hereafter & paradise', ['akhirat', 'surga', 'husnul-khatimah', 'hereafter', 'paradise', 'kiamat']),
     ]),
     branch('other-topics', 'Tema lainnya', 'Other topics', [
       leaf('other', 'Doa lainnya', 'Other prayers', []),
@@ -85,7 +107,7 @@ export function prayerCategories(entry: Pick<DoaEntry, 'tags'>): string[] {
   return matches.length ? matches : ['other'];
 }
 export function directoryPath(locale: Locale, category?: string): string {
-  return ROUTES.directory[locale] + (category ? `?category=${encodeURIComponent(category)}` : '');
+  return ROUTES.directory[locale] + directoryQuery(locale, category);
 }
 export interface DirectoryEntry {
   id: string;
@@ -105,4 +127,11 @@ export function filterDirectory(entries: DirectoryEntry[], category: string, que
     const text = searchText([entry.title.id, entry.title.en, entry.situation.id, entry.situation.en, ...entry.tags].join(' '));
     return words.every(word => text.includes(word));
   });
+}
+
+export function directoryCategory(params: Pick<URLSearchParams, 'get'>): string {
+  return categoryFromParams(params);
+}
+export function directoryPrayerPath(href: string, locale: Locale, category?: string): string {
+  return href + directoryQuery(locale, category, true);
 }
