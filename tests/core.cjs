@@ -523,3 +523,35 @@ assert.equal(routeLocale('/tadabur/duas-258'), 'id');
   global.fetch = realFetch;
   console.log('PASS: corpus, publication gate, schedules, bilingual retrieval, aliases, signed sessions, AI ID isolation, invalid input and held collections');
 })().catch(e => { console.error(e); process.exitCode = 1; });
+
+// Directory navigation covers every published prayer without changing corpus text.
+const { PRAYER_CATEGORIES, categoryLeaves, categoryTrail, prayerCategories, filterDirectory, directoryPath } = require('../lib/prayer-directory.ts');
+const directoryNodes = PRAYER_CATEGORIES.flatMap(root => [root, ...root.children.flatMap(group => [group, ...group.children])]);
+assert.equal(new Set(directoryNodes.map(node => node.id)).size, directoryNodes.length);
+for (const root of PRAYER_CATEGORIES) {
+  for (const leaf of root.children.flatMap(group => group.children)) {
+    assert.equal(categoryTrail(leaf.id).length, 3);
+    assert.ok(leaf.label.id && leaf.label.en);
+  }
+}
+const directoryFixtures = shippedSeed.filter(entry => entry.status === 'disetujui').map(entry => ({
+  id: entry.id, title: {id:entry.judul,en:entry.judul_en}, situation: {id:entry.situasi,en:entry.situasi_en},
+  tags:entry.tags, categories:prayerCategories(entry), href:{id:'/',en:'/en'},
+}));
+assert.equal(filterDirectory(directoryFixtures, '', '').length, directoryFixtures.length);
+for (const entry of directoryFixtures) {
+  assert.ok(entry.categories.length);
+  assert.ok(entry.categories.every(id => categoryTrail(id).length === 3));
+}
+assert.deepEqual(prayerCategories({tags:['unknown-future-tag']}), ['other']);
+assert.deepEqual(prayerCategories({tags:['not-pagi']}), ['other']);
+assert.ok(filterDirectory(directoryFixtures, '', 'ampunan').length > 0);
+assert.ok(filterDirectory(directoryFixtures, '', 'PARENTS').length > 0);
+assert.equal(filterDirectory(directoryFixtures, '', 'zzzz-no-match').length, 0);
+const wellbeingLeaves = categoryLeaves(PRAYER_CATEGORIES.find(root => root.id === 'wellbeing'));
+assert.ok(filterDirectory(directoryFixtures, 'wellbeing', '').every(entry => entry.categories.some(id => wellbeingLeaves.includes(id))));
+assert.deepEqual(filterDirectory(directoryFixtures, 'unknown', ''), directoryFixtures);
+assert.equal(directoryPath('en', 'morning'), '/en/directory?category=morning');
+assert.equal(require('../lib/routes.ts').localizedPath('/indeks','en'), '/en/directory');
+assert.equal(require('../lib/routes.ts').routeLocale('/en/directory'), 'en');
+console.log('Prayer directory category coverage and keyword filters passed.');

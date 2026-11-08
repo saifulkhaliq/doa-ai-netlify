@@ -3,6 +3,10 @@ import type { Locale } from './i18n';
 import { ROUTES, type PageKey } from './routes';
 
 const copy = {
+  directory: {
+    id: ['Daftar Doa', 'Jelajahi doa menurut kategori atau cari dengan kata kunci, tanpa AI.'],
+    en: ['Prayer Directory', 'Browse prayers by category or search by keyword, without AI.'],
+  },
   home: {
     id: ['Doa Harian dan Dzikir Sesuai Situasi', 'Ceritakan situasimu. Temukan doa dan dzikir dari korpus yang ditelaah dengan rujukan sumber. AI tidak mengarang doa.'],
     en: ['Daily Duas and Dhikr for Your Situation', 'Describe your situation. Find prayers and dhikr from a reviewed corpus with source references. AI does not compose prayers.'],

@@ -2,6 +2,7 @@ import type { Locale } from './i18n';
 
 export const ROUTES = {
   home: { id: '/', en: '/en' },
+  directory: { id: '/indeks', en: '/en/directory' },
   collection: { id: '/koleksi', en: '/en/collection' },
   dhikr: { id: '/dzikir', en: '/en/dhikr' },
   readings: { id: '/tadabur', en: '/en/readings' },

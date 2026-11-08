@@ -6,6 +6,7 @@ import { useEffect, useState } from 'react';
 import { useLocale } from './LocaleContext';
 import type { Locale } from '@/lib/i18n';
 import BrandMark from './BrandMark';
+import PrayerMegaMenu from './PrayerMegaMenu';
 import { ROUTES } from '@/lib/routes';
 
 function LocaleToggle() {
@@ -65,6 +66,7 @@ export default function Header() {
   const tautan = [
     { href: ROUTES.home[locale], label: t.nav_home },
     { href: ROUTES.collection[locale], label: t.nav_collection },
+    { href: ROUTES.directory[locale], label: locale === 'en' ? 'Prayers' : 'Daftar Doa' },
     { href: ROUTES.dhikr[locale], label: t.nav_dzikir },
     { href: ROUTES.readings[locale], label: locale === 'en' ? 'Readings' : 'Tadabur' },
     { href: ROUTES.about[locale], label: t.nav_about },
@@ -103,6 +105,7 @@ export default function Header() {
         {/* Tablet/desktop: navigasi penuh */}
         <nav className="hidden lg:flex items-center gap-1 sm:gap-2 text-sm font-medium" aria-label={locale === 'en' ? 'Main navigation' : 'Utama'}>
           {tautan.map((l) => {
+            if (l.href === ROUTES.directory[locale]) return <PrayerMegaMenu key={l.href} onNavigate={tutup} />;
             const sedangAktif = pathname === l.href || (l.href === ROUTES.readings[locale] && pathname.startsWith(l.href + '/'));
             return (
               <Link
@@ -139,8 +142,9 @@ export default function Header() {
 
       {/* Panel menu mobile */}
       {menuBuka && (
-        <nav className="lg:hidden border-t border-line bg-paper px-4 py-2" aria-label="Menu">
+        <nav className="lg:hidden border-t border-line bg-paper px-4 py-2 max-h-[calc(100dvh-4rem)] overflow-y-auto" aria-label="Menu">
           {tautan.map((l) => {
+            if (l.href === ROUTES.directory[locale]) return <PrayerMegaMenu key={l.href} onNavigate={tutup} />;
             const sedangAktif = pathname === l.href || (l.href === ROUTES.readings[locale] && pathname.startsWith(l.href + '/'));
             return (
               <Link

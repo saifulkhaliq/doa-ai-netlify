@@ -163,3 +163,20 @@ Return 429 with Retry-After and no automatic browser retry. Fail closed (503)
 if the production limiter is unavailable. The in-memory loopback limiter is
 development-only. New AI handlers must be added to the inventory and tests in
 `docs/ai-rate-limit-and-reading-guidance-2026-11-05.md`.
+
+## Keep newly published prayers discoverable
+
+User requirement (2026-11-08): every newly published, eligible non-duplicate
+prayer/dhikr must appear in Daftar Doa (`/indeks`, `/en/directory`), be searchable
+by keyword without AI, and be reachable through an appropriate category.
+Follow `docs/prayer-directory-2026-11-08.md` and its publication checklist for
+new entries, edits to tags/titles/situations, publication-state changes, and
+changes to corpus loading or taxonomy. Keep the directory sourced dynamically
+from `getCorpusTayang`; never maintain a frozen list of prayer IDs. Preserve
+publication gates and the Other prayers fallback so unclassified entries remain
+visible. Map reviewed tags to the shared three-level bilingual taxonomy and
+verify the live published entry in All prayers, category results, keyword search,
+and its ID/EN reader links. Drafts, held entries and duplicate aliases must not
+be exposed as additional published prayers. The header order is Home, Collection,
+Prayer directory, Dhikr, Readings, About; directory search help links to the
+localized homepage for AI search.

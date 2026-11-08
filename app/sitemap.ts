@@ -18,7 +18,7 @@ function localizedEntries(id: string, en: string): MetadataRoute.Sitemap {
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   await connection();
-  const pages = [ROUTES.home, ROUTES.dhikr, ROUTES.readings, ROUTES.about];
+  const pages = [ROUTES.home, ROUTES.directory, ROUTES.dhikr, ROUTES.readings, ROUTES.about];
   const [readings, prayers] = await Promise.all([getReadingSummaries(), getCorpusTayang()]);
   return [
     ...pages.flatMap(route => localizedEntries(route.id, route.en)),
