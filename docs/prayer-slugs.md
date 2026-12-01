@@ -19,3 +19,11 @@ the legacy fallback.
 Validation: core tests, production build, isolated PostgreSQL migration test
 (unique slugs, repeated titles, stable URLs after title edits), and live
 database checks for missing/duplicate English slugs.
+
+Reading URLs follow the same rule since 2026-12-01: `/tadabur/<slug>` uses the
+Indonesian `slug`, while `/en/readings/<slug>` uses the stored English
+`slug_en` (falling back to an English slug derived from `judul_en`). The
+canonical link, hreflang pair, sitemap entry, library list, previous/next
+navigation and reader links all call `readingSegment(entry, locale)` from
+`lib/readings.ts`, so an Indonesian slug on the English route (or the reverse)
+resolves and answers a permanent redirect instead of duplicating the page.

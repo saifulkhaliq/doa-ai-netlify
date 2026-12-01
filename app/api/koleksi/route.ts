@@ -13,7 +13,7 @@ export async function GET(req: NextRequest) {
       const e = byId.get(id);
       if (!e) return [];
       const { judul, judul_en, arab, transliterasi, transliterasi_en, arti, arti_en, sumber, konteks, konteks_en } = e;
-      return [{ id, canonical_id: shortCorpusId(e.previous_id ?? e.id), slug: e.slug, judul, judul_en, arab, transliterasi, transliterasi_en, arti, arti_en, sumber, konteks, konteks_en, alasan: '', alasan_en: '' }];
+      return [{ id, canonical_id: shortCorpusId(e.previous_id ?? e.id), slug: e.slug, slug_en: e.slug_en, judul, judul_en, arab, transliterasi, transliterasi_en, arti, arti_en, sumber, konteks, konteks_en, alasan: '', alasan_en: '' }];
     });
     return NextResponse.json({ hasil }, { headers: { 'Cache-Control': 'no-store' } });
   } catch { return NextResponse.json({ error: 'Collection unavailable' }, { status: 503 }); }

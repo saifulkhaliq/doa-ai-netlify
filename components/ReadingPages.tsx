@@ -2,7 +2,7 @@ import { Suspense } from 'react';
 import { notFound, permanentRedirect } from 'next/navigation';
 import type { Metadata } from 'next';
 import { getReading, getReadingSummaries } from '@/lib/reading-store';
-import { findReading, readingAlias, readingId, readingPath } from '@/lib/readings';
+import { findReading, readingAlias, readingPath, readingSegment } from '@/lib/readings';
 import type { Locale } from '@/lib/i18n';
 import ReadingLibrary from './ReadingLibrary';
 import QuranReading from './QuranReading';
@@ -16,7 +16,7 @@ async function ReadingData({ params, locale }: { params: Promise<{id:string}>; l
   const entry = await getReading(alias ?? id);
   const manifest = entry && findReading(entry.id);
   if (!entry || !manifest) notFound();
-  const segment = entry.slug ?? readingId(manifest.id);
+  const segment = readingSegment(entry, locale);
   if (id !== segment) {
     permanentRedirect(readingPath(segment, locale) + (alias ? '#verse-21-85' : ''));
   }
@@ -24,7 +24,7 @@ async function ReadingData({ params, locale }: { params: Promise<{id:string}>; l
   const index = summaries.findIndex(e => e.id === manifest.id);
   const previous = summaries[index - 1];
   const next = summaries[index + 1];
-  return <QuranReading entry={entry} manifest={manifest} previous={previous?.slug ?? previous?.id} next={next?.slug ?? next?.id}/>;
+  return <QuranReading entry={entry} manifest={manifest} previous={previous && readingSegment(previous, locale)} next={next && readingSegment(next, locale)}/>;
 }
 /**
  * Halaman baca tidak dibungkus <Suspense>: saat URL tidak ada di daftar
@@ -38,7 +38,7 @@ export async function readerMetadata(params:Promise<{id:string}>,locale:Locale):
   const item = entry && findReading(entry.id);
   if(!entry || !item)return {title:locale==='en'?'Passage not found':'Bacaan tidak ditemukan',robots:{index:false}};
   const title=locale==='en'?item.title_en:item.title;
-  const segment = entry.slug ?? item.id;
+  const segment = readingSegment(entry, locale);
   const path=readingPath(segment,locale);
-  return {title,description:`${title} · ${item.references}`,alternates:{canonical:path,languages:{id:readingPath(segment,'id'),en:readingPath(segment,'en'),'x-default':readingPath(segment,'id')}},openGraph:{title:`${title} · DOA-AI`,url:path,locale:locale==='en'?'en_US':'id_ID',type:'article'}};
+  return {title,description:`${title} · ${item.references}`,alternates:{canonical:path,languages:{id:readingPath(readingSegment(entry,'id'),'id'),en:readingPath(readingSegment(entry,'en'),'en'),'x-default':readingPath(readingSegment(entry,'id'),'id')}},openGraph:{title:`${title} · DOA-AI`,url:path,locale:locale==='en'?'en_US':'id_ID',type:'article'}};
 }

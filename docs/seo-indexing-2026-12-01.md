@@ -71,6 +71,23 @@ perayapan dan sinyal kualitas di seluruh situs.
 - Halaman direktori dan halaman doa kini menampilkan seluruh isi lebih dulu,
   lalu menyesuaikan sidebar/kategori setelah hidrasi.
 
+## Slug berbahasa Inggris pada `/en/*/[slug]`
+
+Rute bacaan sempat memakai slug Indonesia di kedua bahasa, sehingga
+`/en/readings/peringatan-tentang-sihir-dan-bahayanya` tampil dengan slug
+Indonesia. Sejak perbaikan ini setiap rute memakai segmen bahasanya sendiri:
+
+- `/doa/<slug>` dan `/en/prayers/<slug_en>` (sudah benar sejak awal).
+- `/tadabur/<slug>` dan `/en/readings/<slug_en>`.
+- `readingSegment(entry, locale)` menjadi satu-satunya sumber segmen, dipakai
+  kanonis, hreflang, peta situs, daftar pustaka, navigasi sebelumnya/berikutnya,
+  dan `generateStaticParams` (hanya slug kanonis per bahasa yang diprerender).
+- Slug bahasa lain tetap dilayani sebagai pengalihan `308` ke slug yang benar,
+  dan `getReading()` menerima `slug_en` agar URL yang telanjur dibagikan tetap
+  menemukan entri.
+- `/api/koleksi` ikut mengirim `slug_en` supaya kartu koleksi berbahasa Inggris
+  menautkan slug kanonis tanpa lompatan pengalihan.
+
 ## Verifikasi
 
 - `npm run build`: 827 halaman, 0 galat.

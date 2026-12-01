@@ -4,7 +4,7 @@ import Link from 'next/link';
 import { useMemo, useState } from 'react';
 import { useLocale } from './LocaleContext';
 import { ROUTES } from '@/lib/routes';
-import { readingPath } from '@/lib/readings';
+import { readingPath, readingSegment } from '@/lib/readings';
 import type { ReadingSummary } from '@/lib/reading-store';
 
 function searchable(value: string) { return value.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase(); }
@@ -29,7 +29,7 @@ export default function ReadingLibrary({ entries }: { entries: ReadingSummary[] 
     </div>
     <p role="status" aria-atomic="true" className="mt-5 mb-3 text-sm text-muted">{en ? `${filtered.length} of ${entries.length} passages` : `${filtered.length} dari ${entries.length} bacaan`}</p>
     {filtered.length ? <ul className="reading-index divide-y divide-line overflow-hidden">
-      {filtered.map(e => <li key={e.id}><Link href={readingPath(e.slug ?? e.id, locale)} className="flex items-center justify-between gap-4 px-5 py-5 min-h-20 focus-visible:relative focus-visible:z-10 focus-visible:outline-offset-[-4px]">
+      {filtered.map(e => <li key={e.id}><Link href={readingPath(readingSegment(e, locale), locale)} className="flex items-center justify-between gap-4 px-5 py-5 min-h-20 focus-visible:relative focus-visible:z-10 focus-visible:outline-offset-[-4px]">
         <span className="min-w-0"><span className="block text-xs font-semibold text-accent mb-1">{e.category === 'tilawah' ? (en ? 'Recitation' : 'Tilawah') : (en ? 'Reflection' : 'Tadabur')}<span className="text-muted"> · {e.references}</span></span><span className="block text-base sm:text-lg font-semibold text-heading">{en ? e.title_en : e.title}</span></span>
         <svg className="shrink-0 text-muted" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m9 5 7 7-7 7" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round"/></svg>
       </Link></li>)}

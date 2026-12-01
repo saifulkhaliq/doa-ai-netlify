@@ -4,7 +4,7 @@ import { prayerSegment } from '@/lib/corpus-id';
 import { CORPUS_CACHE, CORPUS_TAG, getCorpusTayang } from '@/lib/korpus-store';
 import { prayerPath, ROUTES } from '@/lib/routes';
 import { getReadingSummaries } from '@/lib/reading-store';
-import { readingPath } from '@/lib/readings';
+import { readingPath, readingSegment } from '@/lib/readings';
 
 const BASE = 'https://doa.ai.id';
 
@@ -39,6 +39,6 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
         lastModified,
       );
     }),
-    ...readings.flatMap(({ id, slug }) => localizedEntries(readingPath(slug ?? id, 'id'), readingPath(slug ?? id, 'en'))),
+    ...readings.flatMap(reading => localizedEntries(readingPath(readingSegment(reading, 'id'), 'id'), readingPath(readingSegment(reading, 'en'), 'en'))),
   ];
 }

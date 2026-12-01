@@ -5,7 +5,7 @@ import { CORPUS_CACHE, CORPUS_TAG, dariBaris, normalizeCorpusEntry, publicationI
 import { readingId, readingManifest, type ReadingManifest } from './readings';
 import type { DoaEntry } from './corpus';
 
-export type ReadingSummary = Pick<ReadingManifest, 'id' | 'title' | 'title_en' | 'category' | 'references'> & { slug?: string };
+export type ReadingSummary = Pick<ReadingManifest, 'id' | 'title' | 'title_en' | 'category' | 'references'> & { slug?: string; slug_en?: string };
 
 async function getReviewedReadings() {
   'use cache';
@@ -39,13 +39,13 @@ async function getReviewedReadings() {
 
 export async function getReadingSummaries(): Promise<ReadingSummary[]> {
   return (await getReviewedReadings()).map(({ manifest, entry }) => ({
-    id: manifest.id, slug: entry.slug, title: entry.judul, title_en: entry.judul_en,
+    id: manifest.id, slug: entry.slug, slug_en: entry.slug_en, title: entry.judul, title_en: entry.judul_en,
     category: manifest.category, references: manifest.references,
   }));
 }
 
 export async function getReading(id: string): Promise<DoaEntry | null> {
   const row = (await getReviewedReadings()).find(({ manifest, entry, previousId }) =>
-    id === manifest.id || id === entry.id || id === entry.slug || id === previousId || id === previousId.slice(0, 20));
+    id === manifest.id || id === entry.id || id === entry.slug || id === entry.slug_en || id === previousId || id === previousId.slice(0, 20));
   return row ? { ...row.entry, id: row.manifest.id } : null;
 }
