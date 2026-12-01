@@ -41,7 +41,7 @@ export default function HomeClient({ quote, explore }: { quote: ReactNode; explo
   return (
     <div className="home-page">
       <BackToSearch target={searchPanel} enabled={status === 'hasil' && hasil.length > 0} locale={locale} />
-      <SearchProgressDialog active={status === 'loading'} title={t.form_searching} description={t.form_searching_note} />
+      <SearchProgressDialog active={status === 'loading'} />
       <div className="home-opening">
         <section className="home-intro">
           <h1 className="text-heading">

@@ -243,6 +243,8 @@ html:has(.back-to-search) { scroll-padding-bottom: 6rem; }
   border-radius: 50%;
   animation: search-progress-spin .9s linear infinite;
 }
+.search-progress-elapsed { font-variant-numeric: tabular-nums; font-size: .8rem !important; letter-spacing: .02em; }
+.search-progress-alt a { color: var(--color-accent); font-weight: 600; text-decoration: underline; text-underline-offset: 4px; }
 @keyframes search-progress-spin { to { transform: rotate(360deg); } }
 .home-notebook {
   position: relative;

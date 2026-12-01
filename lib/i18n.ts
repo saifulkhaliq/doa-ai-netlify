@@ -23,6 +23,9 @@ export interface StringsShape {
   form_button: string;
   form_searching: string;
   form_searching_note: string;
+  form_searching_slow: string;
+  form_searching_slower: string;
+  form_searching_open_directory: string;
   samples: string[];
   warn_fallback: string;
   notfound_title: string;
@@ -126,14 +129,17 @@ export const STRINGS: Record<Locale, StringsShape> = {
     form_button: 'Carikan doa',
     form_searching: 'Mencarikan doa…',
     form_searching_note: 'Mencarikan doa yang sesuai dari korpus terverifikasi…',
+    form_searching_slow: 'Menganalisis situasimu dan menimbang kecocokan setiap bacaan…',
+    form_searching_slower: 'Pencarianmu berjalan lebih lama dari biasanya. Kamu bisa tetap menunggu hasil dari AI, atau sementara itu menjelajahi Daftar Doa dengan kata kunci tanpa AI.',
+    form_searching_open_directory: 'Buka Daftar Doa (kata kunci, tanpa AI)',
     samples: ['Lagi cemas soal pekerjaan', 'Mau keluar rumah', 'Mau belajar untuk ujian', 'Sedang sakit'],
-    warn_fallback: 'Pemilihan dengan AI sedang tidak tersedia. Pencarian sementara memakai kecocokan kata, sehingga konteks ceritamu mungkin belum tercakup sepenuhnya.',
+    warn_fallback: 'Pemilihan dengan AI tidak berhasil (misalnya karena waktu proses habis), sehingga hasil berikut memakai kecocokan kata langsung. Konteks ceritamu mungkin belum tercakup sepenuhnya.',
     notfound_title: 'Belum ada doa yang cocok',
     notfound_note: 'DOA-AI tidak mengarang doa baru. Korpus kami terus dilengkapi dengan rujukan.',
     error_title: 'Terjadi kendala',
     error_offline: 'Perangkatmu sedang offline. Sambungkan kembali untuk mencari doa; teks situasimu tetap tersimpan di halaman ini.',
     error_network: 'Layanan belum dapat dijangkau. Ini bisa disebabkan jaringan atau layanan yang sedang terganggu. Silakan coba lagi.',
-    error_timeout: 'Pencarian membutuhkan waktu terlalu lama. Teks situasimu tetap ada; silakan coba lagi.',
+    error_timeout: 'Pencarian membutuhkan waktu terlalu lama dan dihentikan. Teks situasimu tetap ada — coba lagi, atau gunakan Daftar Doa dengan kata kunci.',
     error_service: 'Layanan pencarian sedang mengalami kendala. Teks situasimu tetap ada; silakan coba lagi.',
     error_rate_limit: 'Batas 10 permintaan per menit untuk koneksi internet ini telah tercapai. Tunggu hingga satu menit, lalu coba lagi. Teks situasimu tetap ada.',
     error_retry: 'Coba lagi',
@@ -219,14 +225,17 @@ export const STRINGS: Record<Locale, StringsShape> = {
     form_button: 'Find a du‘a',
     form_searching: 'Finding a du‘a…',
     form_searching_note: 'Finding a matching du‘a from the verified corpus…',
+    form_searching_slow: 'Analysing your situation and weighing every reading for fit…',
+    form_searching_slower: 'This search is taking longer than usual. You can keep waiting for the AI result, or browse the Prayer directory by keyword (no AI) in the meantime.',
+    form_searching_open_directory: 'Open the prayer directory (keyword, no AI)',
     samples: ['Feeling anxious about work', 'Leaving the house', 'Studying for an exam', 'Feeling sick'],
-    warn_fallback: 'AI selection is currently unavailable. Search is using word matches and may not capture the full context of your story.',
+    warn_fallback: 'AI selection did not succeed (for example the processing time ran out), so the results below use direct word matching. The full context of your story may not be captured.',
     notfound_title: 'No matching du‘a found',
     notfound_note: 'DOA-AI does not invent new du‘a. Our corpus keeps growing through source review.',
     error_title: 'Something went wrong',
     error_offline: 'Your device is offline. Reconnect to search; your situation text is kept on this page.',
     error_network: 'The service could not be reached. There may be a network or service disruption. Please try again.',
-    error_timeout: 'The search took too long. Your situation text is still here; please try again.',
+    error_timeout: 'The search took too long and was stopped. Your situation text is still here — try again, or use the prayer directory by keyword.',
     error_service: 'The search service is having trouble. Your situation text is still here; please try again.',
     error_rate_limit: 'This internet connection has reached the limit of 10 requests per minute. Wait up to a minute, then try again. Your situation text is still here.',
     error_retry: 'Try again',

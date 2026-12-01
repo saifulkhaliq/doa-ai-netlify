@@ -66,6 +66,17 @@ HARD OUTPUT AND TRUST RULES:
 - Return ONLY valid JSON: {"tidak_cocok": boolean, "pilihan": [{"id": string}]}. tidak_cocok is true exactly when pilihan is empty. No other fields. Order by relevance.`;
 }
 
+/**
+ * Konteks di prompt dipotong seperlunya: konteks lengkap tetap ditampilkan di
+ * halaman, tetapi model hanya perlu bagian awal (kapan dibaca) untuk menilai
+ * kecocokan. Ini memangkas puluhan ribu token sehingga respons lebih cepat.
+ */
+const PROMPT_CONTEXT_LIMIT = 180;
+function ringkasTeks(text: string, limit = PROMPT_CONTEXT_LIMIT): string {
+  const trimmed = (text ?? '').trim();
+  return trimmed.length <= limit ? trimmed : `${trimmed.slice(0, limit).trimEnd()}…`;
+}
+
 /** Stable catalog prefix helps compatible providers reuse prompt caches. */
 export function selectionMessages(situasi: string, candidates: DoaEntry[], locale: Locale) {
   return [
@@ -75,7 +86,7 @@ export function selectionMessages(situasi: string, candidates: DoaEntry[], local
       judul: locale === 'en' ? c.judul_en : c.judul,
       situasi: locale === 'en' ? c.situasi_en : c.situasi,
       makna: locale === 'en' ? c.arti_en : c.arti,
-      konteks: locale === 'en' ? c.konteks_en : c.konteks,
+      konteks: ringkasTeks(locale === 'en' ? c.konteks_en : c.konteks),
       jenis: c.jenis_materi ?? 'doa',
     })) }) },
     { role: 'user', content: JSON.stringify({ situasi, kecocokan_langsung: matchKeywords(situasi, candidates).map(({ entry }) => entry.id) }) },
@@ -255,10 +266,18 @@ export async function rankCandidates(
   const errors: string[] = [];
 
   const deadline = Date.now() + Math.min(timeoutMs, 28000, requestBudgetMs);
+  // Satu percobaan dibatasi (default 12 dtk) supaya provider yang lambat tidak
+  // memakan seluruh anggaran; sisanya disisakan untuk provider berikutnya.
+  const attemptCap = (() => {
+    const raw = Number(process.env.LLM_ATTEMPT_CAP_MS || 0);
+    return raw > 0 && raw <= 28000 ? raw : 12000;
+  })();
   for (const [index, provider] of settings.providers.entries()) {
     const remaining = deadline - Date.now();
     if (remaining < 10) break;
-    const attemptBudget = index < settings.providers.length - 1 ? Math.floor(remaining * 0.7) : remaining;
+    const left = settings.providers.length - index;
+    const reserve = Math.min(6000, Math.floor(remaining / left));
+    const attemptBudget = Math.max(10, Math.min(attemptCap, remaining, remaining - reserve * (left - 1)));
     const attempt = await attemptProvider(provider, situasi, candidates, locale, attemptBudget);
     if (attempt.kind === 'ok') {
       return { ok: true, ranked: attempt.ranked, tidakCocok: attempt.tidakCocok, providerName: provider.name };
