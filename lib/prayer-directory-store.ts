@@ -1,11 +1,23 @@
-import { cache } from 'react';
-import { getCorpusTayang } from './korpus-store';
+import { cacheLife, cacheTag } from 'next/cache';
+import { CORPUS_CACHE, CORPUS_TAG, getCorpusTayang } from './korpus-store';
 import { prayerSegment } from './corpus-id';
 import { prayerPath } from './routes';
 import { reviewedPrayerCategories } from './prayer-directory-review';
 import type { DirectoryEntry } from './prayer-directory';
 
-export const getDirectorySummaries = cache(async (): Promise<DirectoryEntry[]> => {
+/**
+ * Ringkasan seluruh doa tayang untuk direktori, sidebar dan tautan terkait.
+ * Hasilnya ikut siklus cache korpus agar halaman direktori dan pembaca bisa
+ * dirender statis di CDN tanpa kehilangan sifat dinamis daftar doa.
+ */
+export async function getDirectorySummaries(): Promise<DirectoryEntry[]> {
+  'use cache';
+  try {
+    cacheLife(CORPUS_CACHE);
+    cacheTag(CORPUS_TAG);
+  } catch {
+    // Skrip uji Node biasa memuat modul ini tanpa runtime cache Next.js.
+  }
   const entries = (await getCorpusTayang()).filter(entry => !entry.duplicate_of);
   return entries.map(entry => ({
     id: entry.id,
@@ -15,4 +27,4 @@ export const getDirectorySummaries = cache(async (): Promise<DirectoryEntry[]> =
     tags: entry.tags,
     categories: reviewedPrayerCategories(entry),
   }));
-});
+}

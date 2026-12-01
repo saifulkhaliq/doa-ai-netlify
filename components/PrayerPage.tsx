@@ -1,3 +1,4 @@
+import { Suspense } from 'react';
 import type { Metadata } from 'next';
 import { notFound, permanentRedirect } from 'next/navigation';
 import { cache } from 'react';
@@ -6,11 +7,14 @@ import type { Locale } from '@/lib/i18n';
 import { getPrayerTayang } from '@/lib/korpus-store';
 import { prayerPath } from '@/lib/routes';
 import DoaCard from './DoaCard';
-import DirectoryReader from './DirectoryReader';
+import PrayerReader, { StandaloneReader } from './PrayerReader';
+import RelatedPrayers from './RelatedPrayers';
 import { getDirectorySummaries } from '@/lib/prayer-directory-store';
-import { categoryFromParams, fromDirectory, localizedDirectorySearch, queryParams, type DirectorySearchParams } from '@/lib/directory-url';
+import { relatedEntries } from '@/lib/prayer-directory';
+import { reviewedPrayerCategories } from '@/lib/prayer-directory-review';
+import { prayerJsonLd } from '@/lib/prayer-seo';
 
-type Props = { params: Promise<{ id: string }>; locale: Locale; searchParams?: DirectorySearchParams };
+type Props = { params: Promise<{ id: string }>; locale: Locale };
 
 const findPrayer = cache(getPrayerTayang);
 
@@ -30,22 +34,34 @@ export async function prayerMetadata({ params, locale }: Props): Promise<Metadat
   };
 }
 
-export async function PrayerPage({ params, locale, searchParams }: Props) {
+/**
+ * Halaman baca doa. Rendernya statis per URL kanonis: data korpus di-cache dan
+ * parameter direktori dibaca di browser (PrayerReader), bukan di server.
+ */
+export async function PrayerPage({ params, locale }: Props) {
   const { id } = await params;
   const entry = await findPrayer(id);
   if (!entry) notFound();
   const canonical = prayerSegment(entry, locale);
-  const query = queryParams(searchParams ? await searchParams : {});
-  const inDirectory = fromDirectory(query);
-  const originalSearch = query.size ? `?${query}` : '';
-  const suffix = inDirectory ? localizedDirectorySearch(originalSearch, locale) : originalSearch;
-  if (id !== canonical || suffix !== originalSearch) permanentRedirect(prayerPath(canonical, locale) + suffix);
-  if (inDirectory) return <DirectoryReader entries={await getDirectorySummaries()} entryId={entry.id} selected={categoryFromParams(query)}>
-    <DoaCard doa={{ ...entry, alasan: '' }} locale={locale} standalone />
-  </DirectoryReader>;
+  if (id !== canonical) permanentRedirect(prayerPath(canonical, locale));
+  const title = locale === 'en' ? entry.judul_en : entry.judul;
+  const categories = reviewedPrayerCategories(entry);
+  const related = relatedEntries(await getDirectorySummaries(), entry.id, categories);
   return (
-    <div className="standalone-prayer">
-      <DoaCard doa={{ ...entry, alasan: '' }} locale={locale} standalone />
-    </div>
+    <>
+      <Suspense fallback={<StandaloneReader categories={categories} title={title}>
+        <DoaCard doa={{ ...entry, alasan: '' }} locale={locale} standalone />
+        <RelatedPrayers entries={related} locale={locale} />
+      </StandaloneReader>}>
+        <PrayerReader categories={categories} title={title}>
+          <DoaCard doa={{ ...entry, alasan: '' }} locale={locale} standalone />
+          <RelatedPrayers entries={related} locale={locale} />
+        </PrayerReader>
+      </Suspense>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: prayerJsonLd(entry, locale, categories) }}
+      />
+    </>
   );
 }

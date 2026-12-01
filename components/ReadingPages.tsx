@@ -26,7 +26,12 @@ async function ReadingData({ params, locale }: { params: Promise<{id:string}>; l
   const next = summaries[index + 1];
   return <QuranReading entry={entry} manifest={manifest} previous={previous?.slug ?? previous?.id} next={next?.slug ?? next?.id}/>;
 }
-export function ReaderPage(props: { params: Promise<{id:string}>;locale:Locale }) { return <Suspense fallback={<Loading locale={props.locale}/>}><ReadingData {...props}/></Suspense>; }
+/**
+ * Halaman baca tidak dibungkus <Suspense>: saat URL tidak ada di daftar
+ * prerender, permintaan pertama menunggu render lengkap agar pengalihan dan
+ * 404 terkirim sebagai status HTTP, bukan setelah streaming dimulai.
+ */
+export function ReaderPage(props: { params: Promise<{id:string}>;locale:Locale }) { return <ReadingData {...props}/>; }
 export async function readerMetadata(params:Promise<{id:string}>,locale:Locale):Promise<Metadata> {
   const { id } = await params;
   const entry = await getReading(readingAlias(id) ?? id);

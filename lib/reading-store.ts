@@ -1,13 +1,20 @@
 import { createHash } from 'node:crypto';
-import { cache } from 'react';
+import { cacheLife, cacheTag } from 'next/cache';
 import { sbFetch, supabasePublicConfigured } from './supabase';
-import { dariBaris, normalizeCorpusEntry, publicationIssues } from './korpus-store';
+import { CORPUS_CACHE, CORPUS_TAG, dariBaris, normalizeCorpusEntry, publicationIssues } from './korpus-store';
 import { readingId, readingManifest, type ReadingManifest } from './readings';
 import type { DoaEntry } from './corpus';
 
 export type ReadingSummary = Pick<ReadingManifest, 'id' | 'title' | 'title_en' | 'category' | 'references'> & { slug?: string };
 
-const getReviewedReadings = cache(async () => {
+async function getReviewedReadings() {
+  'use cache';
+  try {
+    cacheLife(CORPUS_CACHE);
+    cacheTag(CORPUS_TAG);
+  } catch {
+    // Skrip uji Node biasa memuat modul ini tanpa runtime cache Next.js.
+  }
   let entries: DoaEntry[];
   if (supabasePublicConfigured()) {
     const rows = await sbFetch<Record<string, unknown>[]>('GET', 'doa_entries', {
@@ -28,7 +35,7 @@ const getReviewedReadings = cache(async () => {
     if (createHash('md5').update(entry.arab).digest('hex') !== manifest.arab_md5) return [];
     return [{ manifest, entry, previousId }];
   });
-});
+}
 
 export async function getReadingSummaries(): Promise<ReadingSummary[]> {
   return (await getReviewedReadings()).map(({ manifest, entry }) => ({

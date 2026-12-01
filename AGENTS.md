@@ -198,3 +198,23 @@ canonicalize their parameters, and retain reader context through canonical slug
 redirects and locale changes. Opening a directory result keeps the actual prayer
 deeplink plus shared sidebar, full breadcrumb and return link; preserve keyword
 input only in memory. Do not move home search or dhikr state into directory state.
+
+## Crawlable, cacheable public pages
+
+User requirement (2026-12-01): Google Search Console reported 780 pages stuck in
+"Discovered – currently not indexed" while only the homepage was indexed. Public
+pages must stay prerenderable and CDN-cacheable. Keep corpus reads behind
+`use cache` + `cacheLife` in `lib/korpus-store.ts`, `lib/reading-store.ts`,
+`lib/prayer-directory-store.ts` and `lib/quote-store.ts` (admin reads stay
+`no-store`). Do not read `searchParams`, `cookies()`, `headers()`,
+`connection()` or `no-store` fetches in a public page or its server components;
+read URL data in a client component inside `<Suspense>` and give the fallback the
+same complete markup (`components/PrayerReader.tsx`,
+`components/PrayerDirectory.tsx`). Keep `generateStaticParams` for
+`/doa/[id]`, `/en/prayers/[id]`, `/tadabur/[id]` and `/en/readings/[id]`, and keep
+`ensureStatic = 'navigation'` so legacy URLs answer with a real `308` and unknown
+URLs with a real `404`. `app/sitemap.ts` stays static, locale-paired and dated
+through `ditelaah_pada`. Verify with `npm run build` plus `npm start` and check
+the response headers (`s-maxage`), the static HTML of one prayer, the directory
+link count, the sitemap size and the 404/308 statuses. Do not reintroduce a
+second `robots` meta in the root layout. See `docs/seo-indexing-2026-12-01.md`.

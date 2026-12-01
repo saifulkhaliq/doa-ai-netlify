@@ -1,8 +1,19 @@
+import { cacheLife, cacheTag } from 'next/cache';
 import { canonicalCorpusId, newCorpusId, shortCorpusId } from './corpus-id';
 import curatedSeed from '../data/curated-corpus';
 import { sbFetch, supabaseAdminConfigured, supabasePublicConfigured } from './supabase';
 import type { DoaEntry, StatusTelaah } from './corpus';
 import seedSchedule from '../data/dzikir-schedule.json';
+
+/**
+ * Masa cache data korpus publik. Halaman publik memakai data ini saat
+ * prerender, jadi nilainya menentukan header `s-maxage` di CDN: pembaca
+ * mendapat HTML dari edge, Googlebot tidak menunggu render per permintaan,
+ * dan publikasi baru tampil paling lambat satu siklus revalidate.
+ */
+export const CORPUS_CACHE = { stale: 60, revalidate: 300, expire: 3600 } as const;
+/** Tag revalidasi on-demand setelah aksi admin yang mengubah korpus. */
+export const CORPUS_TAG = 'korpus';
 
 /**
  * Lapisan akses data korpus — Supabase (Postgres) sebagai database internal.
@@ -279,8 +290,19 @@ function publicEntry(row: Record<string, unknown>): DoaEntry {
 /**
  * Hanya entri 'disetujui' — satu-satunya yang boleh dipakai jalur publik.
  * Baca via anon key (RLS menegakkan filter di database). Fallback ke seed.
+ *
+ * Di-cache agar halaman publik bisa dirender statis dan dilayani dari CDN.
+ * Publikasi baru terlihat paling lambat satu siklus revalidate; jalur admin
+ * memanggil revalidateTag('korpus') agar perubahan langsung terpakai.
  */
 export async function getCorpusTayang(): Promise<DoaEntry[]> {
+  'use cache';
+  try {
+    cacheLife(CORPUS_CACHE);
+    cacheTag(CORPUS_TAG);
+  } catch {
+    // Skrip uji Node biasa memuat modul ini tanpa runtime cache Next.js.
+  }
   if (!supabasePublicConfigured()) {
     return (await dariSeed()).filter((e) => e.status === 'disetujui' && e.jenis_materi !== 'ayat_renungan' && publicationIssues(e).length === 0);
   }
@@ -289,6 +311,13 @@ export async function getCorpusTayang(): Promise<DoaEntry[]> {
 }
 
 export async function getPrayerTayang(id: string): Promise<DoaEntry | undefined> {
+  'use cache';
+  try {
+    cacheLife(CORPUS_CACHE);
+    cacheTag(CORPUS_TAG);
+  } catch {
+    // Skrip uji Node biasa memuat modul ini tanpa runtime cache Next.js.
+  }
   id = id.match(/--(doa-[0-9a-f]{16}(?:[0-9a-f]{16})?)$/)?.[1] ?? id;
   if (!ID_RE.test(id)) return undefined;
   if (supabasePublicConfigured()) {
@@ -313,6 +342,13 @@ export async function getPrayerTayang(id: string): Promise<DoaEntry | undefined>
 export interface ScheduledDzikir extends DoaEntry { urutan: number; pengulangan: number; bersama: boolean; }
 interface Schedule { entry_id: string; waktu: 'pagi' | 'petang'; urutan: number; pengulangan: number; rujukan_waktu: string; doa_entries?: Record<string, unknown>; }
 export async function getDzikirTayang(jenis: 'pagi' | 'petang'): Promise<ScheduledDzikir[]> {
+  'use cache';
+  try {
+    cacheLife(CORPUS_CACHE);
+    cacheTag(CORPUS_TAG);
+  } catch {
+    // Skrip uji Node biasa memuat modul ini tanpa runtime cache Next.js.
+  }
   let schedules: Schedule[];
   let byId: Map<string, DoaEntry>;
   if (supabasePublicConfigured()) {

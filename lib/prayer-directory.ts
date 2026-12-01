@@ -135,3 +135,15 @@ export function directoryCategory(params: Pick<URLSearchParams, 'get'>): string 
 export function directoryPrayerPath(href: string, locale: Locale, category?: string): string {
   return href + directoryQuery(locale, category, true);
 }
+
+/**
+ * Doa lain yang berbagi kategori tinjauan dengan entri ini. Dipakai sebagai
+ * tautan internal di halaman baca supaya tiap doa saling terhubung tanpa
+ * mengubah urutan atau isi direktori.
+ */
+export function relatedEntries(entries: DirectoryEntry[], entryId: string, categories: string[], limit = 6): DirectoryEntry[] {
+  if (!categories.length) return [];
+  return entries
+    .filter(entry => entry.id !== entryId && entry.categories.some(id => categories.includes(id)))
+    .slice(0, limit);
+}

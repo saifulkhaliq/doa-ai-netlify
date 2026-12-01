@@ -80,7 +80,9 @@ export async function sbFetch<T = unknown>(
     res = await fetch(url, {
       method,
       signal: AbortSignal.timeout(opts.timeoutMs ?? 10000),
-      cache: "no-store",
+      // Admin reads must never be cached. Public reads are cached by the
+      // 'use cache' scope in the stores, so they stay uncached at this level.
+      ...(role === 'service' ? { cache: 'no-store' as const } : {}),
       headers: headers(role, opts.returning ?? (method === 'POST' || method === 'PATCH')),
       body: opts.body === undefined ? undefined : JSON.stringify(opts.body),
     });

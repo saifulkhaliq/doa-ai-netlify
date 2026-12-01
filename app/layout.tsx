@@ -51,7 +51,8 @@ export const metadata: Metadata = {
   ],
   authors: [{ name: "DOA-AI" }],
   creator: "DOA-AI",
-  robots: { index: true, follow: true },
+  // `robots` sengaja tidak diisi: halaman yang tidak layak indeks menetapkan
+  // noindex sendiri, sehingga tidak ada dua tag robots yang saling bertentangan.
   other: { google: 'notranslate', googlebot: 'notranslate' },
   openGraph: {
     type: "website",

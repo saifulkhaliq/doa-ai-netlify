@@ -1,30 +1,9 @@
-import { connection } from 'next/server';
 import ArabicText from './ArabicText';
-import { sbFetch, supabasePublicConfigured } from '@/lib/supabase';
+import { getDailyQuote } from '@/lib/quote-store';
 import type { Locale } from '@/lib/i18n';
 
-type Quote = {
-  kind: 'quran' | 'hadith' | 'athar' | 'scholar';
-  arabic: string;
-  meaning_id: string;
-  meaning_en: string;
-  reference: string;
-  source_url: string;
-  grade: string;
-  excerpt: boolean;
-};
-
 export default async function HomeQuote({ locale }: { locale: Locale }) {
-  await connection();
-  if (!supabasePublicConfigured()) return null;
-  let quote: Quote | undefined;
-  try {
-    [quote] = await sbFetch<Quote[]>('POST', 'rpc/random_prayer_quote', {
-      body: {}, timeoutMs: 2000,
-    }, 'anon');
-  } catch {
-    return null;
-  }
+  const quote = await getDailyQuote();
   if (!quote) return null;
   const en = locale === 'en';
   const kind = {

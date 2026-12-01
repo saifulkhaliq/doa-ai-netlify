@@ -1,22 +1,15 @@
 'use client';
-import { useEffect, useRef, useState } from 'react';
+import { useRef } from 'react';
 import { useLocale } from './LocaleContext';
 import PrayerActions from './PrayerActions';
 import { englishPrayerSlug } from '@/lib/prayer-slug';
 import { prayerPath } from '@/lib/routes';
-import type { Sumber } from './DoaCard';
+import type { DzikirItem } from '@/lib/dzikir-items';
 import { useStoredValue } from './useStoredValue';
 import ReadingNavigation from './ReadingNavigation';
 import SourceGrade from './SourceGrade';
 import PrayerArabic from './PrayerArabic';
 import { dhikrIndex, EMPTY_DHIKR_SESSION, validateDhikrSession } from '@/lib/dhikr-session';
-
-interface DzikirItem {
-  id: string; canonical_id: string; slug?: string; slug_en?: string; judul: string; judul_en: string; arab: string;
-  transliterasi: string; transliterasi_en: string; arti: string; arti_en: string;
-  sumber: Sumber; nomor: number; ulang: number; bersama: boolean;
-  konteks: string; konteks_en: string;
-}
 interface Preferences { transliterasi: boolean; arti: boolean; sumber: boolean; bersama: boolean; mode: 'scroll' | 'swipe'; }
 const defaults: Preferences = { transliterasi: true, arti: true, sumber: true, bersama: true, mode: 'scroll' };
 const KEY = 'doa-ai-dzikir-preferences-v1';
@@ -32,33 +25,21 @@ function validatePreferences(raw: unknown): Preferences {
   };
 }
 
-export default function DzikirClient() {
+export default function DzikirClient({ items }: { items: Record<'pagi' | 'petang', DzikirItem[]> }) {
   const { locale, t } = useLocale();
   const en = locale === 'en';
   const [session, setSession] = useStoredValue('doa-ai-dzikir-session-v1', EMPTY_DHIKR_SESSION, validateDhikrSession, undefined, 'session');
   const { jenis, counts } = session;
-  const [daftar, setDaftar] = useState<DzikirItem[]>([]);
-  const [loading, setLoading] = useState(true);
-  const [failed, setFailed] = useState(false);
-  const [retry, setRetry] = useState(0);
+  const daftar = items[jenis];
   const [prefs, setPrefs] = useStoredValue(KEY, defaults, validatePreferences);
   const touch = useRef<{ x: number; y: number } | null>(null);
   const heading = useRef<HTMLHeadingElement>(null);
-  useEffect(() => {
-    const controller = new AbortController();
-    fetch('/api/dzikir?jenis=' + jenis, { signal: controller.signal })
-      .then(async res => { if (!res.ok) throw new Error('http'); return res.json(); })
-      .then(data => { if (controller.signal.aborted) return; if (!Array.isArray(data.dzikir)) throw new Error('data'); setDaftar(data.dzikir); })
-      .catch(() => { if (!controller.signal.aborted) { setFailed(true); setDaftar([]); } })
-      .finally(() => { if (!controller.signal.aborted) setLoading(false); });
-    return () => controller.abort();
-  }, [jenis, retry]);
   function changePrefs(patch: Partial<Preferences>) {
     setPrefs({ ...prefs, ...patch });
   }
   const visible = daftar.filter(item => prefs.bersama || !item.bersama);
   const current = dhikrIndex(visible, session.cursors[jenis]);
-  const items = prefs.mode === 'swipe' ? visible.slice(current, current + 1) : visible;
+  const shown = prefs.mode === 'swipe' ? visible.slice(current, current + 1) : visible;
   const common = daftar.filter(item => item.bersama).length;
   function move(delta: number) {
     const index = Math.max(0, Math.min(visible.length - 1, current + delta));
@@ -74,7 +55,7 @@ export default function DzikirClient() {
     <h1 className="mt-2 text-3xl sm:text-4xl font-bold tracking-tight text-heading">{t.dzikir_title}</h1>
     <p className="mt-3 text-muted max-w-xl">{en ? 'Read at your own pace. Choose the time and a comfortable reading view.' : 'Baca dengan tenang, sesuai ritmemu. Pilih waktu dan tampilan yang nyaman untukmu.'}</p>
     <div role="group" aria-label={en ? 'Time of day' : 'Waktu dzikir'} className="mt-7 grid grid-cols-2 gap-2 rounded-2xl border border-line bg-surface p-2">
-      {(['pagi', 'petang'] as const).map(value => <button key={value} type="button" aria-pressed={jenis === value} onClick={() => { if (jenis !== value) { setLoading(true); setFailed(false); setSession({ ...session, jenis: value }); } }} className={`min-h-12 rounded-xl font-semibold ${jenis === value ? 'bg-brand text-heading' : 'text-muted hover:bg-paper'}`}>{value === 'pagi' ? t.dzikir_pagi : t.dzikir_petang}</button>)}
+      {(['pagi', 'petang'] as const).map(value => <button key={value} type="button" aria-pressed={jenis === value} onClick={() => { if (jenis !== value) setSession({ ...session, jenis: value }); }} className={`min-h-12 rounded-xl font-semibold ${jenis === value ? 'bg-brand text-heading' : 'text-muted hover:bg-paper'}`}>{value === 'pagi' ? t.dzikir_pagi : t.dzikir_petang}</button>)}
     </div>
     <details className="mt-4 rounded-2xl border border-line bg-surface p-4">
       <summary className="disclosure-summary min-h-11 font-semibold text-heading"><span>{en ? 'Reading preferences' : 'Atur tampilan bacaan'}</span><svg className="disclosure-chevron shrink-0" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m6 9 6 6 6-6" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" /></svg></summary>
@@ -88,8 +69,7 @@ export default function DzikirClient() {
       </div>
       <p className="mt-3 text-sm text-muted">{en ? 'Shared readings have the same wording at both times. Recite them again in each session.' : 'Bacaan bersama memiliki lafaz yang sama untuk kedua waktu; tetap dibaca kembali pada setiap sesi.'}</p>
     </details>
-    <div className="mt-6" aria-live="polite" aria-busy={loading}>
-      {loading ? <p className="py-10 text-center text-muted">{t.dzikir_loading}</p> : failed ? <div role="alert" className="reading-card text-center"><p>{en ? 'Could not load the readings.' : 'Bacaan belum berhasil dimuat.'}</p><button className="reader-button mt-4" onClick={() => { setLoading(true); setFailed(false); setRetry(n => n + 1); }}>{en ? 'Try again' : 'Coba lagi'}</button></div> : <>
+    <div className="mt-6" aria-live="polite">
         <p className="mb-4 text-sm text-muted">{visible.length} {en ? 'readings' : 'bacaan'} · {common} {en ? 'shared' : 'bacaan bersama'}</p>
         {visible.length === 0 && <div className="reading-card text-center"><p>{daftar.length ? (en ? 'All readings are hidden by your filter.' : 'Semua bacaan tersembunyi oleh filter.') : t.dzikir_empty_title}</p>{daftar.length > 0 && <button className="reader-button mt-4" onClick={() => changePrefs({ bersama: true })}>{en ? 'Show shared readings' : 'Tampilkan bacaan bersama'}</button>}</div>}
         {prefs.mode === 'swipe' && visible.length > 0 && <div className="mb-4"><ReadingNavigation current={current} total={visible.length} en={en} position="top" onMove={move} /></div>}
@@ -99,7 +79,7 @@ export default function DzikirClient() {
           const dx = e.changedTouches[0].clientX - start.x; const dy = e.changedTouches[0].clientY - start.y;
           if (Math.abs(dx) > 60 && Math.abs(dx) > Math.abs(dy) * 1.5) move(dx < 0 ? 1 : -1);
         }} onKeyDown={e => { if (prefs.mode === 'swipe' && e.target === heading.current) { if (e.key === 'ArrowRight') { e.preventDefault(); move(1); } if (e.key === 'ArrowLeft') { e.preventDefault(); move(-1); } } }}>
-          {items.map(item => {
+          {shown.map(item => {
             const key = jenis + ':' + item.id; const count = counts[key] || 0;
             return <article key={key} className="reading-card">
               <div className="flex flex-wrap items-start justify-between gap-3"><h2 ref={prefs.mode === 'swipe' ? heading : undefined} tabIndex={prefs.mode === 'swipe' ? -1 : undefined} className="text-xl font-semibold text-heading">{item.nomor}. {en ? item.judul_en : item.judul}</h2><span className="rounded-full bg-accent-soft px-3 py-1 text-sm font-semibold text-accent">{item.ulang}×</span></div>
@@ -117,7 +97,6 @@ export default function DzikirClient() {
           })}
         </div>
         {prefs.mode === 'swipe' && visible.length > 0 && <div className="mt-4"><ReadingNavigation current={current} total={visible.length} en={en} position="bottom" onMove={move} /></div>}
-      </>}
     </div>
   </div>;
 }

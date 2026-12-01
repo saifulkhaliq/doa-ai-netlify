@@ -12,7 +12,7 @@ import DoaCard, { type PublicDoa } from '@/components/DoaCard';
 import { useLocale } from '@/components/LocaleContext';
 import BackToSearch from './BackToSearch';
 
-export default function HomeClient({ quote }: { quote: ReactNode }) {
+export default function HomeClient({ quote, explore }: { quote: ReactNode; explore?: ReactNode }) {
   const { locale, t } = useLocale();
   const { situasi, setSituasi, status, hasil, pesan, peringatan, carikan, pendingResultsScroll, consumeResultsScroll } = useHomeSearch();
   const [preferences, setPreferences] = useStoredValue('doa-ai-home-reading-v1', readingDefaults, readingPreferences);
@@ -169,6 +169,8 @@ export default function HomeClient({ quote }: { quote: ReactNode }) {
           {t.how_note}
         </p>
       </section>
+
+      {explore}
     </div>
   );
 }

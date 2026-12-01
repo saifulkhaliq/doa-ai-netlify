@@ -1,8 +1,8 @@
 'use client';
 
 import Link from 'next/link';
-import { useSearchParams } from 'next/navigation';
 import { useId } from 'react';
+import { useSearchParams } from 'next/navigation';
 import DirectorySidebar from './DirectorySidebar';
 import DirectoryBreadcrumbs from './DirectoryBreadcrumbs';
 import { useDirectoryQuery } from './useDirectoryQuery';
@@ -11,17 +11,20 @@ import { useLocale } from './LocaleContext';
 import { ROUTES } from '@/lib/routes';
 import { categoryTrail, directoryPath, directoryCategory, directoryPrayerPath, filterDirectory, type DirectoryEntry } from '@/lib/prayer-directory';
 
-export default function PrayerDirectory({ entries }: { entries: DirectoryEntry[] }) {
+/**
+ * Markup direktori murni dari props. Dipakai sebagai fallback statis halaman
+ * (semua doa tampil di HTML awal) dan oleh pembungkus yang membaca kategori
+ * serta kata kunci aktif di browser.
+ */
+export function DirectoryList({ entries, selected, query }: { entries: DirectoryEntry[]; selected: string; query: string }) {
   const { locale } = useLocale();
   const en = locale === 'en';
   const id = useId();
   const queryId = `${id}-query`;
   const helpId = `${id}-help`;
   const headingId = `${id}-heading`;
-  const params = useSearchParams();
-  const selected = directoryCategory(params);
   const trail = categoryTrail(selected);
-  const [query, setQuery] = useDirectoryQuery();
+  const setQuery = useDirectoryQuery()[1];
   const results = filterDirectory(entries, selected, query).sort((a, b) => a.title[locale].localeCompare(b.title[locale], locale));
   return <div className="prayer-directory">
     <header className="directory-intro">
@@ -54,4 +57,11 @@ export default function PrayerDirectory({ entries }: { entries: DirectoryEntry[]
       </section>
     </div>
   </div>;
+}
+
+/** Membaca kategori dari URL dan kata kunci dari penyimpanan memori. */
+export default function PrayerDirectory({ entries }: { entries: DirectoryEntry[] }) {
+  const selected = directoryCategory(useSearchParams());
+  const [query] = useDirectoryQuery();
+  return <DirectoryList entries={entries} selected={selected} query={query} />;
 }
