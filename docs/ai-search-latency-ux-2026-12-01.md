@@ -92,3 +92,21 @@ Catatan akses database: anon key di `.env.local` bisa membaca tabel publik
 tabel admin seperti `llm_usage` mengembalikan kosong untuk anon dan service role
 key kosong di `.env.local` — hanya tersedia di environment Netlify / dashboard
 Supabase. Token admin di `.env.local` juga tidak cocok dengan produksi (login 401).
+
+## Koreksi kedua: jawaban kosong tidak langsung diterima (2026-12-01)
+
+Setelah koreksi pertama (konteks penuh, cap 20 dtk) build baru terkonfirmasi live
+(chunk hash cocok), A/B ulang tetap menunjukkan 3 dari 4 kueri dijawab
+`tidak_cocok` oleh model — dan cepat (1,7-10 dtk). Ini karena provider pertama
+kini langsung menjawab kosong (JSON valid), sehingga tidak ada failover ke
+provider yang lebih baik. Perbaikan:
+
+- `rankCandidates`: bila ada kecocokan kata langsung (`matchKeywords` non-kosong)
+  dan masih ada provider berikutnya, jawaban `tidak_cocok` dari satu provider tidak
+  langsung diterima — percobaan berikutnya dicoba, dan hasil non-kosong lebih
+  diutamakan. Bila semua provider kosong, hasil kosong itu yang dipakai.
+- `app/api/doa/route.ts`: bila kesimpulan akhir model adalah "tidak cocok" tetapi
+  masih ada kecocokan kata langsung, respons mengembalikan hasil kata kunci dengan
+  `mode: 'tanpa_ai'` + peringatan (bukan pesan "tidak ada sama sekali").
+  Kueri tanpa kecocokan kata sama sekali tetap mengembalikan `tidak_cocok` seperti
+  sebelumnya (terkunci oleh pengujian).

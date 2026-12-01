@@ -114,7 +114,15 @@ export async function POST(req: NextRequest) {
     return fallback();
   }
 
-  if (ranked.tidakCocok || ranked.ranked.length === 0) return nomatch();
+  if (ranked.tidakCocok || ranked.ranked.length === 0) {
+    // Model menyimpulkan tidak cocok, tetapi bila masih ada kecocokan kata langsung,
+    // hasil kata tersebut lebih bermanfaat daripada "tidak ada sama sekali".
+    const direct = matchKeywords(situasi, candidates, MAX_SEARCH_RESULTS);
+    if (direct.length) {
+      return NextResponse.json({ hasil: direct.map(({ entry }) => toPublic(entry, '')), mode: 'tanpa_ai', peringatan: t.warn_fallback });
+    }
+    return nomatch();
+  }
 
   return NextResponse.json({
     hasil: ranked.ranked.map((r) => toPublic(r.entry, '')),

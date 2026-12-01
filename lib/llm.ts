@@ -255,6 +255,11 @@ export async function rankCandidates(
     timeoutMs = 28000;
   }
   const errors: string[] = [];
+  // Kecocokan kata langsung dipakai sebagai sinyal: bila ada, jawaban kosong dari
+  // model kemungkinan keliru, jadi percobaan berikutnya masih dicoba sebelum
+  // benar-benar menyimpulkan "tidak cocok".
+  const adaKecocokanLangsung = matchKeywords(situasi, candidates, 1).length > 0;
+  let jawabanKosong: { tidakCocok: true; ranked: never[]; providerName: string } | null = null;
 
   const deadline = Date.now() + Math.min(timeoutMs, 28000, requestBudgetMs);
   // Percobaan pertama mendapat porsi besar (default 20 dtk) karena provider yang
@@ -272,6 +277,12 @@ export async function rankCandidates(
     const attemptBudget = Math.max(10, Math.min(attemptCap, remaining, remaining - reserve * (left - 1)));
     const attempt = await attemptProvider(provider, situasi, candidates, locale, attemptBudget);
     if (attempt.kind === 'ok') {
+      if (attempt.tidakCocok && adaKecocokanLangsung && index < settings.providers.length - 1) {
+        // Jangan langsung menerima "tidak cocok" selama masih ada kecocokan
+        // kata dan provider lain yang bisa memberi jawaban lebih baik.
+        jawabanKosong = { tidakCocok: true, ranked: [], providerName: provider.name };
+        continue;
+      }
       return { ok: true, ranked: attempt.ranked, tidakCocok: attempt.tidakCocok, providerName: provider.name };
     }
     if (attempt.kind === 'fatal') {
@@ -281,6 +292,9 @@ export async function rankCandidates(
     console.warn(`[doa-ai] Provider "${provider.name}" gagal (${attempt.error}); mencoba provider berikutnya.`);
   }
 
+  if (jawabanKosong) {
+    return { ok: true, ranked: [], tidakCocok: true, providerName: jawabanKosong.providerName };
+  }
   if (errors.length === 0) {
     return { ok: false, error: 'Tidak ada provider yang bisa dicoba.' };
   }
