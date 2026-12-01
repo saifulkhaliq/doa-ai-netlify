@@ -222,14 +222,14 @@ second `robots` meta in the root layout. See `docs/seo-indexing-2026-12-01.md`.
 ## AI search latency and progress UX
 
 User requirement (2026-12-01): reduce AI-search timeout failures and keep users
-informed while a search runs long. Keep the selection prompt compact: send the
-full catalog of published entries, but truncate each candidate's context to 180
-characters in the prompt only (display text stays complete), because the full
-context made prompts ~66k tokens and responses slow. Cap one provider attempt at
-LLM_ATTEMPT_CAP_MS (default 12s) and reserve time for the remaining providers
-instead of decaying the budget geometrically; keep the 28s server budget, the
-35s client AI timeout and exactly one direct (non-AI) recovery attempt. The
-progress dialog must show staged, time-based messages with an elapsed counter and,
-after 15s, a link to the keyword directory; fallback and timeout copy must say
-that AI processing may have run out of time. See
-docs/ai-search-latency-ux-2026-12-01.md.
+informed while a search runs long, without degrading result quality. Send each
+candidate's context to the model in full — never truncate `konteks` in the prompt,
+because its review notes carry usage cues the model needs (truncating it caused
+wrong `tidak_cocok` answers). Give the first provider attempt a large budget
+(LLM_ATTEMPT_CAP_MS, default 20s — healthy providers answer in 4-19s) and reserve
+min(4s, remaining/left) for backup providers; keep the 28s server budget, the 35s
+client AI timeout and exactly one direct (non-AI) recovery attempt. The progress
+dialog must show staged, time-based messages with an elapsed counter and, after
+15s, a link to the keyword directory; fallback and timeout copy must say that AI
+processing may have run out of time. See docs/ai-search-latency-ux-2026-12-01.md
+(including the A/B correction section).

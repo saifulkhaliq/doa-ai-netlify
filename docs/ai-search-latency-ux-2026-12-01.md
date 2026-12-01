@@ -56,3 +56,39 @@ pada 2,4–18,7 dtk, satu berhasil pada 9,3 dtk dengan 66.000 token, satu gagal
   percobaan tanpa mengubah kode. Jangan dinaikkan di atas 28 dtk (batas fungsi).
 - Pemulihan `langsung` (kata kunci) tetap satu kali dan tidak mengulang panggilan
   AI berbayar; perilaku itu dikunci oleh pengujian.
+
+## Koreksi setelah A/B live (2026-12-01, kemudian hari)
+
+Percobaan live setelah commit pertama menunjukkan regresi kualitas: dari 4 kueri,
+2 dijawab `tidak_cocok` oleh model (mis. "susah tidur karena ujian" dan "grogi
+wawancara" — padahal doa untuk tidur, cemas, dan ilmu ada di korpus), 1 jatuh ke
+mode kata kunci, 1 hasilnya baik. Penyebabnya pada dua perubahan sekaligus:
+
+1. **Pemotongan `konteks` 180 karakter di prompt salah.** Field `konteks` ternyata
+   berisi catatan telaah yang menyimpan isyarat pemakaian ("dalam salat jenazah",
+   "ketika menghadapi perkara sulit"); walau hanya 9 dari 158 entri yang kehilangan
+   kata waktu, pemotongan ini mengurangi sinyal kontekstual lain yang dipakai model.
+   → **dibatalkan**: konteks dikirim utuh lagi seperti sebelum perubahan.
+2. **Cap 12 dtk terlalu agresif.** Provider yang sehat menjawab dalam 4–19 dtk
+   (log lama: sukses 9,3 dtk pada 66k token). Cap 12 dtk membatalkan provider itu,
+   lalu provider lain yang lebih cepat menjawab `tidak_cocok` (terlihat: jawaban
+   salah dalam 4,4 dtk) atau seluruh anggaran habis sehingga jatuh ke kata kunci.
+   → **cap dinaikkan ke 20 dtk** (`LLM_ATTEMPT_CAP_MS`), dengan reserve
+   `min(4000, remaining/left)` untuk provider cadangan. Pada 27 dtk & 3 provider:
+   19 + 4 + 4 dtk — percobaan pertama praktis sama dengan perilaku lama
+   (`0.7 * remaining` = 18,9 dtk), cadangan justru lebih baik dari sebelumnya.
+
+Perbandingan dengan `git diff c0d44f2` atas seluruh jalur pencarian AI (`llm.ts`,
+`api/doa/route.ts`, `prayer-search-policy.ts`, `corpus.ts`, `settings.ts`,
+`korpus-store.ts`, `supabase.ts`, `prayer-search-client.ts`) menyimpulkan bahwa
+setelah koreksi ini satu-satunya beda logika adalah alokasi budget di atas;
+prompt, katalog, filter `searchContextAllows`, dan rute sama persis dengan
+sebelum perubahan. Perubahan cache korpus (`use cache`, revalidate 300 dtk) tidak
+mengubah isi kandidat — diverifikasi lewat `/api/indeks` (347 entri) dan korpus
+publik via anon key.
+
+Catatan akses database: anon key di `.env.local` bisa membaca tabel publik
+(`doa_entries` status=disetujui, `dzikir_schedule`, `prayer_quotes`), tetapi
+tabel admin seperti `llm_usage` mengembalikan kosong untuk anon dan service role
+key kosong di `.env.local` — hanya tersedia di environment Netlify / dashboard
+Supabase. Token admin di `.env.local` juga tidak cocok dengan produksi (login 401).
