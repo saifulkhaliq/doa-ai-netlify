@@ -228,7 +228,10 @@ because its review notes carry usage cues the model needs (truncating it caused
 wrong `tidak_cocok` answers). Give the first provider attempt a large budget
 (LLM_ATTEMPT_CAP_MS, default 20s — healthy providers answer in 4-19s) and reserve
 min(4s, remaining/left) for backup providers; keep the 28s server budget, the 35s
-client AI timeout and exactly one direct (non-AI) recovery attempt. The progress
+client AI timeout and exactly one direct (non-AI) recovery attempt. Never accept
+an empty (tidak_cocok) AI answer while direct keyword matches exist: try the next
+provider and prefer a non-empty answer, and let /api/doa fall back to those
+keyword results with a warning instead of returning "no results at all". The progress
 dialog must show staged, time-based messages with an elapsed counter and, after
 15s, a link to the keyword directory; fallback and timeout copy must say that AI
 processing may have run out of time. See docs/ai-search-latency-ux-2026-12-01.md
